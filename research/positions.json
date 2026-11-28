@@ -1,6 +1,6 @@
 {
  "id": "state",
- "updated": "2026-11-28T21:49:33+00:00",
+ "updated": "2026-11-28T22:44:33+00:00",
  "risk_usd": 50.0,
  "account_size": 10000,
  "risk_pct": 0.5,
@@ -29,18 +29,18 @@
      "strategy": "Protnutí průměrů sma 30 60 cross · 4H long",
      "since": "2026-11-28T04:00:00+00:00",
      "entry": 0.05696,
-     "now": 0.05653,
+     "now": 0.05652,
      "stop": 0.05449703,
      "targets": [
       0.06068011
      ],
-     "r_now": -0.197,
+     "r_now": -0.201,
      "r_loss": -0.996,
      "r_gain": 1.504,
-     "pct_now": -0.85,
+     "pct_now": -0.87,
      "demo": false,
      "notes": [],
-     "usd_now": -9.85,
+     "usd_now": -10.05,
      "usd_loss": -49.8,
      "usd_gain": 75.2
     },
@@ -54,18 +54,18 @@
      "strategy": "Protnutí průměrů sma 30 60 cross · 4H long",
      "since": "2026-11-27T20:00:00+00:00",
      "entry": 0.1485,
-     "now": 0.1448,
+     "now": 0.1449,
      "stop": 0.14120107,
      "targets": [
       0.1594484
      ],
-     "r_now": -0.527,
+     "r_now": -0.514,
      "r_loss": -1.0,
      "r_gain": 1.5,
-     "pct_now": -2.59,
+     "pct_now": -2.52,
      "demo": false,
      "notes": [],
-     "usd_now": -26.35,
+     "usd_now": -25.7,
      "usd_loss": -50.0,
      "usd_gain": 75.0
     }
@@ -81,13 +81,13 @@
   "held": []
  },
  "prices": {
-  "BTC": 59305.3,
-  "ETH": 1645.7,
-  "SOL": 70.48,
-  "XRP": 0.93717,
-  "ADA": 0.144804,
-  "LINK": 9.03803,
-  "AVAX": 6.436,
+  "BTC": 59288.2,
+  "ETH": 1643.94,
+  "SOL": 70.3,
+  "XRP": 0.93776,
+  "ADA": 0.144881,
+  "LINK": 9.04421,
+  "AVAX": 6.44,
   "DOGE": 0.0565
  },
  "note": "Papírové pozice skeneru. Možná ztráta = do stopu, možný zisk = do posledního cíle; USD = R × riziko na obchod z nastavení skeneru, bez poplatků (laboratoř teď po poplatcích). Ceny = poslední uzavřené svíčky. Nejde o finanční poradenství."
