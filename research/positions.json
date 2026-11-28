@@ -1,6 +1,6 @@
 {
  "id": "state",
- "updated": "2026-11-28T18:08:33+00:00",
+ "updated": "2026-11-28T19:03:33+00:00",
  "risk_usd": 50.0,
  "account_size": 10000,
  "risk_pct": 0.5,
@@ -29,18 +29,18 @@
      "strategy": "Protnutí průměrů sma 30 60 cross · 4H long",
      "since": "2026-11-28T04:00:00+00:00",
      "entry": 0.05696,
-     "now": 0.05633,
+     "now": 0.05643,
      "stop": 0.05449703,
      "targets": [
       0.06068011
      ],
-     "r_now": -0.278,
+     "r_now": -0.237,
      "r_loss": -0.996,
      "r_gain": 1.504,
-     "pct_now": -1.21,
+     "pct_now": -1.03,
      "demo": false,
      "notes": [],
-     "usd_now": -13.9,
+     "usd_now": -11.85,
      "usd_loss": -49.8,
      "usd_gain": 75.2
     },
@@ -81,14 +81,14 @@
   "held": []
  },
  "prices": {
-  "BTC": 59410.3,
-  "ETH": 1645.08,
-  "SOL": 70.3,
-  "XRP": 0.93653,
-  "ADA": 0.145011,
-  "LINK": 9.13122,
-  "AVAX": 6.441,
-  "DOGE": 0.0564
+  "BTC": 59480.8,
+  "ETH": 1648.79,
+  "SOL": 70.5,
+  "XRP": 0.93857,
+  "ADA": 0.144897,
+  "LINK": 9.09451,
+  "AVAX": 6.422,
+  "DOGE": 0.05625
  },
  "note": "Papírové pozice skeneru. Možná ztráta = do stopu, možný zisk = do posledního cíle; USD = R × riziko na obchod z nastavení skeneru, bez poplatků (laboratoř teď po poplatcích). Ceny = poslední uzavřené svíčky. Nejde o finanční poradenství."
 }
