@@ -594,3 +594,34 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Histogram R-násobků (bod 6) – karty mají jen posledních 12 obchodů (`last_trades`); rozložení by potřebovalo nové pole v exportu `research/city_accounts.py`.
 - Trendy z bodu 5 – tmavý vzhled, spodní panel a sklo už stránka má.
 - Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, porovnání pro Downtown, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard – důvody beze změny (viz 5.–27. 11.).
+
+## 2026-11-29 (denní běh designéra)
+
+**Nalezené prvky**
+1. Žebříček copy-tradingu: max. propad vedle výnosu ve stejné velikosti, srovnatelná období, ověřovací odznak jen u ověřených záznamů, upozornění přímo na kartě, žádné FOMO prvky – [VP0 Journal: Copy Trading Leaderboard UI (5. 6. 2026)](https://vp0.com/blogs/copy-trading-leaderboard-ui-react-native) (stránka propaguje vlastní knihovnu prodejce).
+2. Investiční dashboard: přilepené souhrnné záhlaví při posouvání, sparkline u každé položky, výkon vedle benchmarku, při propadu méně křiklavá červená a vysvětlující věta – [Lollypop: Investment dashboard UX (29. 5. 2026, akt. 3. 11. 2026)](https://lollypop.design/blog/2026/may/investment-dashboard-ux-design-guide/).
+3. Tabulky s přilepeným záhlavím, overflow lišty akcí na mobilu, single-expand skupiny bloků – [Esri: Calcite Design System 5.2 (29. 10. 2026)](https://www.esri.com/arcgis-blog/products/developers/announcements/calcite-design-system-whats-new-in-5-2).
+4. Escape zavírá jen nejvyšší vrstvu, rail navigace do ikon, pod 768 px boční panel jako spodní lišta, `aria-disabled` + vysvětlení u nedostupné položky – [Nord Design System: changelog (5.6.0, 5. 11. 2026)](https://nordhealth.design/new).
+5. Žebříček: vlastní pořadí se sousedy, časová období s výchozím týdnem, „latest movers“ – [UI Patterns: Leaderboard](https://ui-patterns.com/patterns/leaderboard) (bez data).
+6. Scroll-driven animace Baseline, `margin-trim`, `:navigation-source`, `random()` – [web.dev: New to the web platform in October (akt. 2. 11. 2026)](https://web.dev/blog/web-platform-10-2026).
+
+**Zapojeno – ⚖️ výnos a propad stejně velké v Žebříčku** (bod 1 + 2)
+- Ve sloupci výsledku má každý řádek vedle hlavního čísla (R na obchod / součet papíru podle řazení) stejně velké číslo „max. propad testu“ v R s oddělovačem; propad tlumeně růžový, ne křiklavě červený. Popisek „max. propad“ je klikací vysvětlivka ze slovníku. Dřív byl propad jen drobným textem ve sloupci Backtest (odtud odstraněn, zůstává obch./měs.). Záhlaví sloupce „… · R × propad“.
+- Hodnota jen z pole `backtest.maxdd_r` kolekce `strategies`; když chybí, ukáže „—“. Nic se nedopočítává.
+- Na desktopu širší sloupec výsledku (min. 220 px), aby se obě čísla vešla vedle sebe; na mobilu jsou vedle sebe ve sloupci karty.
+
+**Zapojeno – 📌 přilepené záhlaví sloupců Žebříčku** (bod 3)
+- Na desktopu zůstává řádek se jmény sloupců (#, Strategie, výsledek × propad, Backtest, Papírově) při posouvání přilepený těsně pod přilepenou hlavičkou čtvrti (výška se měří, `--bhh`). Na mobilu je záhlaví skryté jako dřív.
+- Záznam 29. 11. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Žebříček“).
+- Databáze (kolekce, pole, čtení), capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu, CDN v sandboxu blokované) a WebGL SwiftShader, data ze snímku publikace, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu, bez vodorovného posunu stránky, Žebříčku ani řádků (25 řádků, 25 propadů); po posunu záhlaví sloupců 6 px pod hlavičkou čtvrti; řazení „Papírově“ → „součet papíru“ + propad testu; vysvětlivka propadu se otevře. Opraveno při kontrole: ve 150px sloupci se propad zalamoval pod výsledek – sloupec rozšířen. Publikováno jako „Design 29. 11.“ (verze 49).
+
+**Odloženo**
+- Sparkline u každé strategie (bod 2) – registr strategií nemá časovou řadu papíru ani testu; potřeboval by nové pole v exportu.
+- Benchmark vedle výkonu (bod 2) – stále odložený benchmark BTC (chybí data v kolekci).
+- Srovnatelná období 30/90/365 dní (bod 1) a časová období žebříčku (bod 5) – papír má jen součty bez dat obchodů v registru; souvisí s odloženým výběrem období.
+- Escape jen pro nejvyšší vrstvu (bod 4) – už funguje (čtvrti ignorují Esc, když je otevřené okno).
+- Rail navigace / spodní lišta (bod 4) – souvisí s odloženou spodní navigací na mobilu.
+- Novinky webové platformy (bod 6) – bez viditelného přínosu.
+- Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, porovnání pro Downtown, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků – důvody beze změny (viz 5.–28. 11.).
