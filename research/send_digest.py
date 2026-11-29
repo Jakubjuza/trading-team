@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Pošle týdenní shrnutí na Telegram: mentor (research/mentor_digest.md), nálada trhu (research/mood_digest.md)
-nebo AI průzkumník (research/ai_digest.md).
+AI průzkumník (research/ai_digest.md) nebo lovec talentů (research/scout_digest.md).
 
 Spouští workflow „Mentor na Telegram“, „Nálada trhu na Telegram“ a „AI průzkumník na Telegram“:
-    python3 research/send_digest.py mentor|mood|ai
+    python3 research/send_digest.py mentor|mood|ai|scout
 """
 import sys
 from pathlib import Path
@@ -15,7 +15,8 @@ from scanner import notify  # noqa: E402
 
 DIGESTS = {"mentor": (ROOT / "research" / "mentor_digest.md", "🎓 Mentor desku – týdenní shrnutí"),
            "mood": (ROOT / "research" / "mood_digest.md", "🌡️ Nálada trhu – týdenní report"),
-           "ai": (ROOT / "research" / "ai_digest.md", "🤖 AI průzkumník – novinky a vylepšení týmu")}
+           "ai": (ROOT / "research" / "ai_digest.md", "🤖 AI průzkumník – novinky a vylepšení týmu"),
+           "scout": (ROOT / "research" / "scout_digest.md", "🔭 Lovec talentů – o čem se mluví, unlocky a airdropy")}
 
 
 def main():
