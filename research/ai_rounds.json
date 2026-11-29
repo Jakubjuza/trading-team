@@ -544,6 +544,59 @@
     "stop": 2.0
    },
    "time_tested": 0
+  },
+  {
+   "n": 21,
+   "date": "2026-11-29",
+   "focus": "vše",
+   "seed": 20261129,
+   "tested": 4279,
+   "top_oos_ok": 23,
+   "random_oos_ok": 0,
+   "candidates": 3,
+   "best": "LONG když hodina UTC > 60. percentil (14.00) a od EMA200 (ATR) > 70. percentil (2.54) · stop 3,0 ATR · držení 32 h",
+   "best_splits": {
+    "is": {
+     "n": 3469,
+     "mean_r": 0.176,
+     "t": 6.83
+    },
+    "oos": {
+     "n": 1096,
+     "mean_r": 0.103,
+     "t": 2.61
+    },
+    "hold": {
+     "n": 880,
+     "mean_r": 0.053,
+     "t": 1.09
+    }
+   },
+   "added": null,
+   "reason": "registr plný a kandidát není silnější než nejslabší",
+   "repair_genome": {
+    "conds": [
+     [
+      "r4z",
+      ">",
+      0.9
+     ],
+     [
+      "btc1z",
+      ">",
+      0.9
+     ],
+     [
+      "ema200",
+      ">",
+      0.6
+     ]
+    ],
+    "dir": 1,
+    "hold": 16,
+    "stop": 2.0
+   },
+   "time_tested": 0
   }
  ],
  "registry": [
