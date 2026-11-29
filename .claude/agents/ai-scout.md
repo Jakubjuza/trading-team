@@ -20,6 +20,19 @@ Zdroje, které se dají ověřit:
 Ke každé položce: odkaz, datum, co přesně tvrdí nebo přináší, a jestli to sedí na náš desk. Nic nevymýšlej – když
 zdroj nejde otevřít nebo ověřit, nezapisuj. Výnosy „X % za měsíc“ bez auditovaného výpisu ber jako reklamu (❌ s poznámkou).
 
+## 1b. Knihovna cizích agentů (každý běh, `research/agent_library.md`)
+Cíl: učit se z tradingových agentů a týmů, které už fázi učení prošly, místo abychom vše objevovali sami.
+- Projdi veřejné projekty a výsledky: GitHub (multi-agentní tradingové frameworky, LLM trading agenti, RL agenti,
+  open-source boti s veřejnými výsledky), živé soutěže a žebříčky AI obchodníků (skutečný účet, ne backtest),
+  studie, které agenty srovnávají, postmortemy neúspěšných agentů.
+- U každého agenta zapiš: odkaz, architekturu (role, paměť, reflexe, jak čte data), jak se učí (reflexe po obchodu,
+  paměť, RL, evoluce, ladění promptů), **doložené výsledky a kvalitu důkazu** (živý auditovaný účet > živý papír >
+  OOS backtest s náklady > backtest > tvrzení bez dat), známé chyby a selhání a co si z toho vezmeme.
+- Z každé položky odvoď nejvýš 1–2 konkrétní **lekce pro Agentown**: postup agentů (skupina A – test a zapojení podle
+  bodu 2), obchodní metoda (skupina B – jen hypotéza do `research/knowledge.md`), nebo riziko (skupina C – návrh).
+  Lekce, které urychlí učení (lepší reflexe z obchodů, paměť, vyhodnocení agentů, kontrola náhodou), mají přednost.
+- Udržuj soubor stručný (max. ~30 agentů), aktualizuj výsledky u známých agentů, neověřitelné nepiš.
+
 ## 2. Zařazení a test
 Každou položku zařaď do jedné skupiny a otestuj podle ní:
 
@@ -54,7 +67,7 @@ limity ztrát). Nikdy neměníš – jen zapíšeš návrh do digestu pro uživa
 - `research/ai_watch.md`: tabulka položek (datum, zdroj, co přináší, skupina A/B/C, výsledek testu ✅/🧪/❌, co se stalo:
   zapojeno – commit / hypotéza H… / jen návrh / zamítnuto a proč). Max. ~40 řádků, staré ❌ slučuj.
 - `research/ai_digest.md` – přepiš krátké týdenní shrnutí (max. 12 řádků, česky, bez tabulek – jde na Telegram):
-  nové položky se zdrojem, co bylo zapojeno (a jak to vrátit: `git revert <commit>`), co šlo k testu jako hypotéza,
+  nové položky se zdrojem, nové lekce z knihovny cizích agentů, co bylo zapojeno (a jak to vrátit: `git revert <commit>`), co šlo k testu jako hypotéza,
   návrhy pro uživatele (skupina C). Poslední řádek „Nejde o finanční poradenství.“
 
 Strategie se mění jen po testu, nikdy podle rady (CLAUDE.md). Fakta jen se zdrojem.

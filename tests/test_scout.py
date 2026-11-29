@@ -156,3 +156,27 @@ def test_ai_pick_without_id_resolved_on_next_run(tmp_path, monkeypatch):
     scout.run(st, NOW + timedelta(hours=4), get=get, rng=random.Random(3))
     p = next(p for p in st["picks"] if p["sym"] == "LTC")
     assert p["cid"] == "litecoin" and p["p0"] == 80.0
+
+
+def test_new_tips_only_new_items_with_links():
+    old = {"items": [{"kind": "unlock", "coin": "ARB", "date": "2026-12-16", "title": "Unlock ARB",
+                      "sources": [{"url": "https://a"}]}], "watch": [{"coin": "ARB", "kind": "unlock", "thesis": "short-watch"}]}
+    new = {"items": old["items"] + [{"kind": "airdrop", "coin": None, "name": "Projekt <X>", "title": "TGE & airdrop",
+                                     "sources": [{"title": "Blog", "url": "https://blog.example/x"}]}],
+           "watch": old["watch"] + [{"coin": "NIGHT", "kind": "buzz", "thesis": "long-watch", "why": "momentum"}],
+           "premarket": [{"asset": "XYZ", "venue": "Bybit", "quote": 1.2, "unit": "USD za token", "premium_pct": 50.0,
+                          "reference": {"kind": "listing_price", "value": 0.8}, "status": "listováno",
+                          "sources": [{"url": "https://p"}]}]}
+    items, watch, pre = scout.new_tips(new, old)
+    assert [i["kind"] for i in items] == ["airdrop"] and [w["coin"] for w in watch] == ["NIGHT"] and len(pre) == 1
+    msgs = scout.tip_messages(items, watch, pre)
+    assert len(msgs) == 1 and "<b>Draft City" in msgs[0]
+    assert '<a href="https://blog.example/x">Blog</a>' in msgs[0] and "Projekt &lt;X&gt;" in msgs[0]
+    assert "+50 %" in msgs[0] and "NIGHT" in msgs[0]
+    assert scout.tip_messages([], [], []) == []
+
+
+def test_tip_messages_split_long():
+    items = [{"kind": "risk", "coin": f"C{i}", "title": "x" * 300, "sources": [{"url": f"https://s/{i}"}]} for i in range(30)]
+    msgs = scout.tip_messages(items, [], [])
+    assert len(msgs) > 1 and all(len(m) <= 3800 for m in msgs)

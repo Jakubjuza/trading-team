@@ -482,6 +482,16 @@ def report(out):
             src = (it.get("sources") or [{}])[0]
             L.append(f"- **{it.get('kind')}** {it.get('coin') or it.get('name') or ''} {it.get('date') or ''}: "
                      f"{it.get('title', '')} – [{src.get('title') or 'zdroj'}]({src.get('url', '')})")
+    if ai.get("premarket"):
+        L += ["", "## 🎟️ Pre-market a pre-IPO × skutečnost", "",
+              "Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné“.", "",
+              "| aktivum | burza | kotace | reference | prémie | stav | po listingu |", "|---|---|---|---|---:|---|---|"]
+        for p in ai["premarket"][:15]:
+            ref, oc = p.get("reference") or {}, p.get("outcome") or {}
+            prem = _fmt(p.get("premium_pct"), 0, True) if p.get("premium_pct") is not None else "nesrovnatelné"
+            L.append(f"| {p.get('asset', '')} ({p.get('type', '')}) | {p.get('venue', '')} | {p.get('quote', '–')} {p.get('unit', '')} | "
+                     f"{ref.get('value', '–')} {ref.get('unit', '')} ({ref.get('kind', '')}) | {prem} | {p.get('status', '')} | "
+                     f"{oc.get('note') or '–'} |")
     if out["events"]:
         L += ["", "## Titulky o airdropech a unlockech (7 dní, měřeno)", ""]
         for e in out["events"][:12]:
@@ -498,15 +508,100 @@ def report(out):
 
 
 def telegram_text(added, out):
-    hot = [p for p in added if p["kind"] in ("buzz",) or p["kind"].startswith("ai-")]
+    hot = [p for p in added if p["kind"] == "buzz"]                 # kandidáty AI posílají tipy (--tips)
     if not hot:
         return None
     lines = ["🔭 <b>Lovec talentů</b> – noví kandidáti ke sledování (jen měření, ne signál)"]
     for p in hot[:6]:
-        lines.append(f"• <b>{ev_h(p['sym'])}</b> {ev_h(KIND_CS.get(p['kind'], p['kind']))}: {ev_h(p['why'])}")
+        src = p.get("src") or ""
+        lnk = f' · <a href="{ev_h(src)}">článek</a>' if str(src).startswith("http") else ""
+        lines.append(f"• <b>{ev_h(p['sym'])}</b> {ev_h(KIND_CS.get(p['kind'], p['kind']))}: {ev_h(p['why'])}{lnk}")
     lines.append(f"Draft City: {PAGE}")
     lines.append("Nejde o finanční poradenství.")
     return "\n".join(lines)
+
+
+KIND_ICON = {"buzz": "📣", "partnership": "🤝", "listing": "🏛️", "upgrade": "🛠️", "etf": "🧾", "airdrop": "🪂",
+             "unlock": "🔓", "new_project": "🌱", "fully_unlocked": "🧊", "premarket": "🎟️", "risk": "⚠️"}
+IMPACT_CS = {"bull": "býčí", "bear": "medvědí", "neutral": "neutrální", "unclear": "nejasné"}
+THESIS_CS = {"long-watch": "LONG-WATCH (silnější než BTC?)", "short-watch": "SHORT-WATCH (slabší než BTC?)",
+             "low-vol": "LOW-VOL (menší pohyb než BTC?)"}
+
+
+def _ikey(it):
+    return "|".join(str(it.get(k) or "").lower()[:70] for k in ("kind", "coin", "date", "title"))
+
+
+def _wkey(w):
+    return "|".join(str(w.get(k) or "").lower() for k in ("coin", "kind", "thesis"))
+
+
+def _pkey(p):
+    return "|".join(str(p.get(k) or "").lower() for k in ("asset", "venue", "status"))
+
+
+def new_tips(ai, old):
+    """Co AI lovec přidal proti minulé verzi scout_ai.json: (položky, kandidáti, pre-market)."""
+    ai, old = ai or {}, old or {}
+    oi = {_ikey(x) for x in old.get("items") or []}
+    ow = {_wkey(x) for x in old.get("watch") or []}
+    op = {_pkey(x) for x in old.get("premarket") or []}
+    items = [x for x in ai.get("items") or [] if _ikey(x) not in oi and x.get("kind") != "premarket"]
+    watch = [x for x in ai.get("watch") or [] if _wkey(x) not in ow]
+    pre = [x for x in ai.get("premarket") or [] if _pkey(x) not in op]
+    return items, watch, pre
+
+
+def _links(sources, n=2):
+    out = []
+    for s in (sources or [])[:n]:
+        u = str(s.get("url") or s.get("link") or "")
+        if u.startswith("http"):
+            out.append(f'<a href="{ev_h(u)}">{ev_h((s.get("title") or "článek")[:60])}</a>')
+    return " · ".join(out)
+
+
+def tip_messages(items, watch, pre, limit=3800):
+    """Telegram zprávy „Draft City – tipy“ (HTML), každá ≤ limit znaků. Každý tip se zdroji."""
+    blocks = []
+    order = {"unlock": 0, "airdrop": 1, "premarket": 2, "listing": 3, "partnership": 4, "upgrade": 5, "etf": 6,
+             "buzz": 7, "new_project": 8, "fully_unlocked": 9, "risk": 10}
+    for it in sorted(items, key=lambda x: (order.get(x.get("kind"), 99), x.get("date") or "9999")):
+        head = f"{KIND_ICON.get(it.get('kind'), '•')} <b>{ev_h(it.get('coin') or it.get('name') or '')}</b>"
+        meta = [x for x in (it.get("date"), IMPACT_CS.get(it.get("impact")),
+                            f"{it['size_pct']:.2f} % oběhu".replace(".", ",") if it.get("size_pct") is not None else None,
+                            "jeden zdroj" if it.get("confidence") and it.get("confidence") != "ověřeno" else None) if x]
+        b = f"{head} {ev_h(it.get('title') or '')}" + (f" <i>({ev_h(', '.join(meta))})</i>" if meta else "")
+        if it.get("priced_in"):
+            b += f"\nNaceněno: {ev_h(it['priced_in'][:160])}"
+        lk = _links(it.get("sources"))
+        blocks.append(b + (f"\n{lk}" if lk else ""))
+    for p in pre:
+        prem = f"{p['premium_pct']:+.0f} %".replace(".", ",") if p.get("premium_pct") is not None else "nesrovnatelné"
+        ref = p.get("reference") or {}
+        b = (f"🎟️ <b>{ev_h(p.get('asset') or '')}</b> pre-market {ev_h(p.get('venue') or '')}: {ev_h(p.get('quote'))} "
+             f"{ev_h(p.get('unit') or '')} × reference {ev_h(ref.get('value'))} ({ev_h(ref.get('kind') or '')}) → "
+             f"prémie {ev_h(prem)} · {ev_h(p.get('status') or '')}")
+        lk = _links(p.get("sources") or [{"url": p.get("url"), "title": p.get("venue")}])
+        blocks.append(b + (f"\n{lk}" if lk else ""))
+    for w in watch:
+        b = (f"🎯 <b>{ev_h(w.get('coin') or '')}</b> {ev_h(THESIS_CS.get(w.get('thesis'), w.get('thesis') or ''))}: "
+             f"{ev_h(w.get('why') or '')}" + (f"\nPotvrdí: {ev_h(w['confirm'])}" if w.get("confirm") else "")
+             + (f" · vyvrátí: {ev_h(w['invalidate'])}" if w.get("invalidate") else "")
+             + (f" · do {ev_h(w['until'])}" if w.get("until") else ""))
+        blocks.append(b)
+    if not blocks:
+        return []
+    head = "🔭 <b>Draft City – tipy lovce talentů</b> (kandidáti ke sledování, ne signály)"
+    foot = f'<a href="{PAGE}">Draft City v Agentownu</a> · Nejde o finanční poradenství.'
+    msgs, cur = [], head
+    for b in blocks:
+        if len(cur) + len(b) + len(foot) + 4 > limit:
+            msgs.append(cur + "\n\n" + foot)
+            cur = "🔭 <b>Draft City – tipy (pokračování)</b>"
+        cur += "\n\n" + b
+    msgs.append(cur + "\n\n" + foot)
+    return msgs
 
 
 def ev_h(s):
@@ -566,7 +661,17 @@ def run(state, now, get=None, merge_only=False, rng=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--merge", action="store_true", help="bez sítě: jen sloučit scout_ai.json s posledním měřením")
+    ap.add_argument("--tips", metavar="OLD_JSON", help="poslat na Telegram, co AI lovec přidal proti OLD_JSON")
     a = ap.parse_args()
+    if a.tips:
+        items, watch, pre = new_tips(load_json(AI, {}), load_json(a.tips, {}))
+        msgs = tip_messages(items, watch, pre)
+        print(f"nových tipů: {len(items)} položek, {len(watch)} kandidátů, {len(pre)} pre-market → {len(msgs)} zpráv")
+        if msgs:
+            from scanner import notify
+            for m in msgs:
+                notify.telegram(m)
+        return
     now = now_utc()
     state = load_json(STATE, {})
     out, added = run(state, now, merge_only=a.merge)
