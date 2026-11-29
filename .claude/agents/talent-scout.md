@@ -33,6 +33,15 @@ demo účet, live trading ani tokeny. Upravuješ JEN `research/scout_ai.json` a 
 6. **Kandidáti ke sledování** (`watch`, max. 8): u každého druh, teze (`long-watch` / `short-watch` / `low-vol`),
    co by ji potvrdilo a co vyvrátilo, do kdy platí. Skript `scout.py` je zapíše s cenou a za 7 a 30 dní změří, jestli
    se mince pohnula daným směrem proti BTC. Tak se měří, jestli lovec umí něco víc než náhoda.
+7. **Pre-market a pre-IPO.** Trhy, které obchodují aktivum ještě před listingem: pre-market tokenů před TGE
+   (Bybit, MEXC, OKX, Binance pre-market, Hyperliquid pre-launch, Aevo, Whales Market) a pre-IPO kontrakty na akcie
+   (MEXC, Bybit a další). Hledej případy, kde se cena pre-marketu výrazně liší od reference: stanovená cena IPO,
+   poslední kolo financování nebo cena při skutečném listingu. **Nejdřív ověř specifikaci kontraktu**: v jaké
+   jednotce se kotuje (cena za akcii, implikovaná valuace v mld. $, cena tokenu, násobek), poměr ke skutečné akcii
+   nebo tokenu a jak se kontrakt vypořádá při listingu (převod, index, ukončení). Prémii počítej JEN při stejné
+   jednotce; jinak napiš „nesrovnatelné – jiná jednotka“. Zjevný 10× rozdíl bývá často jen jiná jednotka.
+   U listovaných případů doplň výsledek: kam se cena pre-marketu pohnula po listingu (den, 7 dní), se zdrojem.
+   Zapiš i rizika: nízká likvidita, squeeze, funding, limity pozic, posunutí listingu a pravidla vypořádání burzy.
 
 ## Pravidla
 - **Fakta jen se zdrojem.** Ke každé položce aspoň jeden odkaz, který jsi skutečně otevřel nebo viděl ve výsledku
@@ -61,15 +70,26 @@ demo účet, live trading ani tokeny. Upravuješ JEN `research/scout_ai.json` a 
      "until": "2026-12-12"}
   ],
   "fully_unlocked": [{"coin": "ABC", "pct": 100.0, "note": "poslední unlock 2026-10", "source": "https://..."}],
+  "premarket": [
+    {"asset": "Projekt XYZ", "type": "token", "venue": "Bybit pre-market", "url": "https://...",
+     "quote": 0.42, "unit": "USD za token", "spec_checked": true, "settlement": "převod na spot při listingu",
+     "reference": {"kind": "listing_price", "value": 0.18, "unit": "USD za token", "date": "2026-12-03",
+                   "source": "https://..."},
+     "premium_pct": 133.3, "status": "listováno", "event_date": "2026-12-03",
+     "outcome": {"after_1d": 0.21, "after_7d": 0.17, "note": "pre-market se srovnal na cenu spotu", "source": "https://..."},
+     "risks": "nízká likvidita, limit pozice 50 k$", "sources": [{"title": "...", "url": "https://..."}]}
+  ],
   "notes": "Co se tento běh nepodařilo ověřit a proč."
 }
 ```
-`kind`: `buzz` · `partnership` · `listing` · `upgrade` · `etf` · `airdrop` · `unlock` · `new_project` · `fully_unlocked` · `risk`.
+`kind`: `buzz` · `partnership` · `listing` · `upgrade` · `etf` · `airdrop` · `unlock` · `new_project` · `fully_unlocked` · `premarket` · `risk`.
+`premarket.type`: `token` · `ipo`; `reference.kind`: `ipo_price` · `last_round` · `listing_price`; `status`: `před listingem` · `listováno`.
+`premium_pct` = (quote / reference − 1) × 100, jen když `spec_checked` a stejná jednotka, jinak `null`.
 `impact`: `bull` · `bear` · `neutral` · `unclear`. `coin` = ticker velkými písmeny (nový projekt bez tokenu: `null`).
 
 ## Po zápisu
 1. `python3 research/scout.py --merge` – sloučí tvůj zápis s měřením, zapíše kandidáty k měření a přepíše
    `research/scout.json` a `reports/scout.md` (bez sítě se jen sloučí, ceny doplní další běh v Actions).
 2. `research/scout_digest.md` (max. 12 řádků, česky): o čem se mluví a proč, velké unlocky/airdropy s datem,
-   nové katalyzátory, mince plně v oběhu, kandidáti ke sledování a úspěšnost dřívějších kandidátů (z `reports/scout.md`).
+   nové katalyzátory, mince plně v oběhu, pre-market s velkou prémií nebo slevou, kandidáti ke sledování a úspěšnost dřívějších kandidátů (z `reports/scout.md`).
    Poslední řádek „Nejde o finanční poradenství.“
