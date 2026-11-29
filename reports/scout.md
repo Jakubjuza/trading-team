@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-11-29T18:18:10+00:00 · zdroje 0/0 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-11-29T18:26:22+00:00 · zdroje 14/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -9,9 +9,9 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 0 | 0 | – % | – | 0 | – % | – |
-| 🔥 CoinGecko trending | 0 | 0 | – % | – | 0 | – % | – |
+| 🔥 CoinGecko trending | 3 | 0 | – % | – | 0 | – % | – |
 | 🤖 kandidáti AI lovce | 6 | 0 | – % | – | 0 | – % | – |
-| 🐒 náhodná kontrola | 0 | 0 | – % | – | 0 | – % | – |
+| 🐒 náhodná kontrola | 1 | 0 | – % | – | 0 | – % | – |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
 
@@ -19,6 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
+| BTC (Bitcoin) | 17 | 7,1 | 2,4 | 10 | etf | +1,6 % |
+| WLFI (World Liberty Financial) | 3 | 0,4 | 6,0 | 3 | – | +0,3 % |
+| XRP (XRP) | 2 | 0,3 | 4,0 | 2 | – | +1,1 % |
+| BNB (BNB) | 2 | 0,1 | 4,0 | 2 | hack, partnership | +1,1 % |
+| SOL (Solana) | 2 | 0,4 | 4,0 | 2 | – | +2,5 % |
+| SOSO (SoSoValue) | 2 | 0,0 | 4,0 | 1 | unlock | +3,9 % |
+| ETH (Ethereum) | 2 | 1,0 | 2,0 | 2 | etf | +1,3 % |
+| HYPE (Hyperliquid) | 1 | 0,4 | 2,0 | 1 | etf | +6,7 % |
+| LINK (Chainlink) | 1 | 0,1 | 2,0 | 1 | – | +1,8 % |
+| CAKE (PancakeSwap) | 1 | 0,0 | 2,0 | 1 | – | +0,7 % |
+| HBAR (Hedera) | 1 | 0,0 | 2,0 | 1 | – | +1,1 % |
+| AVAX (Avalanche) | 1 | 0,0 | 2,0 | 1 | – | +1,2 % |
+| XLM (Stellar) | 1 | 0,0 | 2,0 | 1 | – | +0,5 % |
+| ATOM (Cosmos Hub) | 1 | 0,0 | 2,0 | 1 | – | -1,7 % |
+| QNT (Quant) | 1 | 0,1 | 2,0 | 1 | – | -0,7 % |
 
 ## Průzkum AI lovce (2026-11-29)
 
@@ -39,13 +54,44 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 - **risk** FLIP : Hack Chainflip ≈ 12,6 mil. $ (kolem 21. 11.) přes validátory – [Halborn – Explained: The Chainflip Hack (November 2026)](https://www.halborn.com/blog/post/explained-the-chainflip-hack-november-2026)
 - **risk** Krádeže přes weby a infrastrukturu : Optimizely: podvržený skript na 178 webech měnil adresy peněženek; únos hashrate minerů přes falešnou BGP trasu – [Dealroom – Optimizely flaw used to plant crypto-stealing malware](https://dealroom.co/news/173266-hackers-used-an-optimizely-flaw-to-plant-crypto-stealing-card-skimming-m/)
 
-## Supply (0 největších mincí)
+## Titulky o airdropech a unlockech (7 dní, měřeno)
 
-Plně v oběhu (≥ 99 % max. supply): –
+- airdrop · nový projekt · [Ozak AI Price Prediction: What Do the Odds Say Before the OZ TGE? - CoinGabbar](https://news.google.com/rss/articles/CBMigAFBVV95cUxQU3prTHBjcTNRSTBkOXpGYzZWVEFLdVVucjhXNmJEaW9IY0Q0WlV0WXBVeG9xN1ZVMFN4R292NnBjXzZ2bUlEWldnSXlGWWxmb25aV0RndlNtcVRKZWNGV1YzdEh2SzZNYVV5cFQ3NmRTa2c0SzBxRmJjRUk1OWhPRQ?oc=5) (CoinGabbar)
+- unlock · SOSO · [SoSoValue: Unlocks at least 10.14 million SOSO for the team - Sep 2027 - TradingView](https://news.google.com/rss/articles/CBMiywFBVV95cUxNN21xa2pyeklvUldJM3ZMUTlpRXZZcF9UeDg4dGMzYlRYLXhzNVF0WVVBLTRpMENmTHlqNzJ6UzAwTTlBNmlNUnY5ZXhOdjJ6VnA5elNIaFhYVm5sMFhqNXNkMHpOcGZPUXVxX0sxTnRmeTgtT0gzamVMWVZuMk5BT1hXYTBYWXRsQk1zOV9ZVUxnckNUTXZ6bjJOUGxVTjBaa0ttYm5TSUs5bklvQWN1eTFCM1NTUG8yQUtwQnIwd3hZazk2QkNiZ1NvNA?oc=5) (TradingView)
+- unlock · EIGEN · [EigenCloud (prev. EigenLayer): Unlocks at least 36.82 million EIGEN - Aug 2027 - TradingView](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMVlmRnowbmJvclE1bmtrNlBQNkoxdVlIS1BSQzN6SDFsY2hUaHJuWWRnaWdfZDByS2N3cV9XeHJNN0FZbTJRcDVYeDFVdm5McTR0eXliLUtWYU5OTjAydVhPU2pydE9LMFhYU3RaamczMTJid3ZVaXdlWHJSQllReENIblZqXzEyQkFCUTRkS0ZhYVBleDNrRnVLZ2lQYzE3Z1ZPSjhsckQzSGZuTzNyeGN3Qk90WFk5ZzNtQjFTb21PWVVVLW1WR0d1azNMRGVGRnc?oc=5) (TradingView)
+- unlock · SOSO · [SoSoValue: Token unlock releases at least 19.31 million SOSO - Jul 2027 - TradingView](https://news.google.com/rss/articles/CBMizAFBVV95cUxNc3NvZ2VOUktEMnRyNzhzbHMwbzdFTUJ1QzlmdjV6dmlKYTEtWHhaUEhvaUh5ckIyN3U5bVZaNXJXUmR0b2o5dlNtbVRQeXpQTmYtdURPS1pYLWx5bUYzV2w2SG5GSnFleVJaTmgxS0FzdTlpNGd4T1BLLXBQb2JMdTVXa2I0dW40eUx2LXpZZllEem5INjQ3bktzZ1o1dmQ4WnN6MklOOXl0dWlaa2cza2V4NDVWREZwVlNKeG9Lb2F5X3Vwdy1ncThJVEg?oc=5) (TradingView)
+- unlock · FF · [Falcon Finance (FF) Declines 3.24% Amid Token Unlock - CoinMarketCap](https://news.google.com/rss/articles/CBMicEFVX3lxTFBiYmJhQVBTWkJ1cHBCbWlBOFdzMlU0Vk1JY1I4MGg3VGhXR19Qcm9aNnNtaUNibFdzSllZYmpIRHhPcmN6Z3F2WUt0Z0ZqRnVzZm14aEQ2cm1OaGJvNVJ5enNUX2NNUXN3MWJmdjAwUi0?oc=5) (CoinMarketCap)
+- unlock · ENA · [Ethena Proposes ENA Buybacks and Overhauls Investor Token Unlock Schedule - CoinMarketCap](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeWVRaVl2VlgyRFNRMFJKYmVPaWl2eHJ4anBNLVJ0enBGT2NMcGRSSE9HRkZuV3kzbXRZampuR0VnZTNIa2VYMk5LandxSGlQYXY4bWNyWUdBaWRzMlhlVGxMeHVjWG5CZUpqZ2tjQktoUkFOQThzSE1QZ2ptX0dkYlh0cTJjOWF3cjZwSlA5bVQ1bE5ycmEtVUlzby1Uekk1TGpJ?oc=5) (CoinMarketCap)
+- airdrop · nový projekt · [Top 10 Crypto Airdrops in December 2026: Upcoming Airdrops to Watch - CoinGabbar](https://news.google.com/rss/articles/CBMieEFVX3lxTFBnSUM3WW1ESFhUVHVXQ1hJYXRTVUhiS0R4M3JtUlVEd0RYcUFFWVdaZGtWaUhSbEV4TEhjaGh6bFd3cUFiUF9rb2dXUEtWbW5ja3YtVERPRnZSMTFEbEltZjRhSmhuaFR4R0hsN29YNlhCSVNHLWNtWg?oc=5) (CoinGabbar)
+- airdrop · nový projekt · [XTEN Airdrop: First Batch Starts November 29 Before Kraken Listing - CoinGabbar](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMm5ZOHhRenh3dTZ2V0lKZ3daMUFzc3RqMDZ2Y2ZxMXMwem0tUVVxWHZxeVBRM2VGXzJrcGltVWUxTWd4MFFlbkZPT0lRbS1JMW1Ndjdncm04ZV9kckdtVnp5UnhEaC1NY0tlYnVNeHVoRW1JSnBFSXdralJhV09tNTNSdzk?oc=5) (CoinGabbar)
+- airdrop · nový projekt · [DeNet Airdrop 2026: How to Participate and Earn $WN Rewards - CoinGabbar](https://news.google.com/rss/articles/CBMifEFVX3lxTE1Cby1fd1VWdkVYdU5OTlA4emVqTG9neXpGbmNOYmxRbmo5WlZ2c1AtOXhuU21Ob3p0QmlLX0kwa0VHMW1LdVIxMlJLTUJ3ZHQwdU50aS1DOHRPaEkzcVJqMHY5eXlzbktoUmtVYW9SQno3RG0wSE9xUk00Mnk?oc=5) (CoinGabbar)
+- unlock · HYPE · [How to Buy HYPE Before Franklin’s ETF Adds It and the Dec 6 Unlock - CoinGabbar](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkVlcHhvdjAyTDhMM3JIMDdPWjFvRVFlbDhYLW9QdGNwdXkzNXdEVHBucW1kM0o4WUVvSFdlQ083b0FrZnY4YzJLdjNNSFVRQ3B0TGJQWk1ENGtpdlVJZXozckM2UnhScTFBbmphRTZHVHlWWVV6MUJRTXZwdHR2c2p0ck8?oc=5) (CoinGabbar)
+- unlock · nový projekt · [AI-Powered GTA 6 PC Ports Now Have Multiplayer as Modders Unlock 30 and 60 FPS](https://decrypt.co/384138/ai-powered-gta-6-pc-ports-now-have-multiplayer-as-modders-unlock-30-and-60-fps) (Decrypt)
 
-Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): –
+## Supply (150 největších mincí)
+
+Plně v oběhu (≥ 99 % max. supply): QNT, OKB, PEPE, SKY, NEXO, 币安人生, ETHFI, VET, APEPE, BONK, COMP, NFT, BEAM, KOGE
+
+Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): PI 11 %, BTW 15 %, STABLE 18 %, PEARL 19 %, SENT 21 %, M 23 %, HYPE 24 %, KITE 24 %, LIT 25 %, UB 25 %, BP 25 %, PIEVERSE 27 %, TRUMP 29 %, WBT 30 %, WLFI 32 %
 
 ## Zdroje
 
+- CoinGecko trhy: ok (228)
+- CoinGecko trending: ok (15)
+- CoinDesk: ok (25)
+- Cointelegraph: ok (30)
+- The Block: ok (20)
+- Decrypt: ok (36)
+- CryptoSlate: ok (10)
+- Blockworks: ok (40)
+- Bitcoin Magazine: ok (10)
+- Google News: altcoiny: ok (30)
+- Google News: airdropy: ok (20)
+- Google News: unlocky: ok (10)
+- Google News: partnerství: ok (40)
+- Google News: listingy: ok (27)
+- Reddit r/CryptoCurrency: chyba: HTTPError
+- Reddit r/CryptoMarkets: chyba: HTTPError
+- Reddit r/altcoin: chyba: HTTPError
 
 Nejde o finanční poradenství.
