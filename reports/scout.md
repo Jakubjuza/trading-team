@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-11-29T18:26:22+00:00 · zdroje 14/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-11-29T18:59:53+00:00 · zdroje 14/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -9,7 +9,7 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 0 | 0 | – % | – | 0 | – % | – |
-| 🔥 CoinGecko trending | 3 | 0 | – % | – | 0 | – % | – |
+| 🔥 CoinGecko trending | 4 | 0 | – % | – | 0 | – % | – |
 | 🤖 kandidáti AI lovce | 6 | 0 | – % | – | 0 | – % | – |
 | 🐒 náhodná kontrola | 1 | 0 | – % | – | 0 | – % | – |
 
@@ -19,21 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| BTC (Bitcoin) | 17 | 7,1 | 2,4 | 10 | etf | +1,6 % |
-| WLFI (World Liberty Financial) | 3 | 0,4 | 6,0 | 3 | – | +0,3 % |
-| XRP (XRP) | 2 | 0,3 | 4,0 | 2 | – | +1,1 % |
-| BNB (BNB) | 2 | 0,1 | 4,0 | 2 | hack, partnership | +1,1 % |
-| SOL (Solana) | 2 | 0,4 | 4,0 | 2 | – | +2,5 % |
-| SOSO (SoSoValue) | 2 | 0,0 | 4,0 | 1 | unlock | +3,9 % |
-| ETH (Ethereum) | 2 | 1,0 | 2,0 | 2 | etf | +1,3 % |
-| HYPE (Hyperliquid) | 1 | 0,4 | 2,0 | 1 | etf | +6,7 % |
-| LINK (Chainlink) | 1 | 0,1 | 2,0 | 1 | – | +1,8 % |
-| CAKE (PancakeSwap) | 1 | 0,0 | 2,0 | 1 | – | +0,7 % |
-| HBAR (Hedera) | 1 | 0,0 | 2,0 | 1 | – | +1,1 % |
+| BTC (Bitcoin) | 21 | 7,9 | 2,7 | 13 | etf | +1,9 % |
+| BNB (BNB) | 3 | 0,1 | 6,0 | 3 | partnership, hack | +1,3 % |
+| WLFI (World Liberty Financial) | 3 | 0,6 | 5,2 | 3 | – | -6,2 % |
+| XRP (XRP) | 2 | 0,3 | 4,0 | 2 | – | +1,2 % |
+| SOL (Solana) | 2 | 0,4 | 4,0 | 2 | – | +2,9 % |
+| SOSO (SoSoValue) | 2 | 0,0 | 4,0 | 1 | unlock | +3,7 % |
+| ETH (Ethereum) | 2 | 1,0 | 2,0 | 2 | etf | +1,4 % |
+| HYPE (Hyperliquid) | 1 | 0,4 | 2,0 | 1 | etf | +5,7 % |
+| ZEC (Zcash) | 1 | 0,1 | 2,0 | 1 | – | +4,0 % |
+| LINK (Chainlink) | 1 | 0,1 | 2,0 | 1 | – | +2,3 % |
+| CAKE (PancakeSwap) | 1 | 0,0 | 2,0 | 1 | – | +1,0 % |
+| HBAR (Hedera) | 1 | 0,0 | 2,0 | 1 | – | +1,5 % |
 | AVAX (Avalanche) | 1 | 0,0 | 2,0 | 1 | – | +1,2 % |
-| XLM (Stellar) | 1 | 0,0 | 2,0 | 1 | – | +0,5 % |
-| ATOM (Cosmos Hub) | 1 | 0,0 | 2,0 | 1 | – | -1,7 % |
-| QNT (Quant) | 1 | 0,1 | 2,0 | 1 | – | -0,7 % |
+| XLM (Stellar) | 1 | 0,0 | 2,0 | 1 | – | +0,7 % |
+| ATOM (Cosmos Hub) | 1 | 0,0 | 2,0 | 1 | – | -1,2 % |
 
 ## Průzkum AI lovce (2026-11-29)
 
@@ -66,6 +66,7 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 - airdrop · nový projekt · [XTEN Airdrop: First Batch Starts November 29 Before Kraken Listing - CoinGabbar](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMm5ZOHhRenh3dTZ2V0lKZ3daMUFzc3RqMDZ2Y2ZxMXMwem0tUVVxWHZxeVBRM2VGXzJrcGltVWUxTWd4MFFlbkZPT0lRbS1JMW1Ndjdncm04ZV9kckdtVnp5UnhEaC1NY0tlYnVNeHVoRW1JSnBFSXdralJhV09tNTNSdzk?oc=5) (CoinGabbar)
 - airdrop · nový projekt · [DeNet Airdrop 2026: How to Participate and Earn $WN Rewards - CoinGabbar](https://news.google.com/rss/articles/CBMifEFVX3lxTE1Cby1fd1VWdkVYdU5OTlA4emVqTG9neXpGbmNOYmxRbmo5WlZ2c1AtOXhuU21Ob3p0QmlLX0kwa0VHMW1LdVIxMlJLTUJ3ZHQwdU50aS1DOHRPaEkzcVJqMHY5eXlzbktoUmtVYW9SQno3RG0wSE9xUk00Mnk?oc=5) (CoinGabbar)
 - unlock · HYPE · [How to Buy HYPE Before Franklin’s ETF Adds It and the Dec 6 Unlock - CoinGabbar](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkVlcHhvdjAyTDhMM3JIMDdPWjFvRVFlbDhYLW9QdGNwdXkzNXdEVHBucW1kM0o4WUVvSFdlQ083b0FrZnY4YzJLdjNNSFVRQ3B0TGJQWk1ENGtpdlVJZXozckM2UnhScTFBbmphRTZHVHlWWVV6MUJRTXZwdHR2c2p0ck8?oc=5) (CoinGabbar)
+- unlock · WLFI · [WLFI Perpetuals Launch at $0.42 Ahead of September Unlock - CoinMarketCap](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2ZhTzB2dDh0NUtGYnpzVlE2dDI3NG9RMzNUeFU5TFVYLUs5ZUZqSXFSVTBDUVlNLV9CU3hQLWdNTXpBZUZYUXN6SmdvcUE1X09tY2F6cmhpd1lER1BGRmtYSjlqOXlHdlZVSjZ4Z1hoSTVFcE9pa0ZTSG1KamtSWWl2ZEItZDBYQVl3Nlc0eXYwSzE3RHpqX3BVeDZEbHlEanhxai13?oc=5) (CoinMarketCap)
 - unlock · nový projekt · [AI-Powered GTA 6 PC Ports Now Have Multiplayer as Modders Unlock 30 and 60 FPS](https://decrypt.co/384138/ai-powered-gta-6-pc-ports-now-have-multiplayer-as-modders-unlock-30-and-60-fps) (Decrypt)
 
 ## Supply (150 největších mincí)
@@ -85,11 +86,11 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): PI 11 %, BTW 15 %,
 - CryptoSlate: ok (10)
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
-- Google News: altcoiny: ok (30)
-- Google News: airdropy: ok (20)
-- Google News: unlocky: ok (10)
-- Google News: partnerství: ok (40)
-- Google News: listingy: ok (27)
+- Google News: altcoiny: ok (40)
+- Google News: airdropy: ok (19)
+- Google News: unlocky: ok (13)
+- Google News: partnerství: ok (30)
+- Google News: listingy: ok (26)
 - Reddit r/CryptoCurrency: chyba: HTTPError
 - Reddit r/CryptoMarkets: chyba: HTTPError
 - Reddit r/altcoin: chyba: HTTPError
