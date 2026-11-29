@@ -1,6 +1,6 @@
 {
  "id": "state",
- "updated": "2026-11-29T08:45:55+00:00",
+ "updated": "2026-11-29T09:40:55+00:00",
  "risk_usd": 50.0,
  "account_size": 10000,
  "risk_pct": 0.5,
@@ -19,22 +19,22 @@
      "strategy": "pullback_1d",
      "since": "2026-11-28T00:00:00+00:00",
      "entry": 9.05062,
-     "now": 9.26041,
+     "now": 9.1957,
      "stop": 9.7701545,
      "stop_orig": 9.7701545,
      "targets": [
       7.611551,
       6.172482
      ],
-     "r_now": -0.292,
+     "r_now": -0.202,
      "r_loss": -1.0,
      "r_gain": 3.0,
-     "pct_now": -2.32,
+     "pct_now": -1.6,
      "demo": false,
      "notes": [
       "po T1 trailing 3 ATR"
      ],
-     "usd_now": -14.6,
+     "usd_now": -10.1,
      "usd_loss": -50.0,
      "usd_gain": 150.0
     }
@@ -54,7 +54,7 @@
      "strategy": "pullback_1d",
      "since": "2026-11-29T00:00:54.534162+00:00",
      "entry": 9.05062,
-     "now": 9.26041,
+     "now": 9.1957,
      "stop": 9.7701545,
      "stop_orig": 9.7701545,
      "targets": [],
@@ -62,16 +62,16 @@
      "unit_entries": [
       9.05062
      ],
-     "r_now": -0.146,
+     "r_now": -0.101,
      "r_loss": -0.5,
      "r_gain": null,
-     "pct_now": -2.32,
+     "pct_now": -1.6,
      "demo": false,
      "notes": [
       "1 kus(y) po 0.5 R",
       "bez pevného cíle – trailing 3 ATR"
      ],
-     "usd_now": -7.3,
+     "usd_now": -5.05,
      "usd_loss": -25.0,
      "usd_gain": null
     }
@@ -82,31 +82,6 @@
    "name": "Laboratoř",
    "positions": [
     {
-     "id": "ma_cross|sma/20/50/cross|2h|none|target|short|ADA|2026-11-29T02:00:00+00:00",
-     "part": "lab",
-     "symbol": "ADA/USDT",
-     "coin": "ADA",
-     "dir": "short",
-     "tf": "2h",
-     "strategy": "Protnutí průměrů sma 20 50 cross · 2H short",
-     "since": "2026-11-29T02:00:00+00:00",
-     "entry": 0.1445,
-     "now": 0.1432,
-     "stop": 0.14777628,
-     "targets": [
-      0.13958558
-     ],
-     "r_now": 0.353,
-     "r_loss": -1.0,
-     "r_gain": 1.5,
-     "pct_now": 0.8,
-     "demo": false,
-     "notes": [],
-     "usd_now": 17.65,
-     "usd_loss": -50.0,
-     "usd_gain": 75.0
-    },
-    {
      "id": "ma_cross|sma/20/50/cross|2h|none|target|short|XRP|2026-11-29T04:00:00+00:00",
      "part": "lab",
      "symbol": "XRP/USDT",
@@ -116,20 +91,45 @@
      "strategy": "Protnutí průměrů sma 20 50 cross · 2H short",
      "since": "2026-11-29T04:00:00+00:00",
      "entry": 0.9357,
-     "now": 0.9314,
+     "now": 0.9209,
      "stop": 0.9535111,
      "targets": [
       0.9094777
      ],
-     "r_now": 0.191,
+     "r_now": 0.787,
      "r_loss": -1.011,
      "r_gain": 1.489,
-     "pct_now": 0.36,
+     "pct_now": 1.48,
      "demo": false,
      "notes": [],
-     "usd_now": 9.55,
+     "usd_now": 39.35,
      "usd_loss": -50.55,
      "usd_gain": 74.45
+    },
+    {
+     "id": "ma_cross|sma/20/50/cross|2h|none|target|short|ADA|2026-11-29T02:00:00+00:00",
+     "part": "lab",
+     "symbol": "ADA/USDT",
+     "coin": "ADA",
+     "dir": "short",
+     "tf": "2h",
+     "strategy": "Protnutí průměrů sma 20 50 cross · 2H short",
+     "since": "2026-11-29T02:00:00+00:00",
+     "entry": 0.1445,
+     "now": 0.142,
+     "stop": 0.14777628,
+     "targets": [
+      0.13958558
+     ],
+     "r_now": 0.719,
+     "r_loss": -1.0,
+     "r_gain": 1.5,
+     "pct_now": 1.63,
+     "demo": false,
+     "notes": [],
+     "usd_now": 35.95,
+     "usd_loss": -50.0,
+     "usd_gain": 75.0
     },
     {
      "id": "ma_cross|sma/30/60/cross|4h|none|target|long|DOGE|2026-11-28T04:00:00+00:00",
@@ -141,18 +141,18 @@
      "strategy": "Protnutí průměrů sma 30 60 cross · 4H long",
      "since": "2026-11-28T04:00:00+00:00",
      "entry": 0.05696,
-     "now": 0.05648,
+     "now": 0.05594,
      "stop": 0.05449703,
      "targets": [
       0.06068011
      ],
-     "r_now": -0.217,
+     "r_now": -0.435,
      "r_loss": -0.996,
      "r_gain": 1.504,
-     "pct_now": -0.94,
+     "pct_now": -1.89,
      "demo": false,
      "notes": [],
-     "usd_now": -10.85,
+     "usd_now": -21.75,
      "usd_loss": -49.8,
      "usd_gain": 75.2
     },
@@ -166,18 +166,18 @@
      "strategy": "Protnutí průměrů sma 30 60 cross · 4H long",
      "since": "2026-11-27T20:00:00+00:00",
      "entry": 0.1485,
-     "now": 0.1432,
+     "now": 0.142,
      "stop": 0.14120107,
      "targets": [
       0.1594484
      ],
-     "r_now": -0.746,
+     "r_now": -0.911,
      "r_loss": -1.0,
      "r_gain": 1.5,
-     "pct_now": -3.67,
+     "pct_now": -4.48,
      "demo": false,
      "notes": [],
-     "usd_now": -37.3,
+     "usd_now": -45.55,
      "usd_loss": -50.0,
      "usd_gain": 75.0
     }
@@ -193,14 +193,14 @@
   "held": []
  },
  "prices": {
-  "BTC": 59382.0,
-  "ETH": 1648.12,
-  "SOL": 70.69,
-  "XRP": 0.93083,
-  "ADA": 0.143203,
-  "LINK": 9.26041,
-  "AVAX": 6.441,
-  "DOGE": 0.05668
+  "BTC": 58718.5,
+  "ETH": 1626.42,
+  "SOL": 69.75,
+  "XRP": 0.92089,
+  "ADA": 0.141853,
+  "LINK": 9.1957,
+  "AVAX": 6.336,
+  "DOGE": 0.05603
  },
  "note": "Papírové pozice skeneru. Možná ztráta = do stopu, možný zisk = do posledního cíle; USD = R × riziko na obchod z nastavení skeneru, bez poplatků (laboratoř teď po poplatcích). Ceny = poslední uzavřené svíčky. Nejde o finanční poradenství."
 }
