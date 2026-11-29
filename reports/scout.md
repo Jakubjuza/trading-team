@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-11-29T18:59:53+00:00 · zdroje 14/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-11-29T19:00:55+00:00 · zdroje 14/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -19,21 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| BTC (Bitcoin) | 21 | 7,9 | 2,7 | 13 | etf | +1,9 % |
-| BNB (BNB) | 3 | 0,1 | 6,0 | 3 | partnership, hack | +1,3 % |
-| WLFI (World Liberty Financial) | 3 | 0,6 | 5,2 | 3 | – | -6,2 % |
-| XRP (XRP) | 2 | 0,3 | 4,0 | 2 | – | +1,2 % |
-| SOL (Solana) | 2 | 0,4 | 4,0 | 2 | – | +2,9 % |
-| SOSO (SoSoValue) | 2 | 0,0 | 4,0 | 1 | unlock | +3,7 % |
-| ETH (Ethereum) | 2 | 1,0 | 2,0 | 2 | etf | +1,4 % |
-| HYPE (Hyperliquid) | 1 | 0,4 | 2,0 | 1 | etf | +5,7 % |
-| ZEC (Zcash) | 1 | 0,1 | 2,0 | 1 | – | +4,0 % |
-| LINK (Chainlink) | 1 | 0,1 | 2,0 | 1 | – | +2,3 % |
-| CAKE (PancakeSwap) | 1 | 0,0 | 2,0 | 1 | – | +1,0 % |
-| HBAR (Hedera) | 1 | 0,0 | 2,0 | 1 | – | +1,5 % |
-| AVAX (Avalanche) | 1 | 0,0 | 2,0 | 1 | – | +1,2 % |
-| XLM (Stellar) | 1 | 0,0 | 2,0 | 1 | – | +0,7 % |
-| ATOM (Cosmos Hub) | 1 | 0,0 | 2,0 | 1 | – | -1,2 % |
+| BTC (Bitcoin) | 21 | 7,9 | 2,7 | 13 | etf | – |
+| BNB (BNB) | 3 | 0,1 | 6,0 | 3 | partnership, hack | – |
+| WLFI (World Liberty Financial) | 3 | 0,6 | 5,2 | 3 | – | – |
+| XRP (XRP) | 2 | 0,3 | 4,0 | 2 | – | – |
+| SOL (Solana) | 2 | 0,4 | 4,0 | 2 | – | – |
+| SOSO (SoSoValue) | 2 | 0,0 | 4,0 | 1 | unlock | – |
+| ETH (Ethereum) | 2 | 1,0 | 2,0 | 2 | etf | – |
+| HYPE (Hyperliquid) | 1 | 0,4 | 2,0 | 1 | etf | – |
+| ZEC (Zcash) | 1 | 0,1 | 2,0 | 1 | – | – |
+| LINK (Chainlink) | 1 | 0,1 | 2,0 | 1 | – | – |
+| CAKE (PancakeSwap) | 1 | 0,0 | 2,0 | 1 | – | – |
+| HBAR (Hedera) | 1 | 0,0 | 2,0 | 1 | – | – |
+| AVAX (Avalanche) | 1 | 0,0 | 2,0 | 1 | – | – |
+| XLM (Stellar) | 1 | 0,0 | 2,0 | 1 | – | – |
+| ATOM (Cosmos Hub) | 1 | 0,0 | 2,0 | 1 | – | – |
 
 ## Průzkum AI lovce (2026-11-29)
 
@@ -53,6 +53,22 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 - **risk** BNB : Hack hot walletu Binance ≈ 6,3 mld. $ (29. 10.), 98 % doplněno; nové spot listingy od 29. 10. stojí – [Cointelegraph – Recap: Binance's record $6.3B hack](https://cointelegraph.com/news/recap-binances-record-63b-hack-unfolded)
 - **risk** FLIP : Hack Chainflip ≈ 12,6 mil. $ (kolem 21. 11.) přes validátory – [Halborn – Explained: The Chainflip Hack (November 2026)](https://www.halborn.com/blog/post/explained-the-chainflip-hack-november-2026)
 - **risk** Krádeže přes weby a infrastrukturu : Optimizely: podvržený skript na 178 webech měnil adresy peněženek; únos hashrate minerů přes falešnou BGP trasu – [Dealroom – Optimizely flaw used to plant crypto-stealing malware](https://dealroom.co/news/173266-hackers-used-an-optimizely-flaw-to-plant-crypto-stealing-card-skimming-m/)
+- **premarket** Anthropic – MEXC ANTUSDT pre-IPO 2026-11-19: Pre-IPO perp před otevřením +21 % nad cenou IPO 83 $ (stejná jednotka po rebase) – [Coin Metrics – After the Countdown: How Pre-IPO Perps Priced Anthropic's Debut](https://coinmetrics.substack.com/p/after-the-countdown-how-pre-ipo-perps)
+- **premarket** Anthropic – Bybit ANTHROPICUSDT 2026-11-19: Kotace ≈ 1 300–2 000 byla implikovaná valuace (1/1 mld. kapitalizace), ne cena akcie – [Bybit – New listing OPENAIUSDT and ANTHROPICUSDT Pre-IPO perpetual contracts](https://announcements.bybit.com/en/article/new-listing-openaiusdt-and-anthropicusdt-pre-ipo-perpetual-contracts-with-up-to-20x-leverage--art657b4039477f/?category=new_crypto)
+- **premarket** Anthropic – Hyperliquid xyz:ANT 2026-11-19: Perp za akcii třídy A těsně před otevřením 110,48 $ (+33 % nad IPO), 0,9 % pod otevírací cenou 111,50 $ – [Cointelegraph – Hyperliquid Anthropic futures vs Nasdaq opening price](https://cointelegraph.com/markets/hyperliquid-anthropic-futures-nasdaq-opening-price)
+- **premarket** SpaceX – Hyperliquid SPCX 2026-06-12: Pre-IPO perps ≈ 15–36 % nad cenou IPO 135 $, akcie 1. den +19 % – [KuCoin – SpaceX $135 IPO price sparks 30 % premium on Hyperliquid futures](https://www.kucoin.com/news/flash/spacex-s-135-ipo-price-sparks-30-premium-on-hyperliquid-futures)
+
+## 🎟️ Pre-market a pre-IPO × skutečnost
+
+Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné“.
+
+| aktivum | burza | kotace | reference | prémie | stav | po listingu |
+|---|---|---|---|---:|---|---|
+| Anthropic (ANT) (ipo) | MEXC ANTUSDT Pre-IPO Futures | 100.6 USD za akcii (po rebase 17. 11.) | 83.0 USD za akcii (ipo_price) | +21 % | listováno | Kotace 100,60 $ v 02:50 UTC 19. 11. (před prvním obchodem). Perp zavřel 1. den na 98,33 $ (+18 % nad IPO), ≈ 1 % od uzávěru akcie 97,17 $. Po 7 dnech cenu kontraktu nemám; akcie 24. 11. pod 83 $, 27. 11. uzávěr 91,88 $. |
+| Anthropic (ANT) (ipo) | Bybit ANTHROPICUSDT → ANTUSDT Pre-IPO perpetual | 1340.0 USD za 1/1 000 000 000 odhadované tržní kapitalizace (≈ implikovaná valuace v mld. $) | 83.0 USD za akcii (ipo_price) | nesrovnatelné | listováno | Nesrovnatelné – jiná jednotka (1 340 = ≈ 1,34 bil. $ valuace, ne cena akcie). Kotaci Bybitu po rebase a po listingu jsem nenašel. |
+| Anthropic (ANT) (ipo) | Hyperliquid – trade.xyz xyz:ANT (HIP-3) | 110.48 USD za akcii třídy A | 83.0 USD za akcii (ipo_price) | +33 % | listováno | Kotace 110,48 $ v ≈ 16:44 UTC 19. 11., o 0,91 % pod otevírací cenou akcie 111,50 $. 11. 11. mark 103,93 $ (+33 % nad horní hranici rozpětí 78 $). Cenu kontraktu po 1 a 7 dnech nemám; akcie zavřela 1. den 97,17 $, 27. 11. 91,88 $. |
+| SpaceX (SPCX) (ipo) | Hyperliquid SPCX pre-IPO perps | None USD za akcii (podle titulků, specifikaci kontraktu jsem neověřil) | 135.0 USD za akcii (ipo_price) | nesrovnatelné | listováno | Média uvádějí perps ≈ 155–183 $ 12. 6. (≈ +15 až +36 % nad IPO); akcie 1. den +19 % (Morningstar). Allium: blízko otevírací ceny; Block Scholes: perps otevření nepředpověděly přesně. Zdroje se rozcházejí. |
+| OpenAI (ipo) | Bybit OPENAIUSDT / MEXC Pre-IPO perpetual | None nevím (pravděpodobně báze 1 mld. akcií jako u ANTHROPICUSDT – neověřeno) | 852000000000.0 USD valuace (last_round) | nesrovnatelné | před listingem | – |
 
 ## Titulky o airdropech a unlockech (7 dní, měřeno)
 
