@@ -111,9 +111,7 @@ Pravidla:
   → hypotéza H2 (chybí nám data pozornosti).
 - **Momentum bitcoinu trvá zhruba 1–8 týdnů, pak se částečně obrací** – [Hong 2017](https://www.doi.org/10.1007/s10799-016-0264-6).
   Odpovídá našemu max. držení 20 dní; delší držení by podle toho nemělo pomáhat.
-- **Část výhody time-series momentum může pocházet ze škálování podle volatility** (kritika MOP 2012, shrnuto
-  [Alpha Architect](https://alphaarchitect.com/cross-asset-signals-and-time-series-momentum/)). U nás už riziko na obchod
-  = pevné R se stopem podle ATR – podobný efekt.
+- (29. 11. 2026 smazán poznatek „část výhody TSMOM ze škálování volatility“ – zdroj jen blog Alpha Architect; otázku řeší H13.)
 
 - **Spouštěč vstupu na 15M (1H potvrzení → 15M obrat)** – za 2 roky +0,28 ± 0,25 R/signál nad dnešním 1H vstupem, kladný
   v obou polovinách a na 6/8 mincích, ale OOS horší (−0,15 vs. +0,12) – `reports/mtf15.md`. Nerozhodnuto → H5.
@@ -164,6 +162,20 @@ Pravidla:
   malý – events-analyst by CPI měl brát hlavně jako riziko knotu, ne jako směrový argument. Riziko knotu u CPI zatím
   neměříme (`reports/events.md`: data vydání „se zatím neměří“; u FOMC 1,45× rozpětí) → H16.
 
+- **Stop-loss přidává očekávaný výnos jen tam, kde je momentum; při náhodné procházce jednoduchý stop (0/1) očekávaný
+  výnos vždy snižuje** – [Kaminski & Lo, When Do Stop-Loss Rules Stop Losses?, J. Financial Markets 18 (2014) 234–254](https://ideas.repec.org/p/hhs/sifrwp/0063.html)
+  (otevřen abstrakt; empirie na US akciích 1950–2004 měsíčně, ne krypto) – 29. 11. 2026.
+  Srovnání: nepřímá shoda – stop + trailing funguje u denního trendu (✅ `reports/setup_library.md`, `reports/pyramid.md`),
+  kde máme doložený trendový efekt, a selhal u těsných stopů na 15M, kde efekt po nákladech není (❌ `reports/scalp15.md`,
+  `reports/reversal.md`). Pro desk: o přínosu stopu rozhoduje, zda má daný timeframe momentum; přímý test „s / bez stopu“
+  nemáme a nezakládám ho (stop je u nás i měřítko R a řízení rizika).
+- **Průřezové momentum (žebříček mincí podle výnosu za 1–4 týdny, long nejlepší / short nejhorší) je jeden ze tří faktorů
+  vysvětlujících výnosy kryptoměn (trh, velikost, momentum); zátěže na momentum jsou přechodné** –
+  [Liu, Tsyvinski, Wu, Common Risk Factors in Cryptocurrency, NBER w25882 / J. Finance 77(2) 2022, s. 1133–1177](https://www.nber.org/papers/w25882)
+  (otevřen abstrakt) – 29. 11. 2026. Srovnání: náš ❌ test rotace dual momentum (`reports/adaptive.md`: top 3 za 28 dní,
+  jen long, propad −87 %) je jiná konstrukce – jen long, bez neutrality vůči trhu. Tržně neutrální long/short verzi jsme
+  netestovali → H18 (pozor: jen 8 mincí, studie používá široký průřez).
+
 ## Metodika (proč testujeme přísně)
 
 - **Zpětné testy se snadno přeladí**; klasický hold-out nestačí, když se zkouší hodně variant –
@@ -171,6 +183,14 @@ Pravidla:
   → u nás: varianty předem, sousední hodnoty parametrů, IS/OOS, náhodné vstupy.
 - **Při mnoha testech je potřeba vyšší laťka** (t > 3 místo 2) – [Harvey, Liu, Zhu 2016, RFS](https://www.nber.org/papers/w20592).
   → u nás: změna jen při OOS zlepšení ≥ 0,05 R, ≥ 100 OOS obchodů a výhodě nad náhodou.
+- **Výsledek se musí „deflovat“ počtem vyzkoušených variant; předem stanovená hypotéza má nižší laťku než hledání hrubou
+  silou** – při logování všech pokusů roste práh deflace rychleji než nejlepší IS Sharpe; všechny strategie objevené LLM
+  agentem (2 modely, až 100 kandidátů, 5 běhů, 453 US akcií a 39 ETF, s náklady) byly zamítnuty, pasivní benchmarky
+  prošly; záměrně „prosáklý“ orákl se Sharpe 35 přitom testy Deflated Sharpe i PBO prošel, takže statistická korekce
+  nenahrazuje kontrolu pohledu do budoucnosti – [Gençay, arXiv 2608.27734 (8/2026)](https://arxiv.org/abs/2608.27734)
+  (preprint, otevřen abstrakt; akcie a ETF, ne krypto) – 29. 11. 2026. Původní Deflated Sharpe Ratio (Bailey & López de
+  Prado, JPM 40(5) 2014, SSRN 2460551) jsem neotevřel (SSRN 403) – jen odkaz, ne ověřený zdroj. Pro desk: atlas (42 048
+  kombinací) a mřížka MA (27 648) jsou „hledání hrubou silou“ → H17; nové strategie (i od ai-scout) jen s počtem pokusů.
 
 
 ## Hypotézy k testu (fronta pro rutinu „Kontrola a ladění skeneru“)
@@ -192,17 +212,16 @@ Pravidla:
 | H14 | Short signály donchian_1d a pullback_1d vzniklé, když BTC za posledních 20 dní ztratil ≥ 15 % (BTC výnos 20D ≤ −15 %), mají Ø R o ≥ 0,15 R horší než ostatní shorty téže strategie (po nákladech); varianta „vynechat je“ se přijme jen při ≥ 100 OOS obchodech, výhodě nad náhodou a v sousedních prazích −10/−20 % | Daniel & Moskowitz 2016 (NBER w20439); naše 4 ztrátové shorty po výprodeji 29. 10. 2026 (`research/lessons.md`, slabý důkaz) | denní data 8 mincí 2016–2026 (`scanner/evaluate.py`) | k testu (zapsáno 15. 11. 2026); shortů může být málo – pak jen popis. 22. 11.: vlastní slabý důkaz se obrátil – denní shorty z 29. 10. skončily 3 ze 4 v zisku (`research/lessons.md`, 19. 11.); test stále stojí jen na historii |
 | H15 | Carry (long spot + short perp, pravidla z `reports/carry.md`: vstup 7denní funding > 10 % p.a., výstup < 0 %) jen když má mince výnos za 120 dní > 0 má vyšší poměr výnos p.a. / max. propad než stejný carry bez filtru; přijmout jen při zlepšení u ≥ 6 z 8 mincí a v sousedních oknech 90/150 dní, jinak zamítnout (práh 120 dní zvolen předem podle studie, neladit) | He, Manela, Ross, von Wachter (arXiv 2212.06888): výnos za 120 dní předpovídá odchylku perpu od spotu | funding Hyperliquid od 11/2024 + denní ceny 8 mincí (`research/carry.py`) | k testu (zapsáno 22. 11. 2026); vzorek ~1 rok – výsledek jen orientační, opakovat s delší historií |
 | H16 | V den vydání US CPI (8:30 New York) je rozpětí BTC 1H svíček v okně 8:30–10:30 NY ≥ 1,3× průměru stejného okna v běžné pracovní dny bez makro událostí (stejná metoda jako FOMC v `reports/events.md`); při ≥ 1,3× brát CPI jako riziko knotu jako FOMC, při < 1,15× ho events-analyst jako veto neuplatňuje, mezi tím beze změny | Pinchuk (arXiv 2301.10117): směrová reakce BTC na CPI malá (−24 bp/1 SD) – podstatné je riziko knotu, ne směr | termíny vydání CPI z oficiálního kalendáře BLS 2022–2026 (bls.gov – ověřit dostupnost), 1H svíčky BTC | k testu (zapsáno 22. 11. 2026); směr po CPI neměřit jako signál |
+| H17 | Long 12H MACD 19/39/9 (H10) má Deflated Sharpe Ratio ≥ 0,95 (a) při N = 42 048 pokusů (všechny kombinace atlasu) a rozptylu Sharpe ze všech kombinací, (b) při N = počet shluků kombinací (korelace denních výnosů > 0,7 = jeden shluk). DSR ≥ 0,95 v (a) i (b) → H10 zůstává kandidátem; < 0,95 v obou → H10 přijmout jen z nových dat od 27. 10. 2026 (≥ 100 obchodů, nad náhodou); jinak nerozhodnuto. Nic se neladí | Gençay (arXiv 2608.27734); Bailey & López de Prado (JPM 2014, neotevřeno) | výsledky atlasu (`reports/strategy_atlas.md`, `research/experiments/atlas_verify.py`) – IS výnosy každé kombinace (Sharpe, šikmost, špičatost, délka) | k testu (zapsáno 29. 11. 2026) |
+| H18 | Tržně neutrální průřezové momentum na 8 mincích: každé pondělí seřadit podle výnosu za 21 dní, long 2 nejlepší / short 2 nejhorší, stejná váha, držet 7 dní, náklady 0,15 % z obratu + funding perpů. Kandidát jen při OOS Sharpe ≥ 0,5, Ø týdenním výnosu nad 95. percentilem 1 000 náhodných permutací pořadí a kladném OOS i s lookbackem 14 a 28 dní; korelace s 🧭 Ensemble se jen reportuje | Liu, Tsyvinski, Wu (NBER w25882 / JF 2022); jiné než ❌ dual momentum (jen long) | denní data 8 mincí 2019–2026, funding Hyperliquid od 11/2024 (základ `research/experiments/rotation.py`) | k testu (zapsáno 29. 11. 2026); malý průřez – při neúspěchu nezkoušet další lookbacky |
 | H12 | Stupně A/B head-traderu mají vyšší Ø R než všechny signály téže strategie bez AI filtru (rozdíl ≥ 0,15 R) | FINSABER (arXiv 2505.07078) | `verdicts.jsonl` × `outcomes.jsonl` | čeká na data (≥ 50 uzavřených obchodů s verdiktem) |
 
 ## Hodnocení agentů desku
 
-Až bude ≥ 20 uzavřených obchodů s verdiktem (`research/outcomes.jsonl` × `research/verdicts.jsonl`). Zatím 1 uzavřený
-obchod (ETH short, −1,2 R) a 4 verdikty (3× C, 1× NO_TRADE) – kontrola 1. 11. 2026; nehodnotím.
-Kontrola 8. 11. 2026: `outcomes.jsonl` 4 záznamy (3 z nich varianta „+mtf“ a 1 duplicita ETH, všechny stop), `verdicts.jsonl`
-6 záznamů (z toho 1 SKIPPED, 5 verdiktů: 3× C, 2× NO_TRADE); uzavřených obchodů s verdiktem ≤ 4 (potřeba ≥ 20) – nehodnotím.
-Kontrola 15. 11. 2026: beze změny – `outcomes.jsonl` 4 záznamy (3 signály: ETH, XRP, DOGE; ETH jako 1D i +mtf), `verdicts.jsonl`
-6 záznamů (1 SKIPPED, 5 verdiktů: 3× C, 2× NO_TRADE). Uzavřených obchodů s verdiktem 4 (3 unikátní signály), potřeba ≥ 20 – nehodnotím.
-Kontrola 22. 11. 2026: `outcomes.jsonl` 8 záznamů = 4 signály z 29. 10. (ETH, SOL, XRP – C; DOGE – NO_TRADE), každý jako 1D
-i +mtf; všechny 4 signály s verdiktem uzavřené (denní Ø +1,326 R, mtf Ø +2,225 R). Verdikt SOL short 5. 11. (NO_TRADE)
-zatím bez výsledku. Uzavřených obchodů s verdiktem 8 záznamů / 4 unikátní signály (vše jeden den, korelované), potřeba ≥ 20 – nehodnotím.
-Žádný stupeň A/B zatím nebyl, kalibraci nelze měřit.
+Až bude ≥ 20 uzavřených obchodů s verdiktem (`research/outcomes.jsonl` × `research/verdicts.jsonl`); do té doby jen počet.
+Historie kontrol: 1. 11. – 1 obchod; 8. 11. a 15. 11. – 4 záznamy / 3 signály; 22. 11. – 8 záznamů / 4 signály.
+Kontrola 29. 11. 2026: `outcomes.jsonl` 10 záznamů = 5 uzavřených denních signálů s verdiktem (ETH, SOL, XRP – C; DOGE –
+NO_TRADE; vše 29. 10.; SOL 5. 11. – NO_TRADE), každý jako 1D i +mtf. Denní Ø +1,457 R (4 z 5 v zisku), mtf Ø +4,464 R
+(stojí na 2 SOL obchodech). `verdicts.jsonl` 7 záznamů (1 SKIPPED, 6 verdiktů: 4× C, 2× NO_TRADE); LINK short 28. 11. (C)
+zatím otevřený. Uzavřeno 5 signálů s verdiktem (10 záznamů), potřeba ≥ 20 – nehodnotím. Žádný stupeň A/B zatím nebyl,
+kalibraci nelze měřit; všechny uzavřené signály jsou shorty z jednoho poklesu (korelované).
