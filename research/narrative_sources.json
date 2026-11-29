@@ -1,9 +1,9 @@
 {
  "scores": {
   "Analytici (Google News)": {
-   "hit30": 17,
+   "hit30": 18,
    "hit7": 119,
-   "n30": 53,
+   "n30": 54,
    "n7": 254
   },
   "Bitcoin Magazine": {
@@ -19,9 +19,9 @@
    "n7": 86
   },
   "Cointelegraph": {
-   "hit30": 0,
+   "hit30": 1,
    "hit7": 21,
-   "n30": 5,
+   "n30": 6,
    "n7": 41
   },
   "CryptoSlate": {
@@ -40,7 +40,7 @@
    "hit30": 3,
    "hit7": 28,
    "n30": 4,
-   "n7": 35
+   "n7": 36
   },
   "Telegram @cointelegraph": {
    "hit30": 3,
