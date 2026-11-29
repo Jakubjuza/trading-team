@@ -1,6 +1,6 @@
 {
  "id": "state",
- "updated": "2026-11-29T10:36:31+00:00",
+ "updated": "2026-11-29T11:31:33+00:00",
  "risk_usd": 50.0,
  "account_size": 10000,
  "risk_pct": 0.5,
@@ -19,22 +19,22 @@
      "strategy": "pullback_1d",
      "since": "2026-11-28T00:00:00+00:00",
      "entry": 9.05062,
-     "now": 9.1179,
+     "now": 9.05609,
      "stop": 9.7701545,
      "stop_orig": 9.7701545,
      "targets": [
       7.611551,
       6.172482
      ],
-     "r_now": -0.094,
+     "r_now": -0.008,
      "r_loss": -1.0,
      "r_gain": 3.0,
-     "pct_now": -0.74,
+     "pct_now": -0.06,
      "demo": false,
      "notes": [
       "po T1 trailing 3 ATR"
      ],
-     "usd_now": -4.7,
+     "usd_now": -0.4,
      "usd_loss": -50.0,
      "usd_gain": 150.0
     }
@@ -54,7 +54,7 @@
      "strategy": "pullback_1d",
      "since": "2026-11-29T00:00:54.534162+00:00",
      "entry": 9.05062,
-     "now": 9.1179,
+     "now": 9.05609,
      "stop": 9.7701545,
      "stop_orig": 9.7701545,
      "targets": [],
@@ -62,16 +62,16 @@
      "unit_entries": [
       9.05062
      ],
-     "r_now": -0.047,
+     "r_now": -0.004,
      "r_loss": -0.5,
      "r_gain": null,
-     "pct_now": -0.74,
+     "pct_now": -0.06,
      "demo": false,
      "notes": [
       "1 kus(y) po 0.5 R",
       "bez pevného cíle – trailing 3 ATR"
      ],
-     "usd_now": -2.35,
+     "usd_now": -0.2,
      "usd_loss": -25.0,
      "usd_gain": null
     }
@@ -91,18 +91,18 @@
      "strategy": "Protnutí průměrů sma 20 50 cross · 2H short",
      "since": "2026-11-29T02:00:00+00:00",
      "entry": 0.1445,
-     "now": 0.1414,
+     "now": 0.1406,
      "stop": 0.14777628,
      "targets": [
       0.13958558
      ],
-     "r_now": 0.902,
+     "r_now": 1.146,
      "r_loss": -1.0,
      "r_gain": 1.5,
-     "pct_now": 2.05,
+     "pct_now": 2.6,
      "demo": false,
      "notes": [],
-     "usd_now": 45.1,
+     "usd_now": 57.3,
      "usd_loss": -50.0,
      "usd_gain": 75.0
     },
@@ -116,18 +116,18 @@
      "strategy": "Protnutí průměrů sma 20 50 cross · 2H short",
      "since": "2026-11-29T04:00:00+00:00",
      "entry": 0.9357,
-     "now": 0.9202,
+     "now": 0.9167,
      "stop": 0.9535111,
      "targets": [
       0.9094777
      ],
-     "r_now": 0.827,
+     "r_now": 1.026,
      "r_loss": -1.011,
      "r_gain": 1.489,
-     "pct_now": 1.56,
+     "pct_now": 1.93,
      "demo": false,
      "notes": [],
-     "usd_now": 41.35,
+     "usd_now": 51.3,
      "usd_loss": -50.55,
      "usd_gain": 74.45
     },
@@ -141,18 +141,18 @@
      "strategy": "Protnutí průměrů sma 30 60 cross · 4H long",
      "since": "2026-11-28T04:00:00+00:00",
      "entry": 0.05696,
-     "now": 0.05579,
+     "now": 0.05564,
      "stop": 0.05449703,
      "targets": [
       0.06068011
      ],
-     "r_now": -0.496,
+     "r_now": -0.557,
      "r_loss": -0.996,
      "r_gain": 1.504,
-     "pct_now": -2.15,
+     "pct_now": -2.42,
      "demo": false,
      "notes": [],
-     "usd_now": -24.8,
+     "usd_now": -27.85,
      "usd_loss": -49.8,
      "usd_gain": 75.2
     },
@@ -166,18 +166,18 @@
      "strategy": "Protnutí průměrů sma 30 60 cross · 4H long",
      "since": "2026-11-27T20:00:00+00:00",
      "entry": 0.1485,
-     "now": 0.1414,
+     "now": 0.1406,
      "stop": 0.14120107,
      "targets": [
       0.1594484
      ],
-     "r_now": -0.993,
+     "r_now": -1.103,
      "r_loss": -1.0,
      "r_gain": 1.5,
-     "pct_now": -4.88,
+     "pct_now": -5.42,
      "demo": false,
      "notes": [],
-     "usd_now": -49.65,
+     "usd_now": -55.15,
      "usd_loss": -50.0,
      "usd_gain": 75.0
     }
@@ -193,14 +193,14 @@
   "held": []
  },
  "prices": {
-  "BTC": 58646.2,
-  "ETH": 1622.09,
-  "SOL": 69.56,
-  "XRP": 0.91983,
-  "ADA": 0.141388,
-  "LINK": 9.1179,
-  "AVAX": 6.32,
-  "DOGE": 0.05574
+  "BTC": 58496.6,
+  "ETH": 1615.79,
+  "SOL": 69.42,
+  "XRP": 0.91713,
+  "ADA": 0.140447,
+  "LINK": 9.05609,
+  "AVAX": 6.276,
+  "DOGE": 0.05539
  },
  "note": "Papírové pozice skeneru. Možná ztráta = do stopu, možný zisk = do posledního cíle; USD = R × riziko na obchod z nastavení skeneru, bez poplatků (laboratoř teď po poplatcích). Ceny = poslední uzavřené svíčky. Nejde o finanční poradenství."
 }
