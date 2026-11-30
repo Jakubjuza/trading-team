@@ -625,3 +625,32 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Rail navigace / spodní lišta (bod 4) – souvisí s odloženou spodní navigací na mobilu.
 - Novinky webové platformy (bod 6) – bez viditelného přínosu.
 - Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, porovnání pro Downtown, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků – důvody beze změny (viz 5.–28. 11.).
+
+## 2026-11-30 (denní běh designéra)
+
+**Nalezené prvky**
+1. „Smart Comparison“: vedle sebe jen řádky, kde se hodnoty liší (shodné sbalit), vítěz řádku u objektivního kritéria, 3–4 položky na desktopu / 2 na mobilu, u údajů datum poslední aktualizace, výběr se nesmí ztratit při návratu, nepoužívat u neúplných dat – [AI UX Playground: Smart Comparison (akt. 28. 7. 2026)](https://aiuxplayground.com/pattern/comparison).
+2. Plynulé přeskládání karet a seznamů při přidání, odebrání nebo změně pořadí – [Chrome for Developers: Modern Web Guidance – guides (10. 11. 2026), sekce UI Behaviors](https://developer.chrome.com/docs/modern-web-guidance/guides).
+3. Ze stejného katalogu: indikátor průběhu posunu, tlačítko nahoru podle pozice posunu, dropdowny, které se u okraje obrátí, přepínač tmavého režimu – tamtéž.
+4. Dashboard: jedna hlavní otázka, akce u metriky nebo záznamu, kterého se týká, 3–5 hlavních čísel, výchozí nastavení dřív než přizpůsobení – [SaaSFrame: SaaS dashboard design (publ. 15. 9. 2026, akt. 12. 11. 2026)](https://www.saasframe.io/blog/the-anatomy-of-high-performance-saas-dashboard-design-2026-trends-patterns).
+5. Karta agenta: stav (nečinný / přemýšlí / běží / pozastaven / chyba / hotovo), jméno, popis, schopnosti, akce na kartě – [Agents Kit: Agent Card (v0.1, bez data)](https://agents-ui.github.io/agents-kit/docs/agent-card).
+6. Vzor srovnávací tabulky pro výběr mezi nástroji „bez schovávání stavu a pravidel“ (stručné) – [skills.sh: ux-patterns-for-developers / comparison-table (v indexu od 2. 4. 2026)](https://skills.sh/thedaviddias/ux-patterns-for-developers/comparison-table).
+
+**Zapojeno – ⚖️ Porovnání účtů Downtownu** (bod 1 + 4; splněno odložené „porovnání i pro Downtown“ ze 7. 11.)
+- Na každé kartě v Downtownu „+ Porovnat“ (max. 3, plné pole tlačítka vypne s vysvětlením); vybraná karta má obrys a text „✓ V porovnání“ (ne jen barvu). Dole přichycený pruh s výběrem, odebráním ✕, „Zrušit výběr“ a „Porovnat vedle sebe“.
+- Okno (stejné jako u strategií, titulek „Porovnání Downtownu“): Pravidla (páka, TF, mince, styl, test od) · Výsledek (čistě USDT a %, účet teď, vloženo, max. účet) · Riziko (max. propad, bankroty, likvidace, nejhorší měsíc a obchod) · Obchody (počet, za měsíc, výhry, nejlepší měsíc a obchod) · Rok po roku. ★ u nejlepší hodnoty v řádku, „Jen rozdíly“, znaménko i barva u zisku/ztráty. Platí zvolené období (Zpětný test / Živě) a poznámka pod tabulkou uvádí datum dat (pole `updated`).
+- Výběr zůstává při přepnutí období i při novém snímku databáze (účty, které zmizí, se z výběru vyřadí). Fokus se po zavření okna vrací na „Porovnat vedle sebe“.
+- Jen pole kolekce `downtown` (`lev`, `tf`, `coins`, `tag`, `bt_start`, `backtest|live.net/net_pct/equity/deposited/peak_equity/max_dd_pct/wipes/liquidations/worst_month_pct/worst_trade/n_trades/trades_per_month/win_pct/best_month_pct/best_trade/years`, `updated`), nic se nedopočítává.
+
+**Zapojeno – plynulé přeskládání karet Downtownu** (bod 2)
+- Přepnutí období Zpětný test ↔ Živě přeřadí karty přes View Transitions (každá karta má vlastní `view-transition-name`); bez podpory nebo s omezeným pohybem se jen překreslí. Pozice posunu zůstane.
+- Záznam 30. 11. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Downtown“).
+- Porovnání strategií v Žebříčku beze změny (titulek a poznámka se při otevření vrací na původní). Databáze (kolekce, pole, čtení), capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu, CDN v sandboxu blokované) a WebGL SwiftShader, data přes zástupnou databázi z `research/downtown.json` (11 účtů) a `research/registry.json` (39 strategií), 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu, bez vodorovného posunu stránky, Downtownu, okna ani tabulky; 3 vybrané účty → 8 zbylých tlačítek vypnutých, tabulka 24 řádků s 15 ★, „Jen rozdíly“ 23; Esc zavře jen okno a fokus jde na „Porovnat vedle sebe“; po přepnutí na Živě výběr zůstává (3) a tabulka má skupinu „Výsledek · živě od 7. 11.“; porovnání v Žebříčku dál funguje (18 řádků, původní poznámka). Publikováno jako „Design 30. 11.“ (verze 52).
+
+**Odloženo**
+- Indikátor průběhu posunu a tlačítko nahoru (bod 3) – přilepená hlavička čtvrti už má pruh průběhu i „↑ Nahoru“ (20. 11.).
+- Stav agenta na kartě (bod 5) – kolekce nemají živý stav běhu agentů (běží / chyba); jen popis z dat by byl vymyšlený. Zvážit, až export přidá čas a výsledek posledního běhu.
+- Dropdowny u okraje, přepínač tmavého režimu (bod 3) – nabídka „Více ▾“ se vejde; světlý režim důvody beze změny.
+- Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií – důvody beze změny (viz 5.–29. 11.).
