@@ -654,3 +654,30 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Stav agenta na kartě (bod 5) – kolekce nemají živý stav běhu agentů (běží / chyba); jen popis z dat by byl vymyšlený. Zvážit, až export přidá čas a výsledek posledního běhu.
 - Dropdowny u okraje, přepínač tmavého režimu (bod 3) – nabídka „Více ▾“ se vejde; světlý režim důvody beze změny.
 - Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií – důvody beze změny (viz 5.–29. 11.).
+
+## 2026-12-01 (denní běh designéra)
+
+**Nalezené prvky**
+1. Widget „Data Freshness“: čas posledního indexu pro každý zdroj zvlášť, do 24 h relativně („před 2 hodinami“), nad 24 h absolutně; má odhalit nečekané zastarání přímo v aplikaci – [Palantir Foundry Workshop: Data Freshness](https://palantir.com/docs/foundry/workshop/widgets-data-freshness/) (bez data, © 2026).
+2. „Data refresh indicator“: kdy se obsah naposledy obnovil a za jak dlouho se obnoví znovu; varianty relativní čas, časové razítko, odpočet / interval a jejich kombinace – [City of Calgary Summit: Data refresh indicator](https://summit.calgary.ca/components/text-and-data-overview/data-refresh-indicator.html) (bez data).
+3. Stavový řádek čerstvosti s hranicí zastarání nastavenou volajícím a akcí obnovy – [21st.dev / klyv-ui: Data Freshness](https://21st.dev/@klyv-ui/components/data-freshness.md) (bez data).
+4. Žebříček s váhami podle uživatele: levý panel vybírá a váží kategorie, pravý ukazuje pořadí, heatmapa po kategoriích, upozornění na malý vzorek – [Jung a kol.: Who Defines „Best“? (FAccT ’26, arXiv 2604.21769, 23. 4. 2026)](https://www.alphaxiv.org/abs/2604.21769.md).
+5. Katalog návodů (nově mj. Persistent App Tours, Stack Drill Down, Swipe to reveal, Pull to Reveal, Physics Based Easing, Respect Operating System Text Scale) – [Chrome for Developers: Modern Web Guidance guides (publ. 10. 11. 2026)](https://developer.chrome.com/docs/modern-web-guidance/guides.md.txt).
+6. Přehled stálých vzorů 2026 (přilepená navigace, mřížka karet, plovoucí akční tlačítko, hledání při psaní, přepínač tmavého režimu…) – [Design Shack: 10 UI Patterns That Users Still Love in 2026](https://designshack.net/articles/ux-design/best-ui-patterns/) (bez data, obecné).
+
+**Zapojeno – 🩺 Stav dat** (bod 1 + 2 + 3; splněn odložený „semafor čerstvosti pro všechny kolekce“ z 19. 11. – kolekce `strategies` se ukáže poctivě jako „bez času“)
+- V horní liště v „Stavu města“ tlačítko „Data“ (na mobilu do 420 px jen ikona) se stavem tvarem i barvou: ● vše čerstvé, ▲ + počet zpožděných zdrojů, točící se kroužek při načítání. Popisek pro čtečky říká počet.
+- Okno „Jak čerstvá jsou čísla“: souhrn (čerstvé / zpožděné / bez rytmu, bez času nebo prázdné), legenda a řádek pro každou z 10 kolekcí (`accounts`, `brain`, `ailab`, `strategies`, `downtown`, `positions`, `degen`, `scout`, `future`, `liquidity`): co kolekce plní, počet dokumentů, čas posledních dat (do 24 h relativně + přesný čas, nad 24 h přesný čas + relativně), obvyklý rytmus, pruh stáří s ryskou hranice zpoždění, „Příště čekáno: za ~X“ / „Měla dorazit před X“ a tlačítko „Otevřít →“ do čtvrti. Zpožděné nahoře.
+- Čas = nejnovější pole `updated` v dokumentech kolekce (stejná funkce jako štítky v Downtownu a Laboratoři), ne čas načtení; přepočet každou minutu. Zpožděno = starší než 1,5× rytmus + 1 h. Rytmus jen tam, kde je doložený: `city-accounts.yml` denně (accounts, brain), `ai-lab.yml` denně, `downtown.yml` každé 4 h, přenos pozic a Degentownu jednou za hodinu, registr denní úlohou; Draft City, $1M Future a Likvidita „rytmus neuveden“ (jen stáří).
+- Položka „Stav dat“ v paletě Ctrl K (Nápověda) a záznam 1. 12. v okně ✨ Co je nového.
+- Nové jsou jen čtecí odběry `onSnapshot` stejných kolekcí; existující čtení, kolekce, pole, capabilities, čtvrti, odkazy i 3D město beze změny. Nic se nedopočítává.
+
+**Zjištěno při kontrole**: kolekce `downtown` v databázi Agentownu má 8 dokumentů s posledním `updated` 6. 11. 2026 23:55 UTC (rytmus 4 h) – Downtown v Agentownu je ~25 dní pozadu. Nové okno to ukazuje jako jediný zpožděný zdroj.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, data přes zástupnou databázi ze snímku všech 10 kolekcí, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu, bez vodorovného posunu stránky ani okna; 10 řádků, 1 zpožděný (Downtown), souhrn 5 / 1 / 4; Esc zavře okno a fokus se vrátí na „Data“; „Otevřít →“ u Downtownu otevře Downtown; paleta „stav dat“ + Enter otevře okno. Opraveno při kontrole: na mobilu se tlačítko a dvě čísla v liště překrývala – pod 420 px jen ikona; zavírací tlačítko a „Otevřít →“ v řádku na mobilu přesunuty vpravo nahoru. Publikováno jako „Design 1. 12.“ (verze 53).
+
+**Odloženo**
+- Žebříček s vlastními vahami (bod 4) – zajímavé, ale složené skóre by bylo nové dopočítané číslo; zvážit jako „ukázaný výpočet“ z polí registru, až bude jasné, které váhy dávají smysl.
+- Persistent App Tours, Stack Drill Down, Swipe / Pull to Reveal (bod 5) – prohlídka města už existuje; gesta bez přínosu pro tabulky.
+- Obecné vzory z bodu 6 – stránka je už má (přilepená hlavička, karty, hledání, paleta).
+- Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií, stav agenta na kartě – důvody beze změny (viz 5.–30. 11.).
