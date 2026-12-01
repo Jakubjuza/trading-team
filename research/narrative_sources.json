@@ -14,9 +14,9 @@
   },
   "CoinDesk": {
    "hit30": 10,
-   "hit7": 60,
+   "hit7": 62,
    "n30": 18,
-   "n7": 97
+   "n7": 99
   },
   "Cointelegraph": {
    "hit30": 2,
@@ -26,9 +26,9 @@
   },
   "CryptoSlate": {
    "hit30": 5,
-   "hit7": 28,
+   "hit7": 29,
    "n30": 9,
-   "n7": 59
+   "n7": 60
   },
   "Decrypt": {
    "hit30": 2,
