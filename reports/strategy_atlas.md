@@ -10,8 +10,8 @@ Otázka: je mezi běžnými pravidlovými strategiemi na kterémkoli timeframu n
 - 2h: 5952 kombinací, 823 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
 - 4h: 5952 kombinací, 1021 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
 - 6h: 5952 kombinací, 1176 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
-- sent_1d: 192 kombinací, 1070 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
-- sent_4h: 192 kombinací, 2 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
+- sent_1d: 192 kombinací, 720 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
+- sent_4h: 192 kombinací, 1 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
 - Poplatky na stranu: **MEXC futures taker 0,02 % + skluz 0,03 % = 0,05 % (rozhoduje)**; MEXC spot taker 0,08 %; maker 0 % (optimistická mez); 0,15 % (dřívější testy). Funding nezapočten. Poplatky MEXC podle [MEXC, 11/2025](https://www.mexc.com/ru-RU/crypto-pulse/article/mexc-trading-fees-complete-guide-39643).
 - IS do 12/2023 (15M od 1/2022), OOS 1/2024–6/2025, HOLDOUT 7/2025–dnes. R = výsledek po poplatcích / riziko (vzdálenost stopu; bez stopu 2 ATR).
 
@@ -29,8 +29,8 @@ Otázka: je mezi běžnými pravidlovými strategiemi na kterémkoli timeframu n
 | svíčkové vzory | short | 168 | 23% | 70% | 63% | 52% | 1,2% | -0,06 | +0,08 |
 | Donchian průraz | long | 420 | 80% | 61% | 94% | 83% | 36,0% | +0,25 | +0,06 |
 | Donchian průraz | short | 420 | 30% | 72% | 48% | 52% | 2,6% | -0,08 | +0,13 |
-| strach a chamtivost | long | 192 | 35% | 21% | 27% | 20% | 1,0% | -0,16 | -0,36 |
-| strach a chamtivost | short | 192 | 41% | 18% | 50% | 16% | 1,6% | +0,04 | -0,18 |
+| strach a chamtivost | long | 192 | 35% | 21% | 26% | 16% | 0,0% | -0,16 | -0,36 |
+| strach a chamtivost | short | 192 | 41% | 17% | 47% | 18% | 1,6% | +0,04 | -0,18 |
 | Keltner průraz | long | 252 | 80% | 69% | 94% | 89% | 48,8% | +0,19 | +0,12 |
 | Keltner průraz | short | 252 | 40% | 68% | 56% | 73% | 10,3% | -0,05 | +0,12 |
 | protnutí 2 průměrů | long | 16128 | 66% | 52% | 70% | 69% | 9,8% | +0,16 | +0,01 |
@@ -79,7 +79,7 @@ Podíl všech kombinací s kladným Ø R v OOS a v HOLDOUT podle výše poplatk�
 
 | Poplatky na stranu | OOS > 0 long | OOS > 0 short | HOLDOUT > 0 long | HOLDOUT > 0 short | Projde pravidlem (ze všech) |
 |---|---|---|---|---|---|
-| 0 % (maker, optimisticky) | 76% | 47% | 64% | 92% | 997 z 33872 |
+| 0 % (maker, optimisticky) | 76% | 47% | 64% | 92% | 998 z 33872 |
 | 0,05 % (MEXC futures taker) | 64% | 31% | 51% | 73% | 225 z 33872 |
 | 0,08 % (MEXC spot taker) | 60% | 23% | 45% | 66% | 154 z 33872 |
 | 0,15 % (dřívější testy) | 54% | 14% | 36% | 56% | 65 z 33872 |
