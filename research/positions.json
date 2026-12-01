@@ -1,6 +1,6 @@
 {
  "id": "state",
- "updated": "2026-12-01T07:35:46+00:00",
+ "updated": "2026-12-01T08:00:47+00:00",
  "risk_usd": 50.0,
  "account_size": 10000,
  "risk_pct": 0.5,
@@ -19,22 +19,22 @@
      "strategy": "pullback_1d",
      "since": "2026-11-28T00:00:00+00:00",
      "entry": 9.05062,
-     "now": 9.37129,
+     "now": 9.36808,
      "stop": 9.7701545,
      "stop_orig": 9.7701545,
      "targets": [
       7.611551,
       6.172482
      ],
-     "r_now": -0.446,
+     "r_now": -0.441,
      "r_loss": -1.0,
      "r_gain": 3.0,
-     "pct_now": -3.54,
+     "pct_now": -3.51,
      "demo": false,
      "notes": [
       "po T1 trailing 3 ATR"
      ],
-     "usd_now": -22.3,
+     "usd_now": -22.05,
      "usd_loss": -50.0,
      "usd_gain": 150.0
     }
@@ -54,7 +54,7 @@
      "strategy": "pullback_1d",
      "since": "2026-11-29T00:00:54.534162+00:00",
      "entry": 9.05062,
-     "now": 9.37129,
+     "now": 9.36808,
      "stop": 9.7701545,
      "stop_orig": 9.7701545,
      "targets": [],
@@ -62,16 +62,16 @@
      "unit_entries": [
       9.05062
      ],
-     "r_now": -0.223,
+     "r_now": -0.221,
      "r_loss": -0.5,
      "r_gain": null,
-     "pct_now": -3.54,
+     "pct_now": -3.51,
      "demo": false,
      "notes": [
       "1 kus(y) po 0.5 R",
       "bez pevného cíle – trailing 3 ATR"
      ],
-     "usd_now": -11.15,
+     "usd_now": -11.05,
      "usd_loss": -25.0,
      "usd_gain": null
     }
@@ -91,47 +91,22 @@
      "strategy": "Kombinace: Bollinger průraz 20 2.5 + ATR pctl ≥ 0,3 · 1H long",
      "since": "2026-11-30T22:00:00+00:00",
      "entry": 0.1465,
-     "now": 0.1508,
+     "now": 0.1507,
      "stop": null,
      "targets": [],
-     "r_now": 1.251,
+     "r_now": 1.221,
      "r_loss": null,
      "r_gain": null,
-     "pct_now": 2.84,
+     "pct_now": 2.77,
      "demo": false,
      "notes": [
       "výstup i opačným signálem",
       "bez pevného stopu",
       "bez pevného cíle"
      ],
-     "usd_now": 62.55,
+     "usd_now": 61.05,
      "usd_loss": null,
      "usd_gain": null
-    },
-    {
-     "id": "ma_cross|sma/30/60/cross|4h|none|target|long|DOGE|2026-11-28T04:00:00+00:00",
-     "part": "lab",
-     "symbol": "DOGE/USDT",
-     "coin": "DOGE",
-     "dir": "long",
-     "tf": "4h",
-     "strategy": "Protnutí průměrů sma 30 60 cross · 4H long",
-     "since": "2026-11-28T04:00:00+00:00",
-     "entry": 0.05696,
-     "now": 0.05926,
-     "stop": 0.05449703,
-     "targets": [
-      0.06068011
-     ],
-     "r_now": 0.907,
-     "r_loss": -0.996,
-     "r_gain": 1.504,
-     "pct_now": 3.94,
-     "demo": false,
-     "notes": [],
-     "usd_now": 45.35,
-     "usd_loss": -49.8,
-     "usd_gain": 75.2
     },
     {
      "id": "combo|boll_break:20/2.5+atrhi:0.3|1h|none|opp|long|AVAX|2026-11-30T22:00:00+00:00",
@@ -143,20 +118,20 @@
      "strategy": "Kombinace: Bollinger průraz 20 2.5 + ATR pctl ≥ 0,3 · 1H long",
      "since": "2026-11-30T22:00:00+00:00",
      "entry": 6.547,
-     "now": 6.628,
+     "now": 6.651,
      "stop": null,
      "targets": [],
-     "r_now": 0.516,
+     "r_now": 0.675,
      "r_loss": null,
      "r_gain": null,
-     "pct_now": 1.14,
+     "pct_now": 1.49,
      "demo": false,
      "notes": [
       "výstup i opačným signálem",
       "bez pevného stopu",
       "bez pevného cíle"
      ],
-     "usd_now": 25.8,
+     "usd_now": 33.75,
      "usd_loss": null,
      "usd_gain": null
     }
@@ -172,14 +147,14 @@
   "held": []
  },
  "prices": {
-  "BTC": 60626.7,
-  "ETH": 1697.84,
-  "SOL": 73.12,
-  "XRP": 0.95112,
-  "ADA": 0.150686,
-  "LINK": 9.37129,
-  "AVAX": 6.621,
-  "DOGE": 0.05923
+  "BTC": 60696.0,
+  "ETH": 1703.7,
+  "SOL": 73.15,
+  "XRP": 0.95488,
+  "ADA": 0.150594,
+  "LINK": 9.36808,
+  "AVAX": 6.644,
+  "DOGE": 0.05933
  },
  "note": "Papírové pozice skeneru. Možná ztráta = do stopu, možný zisk = do posledního cíle; USD = R × riziko na obchod z nastavení skeneru, bez poplatků (laboratoř teď po poplatcích). Ceny = poslední uzavřené svíčky. Nejde o finanční poradenství."
 }
