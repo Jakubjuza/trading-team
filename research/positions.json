@@ -1,6 +1,6 @@
 {
  "id": "state",
- "updated": "2026-12-01T19:55:20+00:00",
+ "updated": "2026-12-01T20:50:22+00:00",
  "risk_usd": 50.0,
  "account_size": 10000,
  "risk_pct": 0.5,
@@ -19,22 +19,22 @@
      "strategy": "pullback_1d",
      "since": "2026-11-28T00:00:00+00:00",
      "entry": 9.05062,
-     "now": 9.1557,
+     "now": 9.13675,
      "stop": 9.7701545,
      "stop_orig": 9.7701545,
      "targets": [
       7.611551,
       6.172482
      ],
-     "r_now": -0.146,
+     "r_now": -0.12,
      "r_loss": -1.0,
      "r_gain": 3.0,
-     "pct_now": -1.16,
+     "pct_now": -0.95,
      "demo": false,
      "notes": [
       "po T1 trailing 3 ATR"
      ],
-     "usd_now": -7.3,
+     "usd_now": -6.0,
      "usd_loss": -50.0,
      "usd_gain": 150.0
     }
@@ -54,7 +54,7 @@
      "strategy": "pullback_1d",
      "since": "2026-11-29T00:00:54.534162+00:00",
      "entry": 9.05062,
-     "now": 9.1557,
+     "now": 9.13675,
      "stop": 9.7701545,
      "stop_orig": 9.7701545,
      "targets": [],
@@ -62,16 +62,16 @@
      "unit_entries": [
       9.05062
      ],
-     "r_now": -0.073,
+     "r_now": -0.06,
      "r_loss": -0.5,
      "r_gain": null,
-     "pct_now": -1.16,
+     "pct_now": -0.95,
      "demo": false,
      "notes": [
       "1 kus(y) po 0.5 R",
       "bez pevného cíle – trailing 3 ATR"
      ],
-     "usd_now": -3.65,
+     "usd_now": -3.0,
      "usd_loss": -25.0,
      "usd_gain": null
     }
@@ -92,14 +92,14 @@
   "held": []
  },
  "prices": {
-  "BTC": 60750.7,
-  "ETH": 1691.33,
-  "SOL": 73.7,
-  "XRP": 0.95735,
-  "ADA": 0.151184,
-  "LINK": 9.1557,
-  "AVAX": 6.618,
-  "DOGE": 0.05897
+  "BTC": 60660.4,
+  "ETH": 1689.46,
+  "SOL": 73.74,
+  "XRP": 0.95806,
+  "ADA": 0.151001,
+  "LINK": 9.13675,
+  "AVAX": 6.615,
+  "DOGE": 0.05932
  },
  "note": "Papírové pozice skeneru. Možná ztráta = do stopu, možný zisk = do posledního cíle; USD = R × riziko na obchod z nastavení skeneru, bez poplatků (laboratoř teď po poplatcích). Ceny = poslední uzavřené svíčky. Nejde o finanční poradenství."
 }
