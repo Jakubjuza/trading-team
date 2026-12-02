@@ -681,3 +681,29 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Persistent App Tours, Stack Drill Down, Swipe / Pull to Reveal (bod 5) – prohlídka města už existuje; gesta bez přínosu pro tabulky.
 - Obecné vzory z bodu 6 – stránka je už má (přilepená hlavička, karty, hledání, paleta).
 - Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií, stav agenta na kartě – důvody beze změny (viz 5.–30. 11.).
+
+## 2026-12-02 (denní běh designéra)
+
+**Nalezené prvky**
+1. Nápovědy posunu: u vodorovných pásů (taby, čipy) maska na okraji řízená posunem (scroll-driven animace s registrovanými `@property`), u tabulek a obsahu, který musí zůstat čitelný, stín na straně se skrytým obsahem (scroll-state dotazy, záložně vrstvené pozadí `local`/`scroll`); nápověda je nutná, když je posuvník skrytý – [Chrome for Developers: Modern Web Guidance – Scrollability affordance hints](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-atoms/scrollability-affordance-hints.md.txt) (bez data).
+2. Taby: přetékající pás posouvat (výchozí), okraje s obsahem rozplynout, `scroll-padding` podle velikosti masky, vybraný tab při každé změně posunout do pohledu jen uvnitř pásu – [Chrome for Developers: Modern Web Guidance – Tabs](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-components/tabs.md.txt) (bez data).
+3. Utilita „scroll-fade“ (maska místo překryvu, statický okraj bez podpory) – [shadcn/ui: scroll-fade](https://ui.shadcn.com/docs/utils/scroll-fade) (bez data).
+4. DevTools: návrhy kontrastu APCA pro světlý text na tmavém, editor `position-area` pro anchor positioning – [Chrome for Developers: New in DevTools – November 2026 (20. 10. 2026)](https://developer.chrome.com/blog/new-in-devtools-november-2026/).
+5. Rozhraní pro sledování dlouho běžících agentů: kancelář s „pracovišti“ agentů, časová osa po úkolech, avatary sub-agentů – [Zhao a kol.: AgentGUI (arXiv 2607.26300v2, 4. 8. 2026)](https://www.alphaxiv.org/abs/2607.26300.md); čtyři vzory ukazování práce agenta (časová osa, sbalení do souhrnu, jednořádkový stav) – [LukeW: Showing the Work of Agents in UI (17. 2. 2026)](https://www.lukew.com/ff/entry.asp?2142) přes [Samsen knowledge (ověř. 22. 3. 2026)](https://samsen-knowledge.pages.dev/external/ai-assisted-design/agent-ui-progressive-disclosure-patterns).
+6. Rozložení výsledků obchodů (distribution curves v2) – [TradesViz blog: Distribution curves (18. 11. 2026)](https://www.tradesviz.com/blog/?tag=ui); dot-grid ilustrace laděné k motivu – [Microsoft Core AI Design System: changelog (Illicon, 1. 12. 2026)](https://microsoft.github.io/coreai-design-system/overview/Changelog.md).
+
+**Zapojeno – ↔ nápovědy posunu** (bod 1 + 2 + 3)
+- Pás sekcí v přilepené hlavičce čtvrti (`.bh-nav`, všechny čtvrti): místo stálého pravého ztmavení se okraj rozplyne jen na straně, kam se dá posunout (levý se objeví po posunu, pravý zmizí na konci), na mobilu i na desktopu (Degentown a Draft City se při 1280 px nevejdou a dřív neměly žádnou nápovědu). Čistě CSS (`animation-timeline: scroll(self inline)` + `@property`), funguje i s omezeným pohybem; bez podpory zůstává původní statický okraj. `scroll-padding-inline` 28 px.
+- Aktivní sekce v pásu dojede do pohledu plynule (dřív skok) a s rezervou, aby nezůstala pod maskou; s omezeným pohybem bez animace.
+- Tabulkové boxy Degentownu (`.dg-box`, zelená záře), Draft City (`.sc-box`, jantarová) a tabulka porovnání (`.cmp-wrap`, azurová): jemná záře na straně se skrytými sloupci nebo řádky, na konci posunu zmizí. Vrstvené pozadí `local`/`scroll` (bez JS, všechny prohlížeče); boxy mají místo průhledného pozadí stejnou neprůhlednou barvu.
+- Záznam 2. 12. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Draft City“).
+- Databáze (kolekce, pole, čtení), capabilities, čtvrti, odkazy i 3D město beze změny; žádná nová čísla.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, data ze snímku publikace, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu, bez vodorovného posunu stránky (šířka 375 / 1280; přetékající taby jen uvnitř posuvného pásu jako dřív); maska pásu sekcí na začátku 0 / 28 px, po posunu obě strany; tabulka Draft City 341/770 px na mobilu ukazuje záři vpravo, po posunu na obou stranách; okno porovnání strategií (3 strategie) na mobilu beze změny rozložení; stejné kolekce databáze jako původní verze. Publikováno jako „Design 2. 12.“ (verze 54).
+
+**Odloženo**
+- Kontrast APCA (bod 4) – tlumené popisky mají na tmavém pozadí dostatečný kontrast; samostatná revize typografie spolu s odloženým `text-scale`.
+- Kancelář agentů / časová osa úkolů (bod 5) – kolekce nemají živý stav běhů agentů (stejný důvod jako „stav agenta na kartě“ 30. 11.); AI Lab už má stopu kol výzkumu.
+- Rozložení výsledků obchodů (bod 6) – stále jen posledních 12 obchodů (`last_trades`), viz histogram R-násobků 28. 11.
+- Dot-grid ilustrace (bod 6) – dekorace bez informace; město má 3D scénu.
+- Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií, stav agenta na kartě, žebříček s vlastními vahami – důvody beze změny (viz 5. 11.–1. 12.).
