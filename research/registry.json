@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:44:18+00:00",
+ "updated": "2026-12-02T21:39:51+00:00",
  "strategies": [
   {
    "id": "macd|19/39/9/signal|12h|none|opp|long",
@@ -2289,12 +2289,74 @@
     "boční",
     "panika"
    ],
-   "status": "papír",
+   "status": "vyřazeno",
    "history": [
     {
      "date": "2026-11-18",
      "status": "papír",
      "reason": "combo_study: díl 10, OOS +0.99 R (t +2.1), HOLDOUT +0.39 R (t +2.0), spouštěč sám OOS +0.76 R"
+    },
+    {
+     "date": "2026-12-02",
+     "status": "vyřazeno",
+     "reason": "combo_study: nahrazeno silnější kombinací (min t 2.29 > 1.96)"
+    }
+   ]
+  },
+  {
+   "family": "combo",
+   "params": "boll_break:20/2.0+ema:200",
+   "tf": "1h",
+   "filter": "none",
+   "exit": "opp",
+   "dir": "long",
+   "id": "combo|boll_break:20/2.0+ema:200|1h|none|opp|long",
+   "label": "Kombinace: Bollinger průraz 20 2.0 + trend EMA200 · 1H long",
+   "added": "2026-12-02",
+   "source": "combo_study díl 19 2026-12-02",
+   "backtest": {
+    "is_r": 0.233,
+    "oos_r": 0.15,
+    "hold_r": 0.201,
+    "oos_t": 2.662,
+    "hold_t": 2.287,
+    "is_n": 3259.0,
+    "oos_n": 1074.0,
+    "hold_n": 878.0,
+    "maxdd_r": 88.6,
+    "per_month": 58.5,
+    "trigger_oos_r": 0.088
+   },
+   "regime_stats": {
+    "býčí": {
+     "n": 2069,
+     "mean_r": 0.236
+    },
+    "medvědí": {
+     "n": 1195,
+     "mean_r": 0.194
+    },
+    "boční": {
+     "n": 982,
+     "mean_r": 0.121
+    },
+    "panika": {
+     "n": 578,
+     "mean_r": 0.082
+    }
+   },
+   "regimes": [
+    "býčí",
+    "medvědí",
+    "boční",
+    "panika"
+   ],
+   "status": "papír",
+   "history": [
+    {
+     "date": "2026-12-02",
+     "status": "papír",
+     "reason": "combo_study: díl 19, OOS +0.15 R (t +2.7), HOLDOUT +0.20 R (t +2.3), spouštěč sám OOS +0.09 R"
     }
    ]
   }
