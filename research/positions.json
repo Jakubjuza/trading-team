@@ -1,6 +1,6 @@
 {
  "id": "state",
- "updated": "2026-12-02T02:45:02+00:00",
+ "updated": "2026-12-02T03:41:02+00:00",
  "risk_usd": 50.0,
  "account_size": 10000,
  "risk_pct": 0.5,
@@ -19,22 +19,22 @@
      "strategy": "pullback_1d",
      "since": "2026-11-28T00:00:00+00:00",
      "entry": 9.05062,
-     "now": 8.90405,
+     "now": 8.91781,
      "stop": 9.7701545,
      "stop_orig": 9.7701545,
      "targets": [
       7.611551,
       6.172482
      ],
-     "r_now": 0.204,
+     "r_now": 0.185,
      "r_loss": -1.0,
      "r_gain": 3.0,
-     "pct_now": 1.62,
+     "pct_now": 1.47,
      "demo": false,
      "notes": [
       "po T1 trailing 3 ATR"
      ],
-     "usd_now": 10.2,
+     "usd_now": 9.25,
      "usd_loss": -50.0,
      "usd_gain": 150.0
     },
@@ -48,22 +48,22 @@
      "strategy": "pullback_1d",
      "since": "2026-12-01T00:00:00+00:00",
      "entry": 8.94968,
-     "now": 8.90405,
+     "now": 8.91781,
      "stop": 9.49723421,
      "stop_orig": 9.49723421,
      "targets": [
       7.85457157,
       6.75946314
      ],
-     "r_now": 0.083,
+     "r_now": 0.058,
      "r_loss": -1.0,
      "r_gain": 3.0,
-     "pct_now": 0.51,
+     "pct_now": 0.36,
      "demo": false,
      "notes": [
       "po T1 trailing 3 ATR"
      ],
-     "usd_now": 4.15,
+     "usd_now": 2.9,
      "usd_loss": -50.0,
      "usd_gain": 150.0
     }
@@ -83,7 +83,7 @@
      "strategy": "pullback_1d",
      "since": "2026-11-29T00:00:54.534162+00:00",
      "entry": 9.05062,
-     "now": 8.90405,
+     "now": 8.91781,
      "stop": 9.7701545,
      "stop_orig": 9.7701545,
      "targets": [],
@@ -91,16 +91,16 @@
      "unit_entries": [
       9.05062
      ],
-     "r_now": 0.102,
+     "r_now": 0.092,
      "r_loss": -0.5,
      "r_gain": null,
-     "pct_now": 1.62,
+     "pct_now": 1.47,
      "demo": false,
      "notes": [
       "1 kus(y) po 0.5 R",
       "bez pevného cíle – trailing 3 ATR"
      ],
-     "usd_now": 5.1,
+     "usd_now": 4.6,
      "usd_loss": -25.0,
      "usd_gain": null
     }
@@ -120,19 +120,19 @@
      "strategy": "Supertrend 10 3.0 · 4H short",
      "since": "2026-12-01T20:00:00+00:00",
      "entry": 8.912,
-     "now": 8.918,
+     "now": 8.932,
      "stop": 9.31146867,
      "targets": [],
-     "r_now": -0.037,
+     "r_now": -0.072,
      "r_loss": -1.0,
      "r_gain": null,
-     "pct_now": -0.17,
+     "pct_now": -0.32,
      "demo": false,
      "notes": [
       "trailing 3 ATR – stop se posouvá za cenou",
       "bez pevného cíle"
      ],
-     "usd_now": -1.85,
+     "usd_now": -3.6,
      "usd_loss": -50.0,
      "usd_gain": null
     }
@@ -148,14 +148,14 @@
   "held": []
  },
  "prices": {
-  "BTC": 59697.6,
-  "ETH": 1661.38,
-  "SOL": 72.22,
-  "XRP": 0.94321,
-  "ADA": 0.146981,
-  "LINK": 8.90405,
-  "AVAX": 6.456,
-  "DOGE": 0.05863
+  "BTC": 59767.9,
+  "ETH": 1663.38,
+  "SOL": 72.26,
+  "XRP": 0.94514,
+  "ADA": 0.147403,
+  "LINK": 8.91781,
+  "AVAX": 6.463,
+  "DOGE": 0.05881
  },
  "note": "Papírové pozice skeneru. Možná ztráta = do stopu, možný zisk = do posledního cíle; USD = R × riziko na obchod z nastavení skeneru, bez poplatků (laboratoř teď po poplatcích). Ceny = poslední uzavřené svíčky. Nejde o finanční poradenství."
 }
