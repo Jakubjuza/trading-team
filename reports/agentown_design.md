@@ -707,3 +707,31 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Rozložení výsledků obchodů (bod 6) – stále jen posledních 12 obchodů (`last_trades`), viz histogram R-násobků 28. 11.
 - Dot-grid ilustrace (bod 6) – dekorace bez informace; město má 3D scénu.
 - Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií, stav agenta na kartě, žebříček s vlastními vahami – důvody beze změny (viz 5. 11.–1. 12.).
+
+## 2026-12-03 (denní běh designéra)
+
+**Nalezené prvky**
+1. Progresivní rozostření pod pevnou hlavičkou (vrstvené rozostření s maskami místo jedné ostré hrany), ovládací vrstvy oddělené od obsahu, pružinová odezva jen jako potvrzení vstupu (150–250 ms u stavů, s omezeným pohybem bez animace), view transitions, paleta příkazů, tmavý vzhled jako výchozí sada tokenů – [Gleam Studio: UI Design Trends 2026 (6. 10. 2026)](https://www.gleamstudio.design/blog-post/ui-design-trends-2026).
+2. Technika vrstveného „gradient blur“ (několik vrstev, každá pro jedno pásmo síly, maska řídí přechod; víc vrstev = vyšší cena) – [DEV: Recreating iOS-style gradient blur on the web (únor 2026)](https://dev.to/xujunhao/recreating-ios-style-gradient-blur-on-the-web-4d45).
+3. Pružinové křivky v CSS přes `linear()` na `scale`/`transform`, ne na `opacity`; vypnout při `prefers-reduced-motion` – [Chrome for Developers: Modern Web Guidance – Physics Based Easing](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-behaviors/physics-based-easing.md.txt) (bez data; index návodů publ. 1. 12. 2026).
+4. Zmenšující se hlavička při posunu (scroll-driven animace, `scroll-padding-top` kvůli WCAG 2.4.11) – [Chrome for Developers: Shrinking header on scroll](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-atoms/shrinking-header-on-scroll.md.txt) (bez data).
+5. Progress ring z nativního `<progress>` s `conic-gradient` a `@property` – [Chrome for Developers: Progress ring](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-components/progress-ring.md.txt) (bez data).
+6. Týdenní přehled deníku obchodů: dlaždice ziskové týdny / medián týdne / nejhorší týden, P&L a propad po týdnech na společné ose, srovnávací tabulka proti minulému období – [TradesViz: Weekly View (23. 9. 2026)](https://www.tradesviz.com/blog/weekly-view/).
+7. Designové trendy na prosinec: card-based sekce, základy přístupnosti, zakázané vzory (falešné odpočty, drobný šedý text) – [Mean CEO: Design Trends December 2026 (1. 12. 2026)](https://blog.mean.ceo/design-trends-december-2026/).
+
+**Zapojeno – 🌫️ postupné rozostření pod přilepenou hlavičkou čtvrti** (bod 1 + 2)
+- Ve všech celostránkových čtvrtích (`section.board`: Žebříček, Downtown, Laboratoř, Mozek, AI Lab, Kronika, $1M Future, Likvidita, Draft City, Degentown): když je hlavička přilepená, obsah, který pod ni zajíždí, se v pásu od horního okraje po ~30 px pod hlavičkou postupně rozmaže (4 vrstvy 1 / 2,5 / 5 / 10 px s maskami) a ztmaví. Dřív byl nad i kolem hlavičky ostře vidět text a grafy pod ní. Výška pásu se měří z hlavičky (na mobilu dvouřádková). Přilepené záhlaví sloupců Žebříčku a tabulek zůstává nad pásem ostré. Bez podpory `backdrop-filter` jen tmavý přechod. Pás nepřijímá klepnutí.
+
+**Zapojeno – 🌀 pružinová odezva přepínačů** (bod 1 + 3)
+- Hvězdička, „+ Porovnat“, filtrovací čipy, segmenty (řazení, období, zobrazení, Pozice), tlačítko hustoty, „Jen rozdíly“, taby horní lišty, sekce a „↑ Nahoru“ v hlavičce, „Profil strategie“: při stisku se lehce zmenší a vrátí s malým přešvihem (křivka `linear()` tlumené pružiny na vlastnosti `scale`, 0,5 s); zapnutá hvězdička, porovnání a čip krátce „cvaknou“. Jen při `prefers-reduced-motion: no-preference`, na vypnutá tlačítka nepůsobí.
+- Záznam 3. 12. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Laboratoř“).
+- Databáze (kolekce, pole, čtení), capabilities, čtvrti, odkazy i 3D město beze změny; žádná nová čísla.
+
+**Ověření**: Playwright (Chromium) se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, data ze snímku publikace, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu (jen zablokovaná písma z Google Fonts v sandboxu, stejně jako původní verze), bez vodorovného posunu stránky ani čtvrtí; pás rozostření v Laboratoři, Žebříčku, Kronice a Degentownu přes celou šířku od horního okraje, výška 100 px (desktop) / 142 px (mobil s dvouřádkovou hlavičkou); záhlaví sloupců Žebříčku zůstává ostré nad pásem. Publikováno jako „Design 3. 12.“ (verze 55).
+
+**Odloženo**
+- Zmenšující se hlavička (bod 4) – přilepená hlavička čtvrti se už zužuje na lištu (20. 11.).
+- Progress ring (bod 5) – ukazatel vzorku n/30 už má dílky; kroužek by stejné číslo jen kreslil jinak.
+- Týdenní přehled (bod 6) – účty mají jen roky (`years`) a posledních 12 obchodů, ne týdny; souvisí s odloženou měsíční mapou výnosů a výběrem období.
+- Obecné trendy z bodu 7 – stránka je má (karty, přístupné stavy, bez falešných odpočtů).
+- Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií, stav agenta na kartě, žebříček s vlastními vahami, kontrast APCA, kancelář agentů – důvody beze změny (viz 5. 11.–2. 12.).
