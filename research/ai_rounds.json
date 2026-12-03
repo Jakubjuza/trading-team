@@ -671,6 +671,59 @@
     "stop": 3.0
    },
    "time_tested": 0
+  },
+  {
+   "n": 24,
+   "date": "2026-12-03",
+   "focus": "pomalé obchody 16–32 h",
+   "seed": 20261132,
+   "tested": 4316,
+   "top_oos_ok": 15,
+   "random_oos_ok": 1,
+   "candidates": 2,
+   "best": "LONG když poloha v rozpětí 24 h > 70. percentil (0.70) a BTC 1 h (σ) < 20. percentil (-0.56) a od EMA200 (ATR) > 60. percentil (1.25) · stop 3,0 ATR · držení 32 h",
+   "best_splits": {
+    "is": {
+     "n": 2589,
+     "mean_r": 0.22,
+     "t": 7.02
+    },
+    "oos": {
+     "n": 860,
+     "mean_r": 0.138,
+     "t": 3.19
+    },
+    "hold": {
+     "n": 739,
+     "mean_r": 0.064,
+     "t": 1.16
+    }
+   },
+   "added": "ai24",
+   "reason": "přidáno místo AI #4 · pomalé obchody 16–32 h",
+   "repair_genome": {
+    "conds": [
+     [
+      "btc1z",
+      "<",
+      0.2
+     ],
+     [
+      "ema200",
+      ">",
+      0.6
+     ],
+     [
+      "r4z",
+      ">",
+      0.3
+     ]
+    ],
+    "dir": 1,
+    "hold": 32,
+    "stop": 3.0
+   },
+   "time_tested": 0
   }
  ],
  "registry": [
@@ -717,47 +770,6 @@
      "n": 372,
      "mean_r": 0.074,
      "t": 2.4
-    }
-   }
-  },
-  {
-   "id": "ai4",
-   "name": "AI #4 · pomalé obchody 16–32 h",
-   "round": 4,
-   "focus": "pomalé obchody 16–32 h",
-   "added": "2026-11-12",
-   "genome": {
-    "conds": [
-     [
-      "ema200",
-      ">",
-      0.7
-     ],
-     [
-      "r4z",
-      ">",
-      0.9
-     ]
-    ],
-    "dir": 1,
-    "hold": 32,
-    "stop": 3.0
-   },
-   "splits_at_add": {
-    "is": {
-     "n": 3031,
-     "mean_r": 0.2,
-     "t": 6.8
-    },
-    "oos": {
-     "n": 989,
-     "mean_r": 0.113,
-     "t": 2.55
-    },
-    "hold": {
-     "n": 829,
-     "mean_r": 0.063,
-     "t": 1.15
     }
    }
   },
@@ -1121,6 +1133,52 @@
      "n": 377,
      "mean_r": 0.066,
      "t": 2.04
+    }
+   }
+  },
+  {
+   "id": "ai24",
+   "name": "AI #24 · pomalé obchody 16–32 h",
+   "round": 24,
+   "focus": "pomalé obchody 16–32 h",
+   "added": "2026-12-03",
+   "genome": {
+    "conds": [
+     [
+      "pos24",
+      ">",
+      0.7
+     ],
+     [
+      "btc1z",
+      "<",
+      0.2
+     ],
+     [
+      "ema200",
+      ">",
+      0.6
+     ]
+    ],
+    "dir": 1,
+    "hold": 32,
+    "stop": 3.0
+   },
+   "splits_at_add": {
+    "is": {
+     "n": 2589,
+     "mean_r": 0.22,
+     "t": 7.02
+    },
+    "oos": {
+     "n": 860,
+     "mean_r": 0.138,
+     "t": 3.19
+    },
+    "hold": {
+     "n": 739,
+     "mean_r": 0.064,
+     "t": 1.16
     }
    }
   }
