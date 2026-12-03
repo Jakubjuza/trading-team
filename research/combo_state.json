@@ -1,7 +1,7 @@
 {
  "started": "2026-11-04",
- "next": 19,
- "total_tests": 3909,
+ "next": 20,
+ "total_tests": 3927,
  "parts": [
   {
    "no": 1,
@@ -1629,6 +1629,34 @@
    "seconds": 3,
    "n_basic": 11,
    "n_passed": 10
+  },
+  {
+   "no": 20,
+   "kind": "sens",
+   "tf": "2h",
+   "groups": null,
+   "grid": {
+    "of": [
+     "macd:12/26/9/zero+reg:notpanic",
+     "boll_break:50/2.5+ema:200",
+     "boll_break:50/2.5+d:50",
+     "boll_break:50/2.5+d:200",
+     "boll_break:50/2.5+reg:trend",
+     "boll_break:50/2.5+reg:notpanic",
+     "vol_break:55/2.5+reg:notpanic",
+     "boll_break:50/2.5+atrhi:0.3",
+     "boll_break:50/2.5+atrhi:0.5",
+     "boll_break:50/2.5+fngg:40"
+    ]
+   },
+   "n_combos": 14,
+   "n_baselines": 4,
+   "n_tests": 18,
+   "started": "2026-12-03T21:39:18+00:00",
+   "status": "hotovo",
+   "seconds": 3,
+   "n_basic": 5,
+   "n_passed": 4
   }
  ]
 }

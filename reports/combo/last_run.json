@@ -1,101 +1,46 @@
 {
- "time": "2026-12-02T21:39:48+00:00",
- "changes": [
-  "🆕 Kombinace: Bollinger průraz 20 2.0 + trend EMA200 · 1H long → papír (combo_study: díl 19, OOS +0.15 R (t +2.7), HOLDOUT +0.20 R (t +2.3), spouštěč sám OOS +0.09 R); režimy: býčí, medvědí, boční, panika; nahradila Kombinace: Bollinger průraz 20 2.0 + MACD zero · 12H long"
- ],
+ "time": "2026-12-03T21:39:18+00:00",
+ "changes": [],
  "error": null,
  "part": {
-  "no": 19,
+  "no": 20,
   "kind": "sens",
-  "tf": "1h",
+  "tf": "2h",
   "groups": null,
   "grid": {
    "of": [
-    "macd:19/39/9/zero+reg:notpanic",
-    "boll_break:20/2.5+ema:50",
-    "boll_break:20/2.5+ema:100",
-    "boll_break:20/2.5+ema:200",
-    "price_ma:sma/100+reg:notpanic",
-    "supertrend:20/3.0+ema:200",
+    "macd:12/26/9/zero+reg:notpanic",
+    "boll_break:50/2.5+ema:200",
+    "boll_break:50/2.5+d:50",
+    "boll_break:50/2.5+d:200",
+    "boll_break:50/2.5+reg:trend",
+    "boll_break:50/2.5+reg:notpanic",
     "vol_break:55/2.5+reg:notpanic",
-    "vol_break:55/2.5+reg:side",
-    "macd:19/39/9/zero+rsix:60",
-    "donchian:100+atrhi:0.7",
-    "boll_break:20/2.5+atrhi:0.3",
-    "boll_break:20/2.5+atrhi:0.5",
-    "boll_break:20/2.5+atrhi:0.7"
+    "boll_break:50/2.5+atrhi:0.3",
+    "boll_break:50/2.5+atrhi:0.5",
+    "boll_break:50/2.5+fngg:40"
    ]
   },
-  "n_combos": 23,
-  "n_baselines": 8,
-  "n_tests": 31,
-  "started": "2026-12-02T21:39:48+00:00",
+  "n_combos": 14,
+  "n_baselines": 4,
+  "n_tests": 18,
+  "started": "2026-12-03T21:39:18+00:00",
   "status": "hotovo",
   "seconds": 3,
-  "n_basic": 11,
-  "n_passed": 10
+  "n_basic": 5,
+  "n_passed": 4
  },
  "passed": [
   {
-   "mexc_fut_oos_r": 0.146,
-   "mexc_fut_oos_t": 2.803,
-   "mexc_fut_hold_r": 0.21,
-   "mexc_fut_hold_t": 2.06,
-   "tf": "1h",
-   "params": "boll_break:20/2.0+ema:100",
-   "exit": "opp",
-   "dir": "long",
-   "base_oos_r": 0.088,
-   "regimes": [
-    "býčí",
-    "medvědí",
-    "boční",
-    "panika"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.15,
-   "mexc_fut_oos_t": 2.662,
-   "mexc_fut_hold_r": 0.201,
-   "mexc_fut_hold_t": 2.287,
-   "tf": "1h",
-   "params": "boll_break:20/2.0+ema:200",
-   "exit": "opp",
-   "dir": "long",
-   "base_oos_r": 0.088,
-   "regimes": [
-    "býčí",
-    "medvědí",
-    "boční",
-    "panika"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.458,
-   "mexc_fut_oos_t": 2.892,
-   "mexc_fut_hold_r": 0.231,
-   "mexc_fut_hold_t": 1.537,
-   "tf": "1h",
+   "mexc_fut_oos_r": 0.571,
+   "mexc_fut_oos_t": 2.517,
+   "mexc_fut_hold_r": 0.497,
+   "mexc_fut_hold_t": 1.948,
+   "tf": "2h",
    "params": "boll_break:50/2.0+ema:200",
    "exit": "opp",
    "dir": "long",
-   "base_oos_r": 0.368,
-   "regimes": [
-    "býčí",
-    "medvědí",
-    "boční"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.779,
-   "mexc_fut_oos_t": 2.138,
-   "mexc_fut_hold_r": 0.556,
-   "mexc_fut_hold_t": 1.773,
-   "tf": "1h",
-   "params": "donchian:55+atrhi:0.7",
-   "exit": "opp",
-   "dir": "long",
-   "base_oos_r": 0.507,
+   "base_oos_r": 0.464,
    "regimes": [
     "býčí",
     "medvědí",
@@ -104,48 +49,31 @@
    ]
   },
   {
-   "mexc_fut_oos_r": 0.144,
-   "mexc_fut_oos_t": 2.976,
-   "mexc_fut_hold_r": 0.17,
-   "mexc_fut_hold_t": 2.056,
-   "tf": "1h",
-   "params": "boll_break:20/2.0+atrhi:0.3",
+   "mexc_fut_oos_r": 0.517,
+   "mexc_fut_oos_t": 2.131,
+   "mexc_fut_hold_r": 0.66,
+   "mexc_fut_hold_t": 2.006,
+   "tf": "2h",
+   "params": "boll_break:50/2.0+d:50",
    "exit": "opp",
    "dir": "long",
-   "base_oos_r": 0.088,
+   "base_oos_r": 0.464,
    "regimes": [
     "býčí",
-    "medvědí",
-    "boční"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.187,
-   "mexc_fut_oos_t": 3.204,
-   "mexc_fut_hold_r": 0.144,
-   "mexc_fut_hold_t": 1.923,
-   "tf": "1h",
-   "params": "boll_break:20/2.0+atrhi:0.5",
-   "exit": "opp",
-   "dir": "long",
-   "base_oos_r": 0.088,
-   "regimes": [
-    "býčí",
-    "medvědí",
     "boční",
     "panika"
    ]
   },
   {
-   "mexc_fut_oos_r": 0.569,
-   "mexc_fut_oos_t": 3.534,
-   "mexc_fut_hold_r": 0.118,
-   "mexc_fut_hold_t": 0.741,
-   "tf": "1h",
+   "mexc_fut_oos_r": 0.526,
+   "mexc_fut_oos_t": 2.375,
+   "mexc_fut_hold_r": 0.191,
+   "mexc_fut_hold_t": 1.005,
+   "tf": "2h",
    "params": "boll_break:50/2.0+atrhi:0.3",
    "exit": "opp",
    "dir": "long",
-   "base_oos_r": 0.368,
+   "base_oos_r": 0.464,
    "regimes": [
     "býčí",
     "medvědí",
@@ -154,48 +82,15 @@
    ]
   },
   {
-   "mexc_fut_oos_r": 0.491,
-   "mexc_fut_oos_t": 3.044,
-   "mexc_fut_hold_r": 0.235,
-   "mexc_fut_hold_t": 1.467,
-   "tf": "1h",
+   "mexc_fut_oos_r": 0.663,
+   "mexc_fut_oos_t": 2.197,
+   "mexc_fut_hold_r": 0.094,
+   "mexc_fut_hold_t": 0.467,
+   "tf": "2h",
    "params": "boll_break:50/2.0+atrhi:0.5",
    "exit": "opp",
    "dir": "long",
-   "base_oos_r": 0.368,
-   "regimes": [
-    "býčí",
-    "medvědí",
-    "boční",
-    "panika"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.179,
-   "mexc_fut_oos_t": 2.466,
-   "mexc_fut_hold_r": 0.154,
-   "mexc_fut_hold_t": 1.834,
-   "tf": "1h",
-   "params": "boll_break:20/2.0+atrhi:0.7",
-   "exit": "opp",
-   "dir": "long",
-   "base_oos_r": 0.088,
-   "regimes": [
-    "býčí",
-    "medvědí",
-    "boční"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.467,
-   "mexc_fut_oos_t": 2.532,
-   "mexc_fut_hold_r": 0.227,
-   "mexc_fut_hold_t": 1.37,
-   "tf": "1h",
-   "params": "boll_break:50/2.0+atrhi:0.7",
-   "exit": "opp",
-   "dir": "long",
-   "base_oos_r": 0.368,
+   "base_oos_r": 0.464,
    "regimes": [
     "býčí",
     "medvědí",
