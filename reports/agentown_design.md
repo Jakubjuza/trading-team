@@ -735,6 +735,36 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Týdenní přehled (bod 6) – účty mají jen roky (`years`) a posledních 12 obchodů, ne týdny; souvisí s odloženou měsíční mapou výnosů a výběrem období.
 - Obecné trendy z bodu 7 – stránka je má (karty, přístupné stavy, bez falešných odpočtů).
 - Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií, stav agenta na kartě, žebříček s vlastními vahami, kontrast APCA, kancelář agentů – důvody beze změny (viz 5. 11.–2. 12.).
+## 2026-12-04 (denní běh designéra)
+
+**Nalezené prvky**
+1. Tlačítko kopírovat: jedno tlačítko u každého obsahu, `aria-label` pojmenuje, co se kopíruje (stejná tlačítka „Kopírovat“ jsou pro čtečky nerozlišitelná), zpětná vazba pro úspěch i chybu v `role="status"`, tlačítko se během potvrzení nevypíná, opakované tlačítko viditelné i na dotyku – [Chrome for Developers: Modern Web Guidance – Copy button](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-components/copy-button) (index návodů publ. 1. 12. 2026).
+2. Vyrovnané řádky textu: `text-wrap: balance` pro víceřádkové nadpisy, `pretty` proti osamoceným slovům, `text-fit` pro „lockupy“ s řádky přes celou šířku – [Chrome for Developers: Equal-Width Text Lines](https://developer.chrome.com/docs/modern-web-guidance/guides/visual-design/equal-width-text-lines) (bez data).
+3. Teaser: konec ořezaného obsahu rozplynout maskou (ne poloprůhledným překryvem), délka přechodu v `lh`, ovládací prvky mimo rozplynutou část – [Chrome for Developers: Teaser](https://developer.chrome.com/docs/modern-web-guidance/guides/visual-design/teaser) (bez data).
+4. Drobečková navigace: `<nav>` + `<ol>`, aktuální stránka `aria-current="page"` a odlišená i jinak než barvou, oddělovače v CSS, na úzkém displeji sbalit prostředek – [Chrome for Developers: Breadcrumbs](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-components/breadcrumbs) (bez data).
+5. Katalog vzorů dashboardů: meta informace (zdroj dat, upozornění, čas aktualizace, **anotace** – autorské značky u bodů změny), prahové štítky, „detail on demand“ – [Dashboard Design Patterns (Bach a kol.)](https://dashboarddesignpatterns.github.io/patterns.html) (bez data).
+6. Trendy dashboardů 2026: personalizace, datový storytelling, krátké mikrointerakce, container queries – [The Weekly Signal: Dashboard Futures 2026 (24. 2. 2026)](https://buttondown.com/designSignalAI/archive/dashboard-futures-2026-design-patterns/) (obecné).
+
+**Zapojeno – 📋 Kopírovat shrnutí i v Downtownu** (bod 1; splněno odložené „kopírování pro Downtown“ z 22. 11.)
+- Každá karta divoké strategie má pod pravidly tlačítko „Kopírovat shrnutí účtu“ (stejná sdílená funkce jako u účtů Laboratoře: zápis do schránky v kliknutí, ✓ „Zkopírováno“ až po úspěchu, hláška v `role="status"`, náhradní označený text, když rámec schránku odmítne). Popisek pro čtečky nese jméno účtu. Oranžový akcent Downtownu.
+- Text jen z polí kolekce `downtown` pro zvolené období (Zpětný test / Živě): jméno, styl, TF, mince, páka, čistě USDT a %, vloženo, účet teď a max., max. propad, bankroty, likvidace, obchody, výhry, nejlepší/nejhorší měsíc a obchod, roky, otevřená pozice, poslední 3 obchody, pravidla, datum dat (`updated`) a věta „jen papír, pozorování, ne signál ani doporučení“. Nic se nedopočítává.
+- Otevřená pozice na kartě i ve shrnutí: vstup a likvidace zaokrouhlené a s českým formátem (dřív syrové „16551.06383“), u data zahájení i rok.
+
+**Zapojeno – ✍️ vyrovnané nadpisy a odstavce** (bod 2)
+- Nadpisy čtvrtí, karet, oken a dlaždice „nejlepší“ mají `text-wrap: balance` (víceřádkový nadpis bez jednoho slova na druhém řádku); odstavce, pravidla, poznámky, historie obchodů a prázdné stavy `text-wrap: pretty`. Bez podpory se text zalamuje jako dřív.
+- Záznam 4. 12. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Downtown“).
+- Databáze (kolekce, pole, čtení), capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright (Chromium) se skutečnou Three.js r160 (sparse klon z GitHubu, CDN v sandboxu blokované) a WebGL SwiftShader, data ze snímku publikace, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu (původní verze stejně), bez vodorovného posunu stránky ani Downtownu; 8 karet, 8 tlačítek; klik → stav „ok“ a ve schránce shrnutí (13 řádků, čísla shodná s kartou); stejné kolekce databáze jako původní verze. Opraveno při kontrole: datum otevřené pozice bez roku a nezaokrouhlené ceny. Publikováno jako „Design 4. 12.“ (verze 57).
+
+**Odloženo**
+- Teaser (bod 3) – stránka nemá obsah ořezaný u zdroje; dlouhé texty jsou v rozbalovacích `<details>`.
+- Drobečková navigace (bod 4) – čtvrti jsou ploché (jedna úroveň pod městem), cestu ukazuje hlavička čtvrti a „Zavřít“; přínos až při vnořených detailech.
+- Anotace v křivkách (bod 5) – zajímavé (např. značka začátku živého papíru), ale kolekce nemá seznam událostí; jen pevně zapsaná data by mohla zastarat. Zvážit, až export přidá pole s událostmi účtu.
+- `text-fit` (bod 2) – nadpisy čtvrtí jsou jednořádkové a experimentální vlastnost by nic nepřinesla.
+- Obecné trendy z bodu 6 – personalizace (hustota, hvězdičky) a mikrointerakce už stránka má.
+- Kopírování pro Otevřené pozice – jiný tvar řádků; doplnit, pokud bude zájem.
+- Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií, stav agenta na kartě, žebříček s vlastními vahami, kontrast APCA, kancelář agentů – důvody beze změny (viz 5. 11.–3. 12.).
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
