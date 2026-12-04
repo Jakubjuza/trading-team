@@ -1,0 +1,48 @@
+name: Lovec talentů – měření
+
+# 🔭 Draft City (research/scout.py, bez AI): o kterých mincích se mluví (zmínky 24 h × obvyklý průměr), CoinGecko trending,
+# podíl supply v oběhu, titulky o airdropech a unlockech; kandidáti se měří po 7 a 30 dnech proti BTC.
+# Jen popis a měření – na skener, registr, riziko, demo ani peníze nesahá. AI průzkum webu dělá agent talent-scout
+# (naplánovaná úloha „Lovec talentů – průzkum webu“), tady se jen sloučí research/scout_ai.json.
+on:
+  schedule:
+    - cron: "23 */4 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["research/scout.py", ".github/workflows/scout.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scout-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests numpy pandas pyyaml pytest
+      - name: Testy
+        run: python3 -m pytest tests/test_scout.py -q
+      - name: Měření
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SCOUT_TG: ${{ github.ref_name == 'main' && github.event_name == 'schedule' && '1' || '0' }}
+        run: |
+          python3 research/scout.py
+          cat reports/scout.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Uložit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/scout_state.json research/scout.json reports/scout.md
+          git commit -q -m "scout: měření lovce talentů" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done

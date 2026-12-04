@@ -1,0 +1,37 @@
+name: Lovec talentů na Telegram
+
+# Když lovec talentů (naplánovaná úloha) zapíše nový průzkum webu: každá nová položka, kandidát a pre-market jako tip
+# s odkazy na články (research/scout.py --tips, proti minulé verzi scout_ai.json) a pak krátké shrnutí (scout_digest.md).
+on:
+  push:
+    branches: [main]
+    paths: [research/scout_ai.json, research/scout_digest.md]
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pyyaml pandas numpy
+      - name: Tipy z Draft City (jen nové položky)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          git show HEAD~1:research/scout_ai.json > /tmp/scout_ai_old.json 2>/dev/null || echo '{}' > /tmp/scout_ai_old.json
+          python3 research/scout.py --tips /tmp/scout_ai_old.json
+      - name: Shrnutí lovce talentů
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if git diff --quiet HEAD~1 HEAD -- research/scout_digest.md 2>/dev/null; then echo "shrnutí beze změny"; else python3 research/send_digest.py scout; fi

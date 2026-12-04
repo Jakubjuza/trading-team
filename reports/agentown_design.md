@@ -735,3 +735,13 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Týdenní přehled (bod 6) – účty mají jen roky (`years`) a posledních 12 obchodů, ne týdny; souvisí s odloženou měsíční mapou výnosů a výběrem období.
 - Obecné trendy z bodu 7 – stránka je má (karty, přístupné stavy, bez falešných odpočtů).
 - Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií, stav agenta na kartě, žebříček s vlastními vahami, kontrast APCA, kancelář agentů – důvody beze změny (viz 5. 11.–2. 12.).
+## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
+
+**Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
+
+**Změněno**
+- Kupole **Draft City** (střed x −175, z 190, chromová plošina 76 × 76, kupole r 56, jantarová a azurová) s mostem z Downtownu. Uprostřed se otáčí radioteleskop s vlnami, kolem stojí věže kandidátů AI lovce (barva podle teze: zelená long-watch, korálová short-watch, ledová low-vol, výška podle změřeného výsledku). Nad kupolí nápis DRAFT CITY s počtem kandidátů a unlocků.
+- Záložka Draft City v horní liště (na desktopu v „Více ▾“) a v paletě (Ctrl K). Tabule: souhrn, 📅 kalendář unlocků a airdropů s odpočtem dní, velikostí a zdroji, 🎯 draft (karty kandidátů s tezí, potvrzením, vyvrácením a výsledkem měření), 📣 o čem se mluví (měřeno × AI), 🤝 katalyzátory, ⚠️ rizika a podvody, 🧊 plně v oběhu, 💧 nejvíc tokenů teprve přijde, 📊 úspěšnost podle druhu proti 🐒 náhodné minci, poslední kandidáti, stav zdrojů.
+- Data z nové kolekce `scout` (dokument `state` = research/scout.json); v publikaci je snímek z 29. 11.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a SwiftShader, 1280 a 375 px: bez chyb konzole, tabule bez vodorovného posunu (6 karet, 7 položek kalendáře), „Ukázat ve městě“ přeletí na kupoli, záložka je v „Více ▾“. Ostatní čtvrti, kolekce a capabilities beze změny. Publikováno jako „Draft City 29. 11.“ (verze 50).
