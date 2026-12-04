@@ -9,7 +9,7 @@
   "Bitcoin Magazine": {
    "hit30": 0,
    "hit7": 14,
-   "n30": 11,
+   "n30": 12,
    "n7": 42
   },
   "CoinDesk": {
@@ -32,9 +32,9 @@
   },
   "Decrypt": {
    "hit30": 3,
-   "hit7": 15,
+   "hit7": 16,
    "n30": 10,
-   "n7": 28
+   "n7": 29
   },
   "Telegram @WatcherGuru": {
    "hit30": 4,
@@ -63,7 +63,7 @@
   "The Block": {
    "hit30": 1,
    "hit7": 18,
-   "n30": 4,
+   "n30": 5,
    "n7": 33
   }
  }
