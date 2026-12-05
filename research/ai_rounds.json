@@ -761,6 +761,43 @@
     "stop": 3.0
    },
    "time_tested": 0
+  },
+  {
+   "n": 26,
+   "date": "2026-12-05",
+   "focus": "vše",
+   "seed": 20261134,
+   "tested": 4364,
+   "top_oos_ok": 11,
+   "random_oos_ok": 1,
+   "candidates": 0,
+   "best": null,
+   "best_splits": null,
+   "added": null,
+   "reason": "žádné pravidlo neprošlo přísným testem",
+   "repair_genome": {
+    "conds": [
+     [
+      "comp",
+      ">",
+      0.5
+     ],
+     [
+      "ema200",
+      ">",
+      0.5
+     ],
+     [
+      "btc1z",
+      "<",
+      0.2
+     ]
+    ],
+    "dir": 1,
+    "hold": 16,
+    "stop": 3.0
+   },
+   "time_tested": 0
   }
  ],
  "registry": [
