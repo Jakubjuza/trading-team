@@ -765,6 +765,36 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Obecné trendy z bodu 6 – personalizace (hustota, hvězdičky) a mikrointerakce už stránka má.
 - Kopírování pro Otevřené pozice – jiný tvar řádků; doplnit, pokud bude zájem.
 - Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií, stav agenta na kartě, žebříček s vlastními vahami, kontrast APCA, kancelář agentů – důvody beze změny (viz 5. 11.–3. 12.).
+## 2026-12-05 (denní běh designéra)
+
+**Nalezené prvky**
+1. Klouzající podtržení / zvýraznění aktivního tabu přes CSS anchor positioning (`anchor-name` na aktivní položce, pseudo-prvek s `position-anchor`, přechod `inset` jen bez omezeného pohybu, `forced-colors` se systémovou barvou, stav dál v `aria-current` / `aria-selected`, bez podpory statický okraj) – [Chrome for Developers: Modern Web Guidance – Anchor Positioning Tab Underline](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-behaviors/anchor-positioning-tab-underline) (index návodů publ. 1. 12. 2026).
+2. Barva a tloušťka posuvníku: `scrollbar-color` + `scrollbar-width: thin`, barvy v custom properties, palec ≥ 3 : 1 proti stopě i pozadí (WCAG 1.4.11), záloha `::-webkit-scrollbar` jen pro starší cíle – [Chrome for Developers: Customize the color or thickness of a scrollbar](https://developer.chrome.com/docs/modern-web-guidance/guides/visual-design/customize-scrollbar-color-and-thickness) (bez data).
+3. Posuvník při vysokém kontrastu: `@media (prefers-contrast: more)` přepne na černou/bílou, barvu posuvníku neanimovat – [Chrome for Developers: Adapt scrollbar to high-contrast preferences](https://developer.chrome.com/docs/modern-web-guidance/guides/visual-design/adapt-scrollbar-to-contrast-preferences) (bez data).
+4. Info tipy jen pro doplňkový kontext, podstatné pravidlo patří viditelně do rozhraní, krátké a u prvku, který vysvětlují – [NN/g: Why So Many Info Tips Are Bad (K. Kaplan, 23. 1. 2026)](https://www.nngroup.com/articles/info-tips-bad/).
+5. Žebříček s ikonou trendu (nahoru / dolů / beze změny + volitelná změna) – [shadcnblocks: Leaderboard with Trends (27. 1. 2026)](https://www.shadcnblocks.com/block/leaderboard3).
+6. Katalog Modern Web Guidance (publ. 1. 12. 2026) – mj. Visually Stable Font Fallbacks, Interactive content in 3D scenes, Scroll Position Aware Elements – [Chrome for Developers: guides](https://developer.chrome.com/docs/modern-web-guidance/guides).
+
+**Zapojeno – 🛷 klouzající výběr v přepínačích a v pásu sekcí** (bod 1)
+- Přepínače `.seg` (Řadit podle, Seznam / Karty, Účet, Období v Downtownu, Laboratoři, Mozku, AI Labu, Simulace v $1M Future) a `.posd-seg` (Otevřené pozice): zvýraznění vybrané volby je jedna „pilulka“ ukotvená k zapnutému tlačítku a při změně plynule (pružinová křivka `--spring`) přejede na novou volbu. Barvy beze změny (chrom, červený Downtown, zlatá $1M Future).
+- Pás sekcí v přilepené hlavičce čtvrti (`.bh-nav`, scrollspy): azurový rámeček aktivní sekce klouže za posunem stránky.
+- `anchor-scope` drží každou skupinu zvlášť; celé jen v `@supports` (anchor-scope + position-anchor + anchor()), jinde beze změny. Omezený pohyb = skok bez animace; `forced-colors` = obrys `Highlight`. Stav dál nese `aria-pressed` / `aria-current`.
+
+**Zapojeno – 🎚️ posuvník v barvě čtvrti** (bod 2 + 3)
+- Posuvníky čtvrtí (`section.board`), oken (paleta, porovnání, pozice, zkratky, Co je nového, Stav dat), panelu budovy, tabulek Degentownu / Draft City / porovnání, prohlídky a pásu dnů: palec v barvě čtvrti smíchaný s pozadím (Žebříček magenta, Downtown červená, Laboratoř azurová, Mozek mátová, AI Lab limetková, Kronika oranžová, $1M Future zlatá, Likvidita oranžová, Draft City jantarová, Degentown zelená, Pozice zlatá), stopa téměř černá; vnitřní boxy tenké. Dřív světle šedé systémové.
+- `prefers-contrast: more` → bílý palec na černé, plná šířka; `forced-colors` → systémový posuvník. Barva se neanimuje.
+- Záznam 5. 12. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Downtown“).
+- Databáze (kolekce, pole, čtení), capabilities, čtvrti, odkazy i 3D město beze změny; žádná nová čísla.
+
+**Ověření**: Playwright (Chromium 158) se skutečnou Three.js r160 (sparse klon z GitHubu, CDN v sandboxu blokované) a WebGL SwiftShader, data ze snímku publikace, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu (jen zablokovaná písma, stejně jako původní verze), bez vodorovného posunu stránky ani 10 čtvrtí; pilulka sedí na zapnutém tlačítku ve všech přepínačích Žebříčku, Downtownu, Laboratoře, Mozku, AI Labu a $1M Future i po přepnutí; v Laboratoři po posunu klouže v pásu sekcí; posuvník Downtownu červený (se zapnutými posuvníky v Chromiu). Publikováno jako „Design 5. 12.“ (verze 58).
+
+**Odloženo**
+- Info tipy (bod 4) – vysvětlivky pojmů už jsou krátké a u pojmu (16. 11.); bez nového nálezu ke změně.
+- Ikona trendu v žebříčku (bod 5) – šipky ▲N / ▼N od minulé návštěvy už jsou (10. 11.).
+- Stabilní záložní písma (`size-adjust`, bod 6) – metriky písem z Google Fonts nejdou v sandboxu změřit (písma blokovaná); zvážit, až půjde ověřit posun rozložení.
+- Klouzající výběr v horní liště – aktivní čtvrť může být schovaná v „Více ▾“, kotva by chyběla; zvážit s `position-visibility` po testu.
+- Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií, stav agenta na kartě, žebříček s vlastními vahami, kontrast APCA, kancelář agentů, teaser, drobečková navigace, anotace – důvody beze změny (viz 5. 11.–4. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
