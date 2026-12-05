@@ -1,12 +1,11 @@
-🔭 Lovec talentů – 29. 11. 2026 (první běh, úspěšnost kandidátů zatím není změřená)
-Trh: BTC kolem 60,5–61,5 tis. $, altcoiny se odrážejí, ale ETF měly odliv 453 M$ za den. Obrat trendu to zatím není.
-O čem se mluví: BTW +74 % za týden, PIEVERSE +69 % (známky vyčerpání), NIGHT +159 % (Ledger 9, banka s tokenizovanými vklady).
-Velké unlocky: BTW 2. 12. ≈ 101,6 mil. tokenů (≈ 130 M$), ARB 16. 12. ≈ 92,6 mil. pro tým a investory, GRAM 6. 12.
-Menší a rutinní: XRP escrow 1 mld. 1. 12. (obvykle ≈ 70 % zpět), ENA 2. 12. ≈ 29 M$ (investorské unlocky skončily), SUI 1. 12. 0,31 %.
-Katalyzátory: ETH Glamsterdam na testnetu Hoodi 15. 12. (datum mainnetu není), Cardano Dijkstra odložen na Q1 2027.
-Rizika: síť Abstract končí 15. 12. (přesuňte prostředky), hack Chainflip ≈ 12,6 M$, Binance od hacku 29. 10. nepřidává listingy.
-Pozor na podvrhy: skript přes Optimizely měnil adresy peněženek; pravý airdrop nikdy nechce seed ani poplatek.
-Plně v oběhu: RUNE, UNI (vesting skončil), podle CryptoRank i FET, ENS, EGLD, 1INCH, APE.
-Sledujeme (hypotézy k měření): BTW a ARB short-watch (unlock), XRP a ENA low-vol, PIEVERSE short-watch, NIGHT long-watch.
-Neověřeno: % oběžné supply u BTW, přesná velikost unlocků ENA, GRAM a ARB, prosincový unlock HYPE.
+🔭 Lovec talentů – 5. 12. 2026
+O čem se mluví: BTC −14 až −17 % za 24 h (minimum ≈ 41,7 tis. $), likvidace > 3,6 mld. $, hlavně prodej futures; spouštěč kvantové obavy (NSA 2. 12.) a vyvrácená fáma o průlomu OpenAI. Změřeno 77 zmínek BTC (4,8× nad průměrem).
+Proti trhu rostou kvantově odolné mince: STRK (+40 % 3. 12., kvantově odolné L1, testnet do ≈ 17. 1., mainnet Q1 2027), ALGO, QRL.
+Riziko: firmy s BTC v rozvaze – margin call Trump Media (25 M$), Metaplanet může prodat ≈ 6 600 BTC.
+Unlocky: GRAM 6. 12. 36,59 mil. (≈ 1,3 % oběhu, ≈ 27 M$); HYPE 6. 12. – zdroje se liší (60 tis. vs. 9,92 mil. HYPE); 🔓 velký PIEVERSE 14. 12. 36,19 mil. (≈ 101 M$, ≈ 13 % oběhu); ARB 16. 12. ≈ 92,6 mil.; HBAR 31. 12. ≈ 199 M$ (jen jeden zdroj).
+Katalyzátory: Upbit listoval STABLE 4. 12. (bez efektu, −10 %); ETH Glamsterdam na testnetu Hoodi 15. 12.; Abstract končí 15. 12.
+Plně v oběhu (≥ 99 %): OKB, NEXO, BONK, ETHFI, QNT (+ dříve RUNE, UNI, FET, INJ…).
+Pre-IPO: OpenAI perp io:OAI 1 214 mld. $ valuace ≈ +42 % nad kolem 852 mld. $ (báze se může lišit, OI jen 3,4 M$).
+Kandidáti (8): nově STRK a ALGO long-watch; dál BTW, ARB, PIEVERSE short-watch, XRP, ENA low-vol, NIGHT long-watch.
+Úspěšnost: zatím 0 změřených kandidátů po 7 dnech (první měření od 6. 12.) – nic neověřeno.
 Nejde o finanční poradenství.
