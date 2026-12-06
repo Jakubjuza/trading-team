@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:16:47+00:00",
+ "updated": "2026-12-06T21:39:23+00:00",
  "strategies": [
   {
    "id": "macd|19/39/9/signal|12h|none|opp|long",
@@ -2225,12 +2225,17 @@
     "medvědí",
     "boční"
    ],
-   "status": "papír",
+   "status": "vyřazeno",
    "history": [
     {
      "date": "2026-11-18",
      "status": "papír",
      "reason": "combo_study: díl 10, OOS +0.15 R (t +2.1), HOLDOUT +0.20 R (t +2.5), spouštěč sám OOS +0.03 R"
+    },
+    {
+     "date": "2026-12-06",
+     "status": "vyřazeno",
+     "reason": "combo_study: nahrazeno silnější kombinací (min t 2.17 > 2.09)"
     }
    ],
    "paper": {
@@ -2357,6 +2362,63 @@
      "date": "2026-12-02",
      "status": "papír",
      "reason": "combo_study: díl 19, OOS +0.15 R (t +2.7), HOLDOUT +0.20 R (t +2.3), spouštěč sám OOS +0.09 R"
+    }
+   ]
+  },
+  {
+   "family": "combo",
+   "params": "boll_break:20/2.5+ema:200",
+   "tf": "4h",
+   "filter": "none",
+   "exit": "opp",
+   "dir": "long",
+   "id": "combo|boll_break:20/2.5+ema:200|4h|none|opp|long",
+   "label": "Kombinace: Bollinger průraz 20 2.5 + trend EMA200 · 4H long",
+   "added": "2026-12-06",
+   "source": "combo_study díl 21 2026-12-06",
+   "backtest": {
+    "is_r": 0.868,
+    "oos_r": 0.483,
+    "hold_r": 0.666,
+    "oos_t": 2.173,
+    "hold_t": 2.451,
+    "is_n": 538.0,
+    "oos_n": 167.0,
+    "hold_n": 135.0,
+    "maxdd_r": 29.4,
+    "per_month": 9.4,
+    "trigger_oos_r": 0.334
+   },
+   "regime_stats": {
+    "býčí": {
+     "n": 429,
+     "mean_r": 0.77
+    },
+    "medvědí": {
+     "n": 72,
+     "mean_r": 0.594
+    },
+    "boční": {
+     "n": 170,
+     "mean_r": 0.884
+    },
+    "panika": {
+     "n": 88,
+     "mean_r": 0.352
+    }
+   },
+   "regimes": [
+    "býčí",
+    "medvědí",
+    "boční",
+    "panika"
+   ],
+   "status": "papír",
+   "history": [
+    {
+     "date": "2026-12-06",
+     "status": "papír",
+     "reason": "combo_study: díl 21, OOS +0.48 R (t +2.2), HOLDOUT +0.67 R (t +2.5), spouštěč sám OOS +0.33 R"
     }
    ]
   }
