@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-06T01:48:19+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-06T10:31:13+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -10,7 +10,7 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 0 | 0 | – % | – | 0 | – % | – |
 | 🔥 CoinGecko trending | 9 | 0 | – % | – | 0 | – % | – |
-| 🤖 kandidáti AI lovce | 8 | 0 | – % | – | 0 | – % | – |
+| 🤖 kandidáti AI lovce | 11 | 0 | – % | – | 0 | – % | – |
 | 🐒 náhodná kontrola | 4 | 0 | – % | – | 0 | – % | – |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
@@ -19,39 +19,35 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| BTC (Bitcoin) | 32 | 23,1 | 1,4 | 13 | upgrade, etf | -0,6 % |
-| ZEC (Zcash) | 2 | 0,9 | 2,3 | 2 | – | -0,3 % |
-| XRP (XRP) | 2 | 1,3 | 1,6 | 2 | – | +4,4 % |
-| HYPE (Hyperliquid) | 1 | 0,4 | 2,0 | 1 | etf | -0,1 % |
-| SOON (SOON) | 1 | 0,1 | 2,0 | 1 | – | +0,8 % |
-| NIGHT (Midnight) | 1 | 0,0 | 2,0 | 1 | – | -2,8 % |
-| OKB (OKB) | 1 | 0,0 | 2,0 | 1 | – | -2,0 % |
-| ZRO (LayerZero) | 1 | 0,1 | 2,0 | 1 | unlock | -0,1 % |
-| ETH (Ethereum) | 2 | 2,7 | 0,7 | 2 | upgrade | -1,6 % |
-| STRK (Starknet) | 1 | 0,7 | 1,4 | 1 | – | +101,3 % |
-| SOL (Solana) | 1 | 1,1 | 0,9 | 1 | etf | +5,3 % |
+| BTC (Bitcoin) | 17 | 23,7 | 0,7 | 10 | – | – |
+| XRP (XRP) | 2 | 1,1 | 1,8 | 2 | – | – |
+| SOON (SOON) | 1 | 0,1 | 2,0 | 1 | – | – |
+| ZRO (LayerZero) | 1 | 0,1 | 2,0 | 1 | unlock | – |
+| ZEC (Zcash) | 1 | 1,0 | 1,0 | 1 | – | – |
+| ETH (Ethereum) | 1 | 2,7 | 0,4 | 1 | – | – |
 
-## Průzkum AI lovce (2026-12-05)
+## Průzkum AI lovce (2026-12-06)
 
-- **buzz** BTC 2026-12-05: BTC −14 až −17 % za 24 h, minimum ≈ 41,7 tis. $ (Coinbase/Bitstamp), poprvé pod 50 tis. $ od 2024 – [Bitcoin Foundation News – Futures selling fuels bitcoin's 14% drop](https://bitcoinfoundation.org/news/bitcoin/futures-selling-fuels-bitcoins-14-drop-as-flash-crash-breaks-42k/)
 - **risk** BTC : Trump Media doplnila 25 M$ na margin call úvěru 200 M$ (Blockchain.com); Metaplanet může prodat ≈ 6 600 BTC – [Bitcoin Foundation News – Futures selling fuels bitcoin's 14% drop](https://bitcoinfoundation.org/news/bitcoin/futures-selling-fuels-bitcoins-14-drop-as-flash-crash-breaks-42k/)
-- **buzz** STRK 2026-12-03: STRK +40 % za den: plán kvantově odolného L1, poradcem Nikita Bier; testnet do 45 dní, mainnet Q1 2027 – [Cointelegraph – Nikita Bier joins Starknet as quantum security fears mount](https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier)
-- **buzz** ALGO 2026-12-03: Kvantově odolné tokeny rostou proti trhu: QRL ≈ +100 % za týden, ALGO intradenně až +32 % – [Bitcoin.com News – Quantum-resistant cryptos explode higher](https://news.bitcoin.com/market-updates/quantum-resistant-cryptos-explode-higher-as-bitcoin-takes-a-beating/)
-- **listing** STABLE 2026-12-04: Upbit listoval STABLE (KRW, BTC, USDT) a stablecoiny OUSD a FDUSD – [Crypto Briefing – Upbit lists STABLE, OUSD and FDUSD](https://cryptobriefing.com/upbit-lists-stable-ousd-fdusd-december-4/)
-- **unlock** HYPE 2026-12-06: Měsíční unlock pro Core Contributors 6. 12. – velikost se mezi zdroji liší o dva řády – [Tokenomist – Hyperliquid unlock events](https://tokenomist.ai/hyperliquid/unlock-events?event-type=past)
+- **unlock** HYPE 2026-12-06: Unlock pro Core Contributors dnes 6. 12.: kalendář 9,92 mil. HYPE (≈ 0,99 % max. supply, ≈ 600–650 M$), skutečně odstakováno jen 60 tis. HYPE – [Coinranking – Hyperliquid team unlock December 6: 9.92M HYPE](https://coinranking.com/news/hyperliquids-team-unlock-december-6-9-92-million-hype-0-99)
 - **unlock** GRAM 2026-12-06: Unlock 36,59 mil. GRAM (≈ 1,26 % oběžné supply, ≈ 27–36 M$) pro TON Believers Fund – [The Industry Spread – TON Believers Fund unlocks 36.59M Gram](https://theindustryspread.com/ton-believers-fund-scheduled-token-unlock/)
 - **unlock** PIEVERSE 2026-12-14: Velký unlock 36,19 mil. PIEVERSE (≈ 101 M$, 9,84 % uvolněné supply ≈ 13 % oběžné) – [Tokenomist – Pieverse](https://tokenomist.ai/pieverse)
-- **unlock** HBAR 2026-12-31: Unlock HBAR ≈ 199 M$ 31. 12. (jen kalendář, bez počtu tokenů) – [Cryptonews.net – Which tokens are surging despite major December unlocks](https://cryptonews.net/news/altcoins/33831741/)
+- **unlock** HBAR 2026-12-31: Velký unlock 3,83 mld. HBAR (≈ 199 M$, 8,9 % uvolněné supply) 31. 12. – [CoinGabbar – December 2026 token unlocks](https://www.coingabbar.com/en/december-2026-token-unlocks)
 - **upgrade** STRK : Veřejný testnet do 45 dní od 3. 12. (≈ do 17. 1. 2027), mainnet Q1 2027 – [Cointelegraph – Nikita Bier joins Starknet](https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier)
-- **risk** Fámy o „prolomení kryptografie“ 2026-12-05: Tvrzení M. Shkreliho o průlomu OpenAI v kryptografii je nepodložené – OpenAI popřelo – [Bitcoin Foundation News – Futures selling fuels bitcoin's 14% drop](https://bitcoinfoundation.org/news/bitcoin/futures-selling-fuels-bitcoins-14-drop-as-flash-crash-breaks-42k/)
 - **unlock** ARB 2026-12-16: Unlock ≈ 92,6 mil. ARB pro tým, poradce a investory – [Tokenomist – Arbitrum](https://tokenomist.ai/arbitrum)
 - **airdrop** Variational (VAR) : TGE plánováno na Q4 2026, genesis airdrop 32 % supply plně odemčený při startu – [Datawallet – Top crypto airdrops 2026](https://www.datawallet.com/crypto/top-crypto-airdrops)
 - **upgrade** ETH 2026-12-15: Glamsterdam na testnetu Hoodi 15. 12.; datum mainnetu zatím není – [FXStreet – Ethereum sets December 15 Glamsterdam testnet launch](https://www.fxstreet.com/cryptocurrencies/news/ethereum-sets-december-15-glamsterdam-testnet-launch-despite-gas-concerns-202611280532)
 - **upgrade** ADA : Hard fork Dijkstra odložen na Q1 2027 (Intersect bulletin #44, 27. 11.) – [Cryptonews.net – Cardano sets Dijkstra hard fork for Q1 2027](https://cryptonews.net/news/altcoins/33818226/)
 - **risk** Abstract (L2 Igloo / Pudgy Penguins) 2026-12-15: Síť Abstract končí 15. 12.; prostředky ponechané na síti budou nedostupné – [Crypto Briefing – Abstract to shut down on Dec. 15](https://cryptobriefing.com/abstract-ethereum-layer-2-shut-down/)
-- **risk** BNB : Hack hot walletu Binance ≈ 6,3 mld. $ (29. 10.), 98 % doplněno; nové spot listingy od 29. 10. stojí – [Cointelegraph – Recap: Binance's record $6.3B hack](https://cointelegraph.com/news/recap-binances-record-63b-hack-unfolded)
+- **risk** BNB : Hack hot walletu Binance ≈ 6,3 mld. $ (29. 10.), 98 % doplněno; spot listingy znovu běží (Monad 2. 12.) – [Cointelegraph – Recap: Binance's record $6.3B hack](https://cointelegraph.com/news/recap-binances-record-63b-hack-unfolded)
 - **risk** FLIP : Hack Chainflip ≈ 12,6 mil. $ (kolem 21. 11.) přes validátory – [Halborn – Explained: The Chainflip Hack (November 2026)](https://www.halborn.com/blog/post/explained-the-chainflip-hack-november-2026)
 - **risk** Krádeže přes weby a infrastrukturu : Optimizely: podvržený skript na 178 webech měnil adresy peněženek; únos hashrate minerů přes falešnou BGP trasu – [Dealroom – Optimizely flaw used to plant crypto-stealing malware](https://dealroom.co/news/173266-hackers-used-an-optimizely-flaw-to-plant-crypto-stealing-card-skimming-m/)
+- **buzz** BTC 2026-12-06: BTC ≈ 43,7 tis. $ (−26 % za 7 dní), sobotní minimum 40 833 $ na Binance; F&G rekordně nízko (CMC 4, Alternative.me 6) – [FinanceFeeds – Bitcoin price $43,728, down 26% in a week](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- **buzz** CKB 2026-12-06: CKB +78 až +95 % za 24 h, CoinGecko trending #6; Upbit 5. 12. varování kvůli skoku objemu – [CoinMarketCap – Nervos Network latest updates](https://coinmarketcap.com/cmc-ai/nervos-network/latest-updates)
+- **unlock** STRK 2026-12-15: Měsíční unlock 127 mil. STRK (≈ 1,7 % oběžné supply) pro rané přispěvatele a investory – [CoinStats – Starknet STRK: the November 15 unlock…](https://coinstats.app/news/73db637485e7687c404d58bfc067c5a6877f239009c1555541c867263479ede4_Starknet-STRK-the-November-15-unlock-weighs-seven-times-more-than-Octobers/)
+- **unlock** CRO 2026-12-16: Velký unlock 1,17 mld. CRO (≈ 2,25–2,33 % oběhu, ≈ 46 M$) ze Strategic Reserve – [CoinStats – December 2026 token unlocks](https://coinstats.app/news/264c6a34b3aa820927df5f865649292d7c9858f11662b758672513bd03136401_December-2026-Token-Unlocks-Which-Altcoins-Face-Selling-Pressure/)
+- **unlock** ZRO 2026-12-20: Unlock ≥ 23,28 mil. ZRO (≈ 25 M$, „asi 3 %“) pro partnery a přispěvatele – [CoinStats – December 2026 token unlocks](https://coinstats.app/news/264c6a34b3aa820927df5f865649292d7c9858f11662b758672513bd03136401_December-2026-Token-Unlocks-Which-Altcoins-Face-Selling-Pressure/)
+- **unlock** SUI 2027-01-01: Unlock ≈ 13,65 mil. SUI (≈ 0,33 % oběhu) – rané přispěvatele a stake subsidies – [Coinranking – SUI December vesting unlock](https://coinranking.com/news/suis-december-vesting-unlock-releases-about-14-million-sui)
 
 ## 🎟️ Pre-market a pre-IPO × skutečnost
 
@@ -63,7 +59,8 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 | Anthropic (ANT) (ipo) | Bybit ANTHROPICUSDT → ANTUSDT Pre-IPO perpetual | 1340.0 USD za 1/1 000 000 000 odhadované tržní kapitalizace (≈ implikovaná valuace v mld. $) | 83.0 USD za akcii (ipo_price) | nesrovnatelné | listováno | Nesrovnatelné – jiná jednotka (1 340 = ≈ 1,34 bil. $ valuace, ne cena akcie). Kotaci Bybitu po rebase a po listingu jsem nenašel. |
 | Anthropic (ANT) (ipo) | Hyperliquid – trade.xyz xyz:ANT (HIP-3) | 110.48 USD za akcii třídy A | 83.0 USD za akcii (ipo_price) | +33 % | listováno | Kotace 110,48 $ v ≈ 16:44 UTC 19. 11., o 0,91 % pod otevírací cenou akcie 111,50 $. 11. 11. mark 103,93 $ (+33 % nad horní hranici rozpětí 78 $). Cenu kontraktu po 1 a 7 dnech nemám; akcie zavřela 1. den 97,17 $, 27. 11. 91,88 $. |
 | SpaceX (SPCX) (ipo) | Hyperliquid SPCX pre-IPO perps | None USD za akcii (podle titulků, specifikaci kontraktu jsem neověřil) | 135.0 USD za akcii (ipo_price) | nesrovnatelné | listováno | Média uvádějí perps ≈ 155–183 $ 12. 6. (≈ +15 až +36 % nad IPO); akcie 1. den +19 % (Morningstar). Allium: blízko otevírací ceny; Block Scholes: perps otevření nepředpověděly přesně. Zdroje se rozcházejí. |
-| OpenAI (ipo) | Hyperliquid – Entropy io:OAI (HIP-3) | 1214.4 mld. USD plně zředěné valuace (1 214,4 = 1,21 bil. $), ne cena akcie | 852.0 mld. USD valuace (last_round) | +42 % | před listingem | – |
+| OpenAI (ipo) | Hyperliquid – Entropy io:OAI (HIP-3) | 1214.4 mld. USD plně zředěné valuace (1 214,4 = 1,21 bil. $), ne cena akcie | 1250.0 mld. USD valuace (last_round) | -3 % | před listingem | – |
+| Unitree Robotics (688836) (ipo) | Hyperliquid – trade.xyz xyz:UNITREE (HIP-3) | 93.0 USD za akcii (odvozeno: 92–94 $ ≈ 38 mld. $ valuace, Allium) | 22.37 USD za akcii (150,80 CNY) (ipo_price) | +316 % | listováno | Akcie otevřela na 1 100 CNY (163,12 $, +629 % nad IPO) – o ≈ 75 % výš než pre-market; kontrakt pak ≈ 121 $ (krátce > 140 $). Pre-market tedy výrazně PODCENIL debut. Cenu po 7 dnech nemám. |
 
 ## Titulky o airdropech a unlockech (7 dní, měřeno)
 
