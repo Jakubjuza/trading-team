@@ -795,6 +795,30 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Klouzající výběr v horní liště – aktivní čtvrť může být schovaná v „Více ▾“, kotva by chyběla; zvážit s `position-visibility` po testu.
 - Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií, stav agenta na kartě, žebříček s vlastními vahami, kontrast APCA, kancelář agentů, teaser, drobečková navigace, anotace – důvody beze změny (viz 5. 11.–4. 12.).
 
+## 2026-12-06 (denní běh designéra)
+
+**Nalezené prvky**
+1. Animace do vlastní velikosti obsahu: `interpolate-size: allow-keywords` a přechod `block-size` z 0 na `auto` (bez JS a bez triku s `max-height`), `calc-size()` pro výpočty s `auto`, vypnout při omezeném pohybu, bez podpory skok – [Chrome for Developers: Modern Web Guidance – Animate to Intrinsic Sizes](https://developer.chrome.com/docs/modern-web-guidance/guides/css/animate-to-intrinsic-sizes) (index návodů publ. 1. 12. 2026), [MDN: interpolate-size](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interpolate-size).
+2. Směrové přechody mezi pohledy v jednostránkové aplikaci: typ přechodu `forward` / `backward` v `startViewTransition({ types })`, výběr animace přes `:active-view-transition-type()`, posun jen přes `transform`, ne `linear`, s omezeným pohybem bez animace – [Chrome for Developers: Directional Navigation Transitions](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-behaviors/directional-navigation-transitions) (bez data).
+3. Vzor žebříčku: karta s řádky pořadí · avatar · jméno · změna se šipkou a barvou podle znaménka · hodnota zarovnaná vpravo, na telefonu užší avatar a širší jméno – [Appian: Leaderboard Pattern (doc. 26.10)](https://docs.appian.com/suite/help/26.10/leaderboard-pattern.html).
+4. Opakující se vzory dashboardů: tmavý režim s neonovými akcenty, modulární mřížka karet, souhrnné KPI nahoře, „pulz“ živých panelů, barevné stavové štítky, 3D/prostorový kontext vedle dat, filtry a hledání nad tabulkami – [Muzli: 50 Best Dashboard Design Examples for 2026 (1. 11. 2025)](https://www.muz.li/blog/best-dashboard-design-examples-inspirations-for-2026).
+5. Katalog Modern Web Guidance (publ. 1. 12. 2026) – mj. Viewport-Aware Dropdowns, Interest Triggered Action Previews, Respect Operating System Text Scale, Context Menu – [Chrome for Developers: guides](https://developer.chrome.com/docs/modern-web-guidance/guides.md.txt).
+
+**Zapojeno – 🪗 plynulé rozbalování** (bod 1)
+- Všechny rozbalovací části (`<details>`): Profil strategie v Žebříčku (exkluzivní akordeon), Kontrola účtu a Poslední obchody na kartách účtů (Laboratoř, Mozek, AI Lab, $1M Future…), Poslední obchody v Downtownu, Detail kola v AI Labu, Rozpis obchodů v Kronice. Obsah se při otevření rozroste z nuly do své výšky (`::details-content` + `block-size: auto`, 0,38 s) a zároveň se objeví; při zavření se plynule stáhne. Dřív naráz poskočil a posunul vše pod ním.
+- Jen CSS v `@supports (interpolate-size) and selector(::details-content)` a `prefers-reduced-motion: no-preference`; jinde se otevírá naráz jako dřív. `overflow-clip-margin` drží rámečky fokusu uvnitř viditelné. Hledání na stránce (Ctrl F) dál rozbalí shodu.
+- Záznam 6. 12. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Žebříček“).
+- Databáze (kolekce, pole, čtení), capabilities, čtvrti, odkazy i 3D město beze změny; žádná nová čísla.
+
+**Ověření**: Playwright (Chromium) se skutečnou Three.js r160 (sparse klon z GitHubu, CDN v sandboxu blokované) a WebGL SwiftShader, data ze snímku publikace, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb konzole (původní verze stejně), bez vodorovného posunu stránky ani Žebříčku; Profil strategie po kliknutí začíná na výšce shrnutí (39 px) a dorůstá na plnou výšku (240 px desktop, 455 px mobil), obsah neoříznutý; v samostatném testu otevření 18 → 218 px a zavření zpět v ~0,4 s, s omezeným pohybem okamžitě. Publikováno jako „Design 6. 12.“ (verze 59).
+
+**Odloženo**
+- Směrové přechody mezi čtvrtěmi (bod 2) – čtvrti jsou překryvy nad 3D městem s vlastním přeletem kamery a otevíráním z palety, „Více ▾“ i odkazů; směr podle pořadí v liště by se s přeletem kamery mohl tlouct. Zvážit po samostatném testu přepínání čtvrť → čtvrť.
+- Vzor žebříčku s avatarem a šipkou změny (bod 3) – Žebříček už má pořadí, šipky ▲/▼ od minulé návštěvy a hodnotu se znaménkem; avatary odloženy dříve.
+- Obecné vzory dashboardů (bod 4) – stránka je má (neon na tmavé, bento souhrn, stavové štítky, 3D město, filtry a hledání).
+- Viewport-Aware Dropdowns, náhledy na najetí, text scale OS, kontextové menu (bod 5) – nabídka „Více ▾“ se vejde; náhledy jsou obdobou odložených interest invokers; ostatní bez zjevného přínosu.
+- Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií, stav agenta na kartě, žebříček s vlastními vahami, kontrast APCA, kancelář agentů, teaser, drobečková navigace, anotace, stabilní záložní písma – důvody beze změny (viz 5. 11.–5. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
