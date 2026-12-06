@@ -1,10 +1,9 @@
-Mentor – týdenní shrnutí (29. 11. 2026)
-Nový poznatek 1: výsledek je nutné „deflovat“ počtem vyzkoušených variant; všechny strategie nalezené LLM agentem po deflaci a nákladech zamítnuty, pasivní benchmarky prošly – Gençay, arXiv 2608.27734 (preprint): https://arxiv.org/abs/2608.27734. Platí i pro náš atlas (42 048 kombinací).
-Nový poznatek 2: stop-loss při náhodné procházce očekávaný výnos snižuje, přínos má jen při momentu – Kaminski & Lo, J. Financial Markets 2014: https://ideas.repec.org/p/hhs/sifrwp/0063.html. Nepřímá shoda: stop funguje u denního trendu, selhal na 15M (reports/scalp15.md).
-Nový poznatek 3: průřezové momentum (1–4 týdny) je jeden ze 3 faktorů výnosů krypta – Liu, Tsyvinski, Wu, J. Finance 2022: https://www.nber.org/papers/w25882. Náš ❌ dual momentum byl jen long – jiná konstrukce.
-Nová hypotéza H17: Deflated Sharpe ≥ 0,95 pro 12H MACD (H10) při N = 42 048 pokusů i po shlukování; jinak H10 přijmout jen z nových dat.
-Nová hypotéza H18: tržně neutrální momentum 8 mincí (21 dní, long 2 / short 2, týdně, po nákladech) – OOS Sharpe ≥ 0,5 a nad 95. percentilem permutací.
-Úklid: smazán poznatek opřený jen o blog (škálování volatility – řeší H13).
-Neověřeno, nezapsáno: originál Deflated Sharpe Ratio (SSRN 403, další domény nedostupné).
-Hodnocení agentů: 5 uzavřených signálů s verdiktem (10 záznamů 1D + mtf; 4× C/NO_TRADE z 29. 10., 1× NO_TRADE z 5. 11.), potřeba ≥ 20 – nehodnotím.
+Mentor – týdenní shrnutí (6. 12. 2026)
+Nový poznatek 1: při zveřejnění prohlášení FOMC volatilita BTC/ETH výrazně roste (po 12/2021 víc), neočekávané zpřísnění BTC a ETH snižuje – Kyriazis et al., arXiv 2302.10252 (preprint): https://arxiv.org/abs/2302.10252. Shoda s reports/events.md (rozpětí po FOMC 1,45×); veto FOMC dál jako riziko knotu, ne směr.
+Nový poznatek 2: momentum v kryptu nese vysoké náklady, velká část výnosu je ze short nohy a z býčích trhů, anomálie slábnou – Fieberg, Liedtke, Zaremba, IRFA 2024: https://ideas.repec.org/a/eee/finana/v94y2024ics1057521924001509.html. Shoda s naším ❌ „shorty slabé“.
+Nový poznatek 3: LLM jsou v pravděpodobnostech přehnaně sebejistá, lepší než základní četnost jen 1 z 5 modelů – Nel, KalshiBench, arXiv 2512.16030 (preprint): https://arxiv.org/abs/2512.16030. Obdobně u nás model P(T1) horší než základní četnost (reports/probabilities.md).
+Nová hypotéza H19: Brier skóre P(směr) head-tradera musí porazit backtestovou četnost P(T1) (32 % / 27 %) při ≥ 30 uzavřených verdiktech, jinak v souhrnu jen backtestové P(T1).
+Upravená H18: výsledek tržně neutrálního momenta rozložit na long/short nohu a režim; když stojí jen na shortu v medvědím trhu, nepřijmout.
+Neověřeno, nezapsáno: NY Fed Staff Report 1052, trendový faktor CTREND (JFQA) – stránky nedostupné.
+Hodnocení agentů: 5 uzavřených denních signálů s verdiktem (6 včetně mtf, 11 záznamů; žádný A/B), potřeba ≥ 20 – nehodnotím.
 Nejde o finanční poradenství.
