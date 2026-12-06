@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-05T17:19:30+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-06T01:48:19+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -11,7 +11,7 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 | 📣 o čem se mluví | 0 | 0 | – % | – | 0 | – % | – |
 | 🔥 CoinGecko trending | 9 | 0 | – % | – | 0 | – % | – |
 | 🤖 kandidáti AI lovce | 8 | 0 | – % | – | 0 | – % | – |
-| 🐒 náhodná kontrola | 3 | 0 | – % | – | 0 | – % | – |
+| 🐒 náhodná kontrola | 4 | 0 | – % | – | 0 | – % | – |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
 
@@ -19,21 +19,17 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| 📣 BTC (Bitcoin) | 60 | 18,7 | 3,2 | 14 | etf, upgrade, hack | -15,0 % |
-| ZEC (Zcash) | 3 | 0,7 | 4,2 | 3 | – | -11,3 % |
-| XRP (XRP) | 3 | 1,0 | 3,0 | 3 | – | -9,2 % |
-| ETH (Ethereum) | 3 | 2,4 | 1,2 | 3 | upgrade | -15,6 % |
-| SOL (Solana) | 2 | 1,3 | 1,6 | 2 | etf | -14,3 % |
-| CASH (CASH) | 1 | 0,4 | 2,0 | 1 | – | -0,0 % |
-| BGB (Bitget Token) | 1 | 0,3 | 2,0 | 1 | – | -9,0 % |
-| O (o1.exchange) | 1 | 0,0 | 2,0 | 1 | – | +46,3 % |
-| SOON (SOON) | 1 | 0,1 | 2,0 | 1 | – | -10,2 % |
-| NIGHT (Midnight) | 1 | 0,0 | 2,0 | 1 | – | -10,5 % |
-| ONDO (Ondo) | 1 | 0,0 | 2,0 | 1 | – | -14,5 % |
-| OKB (OKB) | 1 | 0,0 | 2,0 | 1 | – | -13,9 % |
-| HYPE (Hyperliquid) | 1 | 0,6 | 1,8 | 1 | etf | -8,2 % |
-| STRK (Starknet) | 1 | 0,6 | 1,8 | 1 | – | +47,2 % |
-| WLFI (World Liberty Financial) | 1 | 1,0 | 1,0 | 1 | – | -30,1 % |
+| BTC (Bitcoin) | 32 | 23,1 | 1,4 | 13 | upgrade, etf | -0,6 % |
+| ZEC (Zcash) | 2 | 0,9 | 2,3 | 2 | – | -0,3 % |
+| XRP (XRP) | 2 | 1,3 | 1,6 | 2 | – | +4,4 % |
+| HYPE (Hyperliquid) | 1 | 0,4 | 2,0 | 1 | etf | -0,1 % |
+| SOON (SOON) | 1 | 0,1 | 2,0 | 1 | – | +0,8 % |
+| NIGHT (Midnight) | 1 | 0,0 | 2,0 | 1 | – | -2,8 % |
+| OKB (OKB) | 1 | 0,0 | 2,0 | 1 | – | -2,0 % |
+| ZRO (LayerZero) | 1 | 0,1 | 2,0 | 1 | unlock | -0,1 % |
+| ETH (Ethereum) | 2 | 2,7 | 0,7 | 2 | upgrade | -1,6 % |
+| STRK (Starknet) | 1 | 0,7 | 1,4 | 1 | – | +101,3 % |
+| SOL (Solana) | 1 | 1,1 | 0,9 | 1 | etf | +5,3 % |
 
 ## Průzkum AI lovce (2026-12-05)
 
@@ -71,6 +67,7 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 ## Titulky o airdropech a unlockech (7 dní, měřeno)
 
+- unlock · ZRO · [LayerZero: ZRO supply unlock releases at least 23.28 million tokens - 20 Dec 2026 - TradingView](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbTNwLW03emx1WnJfQW4xX3ZHS2lUTHFITHlhcWU5VkhYRHNqT2FpUFh6RUFVcTVVN0lvUndWNXRYODZnbTlMM3dIQkZrWGJKY1YtTVl3R1NjemJmOW1wNndONE1WUWdXdTZiOElPX3VVR2NHdEc3WXZLVkcxTUdyWS15OVhYenBETFVrTlR2eDVSaG91VmlYdk9wOWZEMXFtYkhMb2x5RHNnVXBJdHE2R0JybEZUeklVTDJqbWw4X2o0RW1OMFh3LTV0TnV4LUZ3ektyT2QzODFFQQ?oc=5) (TradingView)
 - airdrop · nový projekt · [Crypto Airdrops in 2027: Big Projects Still Without a Token - CoinGabbar](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vZzNCbFB3dTQxQVJjdElKZXR0OXlaQ0VtajRvNkdaYXZ3bjZYV19QbEJMU3lNQjhrYndFN2EwNXBXSHZramdZUXhCOXVaVzRoRmx5ZC0zQ2Y2WU9sNmUteGtxUQ?oc=5) (CoinGabbar)
 - unlock · nový projekt · [Bittensor slides around 12.5% as heavy selling pressure follows token unlock - Traders Union](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFNSOFJRcUFsU3B4cURFTGZKV2YwWFI0aFhsX2U4amVUekxGaWtENm00STllb2o3Y3VyaTZJNzNBQVBZSmhObVRTVHlHbVBPdHpoMzlRNzdZUEc3aFZYYmMtT3QzSldzRzR2NWNzYmVVdUVxd1diM3RTdXItQ3RfVFhaQzNvLXlOZmk4VHhHSlE0Ukw0ME5vRHdMMlZhWFIz?oc=5) (Traders Union)
 - unlock · CRO · [Cronos: 1.17 Billion CRO Unlock Gives Treasury Access to Reserve Tokens - 17 May 2027 - TradingView](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM1VBR1VmcTdCenUtYXR3ZDZpR2NTV1RweDZ1RzQ3R3ZZb2poa25mRzJLUGxlR1FFQ1VfeU16SnFfZGs3T295Q1ZjNHJOYjZTNFNiVm9NMEtoMnd5cWhTMWhtZnFZQlZwTVU4NWxmeEhsVk44aG1tM05SZkRNdGVZc3pJVnE5Mm5oUmJXOE8xVHNXd0I0NndzaE5Ec2g5NXJTcVNiQ2Exd1Myb0FxMGgyc09YcnBCemg0S2J1MldoblV4N2tBQUEwbG1yVnkwSVk0b240TWpDLXFnakRwaFZ3?oc=5) (TradingView)
@@ -82,18 +79,17 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 - unlock · nový projekt · [RE: RE unlocks 7.09 million tokens for ecosystem use - 17 Jan 2027 - TradingView](https://news.google.com/rss/articles/CBMixgFBVV95cUxPR201WFJSRXhYMTBaVmRudXpBZHFHZEVRUTF2Tl9aRXBMbVpMRHBMa3gxOUQ3Sldxb2tZY0dpMWpVMWE4b1VnNURRZkNGNmdVTFBZTzdHdTVHUnZRd0p3eXhwa0VjbnlJS01nQ0Y0M1VVRGVtb1dDbmlwLVdNRFFJbEs2VUZOZjkyazFRTk1wQWJrNmczV3ZKLWVMZXROdFFnUmdGbU1wb0V3LWJuVkZMUnhEeUlTVDRkQWI2bTNhTHUta1c5TEE?oc=5) (TradingView)
 - airdrop · nový projekt · [Margex Launches $1M Tether Gold (XAUt) Airdrop Campaign Running Through December 18 - TradingView](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeGZDMWRHUDgybUxjM21sX3pTVHY1T0tWT29ub3RTQno1VXNvTDYyM1ZXS1d1RTVyaWJ4M0IxYi15ZmtTVDBFNktWV2VIZExGZzV1dWxTMGxHVVVlUWNaQWtzZG9wYmtla0stcjl4aGFCTjlSc2JMbDFnTWswYTFrWlBwQUs5QVFJcXRaR0JQYXV3VnZ2dTQwMEtnX2RhYVpaQ0t0cjZMR3hCV09OSHp3V1dMb2F6eGpKZXV2c2JrZGd6ZU5XNE4ycWhDc1JBQkhhYnhGb1VtVQ?oc=5) (TradingView)
 - unlock · nový projekt · [Lombard: BARD supply unlock releases up to 22.81 million tokens - Jul 2027 - TradingView](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTFQxVVRISjljMDJXelhiVVNhMkg1RUZyNjlpTzA1VkZGRmNoV1FuLWZ3QUdXYUFxeXBZTnJPZ0F0Y2VBS3VYckZvY21xcXh4Z1FKYVVoQ1puallmTE9faUM5NUI4blhyaTZNOFZzM1k4bWdzTG5MZEVCSndfTHRuQ2NJdVBhYUdLaGpxMEcyOUJZRll0VVMzMm1hWnlNRUF2M3JrSHBoY2FWZEIxeXRVS1p2OFdETnNENE52cW1iQ3ZvR1YwdXF6aGw5SUhscWJG?oc=5) (TradingView)
-- unlock · ZBCN · [Zebec Network: How ZBCN Token Utility Unlocks Card Benefits - CoinGabbar](https://news.google.com/rss/articles/CBMikgFBVV95cUxQemkybDh0cnlzbmt6WUV1M3ZNSXJlM1NxVlk4eVgyd2paYURCc3ZZcGxTRnNzZHcyWmxMeUNFd2pNbW9kaXBWZmh0dWhxTWlkaERybVJoY1dnNDhWM2MtRk1QaEIwd3VyMVFhRnRXb1NoOEtqcW9vTWdkdzBUcl9FSGpYRGJwVmI3YWEwRFBhUk9JZw?oc=5) (CoinGabbar)
 
 ## Supply (150 největších mincí)
 
-Plně v oběhu (≥ 99 % max. supply): QNT, OKB, PEPE, SKY, 币安人生, NEXO, ETHFI, VET, APEPE, BEAM, NFT, KOGE, BONK
+Plně v oběhu (≥ 99 % max. supply): QNT, OKB, PEPE, SKY, NEXO, 币安人生, ETHFI, VET, APEPE, BEAM, NFT, BONK, KOGE
 
-Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): BTW 10 %, PI 11 %, O 16 %, STABLE 18 %, PEARL 19 %, M 23 %, HYPE 24 %, KITE 24 %, LIT 25 %, UB 25 %, WLFI 27 %, PIEVERSE 27 %, TRUMP 29 %, WBT 30 %, ASTER 32 %
+Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): BTW 10 %, PI 11 %, STABLE 18 %, PEARL 19 %, M 23 %, HYPE 24 %, KITE 24 %, LIT 25 %, UB 25 %, BP 25 %, WLFI 27 %, PIEVERSE 27 %, TRUMP 29 %, WBT 30 %, ASTER 32 %
 
 ## Zdroje
 
 - CoinGecko trhy: ok (228)
-- CoinGecko trending: ok (14)
+- CoinGecko trending: ok (15)
 - CoinDesk: chyba: HTTPError
 - Cointelegraph: ok (30)
 - The Block: ok (20)
@@ -102,8 +98,8 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): BTW 10 %, PI 11 %,
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
 - Google News: altcoiny: ok (40)
-- Google News: airdropy: ok (21)
-- Google News: unlocky: ok (9)
+- Google News: airdropy: ok (20)
+- Google News: unlocky: ok (10)
 - Google News: partnerství: ok (40)
 - Google News: listingy: ok (40)
 - Reddit r/CryptoCurrency: chyba: HTTPError
