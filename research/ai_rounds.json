@@ -835,6 +835,43 @@
     "stop": 1.0
    },
    "time_tested": 0
+  },
+  {
+   "n": 28,
+   "date": "2026-12-07",
+   "focus": "rychlé obchody 2–8 h",
+   "seed": 20261136,
+   "tested": 4440,
+   "top_oos_ok": 10,
+   "random_oos_ok": 0,
+   "candidates": 0,
+   "best": null,
+   "best_splits": null,
+   "added": null,
+   "reason": "žádné pravidlo neprošlo přísným testem",
+   "repair_genome": {
+    "conds": [
+     [
+      "btc1z",
+      "<",
+      0.2
+     ],
+     [
+      "ema200",
+      ">",
+      0.6
+     ],
+     [
+      "comp",
+      ">",
+      0.7
+     ]
+    ],
+    "dir": 1,
+    "hold": 8,
+    "stop": 3.0
+   },
+   "time_tested": 0
   }
  ],
  "registry": [
