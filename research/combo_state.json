@@ -1,7 +1,7 @@
 {
  "started": "2026-11-04",
- "next": 21,
- "total_tests": 3961,
+ "next": 22,
+ "total_tests": 3973,
  "parts": [
   {
    "no": 1,
@@ -1679,6 +1679,27 @@
    "status": "hotovo",
    "seconds": 2,
    "n_basic": 3,
+   "n_passed": 2
+  },
+  {
+   "no": 22,
+   "kind": "sens",
+   "tf": "6h",
+   "groups": null,
+   "grid": {
+    "of": [
+     "keltner:1.5+ema:200",
+     "keltner:1.5+reg:trend",
+     "macd:19/39/9/signal+rsi:50"
+    ]
+   },
+   "n_combos": 9,
+   "n_baselines": 3,
+   "n_tests": 12,
+   "started": "2026-12-07T21:39:47+00:00",
+   "status": "hotovo",
+   "seconds": 2,
+   "n_basic": 2,
    "n_passed": 2
   }
  ]

@@ -1,65 +1,57 @@
 {
- "time": "2026-12-06T21:39:21+00:00",
- "changes": [
-  "🆕 Kombinace: Bollinger průraz 20 2.5 + trend EMA200 · 4H long → papír (combo_study: díl 21, OOS +0.48 R (t +2.2), HOLDOUT +0.67 R (t +2.5), spouštěč sám OOS +0.33 R); režimy: býčí, medvědí, boční, panika; nahradila Kombinace: MACD 5 35 5 signal + MACD sig · 12H short"
- ],
+ "time": "2026-12-07T21:39:47+00:00",
+ "changes": [],
  "error": null,
  "part": {
-  "no": 21,
+  "no": 22,
   "kind": "sens",
-  "tf": "4h",
+  "tf": "6h",
   "groups": null,
   "grid": {
    "of": [
-    "boll_break:50/2.0+ema:200",
-    "boll_break:50/2.5+reg:notpanic",
-    "vol_break:20/2.5+fng:60",
-    "ma_cross:sma/20/50/cross+fng:30",
-    "macd:19/39/9/signal+rsi:45+fngg:55"
+    "keltner:1.5+ema:200",
+    "keltner:1.5+reg:trend",
+    "macd:19/39/9/signal+rsi:50"
    ]
   },
-  "n_combos": 25,
-  "n_baselines": 9,
-  "n_tests": 34,
-  "started": "2026-12-06T21:39:21+00:00",
+  "n_combos": 9,
+  "n_baselines": 3,
+  "n_tests": 12,
+  "started": "2026-12-07T21:39:47+00:00",
   "status": "hotovo",
   "seconds": 2,
-  "n_basic": 3,
+  "n_basic": 2,
   "n_passed": 2
  },
  "passed": [
   {
-   "mexc_fut_oos_r": 0.483,
-   "mexc_fut_oos_t": 2.173,
-   "mexc_fut_hold_r": 0.666,
-   "mexc_fut_hold_t": 2.451,
-   "tf": "4h",
-   "params": "boll_break:20/2.5+ema:200",
+   "mexc_fut_oos_r": 0.657,
+   "mexc_fut_oos_t": 2.065,
+   "mexc_fut_hold_r": 0.583,
+   "mexc_fut_hold_t": 2.223,
+   "tf": "6h",
+   "params": "keltner:2.0+ema:200",
    "exit": "opp",
    "dir": "long",
-   "base_oos_r": 0.334,
+   "base_oos_r": 0.542,
    "regimes": [
     "býčí",
-    "medvědí",
     "boční",
     "panika"
    ]
   },
   {
-   "mexc_fut_oos_r": 1.582,
-   "mexc_fut_oos_t": 2.079,
-   "mexc_fut_hold_r": 0.773,
-   "mexc_fut_hold_t": 2.085,
-   "tf": "4h",
-   "params": "boll_break:50/2.5+ema:200",
+   "mexc_fut_oos_r": 0.799,
+   "mexc_fut_oos_t": 2.022,
+   "mexc_fut_hold_r": 0.449,
+   "mexc_fut_hold_t": 1.537,
+   "tf": "6h",
+   "params": "keltner:2.0+reg:trend",
    "exit": "opp",
    "dir": "long",
-   "base_oos_r": 1.272,
+   "base_oos_r": 0.542,
    "regimes": [
-    "býčí",
-    "medvědí",
-    "boční",
-    "panika"
+    "býčí"
    ]
   }
  ]

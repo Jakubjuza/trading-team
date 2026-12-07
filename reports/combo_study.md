@@ -2,14 +2,10 @@
 
 Průběžná studie: spouštěč z atlasu + 1–2 potvrzení/filtry z jiných rodin nebo kontextu. Metoda, filtry a pravidla jsou stanoveny předem v hlavičce `research/experiments/combo_study.py`; data, náklady (MEXC 0,05 %/stranu), simulace a dělení IS (do 12/2023) / OOS (1/2024–6/2025) / HOLDOUT (7/2025–) jsou stejné jako v atlasu. Papírově, nic nejde na skutečné peníze. Nejde o finanční poradenství.
 
-- Hotových dílů: **21**, testovaných kombinací celkem (vč. samotných spouštěčů): **3961** – při tolika testech projde pravidlem i něco čistě náhodou, proto jen papír.
-- Poslední díl 21: **sens 4H**, 25 kombinací + 9 spouštěčů samotných, 2 s; základní pravidlo splnilo 3, prošlo vč. citlivosti a režimů 2.
-- Mřížka (stanovena před výpočtem): sousední varianty spouštěče u prošlých kombinací: boll_break:50/2.0+ema:200, boll_break:50/2.5+reg:notpanic, vol_break:20/2.5+fng:60, ma_cross:sma/20/50/cross+fng:30, macd:19/39/9/signal+rsi:45+fngg:55.
-- Další díl: **sens 6H**.
-
-## Změny v registru v tomto běhu
-
-- 🆕 Kombinace: Bollinger průraz 20 2.5 + trend EMA200 · 4H long → papír (combo_study: díl 21, OOS +0.48 R (t +2.2), HOLDOUT +0.67 R (t +2.5), spouštěč sám OOS +0.33 R); režimy: býčí, medvědí, boční, panika; nahradila Kombinace: MACD 5 35 5 signal + MACD sig · 12H short
+- Hotových dílů: **22**, testovaných kombinací celkem (vč. samotných spouštěčů): **3973** – při tolika testech projde pravidlem i něco čistě náhodou, proto jen papír.
+- Poslední díl 22: **sens 6H**, 9 kombinací + 3 spouštěčů samotných, 2 s; základní pravidlo splnilo 2, prošlo vč. citlivosti a režimů 2.
+- Mřížka (stanovena před výpočtem): sousední varianty spouštěče u prošlých kombinací: keltner:1.5+ema:200, keltner:1.5+reg:trend, macd:19/39/9/signal+rsi:50.
+- Další díl: **sens 12H**.
 
 ## Combo strategie v registru (10 aktivních, limit 10)
 
@@ -213,8 +209,8 @@ Průběžná studie: spouštěč z atlasu + 1–2 potvrzení/filtry z jiných ro
 | 6H | atrlo:0.7 | 12 | +0,20 | -0,06 | 50% | 0 |
 | 6H | d:200 | 12 | -0,12 | -0,08 | 25% | 0 |
 | 6H | d:50 | 12 | +0,59 | -0,02 | 25% | 0 |
-| 6H | ema:100 | 12 | +0,64 | +0,00 | 50% | 0 |
-| 6H | ema:200 | 12 | +0,59 | -0,02 | 33% | 1 |
+| 6H | ema:100 | 13 | +0,60 | +0,01 | 54% | 0 |
+| 6H | ema:200 | 13 | +0,55 | -0,01 | 38% | 2 |
 | 6H | ema:50 | 12 | -0,19 | +0,02 | 33% | 0 |
 | 6H | fng:30 | 12 | -0,60 | -0,20 | 50% | 0 |
 | 6H | fng:45 | 12 | -0,58 | -0,18 | 50% | 0 |
@@ -226,10 +222,10 @@ Průběžná studie: spouštěč z atlasu + 1–2 potvrzení/filtry z jiných ro
 | 6H | macd:zero | 12 | -0,20 | -0,00 | 25% | 0 |
 | 6H | reg:notpanic | 12 | -0,29 | +0,14 | 83% | 1 |
 | 6H | reg:side | 12 | -0,29 | -0,00 | 50% | 0 |
-| 6H | reg:trend | 12 | -0,03 | +0,12 | 58% | 1 |
-| 6H | rsi:45 | 12 | -0,30 | +0,01 | 25% | 0 |
-| 6H | rsi:50 | 12 | -0,25 | +0,01 | 33% | 1 |
-| 6H | rsi:55 | 12 | -0,14 | +0,05 | 42% | 0 |
+| 6H | reg:trend | 13 | -0,02 | +0,13 | 62% | 2 |
+| 6H | rsi:45 | 14 | -0,26 | +0,00 | 21% | 0 |
+| 6H | rsi:50 | 14 | -0,22 | +0,01 | 29% | 1 |
+| 6H | rsi:55 | 14 | -0,12 | +0,04 | 36% | 0 |
 | 6H | rsi:60 | 12 | -0,26 | +0,26 | 75% | 0 |
 | 6H | rsix:60 | 12 | -0,15 | -0,23 | 25% | 0 |
 | 6H | rsix:70 | 12 | -0,02 | +0,06 | 83% | 0 |
@@ -240,11 +236,11 @@ Průběžná studie: spouštěč z atlasu + 1–2 potvrzení/filtry z jiných ro
 
 ## Proč neprošly (nejčastější důvody)
 
-- pod p95 náhody: 3475×
-- OOS t < 2: 2745×
-- neporáží spouštěč o 0,05 R: 2270×
+- pod p95 náhody: 3482×
+- OOS t < 2: 2751×
+- neporáží spouštěč o 0,05 R: 2276×
 - HOLDOUT ≤ 0: 1390×
-- OOS ≤ 0: 535×
+- OOS ≤ 0: 541×
 - málo obchodů: 524×
 - IS ≤ 0: 187×
 - reg: bez zlepšení v IS: 6×
