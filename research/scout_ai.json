@@ -1,6 +1,301 @@
 {
- "updated": "2026-12-06T10:30:39+00:00",
+ "updated": "2026-12-07T10:28:15+00:00",
  "items": [
+  {
+   "kind": "risk",
+   "coin": "ETH",
+   "name": "BN254 – varování Ethereum Foundation",
+   "date": "2026-12-07",
+   "title": "Ethereum Foundation 6. 12.: křivka BN254 je nově nebezpečná; vybrat prostředky z Tornado Cash",
+   "detail": "Platí i pro běžné (nekvantové) útočníky. Dotčené: Tornado Cash, RAILGUN, Privacy Pools; rollupy a mosty s důkazy na BN254 mají prověřit obranu. Ethereum L1 ani běžné peněženky dotčené nejsou, zneužití hlášeno není, pevný termín není. Pozor na falešné „recovery“ weby: výběrový klíč (note) nikomu nedávat. Změřeno scout.py: ETH 11 zmínek za 24 h, 3,9× nad průměrem.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "bear",
+   "priced_in": "ETH +7,9 % za 24 h (scout.py 7. 12.) – cena na varování pokles neukazuje.",
+   "sources": [
+    {
+     "title": "Ethereum Foundation – A security warning about the BN254 curve",
+     "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning"
+    },
+    {
+     "title": "crypto.news – BN254 security warning",
+     "url": "https://crypto.news/ethereum-foundation-bn254-security-warning-tornado/"
+    }
+   ],
+   "confidence": "ověřeno"
+  },
+  {
+   "kind": "buzz",
+   "coin": "BTC",
+   "name": "Bitcoin – odraz",
+   "date": "2026-12-07",
+   "title": "BTC zpět nad 48 tis. $ (≈ +18,7 % od sobotního minima ≈ 40,9 tis. $); Anthropic a OpenAI tlumí obavy o šifrování",
+   "detail": "Společné prohlášení z 5. 12.: slabiny nalezené nevydanými modely nejsou bezprostřední riziko pro veřejnost. Likvidace celkem > 4,5 mld. $, týdenní odtok ze spotových BTC ETF 1,8 mld. $. Standard Chartered snížil cíl na konec roku na 60 tis. $. FOMC 9. 12. (čeká se +0,25 b. b.), CPI 10. 12.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "Zvýšení sazeb podle The Currency Analytics z velké části naceněno.",
+   "sources": [
+    {
+     "title": "StockAnalysis – Bitcoin climbs back above $48,000",
+     "url": "https://stockanalysis.com/news/bitcoin-rebounds-48000-ai-labs-fears/"
+    },
+    {
+     "title": "The Currency Analytics – Fed decision week",
+     "url": "https://thecurrencyanalytics.com/bitcoin/bitcoin-48000-fed-cpi-crypto-events-week-312849"
+    }
+   ],
+   "confidence": "ověřeno"
+  },
+  {
+   "kind": "buzz",
+   "coin": "AZTEC",
+   "name": "Aztec",
+   "date": "2026-12-07",
+   "title": "AZTEC ≈ +62 % za 24 h po poznámce V. Buterina k ochraně před BN254; CoinGecko trending #6",
+   "detail": "Buterin uvedl, že Aztec by s vhodným mostem mohl mít ochranu „2 ze 2“ (kryptografie + TEE) jako krátkodobé řešení. Není to oznámení projektu.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "Pohyb už proběhl; funding nevím.",
+   "sources": [
+    {
+     "title": "KuCoin News – AZTEC surges over 40%",
+     "url": "https://www.kucoin.com/news/flash/aztec-surges-over-40-after-vitalik-s-comments-on-bn254-risk-mitigation"
+    }
+   ],
+   "confidence": "jeden zdroj"
+  },
+  {
+   "kind": "listing",
+   "coin": "STRK",
+   "name": "Starknet na Upbitu (KRW)",
+   "date": "2026-12-07",
+   "title": "Upbit přidává STRK/KRW 7. 12. (odhad 16:40 KST = 07:40 UTC), týden před unlockem",
+   "detail": "STRK +102 % za 7 dní. Upbit po startu dočasně omezuje příkazy. Měsíční unlock 127 mil. STRK (≈ 1,6 %) 15. 12.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "Spíš ano: po oznámení krátký skok, ale −6 % za 24 h (scout.py 08:37 UTC).",
+   "sources": [
+    {
+     "title": "crypto.news – Starknet price doubles, Upbit KRW listing",
+     "url": "https://crypto.news/starknet-price-upbit-listing-strk-token-unlock/"
+    },
+    {
+     "title": "PANews – Upbit to list STRK on KRW market",
+     "url": "https://panews.io/articles/01a24f56-d3ca-701a-9bdd-15bce7316b3e"
+    }
+   ],
+   "confidence": "ověřeno"
+  },
+  {
+   "kind": "listing",
+   "coin": "SAPIEN",
+   "name": "Sapien na Upbitu",
+   "date": "2026-12-07",
+   "title": "Upbit 7. 12. listuje SAPIEN (páry BTC a USDT, jen síť Base)",
+   "detail": "Bez páru KRW. Listingy na Upbitu bývají spojeny s prudkými výkyvy (viz RITUAL).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "nevím",
+   "sources": [
+    {
+     "title": "TokenPost – Upbit plans to list Sapien",
+     "url": "https://www.tokenpost.com/news/business/70235"
+    },
+    {
+     "title": "PANews – Upbit to list SAPIEN",
+     "url": "https://panews.io/articles/01a24f68-fc22-7075-8006-01a4ff2ccfea"
+    }
+   ],
+   "confidence": "ověřeno"
+  },
+  {
+   "kind": "etf",
+   "coin": "HYPE",
+   "name": "Fidelity – spot ETF na HYPE a NEAR",
+   "date": null,
+   "title": "Fidelity 4. 12. podala S-1 na spotové ETF Hyperliquid (HYPE) a NEAR (FNEA), burza Nasdaq",
+   "detail": "HYPE fond má zahrnovat odměny ze stakingu. Jde o žádost, ne schválení; datum spuštění není.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "bull",
+   "priced_in": "HYPE +3,7 % za 24 h, trending #4 (scout.py 7. 12.).",
+   "sources": [
+    {
+     "title": "The Block – Fidelity files for NEAR and Hyperliquid ETFs",
+     "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
+    },
+    {
+     "title": "COINOTAG – Fidelity files S-1 for NEAR ETF FNEA",
+     "url": "https://en.coinotag.com/fidelity-files-form-s-1-spot-near-etf-fnea"
+    }
+   ],
+   "confidence": "ověřeno"
+  },
+  {
+   "kind": "upgrade",
+   "coin": "XRP",
+   "name": "XRP Ledger – kvantově odolné podpisy",
+   "date": null,
+   "title": "Test na AlphaNetu: 6 validátorů vyměnilo klíče za provozu; živá síť beze změny",
+   "detail": "Návrh (rippled PR #8825) je neschválený koncept a metoda podpisu není vybraná; Ripple má kvantovou obranu jako prioritu 2027. Změřeno scout.py: XRP 5 zmínek, 3,2× nad průměrem.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "neutral",
+   "priced_in": "XRP +8,0 % za 24 h, méně než BTC (+10,4 %).",
+   "sources": [
+    {
+     "title": "CoinDesk – XRP Ledger tests quantum-safe security",
+     "url": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network"
+    }
+   ],
+   "confidence": "jeden zdroj"
+  },
+  {
+   "kind": "unlock",
+   "coin": "WET",
+   "name": "HumidiFi",
+   "date": "2026-12-09",
+   "title": "Velký unlock ≈ 256 mil. WET (52,7 % oběžné supply, ≈ 7,5 M$) 9. 12.",
+   "detail": "Výročí TGE. Wisevoter a Phemex: ≈ 256 mil.; Crypto Briefing: ≈ 192,5 mil. (19,25 % celkové supply), okno 3.–9. 12. V dolarech malý, vůči oběhu mimořádný.",
+   "size_pct": 52.74,
+   "size_usd": 7500000,
+   "impact": "bear",
+   "priced_in": "nevím",
+   "sources": [
+    {
+     "title": "Wisevoter – Six crypto projects to unlock $69.8M",
+     "url": "https://wisevoter.com/world/2026/12/06/crypto-token-unlocks-december-2026"
+    },
+    {
+     "title": "Phemex – Major token unlocks next week",
+     "url": "https://phemex.com/news/article/major-token-unlocks-set-for-next-week-memecore-leads-with-298m-release-105802"
+    },
+    {
+     "title": "Crypto Briefing – Solana December unlocks",
+     "url": "https://cryptobriefing.com/solana-december-2026-token-unlocks-trump-pump-wet/"
+    }
+   ],
+   "confidence": "zdroje se liší"
+  },
+  {
+   "kind": "unlock",
+   "coin": "UB",
+   "name": "Unibase",
+   "date": "2026-12-12",
+   "title": "Velký unlock 312,5 mil. UB (5,88 % uvolněné supply ≈ 12,5 % oběžné, ≈ 27 M$)",
+   "detail": "Tokenomist: komunita, treasury, tým a poradci, ekosystém. % oběžné je můj výpočet z 2,5 mld. UB; Tokenomist má rozpor (uvolněno 5,31 mld.).",
+   "size_pct": 5.88,
+   "size_usd": 26680000,
+   "impact": "bear",
+   "priced_in": "nevím",
+   "sources": [
+    {
+     "title": "Tokenomist – Unibase",
+     "url": "https://tokenomist.ai/unibase"
+    },
+    {
+     "title": "Wisevoter – Six crypto projects to unlock $69.8M",
+     "url": "https://wisevoter.com/world/2026/12/06/crypto-token-unlocks-december-2026"
+    }
+   ],
+   "confidence": "ověřeno (datum, počet); % oběžné dopočteno"
+  },
+  {
+   "kind": "unlock",
+   "coin": "M",
+   "name": "MemeCore",
+   "date": "2026-12-12",
+   "title": "Velký unlock 56,11 mil. M (2,03 % uvolněné ≈ 2,4 % oběžné supply, ≈ 28–30 M$)",
+   "detail": "Tokenomist: komunita, investoři, nadace, tým. Jiné kalendáře mají jiné datum (Infopovod 2. 12., TokenToria/DefiLlama 1. 1. 2027).",
+   "size_pct": 2.03,
+   "size_usd": 27930000,
+   "impact": "bear",
+   "priced_in": "nevím",
+   "sources": [
+    {
+     "title": "Tokenomist – MemeCore",
+     "url": "https://tokenomist.ai/memecore"
+    },
+    {
+     "title": "Phemex – Major token unlocks next week",
+     "url": "https://phemex.com/news/article/major-token-unlocks-set-for-next-week-memecore-leads-with-298m-release-105802"
+    },
+    {
+     "title": "TokenToria – MemeCore",
+     "url": "https://tokentoria.com/en/unlocks/memecore/"
+    }
+   ],
+   "confidence": "zdroje se liší (datum)"
+  },
+  {
+   "kind": "unlock",
+   "coin": "KAITO",
+   "name": "KAITO",
+   "date": "2026-12-20",
+   "title": "Unlock 17,6 mil. KAITO (3,43 % uvolněné supply, ≈ 2,8 M$)",
+   "detail": "Ekosystém, přispěvatelé, raní investoři, nadace. Velký jen podle procent.",
+   "size_pct": 3.43,
+   "size_usd": 2800000,
+   "impact": "bear",
+   "priced_in": "nevím",
+   "sources": [
+    {
+     "title": "BTC Pulse – Token unlocks December 2026",
+     "url": "https://btc-pulse.com/market/token-unlocks-december-2026/"
+    }
+   ],
+   "confidence": "jeden zdroj"
+  },
+  {
+   "kind": "unlock",
+   "coin": "XPL",
+   "name": "Plasma",
+   "date": "2026-12-25",
+   "title": "Unlock 227,78 mil. XPL (4,57 % uvolněné supply, ≈ 10 M$)",
+   "detail": "Ekosystém, tým, investoři. Velký podle procent. XPL je zároveň v CoinGecko trending #9.",
+   "size_pct": 4.57,
+   "size_usd": 10600000,
+   "impact": "bear",
+   "priced_in": "nevím (XPL −1 % za 24 h, zatímco BTC +10 %)",
+   "sources": [
+    {
+     "title": "BTC Pulse – Token unlocks December 2026",
+     "url": "https://btc-pulse.com/market/token-unlocks-december-2026/"
+    },
+    {
+     "title": "Infopovod – Token unlocks December 2026",
+     "url": "https://infopovod.org/crypto/en/token-unlocks-december-2026/"
+    }
+   ],
+   "confidence": "ověřeno"
+  },
+  {
+   "kind": "unlock",
+   "coin": "LIT",
+   "name": "Lighter",
+   "date": "2026-12-27",
+   "title": "Konec ročního zámku týmu a investorů (500 mil. LIT = 50 % supply); ne naráz, lineárně 3 roky",
+   "detail": "Podle Tokenomist (červenec 2026) ≈ 3,2 mil. LIT týdně. Jiné kalendáře uvádějí 13,5–17,4 mil. v prosinci. V oběhu 25 % (scout.py).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "bear",
+   "priced_in": "nevím",
+   "sources": [
+    {
+     "title": "Tokenomist Research – Lighter December 2026 cliff",
+     "url": "https://tokenomist.ai/research/lighter-lit-tokenomics-robinhood-hype-a-real-burn-and-the-december-2026-cliff-2"
+    },
+    {
+     "title": "Infopovod – Token unlocks December 2026",
+     "url": "https://infopovod.org/crypto/en/token-unlocks-december-2026/"
+    }
+   ],
+   "confidence": "ověřeno (datum)"
+  },
   {
    "kind": "risk",
    "coin": "BTC",
@@ -26,52 +321,6 @@
   },
   {
    "kind": "unlock",
-   "coin": "HYPE",
-   "name": "Hyperliquid",
-   "date": "2026-12-06",
-   "title": "Unlock pro Core Contributors dnes 6. 12.: kalendář 9,92 mil. HYPE (≈ 0,99 % max. supply, ≈ 600–650 M$), skutečně odstakováno jen 60 tis. HYPE",
-   "detail": "Kalendáře (Tokenomist přes Coinranking, Bittime, CoinStats) uvádějí 9,92 mil. HYPE ≈ 2,23 % uvolněné supply; Hyperliquid Labs ale 28. 11. odstakovala jen 60 tis. HYPE k distribuci týmu 6. 12. Skutečný objem ukážou on-chain přesuny po 6. 12.; Hyperliquid samostatné číslo nezveřejnil. Další unlock 6. 1. 2027 (mimo okno).",
-   "size_pct": 2.23,
-   "size_usd": 650000000,
-   "impact": "unclear",
-   "priced_in": "HYPE 57,36 $ (−10 % za 24 h) při zápisu Coinranking; 30. 11. ≈ 66,88 $. Franklin Templeton přidal HYPE do fondu EZPZ (≈ 1. 12.).",
-   "sources": [
-    {
-     "title": "Coinranking – Hyperliquid team unlock December 6: 9.92M HYPE",
-     "url": "https://coinranking.com/news/hyperliquids-team-unlock-december-6-9-92-million-hype-0-99"
-    },
-    {
-     "title": "Bittime – Token unlocks Nov–Dec 2026",
-     "url": "https://www.bittime.com/en/blog/token-unlocks-november-desember"
-    }
-   ],
-   "confidence": "zdroje se liší"
-  },
-  {
-   "kind": "unlock",
-   "coin": "GRAM",
-   "name": "Gram (dříve Toncoin)",
-   "date": "2026-12-06",
-   "title": "Unlock 36,59 mil. GRAM (≈ 1,26 % oběžné supply, ≈ 27–36 M$) pro TON Believers Fund",
-   "detail": "Nově potvrzená velikost: 36,59 mil. GRAM v 00:00 UTC 6. 12. (Tokenomist, Bitrue), 1,19 % uvolněné supply; oběžná supply ≈ 2,90 → 2,94 mld. Další ≈ 1,1 % 5. 1. 2027. Pod hranicí „velký“.",
-   "size_pct": 1.26,
-   "size_usd": 26690000,
-   "impact": "bear",
-   "priced_in": "nevím",
-   "sources": [
-    {
-     "title": "The Industry Spread – TON Believers Fund unlocks 36.59M Gram",
-     "url": "https://theindustryspread.com/ton-believers-fund-scheduled-token-unlock/"
-    },
-    {
-     "title": "Tokenomist – The Open Network",
-     "url": "https://tokenomist.ai/the-open-network"
-    }
-   ],
-   "confidence": "ověřeno"
-  },
-  {
-   "kind": "unlock",
    "coin": "PIEVERSE",
    "name": "Pieverse",
    "date": "2026-12-14",
@@ -80,7 +329,7 @@
    "size_pct": 13.2,
    "size_usd": 101330000,
    "impact": "bear",
-   "priced_in": "nevím – od 29. 11. (3,79 $ při zápisu kandidáta) cenu proti BTC nemám.",
+   "priced_in": "≈ 2,75 $ 5. 12. (Coin Edition), vrchol 5,35 $ 22. 11.; scout.py 6. 12. 3,52 $.",
    "sources": [
     {
      "title": "Tokenomist – Pieverse",
@@ -93,6 +342,10 @@
     {
      "title": "CoinGabbar – December 2026 token unlocks",
      "url": "https://www.coingabbar.com/en/december-2026-token-unlocks"
+    },
+    {
+     "title": "Coin Edition – Pieverse price prediction",
+     "url": "https://coinedition.com/pieverse-price-prediction-for-next-week-can-pieverse-reclaim-3/"
     }
    ],
    "confidence": "ověřeno (datum, počet); % oběžné dopočteno"
@@ -103,11 +356,11 @@
    "name": "Hedera",
    "date": "2026-12-31",
    "title": "Velký unlock 3,83 mld. HBAR (≈ 199 M$, 8,9 % uvolněné supply) 31. 12.",
-   "detail": "Kalendáře CoinGabbar a Cryptonews.net (oba z dat trackerů, ne od Hedera): ekosystém a open-source vývoj, kupní smlouvy. Oficiální potvrzení Hedera jsem nenašel.",
+   "detail": "Tokenomist a kalendáře. ETHNews: Hedera uvádí čtvrtletní uvolňování a prognózy; čtvrtletní příděl zapsaný na 31. 12. neznamená, že se celý uvolní naráz. Oficiální potvrzení Hedera jsem neotevřel.",
    "size_pct": 8.9,
    "size_usd": 199000000,
    "impact": "unclear",
-   "priced_in": "HBAR v CoinGecko trending #7, +18,9 % za 24 h (měření scout.py 6. 12.) – kvantové vyprávění; před unlockem tedy cena spíš roste.",
+   "priced_in": "nevím",
    "sources": [
     {
      "title": "CoinGabbar – December 2026 token unlocks",
@@ -116,6 +369,10 @@
     {
      "title": "Cryptonews.net – Which tokens are surging despite major December unlocks",
      "url": "https://cryptonews.net/news/altcoins/33831741/"
+    },
+    {
+     "title": "ETHNews – December crypto unlocks: HYPE, HBAR",
+     "url": "https://ethnews.com/december-crypto-unlocks-hype-hbar-and-the-1-36b-calendar/"
     }
    ],
    "confidence": "dva kalendáře, bez oficiálního zdroje"
@@ -176,22 +433,22 @@
    "name": "Variational (VAR)",
    "date": null,
    "title": "TGE plánováno na Q4 2026, genesis airdrop 32 % supply plně odemčený při startu",
-   "detail": "Perp DEX; datum není pevné (kalendáře uvádí jen „Q4 2026, odhad“). Plně odemčený airdrop = riziko prodejního tlaku hned po TGE.",
+   "detail": "Perp DEX. Registrace běží 1. 12.–27. 2. 2027 (00:00 UTC); kdo podepíše před prvním termínem (zatím neurčen), dostane tokeny při TGE. Datum TGE není. 50 % tým a investoři se zámkem 12 měsíců. Pozor na falešné registrační stránky.",
    "size_pct": null,
    "size_usd": null,
    "impact": "unclear",
    "priced_in": "Token zatím neobchodován.",
    "sources": [
     {
-     "title": "Datawallet – Top crypto airdrops 2026",
-     "url": "https://www.datawallet.com/crypto/top-crypto-airdrops"
+     "title": "crypto.news – Variational opens VAR airdrop registration",
+     "url": "https://crypto.news/variational-var-token-airdrop-registration-deadline/"
     },
     {
-     "title": "Orbit – Airdrop calendar 2026: Perp DEX TGEs",
-     "url": "https://orbitperpscreener.com/airdrop-calendar"
+     "title": "CoinGabbar – VAR airdrop",
+     "url": "https://www.coingabbar.com/en/var-airdrop-2026-token-claim-process-and-2027-deadline"
     }
    ],
-   "confidence": "jeden zdroj"
+   "confidence": "ověřeno (datum TGE neznámé)"
   },
   {
    "kind": "upgrade",
@@ -336,67 +593,21 @@
    "confidence": "ověřeno"
   },
   {
-   "kind": "buzz",
-   "coin": "BTC",
-   "name": "Bitcoin – nejhorší týden od 2020",
-   "date": "2026-12-06",
-   "title": "BTC ≈ 43,7 tis. $ (−26 % za 7 dní), sobotní minimum 40 833 $ na Binance; F&G rekordně nízko (CMC 4, Alternative.me 6)",
-   "detail": "Spouštěč: výzva NSA/CISA/ONCD 2. 12. k rychlejší post-kvantové kryptografii (bez útoku na BTC), likvidace ≈ 3,8–4,3 mld. $ za 24 h, odtok ze spotových BTC ETF ≈ 1,25 mld. $ za čt + pá. Tento týden FOMC 9. 12. (futures ≈ 93 % na zvýšení o 0,25 b. b.) a CPI 10. 12. Změřeno scout.py: 32 zmínek za 24 h, 1,4× nad průměrem (zájem opadá z 4,8×).",
-   "size_pct": null,
-   "size_usd": null,
-   "impact": "bear",
-   "priced_in": "Velká část už proběhla: RSI(14) denní 12,7 (MarketAlleys); zvýšení sazeb podle futures z velké části naceněno (93 %).",
-   "sources": [
-    {
-     "title": "FinanceFeeds – Bitcoin price $43,728, down 26% in a week",
-     "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/"
-    },
-    {
-     "title": "Cryptonews.net – Crypto fear and greed index sinks to a record low of 4",
-     "url": "https://cryptonews.net/news/bitcoin/33852541/"
-    },
-    {
-     "title": "MarketAlleys Daily Brief 6. 12. 2026",
-     "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-06"
-    }
-   ],
-   "confidence": "ověřeno"
-  },
-  {
-   "kind": "buzz",
-   "coin": "CKB",
-   "name": "Nervos Network – kvantové vyprávění",
-   "date": "2026-12-06",
-   "title": "CKB +78 až +95 % za 24 h, CoinGecko trending #6; Upbit 5. 12. varování kvůli skoku objemu",
-   "detail": "Součást rotace do „kvantově odolných“ mincí (CKB umožňuje podpisy SPHINCS+ bez přestavby řetězce – KuCoin News). Ve stejném trendingu STRK +99 %, ALGO +32 %, HBAR +19 %, QTC +10 % (měření scout.py 6. 12. 01:48 UTC). Konkrétní nová zpráva od projektu nenalezena.",
-   "size_pct": null,
-   "size_usd": null,
-   "impact": "unclear",
-   "priced_in": "Pohyb už proběhl; Upbit caution = riziko pumpy a obratu. Funding nevím.",
-   "sources": [
-    {
-     "title": "CoinMarketCap – Nervos Network latest updates",
-     "url": "https://coinmarketcap.com/cmc-ai/nervos-network/latest-updates"
-    },
-    {
-     "title": "KuCoin News – Quantum-resistant tokens surge as bitcoin drops amid NSA warning",
-     "url": "https://kucoin.com/news/flash/quantum-resistant-tokens-surge-as-bitcoin-price-drops-amid-nsa-warning"
-    }
-   ],
-   "confidence": "ověřeno"
-  },
-  {
    "kind": "unlock",
    "coin": "STRK",
    "name": "Starknet",
    "date": "2026-12-15",
    "title": "Měsíční unlock 127 mil. STRK (≈ 1,7 % oběžné supply) pro rané přispěvatele a investory",
-   "detail": "Měsíční tranše pokračují do 15. 3. 2027 (CoinStats). Při ceně ≈ 0,069 $ (scout.py 6. 12.) ≈ 8,8 M$ – můj výpočet. Pod hranicí „velký“, ale po růstu o ≈ 100 % roste hodnota tranše.",
-   "size_pct": 1.7,
-   "size_usd": null,
+   "detail": "Až 127 mil. STRK každého 15. do března 2027; ≈ 8,1 M$, 1,61 % oběhu 7,91 mld. (crypto.news 7. 12.). Infopovod uvádí 226 mil. Pod hranicí „velký“.",
+   "size_pct": 1.61,
+   "size_usd": 8130000,
    "impact": "bear",
-   "priced_in": "Ne – STRK těsně před unlockem prudce roste (kvantově odolné L1).",
+   "priced_in": "Spíš ne – STRK za 7 dní ≈ +102 %.",
    "sources": [
+    {
+     "title": "crypto.news – Starknet price doubles, Upbit KRW listing",
+     "url": "https://crypto.news/starknet-price-upbit-listing-strk-token-unlock/"
+    },
     {
      "title": "CoinStats – Starknet STRK: the November 15 unlock…",
      "url": "https://coinstats.app/news/73db637485e7687c404d58bfc067c5a6877f239009c1555541c867263479ede4_Starknet-STRK-the-November-15-unlock-weighs-seven-times-more-than-Octobers/"
@@ -502,7 +713,7 @@
    "name": "Ritual – listing Upbit",
    "date": null,
    "title": "RITUAL +843 % za 24 h po listingu na Upbitu 2. 12.; odemčeno jen 18 % supply",
-   "detail": "Upbit KRW/BTC/USDT od 08:00 UTC 2. 12., cena z ≈ 0,023 $ na vrchol ≈ 0,40 $, pak ≈ 0,22 $. Jen 1,8 z 10 mld. tokenů odemčeno při mainnetu – nízký float, prudké obraty, budoucí unlocky.",
+   "detail": "Upbit KRW/BTC/USDT od 08:00 UTC 2. 12., cena z ≈ 0,023 $ na vrchol ≈ 0,40 $, pak ≈ 0,22 $. Jen 1,8 z 10 mld. tokenů odemčeno při mainnetu – nízký float, prudké obraty, budoucí unlocky. (Stav z 2. 12.)",
    "size_pct": null,
    "size_usd": null,
    "impact": "unclear",
@@ -525,15 +736,6 @@
    "confirm": "ARB slabší než BTC v týdnu kolem unlocku, přesuny na burzy",
    "invalidate": "ARB roste proti BTC do 23. 12. nebo změna rozvrhu",
    "until": "2026-12-23"
-  },
-  {
-   "coin": "PIEVERSE",
-   "kind": "buzz",
-   "thesis": "short-watch",
-   "why": "+400 % od října; navíc velký unlock 36,19 mil. PIEVERSE (≈ 101 M$, ≈ 13 % oběžné) 14. 12. (Tokenomist)",
-   "confirm": "PIEVERSE ztrácí proti BTC během 7–30 dní",
-   "invalidate": "nové maximum nad 2,236 $",
-   "until": "2026-12-29"
   },
   {
    "coin": "NIGHT",
@@ -581,13 +783,24 @@
    "until": "2026-12-27"
   },
   {
-   "coin": "HBAR",
+   "coin": "UB",
    "kind": "unlock",
    "thesis": "short-watch",
-   "why": "velký unlock 3,83 mld. HBAR (≈ 199 M$, 8,9 % uvolněné supply) 31. 12. po kvantovém růstu +19 %",
-   "confirm": "HBAR slabší než BTC kolem 31. 12. (do 7. 1.)",
-   "invalidate": "unlock se nekoná (oficiální Hedera) nebo HBAR roste proti BTC do 7. 1.",
-   "until": "2027-01-07"
+   "why": "velký unlock 312,5 mil. UB (5,88 % uvolněné supply, ≈ 27 M$) 12. 12. (Tokenomist)",
+   "confirm": "UB slabší než BTC do 7 dnů po unlocku",
+   "invalidate": "unlock odložen nebo UB roste proti BTC do 19. 12.",
+   "until": "2026-12-19",
+   "source": "https://tokenomist.ai/unibase"
+  },
+  {
+   "coin": "M",
+   "kind": "unlock",
+   "thesis": "short-watch",
+   "why": "unlock 56,11 mil. M (2,03 % uvolněné supply, ≈ 28 M$) 12. 12. (Tokenomist; jiné kalendáře mají jiné datum)",
+   "confirm": "M slabší než BTC do 7 dnů po unlocku",
+   "invalidate": "unlock 12. 12. neproběhne nebo M roste proti BTC do 19. 12.",
+   "until": "2026-12-19",
+   "source": "https://tokenomist.ai/memecore"
   }
  ],
  "fully_unlocked": [
@@ -685,6 +898,12 @@
    "coin": "VET",
    "pct": 99.16,
    "note": "≥ 99 % max. supply v oběhu podle měření scout.py (CoinGecko, 6. 12.)",
+   "source": "https://www.coingecko.com/"
+  },
+  {
+   "coin": "BEAM",
+   "pct": 100.0,
+   "note": "≥ 99 % max. supply v oběhu podle měření scout.py (CoinGecko, 7. 12.)",
    "source": "https://www.coingecko.com/"
   }
  ],
@@ -874,10 +1093,10 @@
    "type": "ipo",
    "venue": "Hyperliquid – Entropy io:OAI (HIP-3)",
    "url": "https://castlelabs.io/research/pre-ipo-markets",
-   "quote": 1214.4,
-   "unit": "mld. USD plně zředěné valuace (1 214,4 = 1,21 bil. $), ne cena akcie",
+   "quote": 1253.0,
+   "unit": "mld. USD plně zředěné valuace (1 253 = 1,25 bil. $), ne cena akcie",
    "spec_checked": true,
-   "settlement": "Perpetual vypořádaný v hotovosti, bez expirace, bez nároku na akcie; pravidla při IPO v dokumentaci Entropy neověřena.",
+   "settlement": "V hotovosti, bez akcií. Po IPO dál ve valuaci (cena akcie × pevný počet akcií / 1 mld.); bez IPO do 2. 9. 2028 vypořádání na průměr mark ceny (6 měsíců, právní text uvádí 30 dní).",
    "reference": {
     "kind": "last_round",
     "value": 1250.0,
@@ -885,12 +1104,16 @@
     "date": "2026-11-06",
     "source": "https://pulse2.com/openai-reportedly-raises-11-billion-at-1-25-trillion-valuation-as-funding-round-targets-20-billion"
    },
-   "premium_pct": -2.8,
+   "premium_pct": 0.2,
    "status": "před listingem",
    "event_date": null,
    "outcome": null,
-   "risks": "Nízká likvidita (objem 24 h ≈ 2,7 M$, OI ≈ 3,4 M$), funding −9,6 % p. a. (shorti platí longům), mezi burzami v říjnu rozdíl až 569 bps; Ventuals končí; datum IPO nejisté. Reference 852 mld. $ je valuace kola (post-money?), perp kotuje plně zředěnou – báze se může lišit, prémie je orientační. Nově: první uzávěrka kola 11 mld. $ při valuaci 1,25 bil. $ (Bloomberg přes Pulse 2.0, 6.–7. 11.; pre/post-money neuvedeno) – proti ní je kotace 1 214,4 mld. $ ≈ −3 %, ne +42 % proti březnovým 852 mld. $. Kotace io:OAI je z běhu 5. 12., dnes neověřena.",
+   "risks": "Nízká likvidita (6. 12.: objem 24 h ≈ 1,2 M$, OI ≈ 3,3 M$), funding +3 % p. a. (longy platí), datum IPO nejisté. U reference 1,25 bil. $ není uvedeno pre/post-money, prémie je orientační. PreStocks a Republic mají jiné jednotky – nesrovnatelné.",
    "sources": [
+    {
+     "title": "Perpys – OpenAI (OAI) pre-IPO perp, 7. 12.",
+     "url": "https://perpys.com/markets/oai/"
+    },
     {
      "title": "Castle Labs – Pre-IPO Perps Onchain: OpenAI, December 2026",
      "url": "https://castlelabs.io/research/pre-ipo-markets"
@@ -943,5 +1166,5 @@
    ]
   }
  ],
- "notes": "Běh 6. 12. (neděle). Smazáno prošlé (datum < 6. 12.): buzz BTC 5. 12., STRK 3. 12., ALGO 3. 12., listing STABLE 4. 12., fáma Shkreli 5. 12.; z watch BTW, XRP, ENA (události 1.–2. 12. proběhly, picky už zapsány). Neověřeno: skutečná velikost HYPE unlocku 6. 12. (kalendář 9,92 mil. vs. odstakováno 60 tis.) – Tokenomist (stránka HYPE) nešel otevřít (žádost o povolení vypršela); HBAR 31. 12. jen ze dvou kalendářů bez oficiálního zdroje Hedera; datum CRO tranše 16. 12. jen z kalendáře; ZRO počet tokenů se liší (23,28 vs. 31,25 mil.); cena PIEVERSE (CoinGecko nešel otevřít); důvod růstu CKB kromě kvantového vyprávění; aktuální kotace OpenAI perp io:OAI (zůstává z 5. 12.); výsledek kontraktu Unitree po 7 dnech; Anthropic perp po 7 dnech. Nenalezeno: rozhodnutí SEC o krypto ETF do 5. 1.; konkrétní token pre-market (Bybit/OKX/Binance/Aevo/Whales) s kotací a referencí; airdropy s potvrzeným datem TGE do 5. 1. (Variational stále jen „Q4 2026“, AirdropAlert kalendář bez dat). Reddit přímo nedostupný – buzz z médií a scout.json. Makro (pro events-analyst, ne signál): FOMC 9. 12. (futures ≈ 93 % na zvýšení), CPI 10. 12."
+ "notes": "Běh 7. 12. Smazáno prošlé (datum < 7. 12.): HYPE a GRAM unlock, buzz BTC a CKB. Z watch vyřazeny PIEVERSE (úroveň zneplatnění 2,236 $ byla chybná – pod cenou už při zápisu) a HBAR (čtvrtletní příděl, ne jednorázový unlock); dřívější zápisy se měří dál. Neověřeno: skutečná distribuce HYPE 6. 12. (kalendář 9,92 mil., odstakováno 60 tis.); oficiální rozvrh Hedera (Blockworks přesměroval, DefiLlama nešla otevřít); datum M (12. 12. vs. 2. 12. vs. 1. 1.); počet WET; STRK 127 vs. 226 mil.; RAIN 10. 12. (≈ 124 M$ jen v jednom kalendáři, sporné – nezapsáno jako položka); ceny a funding před unlocky; reakce SAPIEN; kalendář TGE Orbit (žádost o povolení vypršela); články BeInCrypto a Crypto Times nešly otevřít. Nenalezeno: token pre-market s kotací a referencí, TGE s pevným datem, schválení ETF s datem. Reddit přímo nečten; AltIndex 7. 12.: BTC 2 824 zmínek, HYPE 63 (+425 %, sentiment medvědí). Úspěšnost: sloupec Ø proti BTC není upraven o směr teze – u short-watch je kladné číslo neúspěch; short-watch 0 ze 3 po 7 dnech."
 }
