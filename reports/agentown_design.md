@@ -819,6 +819,32 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Viewport-Aware Dropdowns, náhledy na najetí, text scale OS, kontextové menu (bod 5) – nabídka „Více ▾“ se vejde; náhledy jsou obdobou odložených interest invokers; ostatní bez zjevného přínosu.
 - Spodní navigace na mobilu, avatary, měsíční mapa výnosů, výběr období, světlý režim, deep linking, benchmark BTC, CAGR, bump chart, odznaky, toasty, hovercard, histogram R-násobků, sparkline strategií, stav agenta na kartě, žebříček s vlastními vahami, kontrast APCA, kancelář agentů, teaser, drobečková navigace, anotace, stabilní záložní písma – důvody beze změny (viz 5. 11.–5. 12.).
 
+## 2026-12-07 (denní běh designéra)
+
+**Nalezené prvky**
+1. Štítky blízkosti u otevřených pozic: červený do 5 % od stopu (nebo za ním), zelený do 5 % od cíle – [TradesViz: Open Trades Summary (15. 7. 2026)](https://www.tradesviz.com/blog/open-trades-summary/).
+2. Krátký seznam výjimek před stejně těžkými dlaždicemi, význam nejen barvou, živá obnova bez ztráty posunu a fokusu – [UXMagic: Dashboard UI design trends 2026 (17. 11. 2026)](https://uxmagic.ai/blog/dashboard-ui-trends-2026).
+3. Řazení na přání: jedna hláška v `role="status"`, stav v `aria-pressed`, fokus zůstává na tlačítku – [Chrome for Developers: dynamic sort (akt. 10. 11. 2026)](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-behaviors/dynamic-sort).
+4. Vzdálenost ke stopu / cíli v detailu pozice, řazení sloupců – [cTrader: Trade Watch](https://help.ctrader.com/ctrader/interface/trade-watch).
+5. Zavření okna kliknutím mimo (`closedby="any"`) – [Chrome for Developers: light-dismiss (akt. 4. 11. 2026)](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-behaviors/light-dismiss-a-dialog).
+6. Vzory žebříčků (klouzavá okna, normalizace, zveřejněná pravidla) – [Upscend (5. 2. 2026)](https://upscend.com/blogs/9-leaderboard-design-patterns-to-reduce-burnout-ux).
+
+**Zapojeno – ⏱ Otevřené pozice: Co hlídat** (bod 1 + 2 + 3 + 4)
+- Nahoře v okně Pozice výpis pozic do 5 % od stopu, likvidace nebo cíle (nejvýš 3 + 3, symbol ⚠ / ◎ i text), počet bez pevného stopu a bez ceny; klik skočí na kartu.
+- Na každé kartě pod cenovým žebříkem „ke stopu X % · k cíli Y %“ = o kolik se musí pohnout cena teď. Jen z polí `now`, `stop`, `liq`, `targets`. U trailing stopů „nejvýš X %“ (data mají jen uvedený stop). Po T1 se počítá k T2. Downtown starší než 24 h se s novou cenou nesrovnává.
+- Řazení: Podle části (výchozí, jako dřív) / Nejblíž stopu / Nejblíž cíli / Pohyb od vstupu; bez hodnoty na konci.
+- Obnova dat už neshodí fokus ani posun okna.
+- Záznam 7. 12. v okně ✨ Co je nového. Kolekce, pole, capabilities, čtvrti, odkazy a 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160, kolekce `positions` a `downtown` ze živé databáze (ostatní ze snímku), 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu (jen zablokovaná písma, původní verze stejně), bez vodorovného posunu okna, Downtownu, Laboratoře a Likvidity; 10 karet jako v původní verzi, řazení, skok na kartu i zachování fokusu fungují. Publikováno jako „Design 7. 12.“ (verze 60).
+
+**Zjištěno (mimo design)**: kolekce `downtown` v databázi Agentownu má poslední `updated` 6. 11. 2026 – přenos Downtownu do Agentownu zřejmě neběží.
+
+**Odloženo**
+- `closedby="any"` (bod 5) – okno Pozice a další už zavírá klik mimo vlastním kódem.
+- Klouzavá okna v žebříčku (bod 6) – data nemají výsledky po týdnech; pravidla a vzorek už zobrazené jsou.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–6. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
