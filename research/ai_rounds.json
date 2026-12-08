@@ -872,6 +872,59 @@
     "stop": 3.0
    },
    "time_tested": 0
+  },
+  {
+   "n": 29,
+   "date": "2026-12-08",
+   "focus": "pomalé obchody 16–32 h",
+   "seed": 20261137,
+   "tested": 4131,
+   "top_oos_ok": 20,
+   "random_oos_ok": 1,
+   "candidates": 1,
+   "best": "LONG když BTC 1 h (σ) < 20. percentil (-0.56) a stažení ATR14/200 > 80. percentil (1.20) a od EMA200 (ATR) > 70. percentil (2.54) · stop 3,0 ATR · držení 16 h",
+   "best_splits": {
+    "is": {
+     "n": 2281,
+     "mean_r": 0.151,
+     "t": 7.27
+    },
+    "oos": {
+     "n": 635,
+     "mean_r": 0.105,
+     "t": 2.91
+    },
+    "hold": {
+     "n": 567,
+     "mean_r": 0.04,
+     "t": 1.1
+    }
+   },
+   "added": null,
+   "reason": "registr plný a kandidát není silnější než nejslabší",
+   "repair_genome": {
+    "conds": [
+     [
+      "btc1z",
+      "<",
+      0.1
+     ],
+     [
+      "ema200",
+      ">",
+      0.5
+     ],
+     [
+      "comp",
+      ">",
+      0.8
+     ]
+    ],
+    "dir": 1,
+    "hold": 16,
+    "stop": 3.0
+   },
+   "time_tested": 0
   }
  ],
  "registry": [
