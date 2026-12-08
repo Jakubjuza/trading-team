@@ -1,57 +1,42 @@
 {
- "time": "2026-12-07T21:39:47+00:00",
+ "time": "2026-12-08T21:38:57+00:00",
  "changes": [],
  "error": null,
  "part": {
-  "no": 22,
+  "no": 23,
   "kind": "sens",
-  "tf": "6h",
+  "tf": "12h",
   "groups": null,
   "grid": {
    "of": [
-    "keltner:1.5+ema:200",
-    "keltner:1.5+reg:trend",
-    "macd:19/39/9/signal+rsi:50"
+    "boll_break:20/2.0+macd:zero",
+    "macd:5/35/5/signal+macd:sig"
    ]
   },
-  "n_combos": 9,
+  "n_combos": 3,
   "n_baselines": 3,
-  "n_tests": 12,
-  "started": "2026-12-07T21:39:47+00:00",
+  "n_tests": 6,
+  "started": "2026-12-08T21:38:57+00:00",
   "status": "hotovo",
-  "seconds": 2,
-  "n_basic": 2,
-  "n_passed": 2
+  "seconds": 1,
+  "n_basic": 1,
+  "n_passed": 1
  },
  "passed": [
   {
-   "mexc_fut_oos_r": 0.657,
-   "mexc_fut_oos_t": 2.065,
-   "mexc_fut_hold_r": 0.583,
-   "mexc_fut_hold_t": 2.223,
-   "tf": "6h",
-   "params": "keltner:2.0+ema:200",
+   "mexc_fut_oos_r": 0.809,
+   "mexc_fut_oos_t": 2.057,
+   "mexc_fut_hold_r": 0.659,
+   "mexc_fut_hold_t": 2.708,
+   "tf": "12h",
+   "params": "boll_break:20/2.5+macd:zero",
    "exit": "opp",
    "dir": "long",
-   "base_oos_r": 0.542,
+   "base_oos_r": 0.665,
    "regimes": [
     "býčí",
-    "boční",
-    "panika"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.799,
-   "mexc_fut_oos_t": 2.022,
-   "mexc_fut_hold_r": 0.449,
-   "mexc_fut_hold_t": 1.537,
-   "tf": "6h",
-   "params": "keltner:2.0+reg:trend",
-   "exit": "opp",
-   "dir": "long",
-   "base_oos_r": 0.542,
-   "regimes": [
-    "býčí"
+    "medvědí",
+    "boční"
    ]
   }
  ]

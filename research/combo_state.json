@@ -1,7 +1,7 @@
 {
  "started": "2026-11-04",
- "next": 22,
- "total_tests": 3973,
+ "next": 23,
+ "total_tests": 3979,
  "parts": [
   {
    "no": 1,
@@ -1701,6 +1701,26 @@
    "seconds": 2,
    "n_basic": 2,
    "n_passed": 2
+  },
+  {
+   "no": 23,
+   "kind": "sens",
+   "tf": "12h",
+   "groups": null,
+   "grid": {
+    "of": [
+     "boll_break:20/2.0+macd:zero",
+     "macd:5/35/5/signal+macd:sig"
+    ]
+   },
+   "n_combos": 3,
+   "n_baselines": 3,
+   "n_tests": 6,
+   "started": "2026-12-08T21:38:57+00:00",
+   "status": "hotovo",
+   "seconds": 1,
+   "n_basic": 1,
+   "n_passed": 1
   }
  ]
 }
