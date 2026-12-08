@@ -845,6 +845,32 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Klouzavá okna v žebříčku (bod 6) – data nemají výsledky po týdnech; pravidla a vzorek už zobrazené jsou.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–6. 12.).
 
+## 2026-12-08 (denní běh designéra)
+
+**Nalezené prvky**
+1. Vlastní adresa pro každou záložku dashboardu: odkaz otevře rovnou danou záložku, přejmenování odkaz nerozbije – [SmartSuite: Deep links for dashboard tabs (24. 2. 2026)](https://www.smartsuite.com/whats-new/dashboards-deep-links-for-tabs).
+2. Adresa a obrazovka se drží v souladu oběma směry; do adresy patří aktivní pohled, ne přechodný stav ani citlivá data; větší změna = nový krok historie – [Dynatrace: URL sharing](https://developer.dynatrace.com/develop/guides/navigation/url-sharing/) (bez data).
+3. Čitelné názvy v adrese, funkční Zpět, žádný složitý stav – [A. Alfy: Your URL is your state (31. 10. 2025)](https://alfy.blog/2025/10/31/your-url-is-your-state.html).
+4. Aréna obchodních agentů: pořadí podle dolní meze 95% Wilsonova intervalu, málo obchodů = za kvalifikované, oddělené ověřené a samohlášené údaje – [CoinRithm](https://www.coinrithm.com/en/crypto-trading-agent-arena).
+5. Samostatná stránka propadů s dobou zotavení, kontrola limitů účtu – [TradesViz: updates 1–4/2026](https://www.tradesviz.com/blog/apr-2026-updates/).
+6. Vodopád příčin změny, výsledek proti plánu – [925 Studios: SaaS dashboards (2026)](https://www.925studios.co/blog/saas-dashboard-design-examples-2026).
+7. `random()`, `margin-trim`, `position-visibility`; scroll-driven animace jsou Baseline – [web.dev: New to the web platform in October (29. 10. 2026)](https://web.dev/blog/web-platform-10-2026?hl=en).
+
+**Zapojeno – 🔗 odkaz přímo do čtvrti** (bod 1 + 2 + 3; splněno odložené „deep linking“ z 9. 11. – pravidla artefaktů nově uvádějí, že prostý `#název` v adrese projde)
+- 10 čtvrtí a okno Pozice mají adresu: `#zebricek #mozek #laborator #ai-lab #future #downtown #degentown #draft-city #kronika #likvidita #pozice`; zavření = `#mesto`. Načtení s adresou čtvrť otevře, Zpět / Vpřed mezi nimi přechází, neznámý název se ignoruje.
+- Tlačítko s řetězem v hlavičce zkopíruje odkaz (potvrzení ✓ + `role="status"`; když kopírování nejde, ukáže odkaz k ručnímu označení).
+- Hlavička čtvrtí na mobilu: řetěz, hustota a Zavřít v jednom řádku.
+- Záznam v okně ✨ Co je nového. Kolekce, pole, capabilities a 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160, data ze snímku publikace, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): všech 11 adres otevře správný pohled, Zpět, zavření i klik zapíší adresu, kopírování funguje, bez chyb skriptu (jen zablokovaná písma), bez vodorovného posunu. Publikováno jako „Design 8. 12.“ (verze 61). **Neověřeno**: chování adresy přímo v rámci claude.ai (z běhu nejde otevřít).
+
+**Odloženo**
+- Wilsonova mez v pořadí (bod 4) – Žebříček už ukazuje 95% interval a vzorek; změna pořadí je věc metodiky, ne vzhledu.
+- Doba zotavení a vodopád (body 5, 6) – graf „Pod vodou“ už je; účty nemají rozpad změny na složky.
+- Novinky CSS (bod 7) – bez přínosu pro čitelnost; `random()` jen dekorace.
+- Adresy filtrů a jednotlivých strategií – až se ukáže, že adresy čtvrtí fungují.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–7. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
