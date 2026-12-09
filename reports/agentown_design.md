@@ -871,6 +871,33 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Adresy filtrů a jednotlivých strategií – až se ukáže, že adresy čtvrtí fungují.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–7. 12.).
 
+## 2026-12-09 (denní běh designéra)
+
+**Nalezené prvky**
+1. Odpovědět na „a co z toho?“ dřív, než se uživatel zeptá: závěr prostými slovy nad grafem, data interpretovat (anotace, denní shrnutí), nechat věci stranou – [Mobbin: What good dashboard design looks like (publ. 25. 8. 2026, akt. 24. 11. 2026)](https://mobbin.com/blog/what-good-dashboard-design-looks-like.md).
+2. Jednořádkové přetečení textu: plný text v DOM, výpustka nebo maska jen při přetečení, odhalení na `:focus-visible`, ne jen `title` – [Chrome for Developers: Single-line text overflow (akt. 4. 12. 2026)](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-atoms/single-line-overflow).
+3. Méně šumu: přilepené lišty pod 12 % výšky, horní lišta se schová při posunu dolů, vedlejší ovládání do popoverů, málo potřebné do `<details>` – [Chrome for Developers: Maximize content and reduce noise](https://developer.chrome.com/docs/modern-web-guidance/guides/user-experience/content-first-noise-reduction.md.txt) (bez data; index návodů publ. 7. 12. 2026).
+4. Žebříček agentů: každý odhad s 95% intervalem, samostatné žebříčky po signálech a náklady vedle výsledku – [Arena: Agent Arena methodology (publ. 4. 6. 2026, akt. 15. 10. 2026)](https://arena.ai/blog/agent-arena-methodology/).
+5. Deníky obchodů 2026: AI shrnutí trendů jako „výchozí bod, ne závěr“, varování u malého vzorku a u nesouladu období se statistikou – [TradesViz: State of journaling 2026 (31. 7. 2026)](https://www.tradesviz.com/blog/state-of-journaling-2026/).
+
+**Zapojeno – 🗞️ Ve zkratce** (bod 1 + 5)
+- Laboratoř a Downtown mají nad bento souhrnem rámeček „Ve zkratce“ se 2–5 větami: kolik účtů je v plusu a součet, nejvíc vydělal / ztratil (se jménem), v Laboratoři papírově kolik účtů má ≥ 30 obchodů a kolik ještě neobchodovalo, ve zpětném testu nejhlubší propad s větou „historie, ne slib“; v Downtownu bankroty, likvidace, počet otevřených pozic a „Jen papír, ne signál“. Mění se s přepnutím období.
+- Když jsou data starší než 1,5× rytmus přepočtu, první věta zlatě upozorní „Pozor: poslední data … jsou z D. M. RRRR (před X dny)“ – stejná hranice jako štítek čerstvosti.
+- Jména v Laboratoři jsou tlačítka: klik skočí na kartu účtu (stejná funkce jako mapa výnos × propad). Částky se nezalamují uprostřed.
+- Jen pole `net`, `n_trades`, `max_dd_pct`, `wipes`, `liquidations`, `open`, `updated` z kolekcí `accounts` a `downtown`; nic nového se nedopočítává (jen počty, součty, maximum a minimum).
+- Doplněn chybějící `<meta name="claude:search">`, záznam 9. 12. v okně ✨ Co je nového. Kolekce, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, data ze snímku publikace, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý), obě období v obou čtvrtích: bez chyb skriptu (jen zablokovaná písma), bez vodorovného posunu; klik na jméno přesune fokus na správnou kartu. Opraveno při kontrole: částky se zalamovaly uprostřed čísla; upozornění na zpoždění v Laboratoři chybělo při prvním vykreslení. Publikováno jako „Design 9. 12.“ (verze 62).
+
+**Zjištěno (mimo design)**: ve snímku publikace má kolekce `accounts` poslední data z 8. 11. a `downtown` z 6. 11.; nové „Ve zkratce“ to teď píše hned nahoře.
+
+**Odloženo**
+- Výpustka s odhalením (bod 2) – dlouhé názvy strategií se dnes zalamují, což je čitelnější; výpustku zvážit jen u palety a pruhu porovnání.
+- Schovávání horní lišty při posunu (bod 3) – čtvrti jsou překryvy s vlastní přilepenou hlavičkou, která se už zužuje; lišta města při posunu čtvrti není vidět.
+- Žebříčky po signálech a náklady (bod 4) – kolekce nemají rozpad výsledku na složky ani náklady zvlášť.
+- „Ve zkratce“ i pro Žebříček, Mozek a Degentown – podle ohlasu na Laboratoř a Downtown.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–8. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
