@@ -1,12 +1,12 @@
-🔭 Lovec talentů – 8. 12. 2026
-O čem se mluví: BTC ≈ 47 tis. $, Fear & Greed 7, čeká se na FOMC 9. 12. a CPI 10. 12. Nárůst zmínek (měření 02:20 UTC): STRK 6,2×, XRP 5,7×, ETH 3,8×.
-⚠️ Rizika: z Tornado Cash odteklo ≈ 44 M$ po varování k BN254 (pozor na falešné „recovery“ weby); Binance 22. 12. stahuje GLMR, GNS, HEI, MOVR (futures končí 14. 12.).
-Katalyzátory: ZETA až +139 % před přechodem na Solanu 10. 12. (silně pákové, Coinbase obchody pozastavila); Ethereum Glamsterdam – testnet 15. 12., mainnet předběžně 26. 1. 2027; Polygon fork odložen na 14. 12.
-Nové unlocky: 🔓 ADI 9. 12. (≈ 80 M$; podíl podle zdrojů 6,6–11,75 %); RAIN ≈ 73 M$ sporný (10./12. 12., Tokenomist ho neuvádí). STABLE 8. 12. podle oficiální dokumentace NENÍ, kalendáře jsou zastaralé.
-Dál platí: 🔓 WET 9. 12., UB a M 12. 12., PIEVERSE 14. 12. (≈ 101 M$), STRK 15. 12., CRO a ARB 16. 12., ZRO 20. 12., XPL 25. 12., HBAR 31. 12. (zřejmě ne naráz).
-Airdropy: NIGHT na OKCoin Japan 10. 12.; Ondo Perps – nárok do 28. 12.
+🔭 Lovec talentů – 9. 12. 2026
+O čem se mluví: Fed dnes 19:00 UTC – trh čeká zvýšení o 0,25 b. na 4,00–4,25 % (≈ 95 %), CPI zítra 13:30 UTC; BTC ≈ 47,5 tis. $. Nárůst zmínek: SOL 4,4× (postkvantový plán Anza), ENA +22 % (Tether), ZETA trending #1 před přechodem na Solanu 10. 12.
+Nové katalyzátory: Tether plánuje investici do Ethena Labs (opce až 3 % supply ENA, USDTe od Q1 2027); Upbit dnes 11:00 UTC listuje JOE a VERONA (jen BTC/USDT); TGE Saturn (STRN) 9. 12.; Polygon Salvador 14. 12. vrátí 70,49 mil. POL z hacků (potvrzeno 3 zdroji).
+⚠️ Rizika: EU navrhuje zákaz transakcí s KuCoinem (22. balík sankcí, rakouský FMA už zakázal EU entitu); GameStop prodal všech 3 858 BTC (do 31. 10., zveřejněno 8. 12.); Binance 22. 12. stahuje GLMR, GNS, HEI, MOVR.
+Nový unlock: 🔓 FF 29. 12. ≈ 203 mil. (≈ 20 M$, listopadová tranše ≈ 6 % oběhu). Mimo 30 dní: ONDO 18. 1. 2027 ≈ 36 % oběhu.
+Dál platí: 🔓 ADI a WET dnes, RAIN 10. 12. (sporný), UB a M 12. 12., PIEVERSE 14. 12. (≈ 101 M$), STRK 15. 12., CRO a ARB 16. 12., ZRO 20. 12., MON 24. 12., XPL 25. 12., LIT 27. 12., HBAR 31. 12.
+Airdropy: NIGHT na OKCoin Japan 10. 12.; Ondo Perps – nárok do 28. 12. 13:30 UTC. Claim jen přes oficiální kanály.
 Plně v oběhu: beze změny (OKB, PEPE, SKY, NEXO, VET, QNT, BONK, ETHFI, BEAM…).
-Pre-IPO: OpenAI perp 1 175 mld. $ proti kolu 1,25 bil. $ ≈ −6 % (−6,5 % za 24 h); IPO podle WSJ až v 1. pol. 2027.
-Kandidáti (8): nově short-watch ADI (místo M); dál ARB, CRO, ZRO, UB short-watch, NIGHT, STRK, ALGO long-watch.
-Úspěšnost po 7 dnech: AI lovec 3 ze 6 (short-watch 0 ze 3), trending 1 ze 4, kontrola 1 z 1 – malý vzorek, nic neověřeno.
+Pre-IPO: OpenAI perp 1 189 mld. $ proti kolu 1,25 bil. $ ≈ −4,9 % (OI jen 4 M$). SpaceX: perps před IPO 162–180 $, akcie 4. 12. 132 $ (pod IPO 135 $); lock-up 797,6 mil. akcií skončil 8. 12.
+Kandidáti (8): nově ENA long-watch a FF short-watch; dál ADI, UB, ARB, CRO, ZRO short-watch, STRK long-watch (NIGHT a ALGO se měří dál).
+Úspěšnost po 7 dnech: AI lovec 3 ze 6, trending 1 ze 4, kontrola 1 z 1 – malý vzorek, nic neověřeno.
 Nejde o finanční poradenství.

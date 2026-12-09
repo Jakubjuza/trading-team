@@ -1,6 +1,202 @@
 {
- "updated": "2026-12-08T10:27:44+00:00",
+ "updated": "2026-12-09T10:28:15+00:00",
  "items": [
+  {
+   "kind": "risk",
+   "coin": "BTC",
+   "name": "Fed (FOMC) a CPI",
+   "date": "2026-12-09",
+   "title": "Fed dnes 19:00 UTC: trh čeká zvýšení sazeb o 0,25 b. na 4,00–4,25 % (≈ 95 %); CPI za listopad 10. 12. 13:30 UTC",
+   "detail": "CME FedWatch 8. 12.: 94,9 % +25 b. b., 5,1 % +50 b. b. Tisková konference Kevina Warshe 19:30 UTC, nový dot plot. Futures ≈ 48 % na dvě zvýšení do března. Guvernér Waller připustil +50 b. b. při vysoké jádrové inflaci.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "Zvýšení o 0,25 b. je téměř plně naceněné; překvapením by bylo +0,50 nebo jestřábí dot plot. BTC před rozhodnutím ≈ 47,5 tis. $ (Archyde), 7 dní −20 % (scout.py).",
+   "sources": [
+    {
+     "title": "Kiplinger – December Fed meeting 2026 live",
+     "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+    },
+    {
+     "title": "Cryptoticker – Fed rate decision Dec 9 and CPI",
+     "url": "https://cryptoticker.io/en/fed-rate-decision-us-inflation-bitcoin-two-dates/"
+    },
+    {
+     "title": "Morningstar – What to expect from the Fed's last meeting of 2026",
+     "url": "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026"
+    }
+   ],
+   "confidence": "ověřeno"
+  },
+  {
+   "kind": "partnership",
+   "coin": "ENA",
+   "name": "Ethena × Tether",
+   "date": "2026-12-08",
+   "title": "Tether plánuje investici do Ethena Labs (opce až na 3 % supply ENA během roku); ENA +25 % za den",
+   "detail": "Ethena USDTe bude od Q1 2027 půjčovat USDT institucím proti BTC, ETH, XAUT a vybraným RWA; Ethena podpoří likviditu USDT a USAT v DeFi, XAUT jako jediné zlato pro bazické obchody USDe. Výše investice a cena opce neuvedeny. Pozor: lineární unlock ≈ 272 mil. ENA (≈ 27 M$) v prosinci (Infopovod).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "bull",
+   "priced_in": "ENA ≈ 0,110 $ (+25,2 % od pondělního večera, Financial Markets); scout.py: +22 % za 24 h, +5,8 % za 7 dní při BTC −20 %.",
+   "sources": [
+    {
+     "title": "The Block – Ethena to lend USDT as Tether plans investment",
+     "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491"
+    },
+    {
+     "title": "Financial Markets – Tether plans to invest in Ethena",
+     "url": "https://www.financialmarkets.com/article/tether-plans-to-invest-in-ethena-the-terms-read-like-a-distribution-deal"
+    },
+    {
+     "title": "Today in DeFi – 9. 12.",
+     "url": "https://news.todayindefi.com/p/saturn-tge-today-tether-invests-in"
+    }
+   ],
+   "confidence": "ověřeno"
+  },
+  {
+   "kind": "risk",
+   "coin": "BTC",
+   "name": "GameStop",
+   "date": "2026-12-08",
+   "title": "GameStop prodal všech ≈ 3 858 BTC (328,7 M$, Ø 85 200 $) a ukončil bitcoinovou treasury",
+   "detail": "Prodej proběhl ve fiskálním Q3 (do 31. 10.), zveřejněno ve výkazu pro SEC 8. 12. – jde o minulý prodej, ne nový tlak na trh; signál pro sentiment firemních treasury (navazuje na Trump Media a Metaplanet).",
+   "size_pct": null,
+   "size_usd": 328700000,
+   "impact": "neutral",
+   "priced_in": "Prodej už proběhl do 31. 10.; dopad na cenu nevím.",
+   "sources": [
+    {
+     "title": "The Block – GameStop empties bitcoin treasury",
+     "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
+    },
+    {
+     "title": "Cointelegraph – GameStop exits entire bitcoin position",
+     "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy"
+    }
+   ],
+   "confidence": "ověřeno"
+  },
+  {
+   "kind": "risk",
+   "coin": "KCS",
+   "name": "KuCoin",
+   "date": "2026-12-08",
+   "title": "EU navrhuje zákaz transakcí s KuCoinem ve 22. balíku sankcí proti Rusku; rakouský FMA zakázal činnost EU entity",
+   "detail": "Komise zařadila KuCoin mezi 17 firem „výrazně mařících“ sankce (Reuters přes CoinDesk). Text se vyjednává, přijetí vyžaduje jednomyslnost, datum není. KuCoin příkaz FMA napadne u soudu, mezitím ho dodržuje.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "bear",
+   "priced_in": "KCS −0,5 % za 24 h, −22 % za 7 dní (scout.py).",
+   "sources": [
+    {
+     "title": "CoinDesk – EU proposes ban on KuCoin",
+     "url": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions"
+    },
+    {
+     "title": "Decrypt – EU proposes ban on KuCoin",
+     "url": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report"
+    }
+   ],
+   "confidence": "ověřeno"
+  },
+  {
+   "kind": "listing",
+   "coin": "JOE",
+   "name": "Upbit – JOE a VERONA",
+   "date": "2026-12-09",
+   "title": "Upbit listuje JOE a VERONA (dříve XION) dnes 11:00 UTC – jen trhy BTC a USDT, bez KRW",
+   "detail": "Oznámeno 07:55 UTC. JOE na Avalanche C-Chain; VERONA = přejmenovaný XION (od 6/2026, ověřování dat pro AI). Upbit může start odložit při nedostatku likvidity.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "bull",
+   "priced_in": "nevím (bez KRW páru bývá efekt menší – neověřeno)",
+   "sources": [
+    {
+     "title": "Wisevoter – Upbit schedules Verona, JOE trading",
+     "url": "https://wisevoter.com/world/2026/12/09/upbit-schedules-verona-joe-trading"
+    },
+    {
+     "title": "Bloomingbit – Upbit to add VERONA, JOE",
+     "url": "https://en.bloomingbit.io/feed/news/126248"
+    }
+   ],
+   "confidence": "ověřeno"
+  },
+  {
+   "kind": "new_project",
+   "coin": "STRN",
+   "name": "Saturn",
+   "date": "2026-12-09",
+   "title": "TGE Saturn (STRN) 9. 12.; Bithumb listuje STRN",
+   "detail": "Supply 1 mld.: ekosystém 35,6 %, tým 23,9 %, investoři 21,4 %, rezervy 19,1 %. Velikost airdropu na uživatele neuvedena. Claim jen přes oficiální X Saturn Foundation – pozor na falešné claim weby.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "nevím",
+   "sources": [
+    {
+     "title": "Today in DeFi – Saturn TGE today",
+     "url": "https://news.todayindefi.com/p/saturn-tge-today-tether-invests-in"
+    },
+    {
+     "title": "CryptoListing – listingy prosinec 2026 (Bithumb STRN 9. 12.)",
+     "url": "https://cryptolisting.ws/latest-listings/2026-12/"
+    }
+   ],
+   "confidence": "dva zdroje"
+  },
+  {
+   "kind": "unlock",
+   "coin": "FF",
+   "name": "Falcon Finance",
+   "date": "2026-12-29",
+   "title": "Velký měsíční unlock ≈ 203 mil. FF (≈ 20 M$) 29. 12.; listopadová tranše 210 mil. = ≈ 6 % oběhu",
+   "detail": "Listopadová tranše (29. 11.): ekosystém ≈ 75 mil., nadace ≈ 66,7, tým a raní přispěvatelé ≈ 55,6, investoři ≈ 12,5 mil. (Coinranking podle Blockworks). Prosincový podíl na oběhu kalendáře neuvádějí – 6 % je údaj za listopad.",
+   "size_pct": null,
+   "size_usd": 20000000,
+   "impact": "bear",
+   "priced_in": "nevím",
+   "sources": [
+    {
+     "title": "Infopovod – Token unlocks December 2026",
+     "url": "https://infopovod.org/crypto/en/token-unlocks-december-2026/"
+    },
+    {
+     "title": "Coinranking – Falcon Finance unlocks ≈ 210M FF",
+     "url": "https://coinranking.com/news/falcon-finance-vesting-release-unlocks-about-210-million-ff"
+    }
+   ],
+   "confidence": "dva kalendáře"
+  },
+  {
+   "kind": "upgrade",
+   "coin": "ZEC",
+   "name": "Zcash – postkvantové úpravy",
+   "date": "2026-12-08",
+   "title": "Držitelé ZEC téměř jednomyslně podpořili postkvantové upgrady a pojistky shielded poolu",
+   "detail": "Kvantové vyprávění pokračuje: Ethereum spustilo 8. 12. další tři postkvantové testnety (celkem 4), Aptos má opt-in PQ podpisy na devnetu. Anthropic a OpenAI 5. 12.: nalezené slabiny kryptografie nejsou bezprostřední hrozbou, metody nezveřejní.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "neutral",
+   "priced_in": "ZEC +2,1 % za 24 h, −7,3 % za 7 dní (scout.py).",
+   "sources": [
+    {
+     "title": "The Block – Zcash holders back post-quantum upgrades",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502"
+    },
+    {
+     "title": "Decrypt – AI-found cryptography weaknesses not an immediate threat",
+     "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
+    },
+    {
+     "title": "Today in DeFi – 9. 12.",
+     "url": "https://news.todayindefi.com/p/saturn-tge-today-tether-invests-in"
+    }
+   ],
+   "confidence": "jeden zdroj (hlasování ZEC)"
+  },
   {
    "kind": "unlock",
    "coin": "ADI",
@@ -54,33 +250,6 @@
     }
    ],
    "confidence": "zdroje si odporují"
-  },
-  {
-   "kind": "unlock",
-   "coin": "STABLE",
-   "name": "Stable",
-   "date": "2026-12-08",
-   "title": "Unlock STABLE 8. 12. podle oficiální dokumentace NENÍ – kalendáře jsou zastaralé (uvádějí 20–219 M$)",
-   "detail": "Dokumentace: tým, investoři a 32 % ekosystému jsou pod Universal Lock, nic před 8. 12. 2027. Kalendáře dál uvádějí 889 mil. (≈ 10,7 % oběhu), Tokenomics.com 13,4 mld. MrNasdog potvrzuje, že zámek starý plán nahradil. V oběhu 18 %.",
-   "size_pct": null,
-   "size_usd": null,
-   "impact": "neutral",
-   "priced_in": "nevím",
-   "sources": [
-    {
-     "title": "Stable Docs – Tokenomics",
-     "url": "https://docs.stable.xyz/en/reference/tokenomics/"
-    },
-    {
-     "title": "MrNasdog – STABLE inflation",
-     "url": "https://mrnasdog.com/research/stable/inflation"
-    },
-    {
-     "title": "Tokenomics.com – STABLE (zastaralé)",
-     "url": "https://app.tokenomics.com/tokenomics/stable/unlocks"
-    }
-   ],
-   "confidence": "ověřeno"
   },
   {
    "kind": "unlock",
@@ -148,56 +317,6 @@
    "confidence": "ověřeno"
   },
   {
-   "kind": "risk",
-   "coin": "ETH",
-   "name": "BN254 – odliv z Tornado Cash",
-   "date": "2026-12-08",
-   "title": "Z Tornado Cash odteklo čistě ≈ 44 M$ po varování Ethereum Foundation (zbývá ≈ 420 M$)",
-   "detail": "Varování z 6. 12. platí. Linea, Base, Mantle a Taiko tvrdí, že samotný podvržený důkaz peníze neodnese; ZKsync chce do konce roku druhý důkaz; Scroll, Polygon AggLayer a RISC Zero se k 7. 12. nevyjádřily. AZTEC dál roste (≈ +36 %). Změřeno: ETH 14 zmínek, 3,8× nad průměrem. Pozor na falešné „recovery“ weby.",
-   "size_pct": null,
-   "size_usd": null,
-   "impact": "bear",
-   "priced_in": "ETH −1,1 % za 24 h, −14 % za 7 dní (scout.py).",
-   "sources": [
-    {
-     "title": "Cointelegraph – Tornado Cash bleeds $44M",
-     "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning"
-    },
-    {
-     "title": "Bankless – ZK teams scramble",
-     "url": "https://www.bankless.com/read/news/zk-teams-scramble-after-ethereum-foundation-declares-bn254-insecure"
-    },
-    {
-     "title": "Ethereum Foundation – BN254 warning",
-     "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning"
-    }
-   ],
-   "confidence": "ověřeno"
-  },
-  {
-   "kind": "buzz",
-   "coin": "BTC",
-   "name": "Bitcoin – před Fedem",
-   "date": "2026-12-08",
-   "title": "BTC ≈ 47 tis. $, pásmo 46–48,5 tis.; Fear & Greed 7 (extrémní strach), akcie 7. 12. dolů",
-   "detail": "Nasdaq −1,5 % 7. 12. Strategy koupila 500 BTC, ale 292,7 M$ dala na odkup STRC; Smarter Web prodal 805 BTC na splátku úvěru. Hlavní událost: FOMC 9. 12., CPI 10. 12.",
-   "size_pct": null,
-   "size_usd": null,
-   "impact": "unclear",
-   "priced_in": "Trh počítá s možným zvýšením sazeb (Gate).",
-   "sources": [
-    {
-     "title": "KuCoin – Daily Market Report 8. 12.",
-     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026?lang=en_US"
-    },
-    {
-     "title": "CoinGabbar – Crypto news 8. 12.",
-     "url": "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-market-moves-dec-8-2026"
-    }
-   ],
-   "confidence": "ověřeno"
-  },
-  {
    "kind": "upgrade",
    "coin": "ETH",
    "name": "Ethereum – Glamsterdam",
@@ -225,8 +344,8 @@
    "coin": "POL",
    "name": "Polygon – Salvador",
    "date": "2026-12-14",
-   "title": "Hard fork Salvador odložen z 10. na 14. 12. (blok 99 034 200, ≈ 14:00 UTC)",
-   "detail": "Důvod: víc času pro uzly a burzy.",
+   "title": "Hard fork Salvador 14. 12. (blok 99 034 200, ≈ 14:00 UTC): vrácení 70,49 mil. POL z adres útočníků",
+   "detail": "Odloženo z 10. 12. Fork nainstaluje na 5 adres (≈ 23,86 mil. POL od Polymarketu, ≈ 46,63 mil. z hacku Binance 29. 10.) kontrakt se sweep funkcí na předem určenou adresu. Rozhoduje výška bloku, ne čas. USDT na adrese Binance zůstává zmrazené Tetherem.",
    "size_pct": null,
    "size_usd": null,
    "impact": "neutral",
@@ -235,25 +354,14 @@
     {
      "title": "ChainCatcher – Polygon postpones Salvador",
      "url": "https://www.chaincatcher.com/en/article/2311179"
-    }
-   ],
-   "confidence": "jeden zdroj"
-  },
-  {
-   "kind": "upgrade",
-   "coin": "BNB",
-   "name": "BNB Chain – Jenner",
-   "date": "2026-12-08",
-   "title": "Hard fork Jenner naplánován na 8. 12. 02:30 UTC",
-   "detail": "BEP-702 (standard regulovaných aktiv), BEP-703 (5 % bloku pro platby), BEP-706 (milisekundový čas). Že aktivace proběhla, jsem neověřil.",
-   "size_pct": null,
-   "size_usd": null,
-   "impact": "neutral",
-   "priced_in": "nevím",
-   "sources": [
+    },
     {
-     "title": "BNB Chain – Release notes",
-     "url": "https://www.bnbchain.org/en/releases"
+     "title": "Coin Insider – Polygon sets Dec. 14 fork to recover 70.49M POL",
+     "url": "https://www.coininsider.org/news/polygon-salvador-hard-fork-pol-recovery/"
+    },
+    {
+     "title": "crypto.news – Polygon postpones Salvador to Dec 14",
+     "url": "https://crypto.news/polygon-postpones-salvador-hard-fork-to-december-14/"
     }
    ],
    "confidence": "ověřeno"
@@ -301,7 +409,7 @@
    "coin": "ONDO",
    "name": "Ondo Perps – sezóna 1",
    "date": "2026-12-28",
-   "title": "Ondo Perps: nárok na odměny sezóny 1 do 28. 12., výplata 7. 1. 2027",
+   "title": "Ondo Perps: nárok na odměny sezóny 1 do 28. 12. 13:30 UTC, výplata 7. 1. 2027",
    "detail": "Výplata v USDC nebo tokenem s expozicí na OpenAI před IPO (OPAIPon), ne v ONDO; objem neuveden, USA vyloučeny. Pozor na falešné claim weby.",
    "size_pct": null,
    "size_usd": null,
@@ -315,6 +423,10 @@
     {
      "title": "Cointelegraph na X",
      "url": "https://x.com/Cointelegraph/status/2129999794844172351"
+    },
+    {
+     "title": "Today in DeFi – 9. 12.",
+     "url": "https://news.todayindefi.com/p/saturn-tge-today-tether-invests-in"
     }
    ],
    "confidence": "ověřeno"
@@ -892,30 +1004,12 @@
    "until": "2026-12-23"
   },
   {
-   "coin": "NIGHT",
-   "kind": "buzz",
-   "thesis": "long-watch",
-   "why": "momentum + fundamentální důvody (Ledger 9, tokenizované vklady banky, RWA) při slabém trhu",
-   "confirm": "NIGHT drží zisky a roste proti BTC během 30 dní",
-   "invalidate": "návrat pod úroveň před listopadovým růstem nebo nové bezpečnostní problémy",
-   "until": "2026-12-29"
-  },
-  {
    "coin": "STRK",
    "kind": "buzz",
    "thesis": "long-watch",
    "why": "vyprávění o kvantové hrozbě + oznámené kvantově odolné L1 (testnet do ≈ 17. 1., mainnet Q1 2027); roste proti padajícímu trhu; pozor: měsíční unlock 127 mil. STRK (≈ 1,7 % oběhu) 15. 12.",
    "confirm": "STRK silnější než BTC po 7 i 30 dnech, testnet spuštěn včas",
    "invalidate": "návrat pod úroveň před 3. 12. (≈ 0,03 $) nebo odklad testnetu",
-   "until": "2027-01-04"
-  },
-  {
-   "coin": "ALGO",
-   "kind": "buzz",
-   "thesis": "long-watch",
-   "why": "kvantový výprodej 3.–5. 12.: ALGO jako mince s nasazenou PQC (Google Quantum AI) roste, když BTC padá",
-   "confirm": "ALGO silnější než BTC po 7 a 30 dnech",
-   "invalidate": "ALGO ztratí zisk z 3.–5. 12. proti BTC (pod ≈ 0,09 $) nebo zájem o kvantové téma opadne",
    "until": "2027-01-04"
   },
   {
@@ -956,6 +1050,28 @@
    "invalidate": "ADI roste proti BTC do 16. 12. nebo unlock neproběhne",
    "until": "2026-12-16",
    "source": "https://www.coingabbar.com/en/weekly-token-unlocks-adi-jto-iota-dos"
+  },
+  {
+   "coin": "ENA",
+   "cg_id": "ethena",
+   "kind": "partnership",
+   "thesis": "long-watch",
+   "why": "Tether plánuje investici do Ethena Labs (opce až 3 % supply), USDTe od Q1 2027; ENA +25 % za den při slabém trhu",
+   "confirm": "ENA drží zisk z 8. 12. a je silnější než BTC po 7 a 30 dnech",
+   "invalidate": "ENA klesne pod ≈ 0,088 $ (úroveň před oznámením) nebo Tether investici neuzavře",
+   "until": "2027-01-08",
+   "source": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491"
+  },
+  {
+   "coin": "FF",
+   "cg_id": "falcon-finance-ff",
+   "kind": "unlock",
+   "thesis": "short-watch",
+   "why": "měsíční unlock ≈ 203 mil. FF (≈ 20 M$, listopadová tranše ≈ 6 % oběhu) 29. 12.",
+   "confirm": "FF slabší než BTC v týdnu kolem 29. 12.",
+   "invalidate": "unlock odložen nebo FF roste proti BTC do 5. 1. 2027",
+   "until": "2027-01-05",
+   "source": "https://infopovod.org/crypto/en/token-unlocks-december-2026/"
   }
  ],
  "fully_unlocked": [
@@ -1220,10 +1336,10 @@
    "outcome": {
     "after_1d": null,
     "after_7d": null,
-    "note": "Média uvádějí perps ≈ 155–183 $ 12. 6. (≈ +15 až +36 % nad IPO); akcie 1. den +19 % (Morningstar). Allium: blízko otevírací ceny; Block Scholes: perps otevření nepředpověděly přesně. Zdroje se rozcházejí.",
+    "note": "Perps večer před IPO 162–180 $ za akcii (≈ +20 až +33 % nad IPO 135 $, Yahoo Finance/Barchart); akcie 1. den +19 % (Morningstar). Závěr 4. 12.: 132,01 $ – pod IPO i pod kotací perpů. Poslední 180denní lock-up skončil po závěru 8. 12.: až 797,6 mil. akcií (≈ 105 mld. $) volných od 9. 12.",
     "source": "https://www.blockscholes.com/institutional-research/how-on-chain-markets-have-priced-recent-ipos"
    },
-   "risks": "Rozpory zdrojů v kotacích, neověřená jednotka, tenká likvidita.",
+   "risks": "Rozpory zdrojů v kotacích, neověřená jednotka, tenká likvidita; konec lock-upu 8. 12. (až 797,6 mil. akcií, alternativa prospektu 328,4 mil.).",
    "sources": [
     {
      "title": "KuCoin – SpaceX $135 IPO price sparks 30 % premium on Hyperliquid futures",
@@ -1240,6 +1356,14 @@
     {
      "title": "Block Scholes – How on-chain markets have priced recent IPOs",
      "url": "https://www.blockscholes.com/institutional-research/how-on-chain-markets-have-priced-recent-ipos"
+    },
+    {
+     "title": "Yahoo Finance – perps point to SPCX $2T valuation",
+     "url": "https://finance.yahoo.com/markets/options/articles/perpetual-futures-contracts-point-spcx-150331659.html"
+    },
+    {
+     "title": "ValueAdd VC – SpaceX lock-up ends Dec. 8",
+     "url": "https://valueaddvc.com/pulse/spacex-lock-up-expiry-797-million-shares-december-8-2026"
     }
    ]
   },
@@ -1248,7 +1372,7 @@
    "type": "ipo",
    "venue": "Hyperliquid – Entropy io:OAI (HIP-3)",
    "url": "https://castlelabs.io/research/pre-ipo-markets",
-   "quote": 1175.0,
+   "quote": 1189.2,
    "unit": "mld. USD plně zředěné valuace (1 175 = 1,175 bil. $), ne cena akcie",
    "spec_checked": true,
    "settlement": "V hotovosti, bez akcií. Po IPO dál ve valuaci (cena akcie × pevný počet akcií / 1 mld.); bez IPO do 2. 9. 2028 vypořádání na průměr mark ceny (6 měsíců, právní text uvádí 30 dní).",
@@ -1259,11 +1383,11 @@
     "date": "2026-11-06",
     "source": "https://pulse2.com/openai-reportedly-raises-11-billion-at-1-25-trillion-valuation-as-funding-round-targets-20-billion"
    },
-   "premium_pct": -6.0,
+   "premium_pct": -4.9,
    "status": "před listingem",
    "event_date": null,
    "outcome": null,
-   "risks": "Nízká likvidita (8. 12. 10:07 UTC: objem 24 h ≈ 6,2 M$, OI ≈ 8,5 M$), funding ≈ +1,4 % p. a., −6,5 % za 24 h. IPO podle WSJ (přes Crypto Briefing) odloženo na 1. pololetí 2027. U reference není uvedeno pre/post-money, sleva je orientační. Jiné platformy mají jiné ceny (Lighter 1 240, Aster 1 180).",
+   "risks": "Jediný živý pre-IPO perp (Castle Labs 8. 12.): objem 24 h ≈ 5,5 M$, OI ≈ 4,0 M$, funding ≈ −0,9 % p. a., −5,2 % za 24 h. IPO podle WSJ (přes Crypto Briefing) odloženo na 1. pol. 2027. U reference není pre/post-money, sleva je orientační. Ceny mezi platformami se lišily až o 569 b. b. (Castle, říjen). Perp nedává nárok na akcie.",
    "sources": [
     {
      "title": "Perpys – OpenAI (OAI) pre-IPO perp, 8. 12.",
@@ -1361,5 +1485,5 @@
    ]
   }
  ],
- "notes": "Běh 8. 12. Smazáno: položky se 7. 12. (BN254 a BTC nahrazeny novými, AZTEC, listingy STRK a SAPIEN), zastaralé RITUAL a listing MON (nahrazen unlockem 24. 12.); Glamsterdam přepsán. Z watch vyřazen M (datum sporné; zápis ze 7. 12. se měří dál). Neověřeno: oficiální tokenomika ADI a stránka Tokenomist M (žádost o povolení vypršela); RAIN; STRK 127 vs. 226 mil.; KYO 10. 12. (2,68 %, 25,8 M$ jen KuCoin – nezapsáno); proběhnutí forku Jenner; reakce cen na delisting Binance; ceny a funding před unlocky; jednotka Moonshot AI. Pod hranicí a nezapsáno: PUMP 11.–12. 12. (≈ 16–19 M$, 1,3–2 %), SEI 13. 12. (1,5 %); MOVE 9. 12. (3,45 %, jen 0,6 M$). Nešlo otevřít: FXStreet, BeInCrypto, Crypto Times, DefiLlama RAIN. Nenalezeno: token pre-market s kotací a referencí, TGE s pevným datem, schválení ETF s datem. Reddit přímo nečten; AltIndex 8. 12.: BTC 1 736 zmínek, ETH 32, HYPE 25. Sloupec Ø proti BTC není upraven o směr teze – u short-watch je kladné číslo neúspěch; short-watch 0 ze 3 po 7 dnech."
+ "notes": "Běh 9. 12. Smazáno (prošlé 8. 12.): STABLE, fork BNB Jenner (proběhnutí neověřeno – stránka nešla otevřít), odliv z Tornado Cash, BTC 8. 12. (nahrazeno Fed/CPI). Z watch vyřazeny NIGHT a ALGO (zapsané kandidáty měří scout.py dál), přidány ENA (long-watch) a FF (short-watch). POL Salvador potvrzen 3 zdroji. Neověřeno: přesný podíl FF na oběhu v prosinci; RAIN (kalendáře si dál odporují – Infopovod uvádí 37,2 mld. RAIN ≈ 124 M$); ADI/WET proběhnutí dnešních unlocků a reakce ceny; cena opce Tetheru na ENA; Bithumb listing STRN jen z agregátoru. Mimo 30 dní, ale velké: ONDO 18. 1. 2027 1,94 mld. (≈ 36,4 % oběhu, CoinMarketCal přes TradingView – ověřit příjemce v dalším běhu). Pod hranicí a nezapsáno: TON 23. 12. (36,6 mil. ≈ 35 M$), PUMP 11.–12. 12. (6,9 mld. ≈ 17 M$), EIGEN 31. 12. (≈ 4 M$). Nešlo otevřít (povolení vypršelo / chyba webu): Bitcoin Magazine, FXStreet, Crypto Times, Cryptoticker (BNB). Reddit přímo nečten (scout.py Reddit HTTPError). Nenalezeno: token pre-market s kotací a referencí; nový pre-IPO kontrakt (Castle: OpenAI jediný živý). Úspěšnost: kandidáti AI 3 z 6 lepší než BTC po 7 dnech (Ø +28 % – sloupec není upraven o směr teze), trending 1 ze 4, kontrola 1 z 1 – malý vzorek."
 }
