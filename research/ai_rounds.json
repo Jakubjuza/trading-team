@@ -925,6 +925,43 @@
     "stop": 3.0
    },
    "time_tested": 0
+  },
+  {
+   "n": 30,
+   "date": "2026-12-09",
+   "focus": "jen long",
+   "seed": 20261138,
+   "tested": 4229,
+   "top_oos_ok": 13,
+   "random_oos_ok": 0,
+   "candidates": 0,
+   "best": null,
+   "best_splits": null,
+   "added": null,
+   "reason": "žádné pravidlo neprošlo přísným testem",
+   "repair_genome": {
+    "conds": [
+     [
+      "btc1z",
+      "<",
+      0.1
+     ],
+     [
+      "ema200",
+      ">",
+      0.6
+     ],
+     [
+      "comp",
+      ">",
+      0.8
+     ]
+    ],
+    "dir": 1,
+    "hold": 16,
+    "stop": 3.0
+   },
+   "time_tested": 0
   }
  ],
  "registry": [
