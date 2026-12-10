@@ -898,6 +898,34 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - „Ve zkratce“ i pro Žebříček, Mozek a Degentown – podle ohlasu na Laboratoř a Downtown.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–8. 12.).
 
+## 2026-12-10 (denní běh designéra)
+
+**Nalezené prvky**
+1. Číslice, které se při změně hodnoty přetočí (odometr): přetočí se jen změněné číslice, směr podle trendu, oddělovače a znaménka se prolnou, formát přes `Intl.NumberFormat`, s omezeným pohybem změna naráz, čtečky dostanou prostý text – [assistant-ui: Number Roll](https://www.assistant-ui.com/docs/ui/number-roll.md) (bez data).
+2. Interaktivní HTML ve 3D scéně (HTML-in-Canvas, `THREE.HTMLTexture`) – [Chrome for Developers: Enable interactive HTML content in 3D scenes](https://developer.chrome.com/docs/modern-web-guidance/guides/visual-design/interactive-content-in-3d-scenes) (bez data; zatím jen jeden engine a nutné výslovné zapnutí).
+3. Série („streaky“) stojí na strachu ze ztráty; lepší jsou viditelné smyčky pokroku a opravitelné výpadky – [Mobbin: Streaks are about losing (3. 9. 2026)](https://mobbin.com/blog/streaks-are-about-losing-a-study-of-859-streak-designs).
+4. Skóre s rozpadem na složky a značkami prahů, žebříček řidičů pod celkovým skóre – [DesignRush: Best Dashboard Designs in 2026 (11. 11. 2026)](https://www.designrush.com/agency/ui-ux-design/dashboard/trends/best-dashboard-design).
+5. Trendy 2026: datově husté „utilitární“ UI, chrom / tekutý kov, selektivní glassmorphismus s plnými plochami pro čtení – [daisyUI: 18 UI design trends for 2026](https://trends.daisyui.com/ui-design-trends-2026/) (bez data).
+6. Vzory, které uživatelé mají rádi: přilepená navigace, mřížka karet, hledání při psaní, adaptivní zpětná vazba na akci – [Design Shack: 10 UI Patterns That Users Still Love in 2026 (11. 5. 2026)](https://designshack.net/articles/ux-design/best-ui-patterns/).
+
+**Zapojeno – 🔢 číslice, které se přetočí** (bod 1 + 6)
+- Když se po přepnutí období, filtru nebo po obnově dat změní číslo v bento souhrnu čtvrtí (`.board-sum` všech 8 čtvrtí), na kartě účtu (Čistě, Max. propad, velké číslo Downtownu), v souhrnu okna Pozice nebo v liště Stav města, změněné číslice se krátce (0,52 s, pružně) přetočí – nahoru při růstu, dolů při poklesu, zprava s malým zpožděním. Při velké změně tvaru (např. „−591 537“ → „+0“) se přetočí celá hodnota. Dlaždice se jednou jemně rozsvítí (azurově, v Downtownu oranžově), takže je vidět, co se změnilo.
+- Jen vzhled: samostatný skript sleduje překreslení (`MutationObserver`) a starou hodnotu bere z odebraných uzlů; render, výpočty, data ani `textContent` (nová hodnota je hned skutečný text, stará jen pseudo-prvek `::before`) se nemění, po animaci se vrátí prostý text. Nic se nepřetáčí při prvním načtení, z „–“, ve skryté záložce ani s omezeným pohybem. Během animace je dlaždice oříznutá, aby nevznikl vodorovný posun.
+- Záznam 10. 12. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Downtown“).
+- Databáze (kolekce, pole, čtení), capabilities, čtvrti, odkazy i 3D město beze změny; žádná nová čísla.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, data ze snímku publikace, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu (stejně jako původní verze), bez vodorovného posunu stránky ani čtvrti i uprostřed animace; po přepnutí období v Downtownu se přetočilo 11 číslic, `textContent` dlaždic odpovídá nové hodnotě a po animaci nezůstaly žádné pomocné prvky. Zpomalené snímky (CDP playback rate) ukázaly chybu – číslice dědily malé písmo z `.tile span` – opraveno resetem stylu. Publikováno jako „Design 10. 12.“ (verze 63).
+
+**Zjištěno (mimo design)**: místní klon repozitáře se rozcházel s `origin/main` (50 × 50 commitů automatů se stejnými názvy, jiné hashe); místní větev zálohována jako `backup-local-main-1210` jen v tomto běhu, práce pokračovala na `origin/main`.
+
+**Odloženo**
+- HTML-in-Canvas ve 3D městě (bod 2) – podporuje jen jeden engine a vyžaduje výslovné zapnutí; nápisy nad budovami už jsou HTML překryvy.
+- Série výher/proher (bod 3) – pás Forma už ukazuje poslední obchody; počítadlo série by u obchodování svádělo k sázení na pokračování.
+- Rozpad skóre na složky a prahy (bod 4) – kolekce nemají rozpad výsledku na složky (stejně jako 8. a 9. 12.).
+- Trendy daisyUI (bod 5) – chrom, sklo i kompaktní zobrazení stránka už má.
+- Přetáčení i ve větách „Ve zkratce“ a v Degentownu – číslo uprostřed věty by rušilo čtení; Degentown má vlastní tabulky, zvážit podle ohlasu.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–9. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
