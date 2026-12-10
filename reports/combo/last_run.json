@@ -1,43 +1,25 @@
 {
- "time": "2026-12-08T21:38:57+00:00",
+ "time": "2026-12-10T21:39:08+00:00",
  "changes": [],
  "error": null,
  "part": {
-  "no": 23,
+  "no": 24,
   "kind": "sens",
-  "tf": "12h",
+  "tf": "1d",
   "groups": null,
   "grid": {
    "of": [
-    "boll_break:20/2.0+macd:zero",
-    "macd:5/35/5/signal+macd:sig"
+    "rsi_mom:55+fngg:40"
    ]
   },
-  "n_combos": 3,
-  "n_baselines": 3,
+  "n_combos": 4,
+  "n_baselines": 2,
   "n_tests": 6,
-  "started": "2026-12-08T21:38:57+00:00",
+  "started": "2026-12-10T21:39:08+00:00",
   "status": "hotovo",
   "seconds": 1,
-  "n_basic": 1,
-  "n_passed": 1
+  "n_basic": 0,
+  "n_passed": 0
  },
- "passed": [
-  {
-   "mexc_fut_oos_r": 0.809,
-   "mexc_fut_oos_t": 2.057,
-   "mexc_fut_hold_r": 0.659,
-   "mexc_fut_hold_t": 2.708,
-   "tf": "12h",
-   "params": "boll_break:20/2.5+macd:zero",
-   "exit": "opp",
-   "dir": "long",
-   "base_oos_r": 0.665,
-   "regimes": [
-    "býčí",
-    "medvědí",
-    "boční"
-   ]
-  }
- ]
+ "passed": []
 }
