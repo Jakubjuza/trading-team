@@ -8,9 +8,9 @@
   },
   "Bitcoin Magazine": {
    "hit30": 4,
-   "hit7": 20,
+   "hit7": 21,
    "n30": 18,
-   "n7": 52
+   "n7": 53
   },
   "CoinDesk": {
    "hit30": 27,
@@ -40,7 +40,7 @@
    "hit30": 12,
    "hit7": 43,
    "n30": 14,
-   "n7": 57
+   "n7": 58
   },
   "Telegram @cointelegraph": {
    "hit30": 8,
@@ -62,9 +62,9 @@
   },
   "The Block": {
    "hit30": 7,
-   "hit7": 22,
+   "hit7": 23,
    "n30": 13,
-   "n7": 41
+   "n7": 42
   }
  }
 }
