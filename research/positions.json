@@ -1,6 +1,6 @@
 {
  "id": "state",
- "updated": "2026-12-11T21:28:52+00:00",
+ "updated": "2026-12-11T22:23:53+00:00",
  "risk_usd": 50.0,
  "account_size": 10000,
  "risk_pct": 0.5,
@@ -19,23 +19,23 @@
      "strategy": "pullback_1d",
      "since": "2026-11-28T00:00:00+00:00",
      "entry": 9.05062,
-     "now": 7.14318,
+     "now": 7.18139,
      "stop": 9.05062,
      "stop_orig": 9.7701545,
      "targets": [
       7.611551,
       6.172482
      ],
-     "r_now": 2.325,
+     "r_now": 2.299,
      "r_loss": 1.0,
      "r_gain": 3.0,
-     "pct_now": 21.08,
+     "pct_now": 20.65,
      "demo": false,
      "notes": [
       "T1 dosažen – polovina vybrána, stop zbytku na vstupu",
       "po T1 trailing 3 ATR"
      ],
-     "usd_now": 116.25,
+     "usd_now": 114.95,
      "usd_loss": 50.0,
      "usd_gain": 150.0
     },
@@ -49,23 +49,23 @@
      "strategy": "pullback_1d",
      "since": "2026-12-01T00:00:00+00:00",
      "entry": 8.94968,
-     "now": 7.14318,
+     "now": 7.18139,
      "stop": 8.94968,
      "stop_orig": 9.49723421,
      "targets": [
       7.85457157,
       6.75946314
      ],
-     "r_now": 2.65,
+     "r_now": 2.615,
      "r_loss": 1.0,
      "r_gain": 3.0,
-     "pct_now": 20.19,
+     "pct_now": 19.76,
      "demo": false,
      "notes": [
       "T1 dosažen – polovina vybrána, stop zbytku na vstupu",
       "po T1 trailing 3 ATR"
      ],
-     "usd_now": 132.5,
+     "usd_now": 130.75,
      "usd_loss": 50.0,
      "usd_gain": 150.0
     },
@@ -79,24 +79,24 @@
      "strategy": "pullback_1d+mtf",
      "since": "2026-12-02T09:00:00+00:00",
      "entry": 8.95335,
-     "now": 7.14318,
+     "now": 7.18139,
      "stop": 8.95335,
      "stop_orig": 9.08798421,
      "targets": [
       7.85457157,
       6.75946314
      ],
-     "r_now": 10.803,
+     "r_now": 10.661,
      "r_loss": 4.081,
      "r_gain": 12.228,
-     "pct_now": 20.22,
+     "pct_now": 19.79,
      "demo": false,
      "notes": [
       "T1 dosažen – polovina vybrána, stop zbytku na vstupu",
       "vstup z nižšího timeframu",
       "po T1 trailing 3 ATR"
      ],
-     "usd_now": 540.15,
+     "usd_now": 533.05,
      "usd_loss": 204.05,
      "usd_gain": 611.4
     }
@@ -116,7 +116,7 @@
      "strategy": "pullback_1d",
      "since": "2026-11-29T00:00:54.534162+00:00",
      "entry": 9.05062,
-     "now": 7.14318,
+     "now": 7.18139,
      "stop": 8.506175,
      "stop_orig": 9.7701545,
      "targets": [],
@@ -127,16 +127,16 @@
       7.96173,
       7.417285
      ],
-     "r_now": 3.032,
+     "r_now": 2.926,
      "r_loss": -0.757,
      "r_gain": null,
-     "pct_now": 21.08,
+     "pct_now": 20.65,
      "demo": false,
      "notes": [
       "4 kus(y) po 0.5 R",
       "bez pevného cíle – trailing 3 ATR"
      ],
-     "usd_now": 151.6,
+     "usd_now": 146.3,
      "usd_loss": -37.85,
      "usd_gain": null
     },
@@ -150,7 +150,7 @@
      "strategy": "pullback_1d",
      "since": "2026-12-03T00:01:11.133881+00:00",
      "entry": 70.56,
-     "now": 56.21,
+     "now": 56.89,
      "stop": 66.56714286,
      "stop_orig": 74.50928571,
      "targets": [],
@@ -161,16 +161,16 @@
       62.57428571,
       58.58142857
      ],
-     "r_now": 4.234,
+     "r_now": 3.89,
      "r_loss": -1.011,
      "r_gain": null,
-     "pct_now": 20.34,
+     "pct_now": 19.37,
      "demo": false,
      "notes": [
       "4 kus(y) po 0.5 R",
       "bez pevného cíle – trailing 3 ATR"
      ],
-     "usd_now": 211.7,
+     "usd_now": 194.5,
      "usd_loss": -50.55,
      "usd_gain": null
     }
@@ -191,14 +191,14 @@
   "held": []
  },
  "prices": {
-  "BTC": 46536.0,
-  "ETH": 1437.53,
-  "SOL": 56.21,
-  "XRP": 0.77109,
-  "ADA": 0.125209,
-  "LINK": 7.14318,
+  "BTC": 46743.8,
+  "ETH": 1444.08,
+  "SOL": 56.89,
+  "XRP": 0.77292,
+  "ADA": 0.125398,
+  "LINK": 7.18139,
   "AVAX": 5.658,
-  "DOGE": 0.04696
+  "DOGE": 0.04716
  },
  "note": "Papírové pozice skeneru. Možná ztráta = do stopu, možný zisk = do posledního cíle; USD = R × riziko na obchod z nastavení skeneru, bez poplatků (laboratoř teď po poplatcích). Ceny = poslední uzavřené svíčky. Nejde o finanční poradenství."
 }
