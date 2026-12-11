@@ -2,9 +2,9 @@
  "scores": {
   "Analytici (Google News)": {
    "hit30": 67,
-   "hit7": 183,
+   "hit7": 184,
    "n30": 155,
-   "n7": 396
+   "n7": 397
   },
   "Bitcoin Magazine": {
    "hit30": 5,
@@ -43,9 +43,9 @@
    "n7": 59
   },
   "Telegram @cointelegraph": {
-   "hit30": 8,
+   "hit30": 9,
    "hit7": 26,
-   "n30": 10,
+   "n30": 11,
    "n7": 37
   },
   "Telegram @glassnode": {
