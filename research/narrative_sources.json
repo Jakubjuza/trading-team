@@ -32,14 +32,14 @@
   },
   "Decrypt": {
    "hit30": 4,
-   "hit7": 21,
+   "hit7": 22,
    "n30": 13,
-   "n7": 37
+   "n7": 38
   },
   "Telegram @WatcherGuru": {
-   "hit30": 12,
+   "hit30": 13,
    "hit7": 43,
-   "n30": 14,
+   "n30": 15,
    "n7": 59
   },
   "Telegram @cointelegraph": {
@@ -61,9 +61,9 @@
    "n7": 50
   },
   "The Block": {
-   "hit30": 7,
+   "hit30": 8,
    "hit7": 24,
-   "n30": 13,
+   "n30": 14,
    "n7": 43
   }
  }
