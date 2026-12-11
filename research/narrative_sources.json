@@ -25,22 +25,22 @@
    "n7": 62
   },
   "CryptoSlate": {
-   "hit30": 11,
+   "hit30": 12,
    "hit7": 42,
-   "n30": 25,
+   "n30": 26,
    "n7": 88
   },
   "Decrypt": {
    "hit30": 5,
-   "hit7": 23,
+   "hit7": 24,
    "n30": 14,
-   "n7": 39
+   "n7": 40
   },
   "Telegram @WatcherGuru": {
    "hit30": 13,
    "hit7": 49,
    "n30": 15,
-   "n7": 66
+   "n7": 67
   },
   "Telegram @cointelegraph": {
    "hit30": 9,
@@ -64,7 +64,7 @@
    "hit30": 8,
    "hit7": 25,
    "n30": 14,
-   "n7": 44
+   "n7": 45
   }
  }
 }
