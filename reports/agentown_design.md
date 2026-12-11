@@ -926,6 +926,31 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Přetáčení i ve větách „Ve zkratce“ a v Degentownu – číslo uprostřed věty by rušilo čtení; Degentown má vlastní tabulky, zvážit podle ohlasu.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–9. 12.).
 
+## 2026-12-11 (denní běh designéra)
+
+**Nalezené prvky**
+1. Výkonnostní graf s posuvným kurzorem („timeline scrubber“), který na najetí ukáže přesnou hodnotu; směr nejen barvou (šipky, znaménko) – [Lollypop: Investment dashboard UX design guide (29. 5. 2026, akt. 3. 11. 2026)](https://lollypop.design/blog/2026/may/investment-dashboard-ux-design-guide/).
+2. Propojené grafy: najetí v jednom grafu ukáže kurzor a hodnotu ve stejném bodě i v ostatních (shoda podle hodnoty osy X) – [AG Charts: Synchronisation (v15.0.0, bez data)](https://ag-grid.com/charts/javascript/sync.md).
+3. Plynulejší ovládání posunu v čase („seek/scrub“), AI poznámka u každého grafu, přepínač seskupení – [TradesViz: Apr–May 2026 QoL updates (22. 5. 2026, akt. 22. 8. 2026)](https://www.tradesviz.com/blog/apr-may-2026-qol-updates/).
+4. Tooltipy, které se překlopí podle místa (Popover API + `position-try-fallbacks: flip-block`, šipka přes `@container anchored(fallback: …)`); tooltip nesmí zakrýt fokus (WCAG 2.4.11) – [Chrome for Developers: Position Aware Tooltips (akt. 24. 11. 2026)](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-atoms/position-aware-tooltips).
+5. Trendy dashboardů: sklo, tmavý režim s neonem, 3D vedle dat, barevné štítky stavu, karty v modulární mřížce – [Muzli: 50 Best Dashboard Design Examples for 2026 (1. 11. 2025)](https://www.muz.li/blog/best-dashboard-design-examples-inspirations-for-2026).
+
+**Zapojeno – 📍 kurzor na křivce účtu** (bod 1 + 2 + 3)
+- Křivka účtu na kartách Downtownu a Laboratoře (8 + 35 karet ve snímku) jde projet myší, prstem (svislý posun stránky zůstává) nebo klávesnicí: Tab na graf, ← → po bodech, Shift + šipka po desetinách, Home / End začátek a konec.
+- Svislá čára a svítící bod na křivce, pod popisky osy řádek „D. M. RRRR · účet X USDT · vloženo Y · ±Z USDT“ (`aria-live`, částky se nezalamují).
+- Propojený kurzor: graf Pod vodou na stejné kartě ukáže tentýž den (a naopak – projetí Pod vodou posune bod na křivce účtu).
+- Jen hodnoty z pole `curve` (datum, účet, vloženo); dopočítává se jen rozdíl účet − vloženo. Záznam 11. 12. v okně ✨ Co je nového.
+- Databáze (kolekce, pole, čtení), capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, data ze snímku publikace, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý), `#downtown`, `#laborator` i město: bez chyb skriptu (stejně jako původní verze), bez vodorovného posunu; najetí ukáže hodnotu a zároveň kurzor v Pod vodou se stejným datem, Home skočí na první bod. Opraveno při kontrole: částka „1 000“ se na mobilu zalomila uprostřed. Publikováno jako „Design 11. 12.“ (verze 64).
+
+**Odloženo**
+- Tooltipy s překlápěním (bod 4) – odečet je pevný řádek pod grafem, nic nepřekrývá; anchor positioning zvážit u vysvětlivek pojmů.
+- AI poznámka ke grafu (bod 3) – obdobu plní „Ve zkratce“; generovaný text by na stránce nebyl ověřitelný.
+- Trendy Muzli (bod 5) – sklo, neon, 3D i štítky stavu stránka už má.
+- Kurzor i u $1M Future, Mozku a AI Labu – jiné tvary karet; podle ohlasu.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–10. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
