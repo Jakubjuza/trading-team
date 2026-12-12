@@ -43,3 +43,5 @@
 {"type": "eval", "call_t": "2026-11-10T16:04:53.740348+00:00", "horizon_d": 30, "r_pct_dir": 35.48}
 {"type": "eval", "call_t": "2026-12-04T08:30:52.193672+00:00", "horizon_d": 7, "r_pct_dir": 8.52}
 {"type": "eval", "call_t": "2026-12-04T18:37:17.424888+00:00", "horizon_d": 7, "r_pct_dir": 6.34}
+{"type": "eval", "call_t": "2026-11-12T11:22:11.285017+00:00", "horizon_d": 30, "r_pct_dir": 35.12}
+{"type": "eval", "call_t": "2026-12-05T11:43:05.002446+00:00", "horizon_d": 7, "r_pct_dir": -8.04}
