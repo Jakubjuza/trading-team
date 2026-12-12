@@ -951,6 +951,37 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Kurzor i u $1M Future, Mozku a AI Labu – jiné tvary karet; podle ohlasu.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–10. 12.).
 
+## 2026-12-12 (denní běh designéra)
+
+**Nalezené prvky**
+1. Poctivý žebříček: velikost pole přímo v titulní větě vedle „vítěze“, slovo „vede“ jen při dostatečném pokrytí, datum u každého skóre na povrchu, neaktivní tabule označit datem poslední aktualizace – [AgentMarketCap: The Two-Model Leaderboard Problem (27. 7. 2026)](https://agentmarketcap.ai/blog/2026/07/27/two-model-leaderboard-problem-denominator-transparency).
+2. Žebříček se sparkline posledních týdnů a změnou se šipkou i znaménkem (ne jen barvou), každá křivka ve vlastním měřítku – [shadcn.io: Trend Sparkline Leaderboard](https://www.shadcn.io/blocks/stats-leaderboard-with-trend-spark) (bez data).
+3. Trendy UI prosinec 2026: každá animace má odpovědět „co se změnilo“, přístupnost a stavy (prázdný, chyba, načítání) navrhovat předem, adaptivní témata přes tokeny, výběrové 3D jen tam, kde pomáhá pochopení – [Mean CEO: UI Design Trends December 2026 (10. 12. 2026)](https://blog.mean.ceo/ui-design-trends-december-2026/).
+4. Motiv jen pro komponentu (`color-scheme` na prvku s vlastním pozadím, `only dark`, znovu deklarovat `color`) – [Chrome for Developers: Component-specific light/dark themes (akt. 3. 11. 2026)](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-atoms/component-specific-light-dark-theme).
+5. Katalog Modern Web Guidance (index publ. 7. 12. 2026, ~200 návodů) – mj. Highlight Text Ranges, Visually Texture Content, Ensure text readability with dynamic background colors – [Chrome for Developers: guides](https://developer.chrome.com/docs/modern-web-guidance/guides.md.txt).
+6. Přepracovaný dashboard obchodní platformy: čistší rozložení, výkon, účet a vzdělávání na jednom místě (obecné, bez detailů widgetů) – [NinjaTrader: 8 Reasons Your New Dashboard Is a Serious Upgrade (25. 3. 2026)](https://ninjatrader.com/futures/blogs/ninjatrader-dashboard-features/).
+
+**Zapojeno – 🗞️ Ve zkratce i v Žebříčku** (bod 1 + 3; splněno odložené „Ve zkratce i pro Žebříček“ z 9. 12.)
+- Nad bento souhrnem Žebříčku rámeček „Ve zkratce“ (magentový akcent čtvrti) se 2–5 větami podle zvoleného řazení:
+  - Ověření / Závěrečný test: kdo je první „z N aktivních strategií s výsledkem“ a s jakým R na obchod; když se jeho 95% interval překrývá s ostatními, věta „od dalších X se průkazně neliší“ a štítek **vede zatím**, jinak „vede průkazně“; kolik strategií má celý 95% interval nad nulou; u Ověření i u kolika papír zaostává za očekáváním (malý vzorek).
+  - Papírově: kolik z aktivních má papírové obchody a kolik je v plusu, nejlepší a nejhorší (když nikdo není v plusu, „nejblíž nule“ místo „nejvíc“), věta o vzorku pod 30 obchodů se štítkem **orientační**.
+  - Počet vyřazených, poslední řádek „Registr k D. M. RRRR · N strategií celkem. Testy jsou historie, ne slib.“ (datum jen když data mají pole `updated`; snímek publikace ho nemá) a zlaté upozornění při zpožděném registru (stejná hranice jako štítek čerstvosti).
+- Jména jsou tlačítka: klik posune na řádek strategie a dá fokus na její Profil (když je řádek skrytý filtrem, nic nepřeskočí).
+- Jen pole `status`, `backtest.oos_r/oos_t/hold_r/hold_t`, `paper.n/sum_r/mean_r`, `updated` z kolekce `strategies`; 95% interval stejný výpočet jako v Žebříčku (R ± 1,96 × R/t). Nic nového se nedopočítává.
+- Záznam 12. 12. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Žebříček“). Kolekce, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, data ze snímku publikace, `#zebricek`, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý), všechna tři řazení: bez chyb skriptu, bez vodorovného posunu; klik na jméno přesune fokus na správný řádek. Opraveno při kontrole: „Nejvíc má … (Σ −0,60 R)“, když nikdo není v plusu; jméno na mobilu se zarovnávalo na střed; datum registru by se po příchodu živých dat neobnovilo. Publikováno jako „Design 12. 12.“ (verze 65).
+
+**Zjištěno (mimo design)**: snímek Žebříčku v publikaci: všech 9 strategií s papírovými obchody je v minusu a pod očekáváním z ověření (malý vzorek, nejvýš 9 obchodů); 95% intervaly v Ověření se překrývají u všech 25 aktivních. Místní klon se opět rozcházel s `origin/main` (50 × 50), místní větev zálohována jako `backup-local-main` jen v tomto běhu.
+
+**Odloženo**
+- Sparkline v řádcích Žebříčku (bod 2) – kolekce `strategies` dál nemá časovou řadu (jen souhrn `paper`); důvod beze změny.
+- Motiv pro komponentu (bod 4) – stránka je záměrně jen tmavá; přínos až se světlým režimem.
+- Highlight API, textury, `contrast-color()` (bod 5) – hledání už zvýrazňuje `<mark>`; ostatní bez zjevného přínosu.
+- Obecné trendy (body 3, 6) – mikrointerakce s významem, stavy a 3D stránka už má.
+- „Ve zkratce“ i pro Mozek a Degentown – podle ohlasu na Žebříček.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–11. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
