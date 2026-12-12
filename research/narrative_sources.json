@@ -3,13 +3,13 @@
   "Analytici (Google News)": {
    "hit30": 72,
    "hit7": 194,
-   "n30": 164,
-   "n7": 415
+   "n30": 165,
+   "n7": 416
   },
   "Bitcoin Magazine": {
-   "hit30": 5,
+   "hit30": 6,
    "hit7": 24,
-   "n30": 19,
+   "n30": 20,
    "n7": 58
   },
   "CoinDesk": {
@@ -37,9 +37,9 @@
    "n7": 40
   },
   "Telegram @WatcherGuru": {
-   "hit30": 14,
+   "hit30": 15,
    "hit7": 51,
-   "n30": 16,
+   "n30": 17,
    "n7": 76
   },
   "Telegram @cointelegraph": {
@@ -52,7 +52,7 @@
    "hit30": 6,
    "hit7": 22,
    "n30": 7,
-   "n7": 36
+   "n7": 37
   },
   "Telegram @wublockchainenglish": {
    "hit30": 13,
