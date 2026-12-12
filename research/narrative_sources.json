@@ -3,14 +3,14 @@
   "Analytici (Google News)": {
    "hit30": 70,
    "hit7": 192,
-   "n30": 160,
+   "n30": 161,
    "n7": 411
   },
   "Bitcoin Magazine": {
    "hit30": 5,
    "hit7": 24,
    "n30": 19,
-   "n7": 56
+   "n7": 57
   },
   "CoinDesk": {
    "hit30": 27,
@@ -40,7 +40,7 @@
    "hit30": 13,
    "hit7": 49,
    "n30": 15,
-   "n7": 70
+   "n7": 71
   },
   "Telegram @cointelegraph": {
    "hit30": 9,
