@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-12T10:27:18+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-12T19:51:52+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -9,9 +9,9 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 5 | 0 | – % | – | 0 | – % | – |
-| 🔥 CoinGecko trending | 17 | 6 | 16,7 % | -27,77 % | 0 | – % | – |
-| 🤖 kandidáti AI lovce | 24 | 6 | 50,0 % | +28,31 % | 0 | – % | – |
-| 🐒 náhodná kontrola | 10 | 2 | 100,0 % | +19,49 % | 0 | – % | – |
+| 🔥 CoinGecko trending | 19 | 9 | 11,1 % | -26,84 % | 0 | – % | – |
+| 🤖 kandidáti AI lovce | 25 | 8 | 37,5 % | +12,77 % | 0 | – % | – |
+| 🐒 náhodná kontrola | 10 | 3 | 66,7 % | +0,36 % | 0 | – % | – |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
 
@@ -19,18 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| PREDICT (Predict.fun) | 3 | 0,0 | 6,0 | 3 | listing, airdrop | – |
-| BTC (Bitcoin) | 30 | 55,3 | 0,5 | 12 | etf, hack, lawsuit, upgrade | – |
-| ZEC (Zcash) | 2 | 1,3 | 1,6 | 2 | upgrade | – |
-| RUNE (THORChain) | 1 | 0,0 | 2,0 | 1 | – | – |
-| WBT (WhiteBIT Coin) | 1 | 0,0 | 2,0 | 1 | – | – |
-| WLD (Worldcoin) | 1 | 0,0 | 2,0 | 1 | – | – |
-| VET (VeChain) | 1 | 0,0 | 2,0 | 1 | – | – |
-| KCS (KuCoin) | 1 | 0,6 | 1,8 | 1 | listing | – |
-| BNB (BNB) | 1 | 0,7 | 1,4 | 1 | – | – |
-| ENA (Ethena) | 1 | 0,9 | 1,2 | 1 | partnership | – |
-| ETH (Ethereum) | 3 | 8,7 | 0,3 | 3 | – | – |
-| XRP (XRP) | 1 | 5,1 | 0,2 | 1 | – | – |
+| BTC (Bitcoin) | 24 | 53,6 | 0,5 | 12 | etf, hack | +2,3 % |
+| PONS (Pons) | 2 | 0,0 | 4,0 | 2 | listing | +28,4 % |
+| ZRO (LayerZero) | 1 | 0,1 | 2,0 | 1 | unlock | +0,7 % |
+| VET (VeChain) | 1 | 0,0 | 2,0 | 1 | – | -0,8 % |
+| FIL (Filecoin) | 1 | 0,0 | 2,0 | 1 | – | -1,5 % |
+| TAO (Bittensor) | 1 | 0,0 | 2,0 | 1 | – | +1,7 % |
+| KAS (Kaspa) | 1 | 0,0 | 2,0 | 1 | – | -4,9 % |
+| UB (Unibase) | 1 | 0,0 | 2,0 | 1 | unlock | -16,2 % |
+| DASH (Dash) | 1 | 0,0 | 2,0 | 1 | – | +0,7 % |
+| BNB (BNB) | 1 | 0,7 | 1,4 | 1 | – | +1,4 % |
+| ENA (Ethena) | 1 | 1,0 | 1,0 | 1 | partnership | +1,6 % |
+| HYPE (Hyperliquid) | 1 | 1,1 | 0,9 | 1 | – | +1,0 % |
+| XRP (XRP) | 2 | 5,1 | 0,4 | 2 | – | +1,6 % |
+| ZEC (Zcash) | 1 | 1,6 | 0,6 | 1 | – | +3,2 % |
+| CASH (CASH) | 1 | 1,7 | 0,6 | 1 | – | +0,0 % |
 
 ## Průzkum AI lovce (2026-12-12)
 
@@ -73,6 +76,8 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 ## Titulky o airdropech a unlockech (7 dní, měřeno)
 
+- unlock · ZRO · [What Is LayerZero? How ZRO Works Ahead of Its Next Token Unlock - CoinGabbar](https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0RzVFFER1N5WTdyYTFvY3EwaXprX1lxM0IzS0RUZ2lmQUhqM2k0c1lfYkxHQ0F1M3JhT3lVbHRkYkFma0ZJNnZKTmZyUmlfNGZCWUVMNjVteDc4aGx3TFRwaW1EQy1xN2dUT3hDSDZzQlVSbGZHbHk1eDdwSVljSTZaRlFYVG8?oc=5) (CoinGabbar)
+- unlock · UB · [Unibase (UB) Drops 15.90% Ahead of $27.1 Million Token Unlock - www.tokenpost.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE54SURfN1VoNXVYcERvdkd0UEdTYVZoVGs4VnhYTU1vUGtRZEVycktoNmc1NVNPN0NYd1Qwa2NPUGM1Q3pESW51dHJjWl9JUmM3VHFMWTNGMTFRUQ?oc=5) (www.tokenpost.com)
 - airdrop · nový projekt · [Jumper to Airdrop 50 Million JUMP Tokens to 7,748 Early Users - bloomingbit](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CdzAzQml0NkVldC0xNWJ6N3FlenhyQUl4R054UkhjbUF3bGpobWtIS2xPMHBINFFoQ3dic05PQnpISXhZaU1WeDJON01TbVRzSTZGWg?oc=5) (bloomingbit)
 - airdrop · PREDICT · [Predict.fun opens $PREDICT claims for Season 1 airdrop after November delay - Cryptopolitan](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qVUkyOF9fa0Y3V0liVi1ucEFyLUNEc3E5Y0xDNkVxaTZYTmgwREg5NTgycmZYOFM4eEcxMTFjV2FpalFCSXJ1V2tfLWJOb214b3V3TmR5SGxiYlc2RUVzUlQ4OFdUQ29hNFpOWFhMZ1dTdUk?oc=5) (Cryptopolitan)
 - airdrop · nový projekt · [Blazpay TGE 2027: Launch Timeline, BLAZ Unlock and Claim Process - CoinGabbar](https://news.google.com/rss/articles/CBMilwFBVV95cUxNS2FucnIwOXMydUlhaU1WdkFwRVg5SmJWNV9ORk1rR3hRWUl6RmhPR1dUMmlvTmtGamZjVXNXOHRjSnJ2TlVtUkhnck1tSTc2WWNrNXM5THRSYVI1X0xKOUozdGh6VnBsSHJCV0tPRUJuSUV6RDVXbElzdlotbTBxRWFNa2JRUXNfcXphRHFsUEU0U3dxaGtF?oc=5) (CoinGabbar)
@@ -83,8 +88,6 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 - unlock · ARB · [Arbitrum Price Forecast as the 139.2M ARB Token Unlock Nears - CoinGabbar](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xMVBXNnpmUWZXbXhhUi16c2o5VTVNdzU4czVRaU50YW12cXVKd1NwVUd3SkVHTm9IRUNDaXFwUk53WUZlQWlTMmdobWcxRFpKN2ljcXlIaHRpZV9rQVNzYTJhYw?oc=5) (CoinGabbar)
 - airdrop · nový projekt · [Predict.fun to Hold Dec. 11 TGE, Start Season 1 Airdrop - bloomingbit](https://news.google.com/rss/articles/CBMiVEFVX3lxTE91LV92Qk13ZTBpTkFjdUpuSU1HVVE5Q1RBVEtEMGc1STI3LUtONEpjc21RS1ZQeWpBb2JfT0VhZGt3aGVhYnJ3VEZ4NnFfUTNCWTZTeg?oc=5) (bloomingbit)
 - airdrop · nový projekt · [Binance Wallet Sets PREDICT TGE for Dec. 11 at 4 a.m. ET - www.tokenpost.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BVVpoakc4c0UwR2ItbzY2VjVYVFFOc2pORHdfSjlWZDk0cTFRWWJMVGhBRTl6OEpoZkVISDlIZEhaTmt4RGlIZms0Y29ndEp2ZlhEcmFZN2Q?oc=5) (www.tokenpost.com)
-- airdrop · nový projekt · [Why Do Crypto Projects Give Away Tokens? Where Launchpool and Airdrop Rewards Come From - MEXC](https://news.google.com/rss/articles/CBMif0FVX3lxTE43Rjh1UGJFdG5yN3l0V3pOczkyVF85RGZwSmt0dlplcUJGaEpyUVlGbVhFTlpWbjJ6SlloaVFzd2FjeWRoZTkwY0tMSklKeXdwamRLUms2Sk1sRHhXdkJ5SHJCZzBXTkVCN0w5QWQyaWdzcWxkY1NPMGtmWEQzUjA?oc=5) (MEXC)
-- unlock · VVV · [Venice Token: Final emissions cut lowers annual issuance to 1 million VVV - 05 Mar 2027 - TradingView](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUDRpUUQwc2M2TFdVMXFNUkN4NWVPUnRZUFZLdWFkUjJrQU9zOE5kaW01UXRINkVZeWZjWElmYzljdjZtdjZBNE9zb3htTThBMkQ3bkVBdTByanFudFNoc2JYMng2TGg1Y3VKX19vSHM5TGItU1RDWGtkR1NWSm9tTmhrUWRsb0FXRzNLMUxIaUM0QjduNGVZX05zS2NEWmlFdGxpWW11SEVlZHlkMmZ4SmtPV1JRVFozdG9BTmwwTk9pMG0zZDdsNXRzWVRMNlhfTHM2dVY4NFNuMTdRX0FpOHRn?oc=5) (TradingView)
 
 ## Supply (150 největších mincí)
 
@@ -104,8 +107,8 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): BTW 7 %, PI 11 %, 
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
 - Google News: altcoiny: ok (40)
-- Google News: airdropy: ok (27)
-- Google News: unlocky: ok (4)
+- Google News: airdropy: ok (24)
+- Google News: unlocky: ok (2)
 - Google News: partnerství: ok (40)
 - Google News: listingy: ok (40)
 - Reddit r/CryptoCurrency: chyba: HTTPError
