@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-13T08:45:39+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-13T10:28:52+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -19,32 +19,33 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| BTC (Bitcoin) | 21 | 49,0 | 0,4 | 13 | etf, hack, partnership | +2,0 % |
-| PONS (Pons) | 2 | 0,0 | 4,0 | 2 | listing | +10,3 % |
-| LINK (Chainlink) | 1 | 0,4 | 2,0 | 1 | – | +0,2 % |
-| ZRO (LayerZero) | 1 | 0,1 | 2,0 | 1 | unlock | +3,4 % |
-| UNI (Uniswap) | 1 | 0,1 | 2,0 | 1 | – | +5,5 % |
-| GENIUS (Genius) | 1 | 0,1 | 2,0 | 1 | – | -2,7 % |
-| XRP (XRP) | 3 | 5,0 | 0,6 | 2 | – | +1,5 % |
-| SOL (Solana) | 2 | 2,7 | 0,7 | 2 | hack | +0,5 % |
-| ADA (Cardano) | 1 | 0,7 | 1,4 | 1 | – | -0,1 % |
-| ETH (Ethereum) | 3 | 8,1 | 0,4 | 3 | – | +2,0 % |
-| HYPE (Hyperliquid) | 1 | 1,1 | 0,9 | 1 | – | +2,1 % |
-| ZEC (Zcash) | 1 | 1,6 | 0,6 | 1 | – | -2,1 % |
-| CASH (CASH) | 1 | 1,6 | 0,6 | 1 | – | -0,0 % |
+| BTC (Bitcoin) | 20 | 48,7 | 0,4 | 12 | etf, hack, partnership | – |
+| PONS (Pons) | 2 | 0,0 | 4,0 | 2 | listing | – |
+| LINK (Chainlink) | 1 | 0,4 | 2,0 | 1 | – | – |
+| ZRO (LayerZero) | 1 | 0,1 | 2,0 | 1 | unlock | – |
+| UNI (Uniswap) | 1 | 0,1 | 2,0 | 1 | – | – |
+| GENIUS (Genius) | 1 | 0,1 | 2,0 | 1 | – | – |
+| SOL (Solana) | 2 | 2,7 | 0,7 | 2 | hack | – |
+| ADA (Cardano) | 1 | 0,7 | 1,4 | 1 | – | – |
+| ETH (Ethereum) | 3 | 8,1 | 0,4 | 3 | – | – |
+| HYPE (Hyperliquid) | 1 | 1,1 | 0,9 | 1 | – | – |
+| XRP (XRP) | 2 | 5,1 | 0,4 | 2 | – | – |
+| ZEC (Zcash) | 1 | 1,4 | 0,7 | 1 | – | – |
+| CASH (CASH) | 1 | 1,6 | 0,6 | 1 | – | – |
 
-## Průzkum AI lovce (2026-12-12)
+## Průzkum AI lovce (2026-12-13)
 
+- **risk** BTC : Ledger 11. 12. potvrdil chybu ve starších verzích aplikace Bitcoin (Taproot, bc1p); ohroženo ≈ 52 tis. adres s ≈ 1 211 BTC (Galaxy) – [The Block – Ledger confirms flaw in older Bitcoin app versions, urges Taproot users to move funds](https://theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711)
+- **upgrade** NEAR 2026-12-14: Hlasování validátorů o protokolu v89 od 14. 12. 00:00 UTC: externí volání kontraktů (NEP-667) – peněženky bez klíče a relayeru – [Coinranking – NEAR votes December 14 on letting smart contracts accept calls](https://coinranking.com/news/near-votes-december-14-letting-smart-contracts-accept-calls)
+- **risk** AT : APRO (AT) po pákové rally ≈ +266 % (12. 12.) spadl ≈ −49 % za 24 h (CoinGecko trending #10) – [CoinMarketCap AI – Latest APRO (AT) news update](https://coinmarketcap.com/cmc-ai/apro/latest-updates/)
+- **listing** PONS 2026-12-09: PONS spuštěn ke spotovému obchodování na Robinhood Crypto (US) 9.–10. 12.; měřený nárůst zmínek 4× (scout.py) – [The Cryptonomist – Robinhood lists PONS token](https://en.cryptonomist.ch/2026/12/11/robinhood-pons-token/)
 - **risk** BTC : Fed 9. 12. zvýšil sazby na 4,00–4,25 %; CPI za listopad (10. 12.) 3,7 % r/r podle čekání, jádro 2,9 % – lednové zvýšení zůstává ve hře – [Crypto Briefing – Bitcoin gets little macro relief as inflation keeps January rate hike in play](https://cryptobriefing.com/inflation-effect-on-bitcoin/)
 - **buzz** BTC : Kvantové vyprávění dál hýbe trhem: 83 firem (Coinbase, Ripple, a16z…) se 9. 12. zavázalo k postkvantovým plánům – [The Block – Coinbase, Ripple and 81 crypto firms commit to post-quantum security](https://theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800)
-- **risk** EVAA : EVAA +80 % za 24 h (CoinGecko trending #3) bez ověřeného důvodu; páka a malý oběh – [CoinDCX – EVAA climbs 145 % in a week while bitcoin falls](https://coindcx.com/blog/news/evaa-climbs-145-in-a-week-while-bitcoin-falls)
-- **unlock** RAIN 2026-12-12: Velký unlock RAIN ≈ 5,08 % oběžné supply (≈ 74 M$) dnes 12. 12. – [KuCoin – Crypto daily market report 11. 12. 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026)
 - **unlock** SAHARA 2026-12-26: Velký unlock: první cliff týmu 26. 12. – ≥ 416 mil. SAHARA (≈ 9,3 % oběžné supply), pak měsíčně od ledna 2027 – [Sahara AI – $SAHARA Token Unlock and Lockup Calendar](https://saharaai.com/blog/sahara-token-unlock-and-lockup-calendar)
 - **unlock** XDC 2027-01-01: Velký unlock 841,18 mil. XDC (4,22 % oběžné supply, ≈ 20,4 M$) 1. 1. 2027 pro zakladatele, tým a ekosystém – [DefiLlama – XDC Network unlocks](https://defillama.com/unlocks/xdc-network)
 - **unlock** ADI 2027-01-09: Velký měsíční unlock ≈ 11,44 mil. ADI (≈ 1,1 % celkové supply, ≈ 80 M$) 9. 1. 2027 – [Tokenomics.com – ADI Chain unlocks](https://app.tokenomics.com/tokenomics/adi-chain/unlocks)
 - **unlock** STABLE 2027-01-07: Unlock STABLE ≈ 4,94 % oběžné supply (≈ 14,1 M$) 7. 1. 2027 – [TokenToria – unlock calendar](https://tokentoria.com/en/unlocks/)
 - **unlock** GRAM 2027-01-05: Měsíční unlock ≈ 36,6 mil. GRAM (≈ 1,2–1,3 % oběhu, ≈ 27–35 M$) z TON Believers Fund – datum se liší (23. 12. vs. 5. 1.) – [Bitrue – GRAM token unlock](https://www.bitrue.com/blog/gram-token-unlock)
-- **listing** PREDICT : PREDICT: TGE a listing 11. 12. na Binance (seed tag, USDT/USDC, bez TRY) a KuCoin po 42denním odkladu; airdrop sezóny 1 otevřen – [Bitcoinist – KuCoin lists PREDICT after Binance's 42-day delay](https://bitcoinist.com/kucoin-predict-token-listing)
 - **risk** BTC 2026-12-14: Coinbase přesouvá úschovu na jednorázové klíče: UTXO sítě od 14. 12., Prime Vault BTC od 16. 12., ETH/USDC/XRP/ERC-20 od 6. 1. 2027 – [Crowdfund Insider – Coinbase quantum-resistant bitcoin custody rollout](https://www.crowdfundinsider.com/2026/12/329053-coinbases-quantum-resistant-bitcoin-custody-rollout-signals-series-of-large-digital-asset-on-chain-transfers/)
 - **risk** WAVES 2027-01-11: Upbit 11. 1. 2027 (06:00 UTC) končí obchodování WAVES (KRW i BTC trh) kvůli nevyřešenému bezpečnostnímu incidentu – [CoinGabbar – Upbit WAVES delisting, trading ends January 11](https://www.coingabbar.com/en/upbit-waves-delisting-trading-ends-january-11-2027)
 - **risk** Hylo (Solana) – exploit hyUSD : Exploit Hylo 11. 12.: spáleno 9,86 mil. hyUSD z Earn Poolu, útočník ≈ 5,19 M$; nabídnuta 10% bounty – [Coinspectator – Hylo offers 10 % bounty after exploit](https://coinspectator.com/cryptonews/2026/12/12/hylo-offers-10-bounty-after-exploit-burns-9-86m-hyusd/)
@@ -54,7 +55,6 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 - **unlock** IRYS 2026-12-25: Velký unlock ≈ 120,5 mil. IRYS (≈ 6 % oběžné supply, ≈ 2 M$) pro tým a investory – [CoinGabbar – December 2026 token unlocks: selling pressure](https://www.coingabbar.com/en/december-2026-token-unlocks-altcoins-selling-pressure)
 - **unlock** FF 2026-12-29: Velký měsíční unlock ≈ 203 mil. FF (≈ 20 M$) 29. 12.; listopadová tranše 210 mil. = ≈ 6 % oběhu – [Infopovod – Token unlocks December 2026](https://infopovod.org/crypto/en/token-unlocks-december-2026/)
 - **unlock** MON 2026-12-24: Unlock 992 mil. MON (1,46 % uvolněné supply, ≈ 7,8 M$) pro tým, investory a treasury Category Labs – [Tokenomist – Monad](https://tokenomist.ai/monad)
-- **risk** GLMR 2026-12-22: Binance 22. 12. (03:00 UTC) stahuje GLMR, GNS, HEI a MOVR ze spotu – [FX News Group – Binance to delist GLMR, GNS, HEI, MOVR](https://fxnewsgroup.com/forex-news/cryptocurrency/binance-to-delist-glmr-gns-hei-movr/)
 
 ## 🎟️ Pre-market a pre-IPO × skutečnost
 
@@ -62,7 +62,7 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 | aktivum | burza | kotace | reference | prémie | stav | po listingu |
 |---|---|---|---|---:|---|---|
-| Predict.fun (PREDICT) (token) | Aspecta Pre-Market (V3) | 1.1 USD za token (≈ FDV 1,1 mld. $ při 1 mld. supply) | 0.692 USD za token (listing_price) | +59 % | listováno | Kotace 1,10 $ = konec listopadu (rg.org); pre-market start říjen při FDV 800 M$, vrchol ≈ 1,90 $ 28. 10. Debut 0,692 $ (−37 % pod pre-marketem), ≈ 15 h po startu 0,894 $ (scout.py/CoinGecko). Poslední kotaci pre-marketu těsně před TGE jsem neviděl. |
+| Predict.fun (PREDICT) (token) | Aspecta Pre-Market (V3) | 1.1 USD za token (≈ FDV 1,1 mld. $ při 1 mld. supply) | 0.692 USD za token (listing_price) | +59 % | listováno | Kotace 1,10 $ = konec listopadu (rg.org); pre-market start říjen při FDV 800 M$, vrchol ≈ 1,90 $ 28. 10. Debut 0,692 $ (−37 % pod pre-marketem), ≈ 15 h po startu 0,894 $ (scout.py/CoinGecko). Poslední kotaci pre-marketu těsně před TGE jsem neviděl. ≈ 1 den po debutu 0,82 $ (−25 % pod pre-marketem 1,10 $, +18 % nad debutem), 7 dní −19,6 %, oběh 160 mil. (16 %), MC ≈ 131 M$ (DropsTab, jeden zdroj). |
 | Anthropic (ANT) (ipo) | MEXC ANTUSDT Pre-IPO Futures | 100.6 USD za akcii (po rebase 17. 11.) | 83.0 USD za akcii (ipo_price) | +21 % | listováno | Kotace 100,60 $ v 02:50 UTC 19. 11. (před prvním obchodem). Perp zavřel 1. den na 98,33 $ (+18 % nad IPO), ≈ 1 % od uzávěru akcie 97,17 $. Po 7 dnech cenu kontraktu nemám; akcie 24. 11. pod 83 $, 27. 11. uzávěr 91,88 $. |
 | Anthropic (ANT) (ipo) | Bybit ANTHROPICUSDT → ANTUSDT Pre-IPO perpetual | 1340.0 USD za 1/1 000 000 000 odhadované tržní kapitalizace (≈ implikovaná valuace v mld. $) | 83.0 USD za akcii (ipo_price) | nesrovnatelné | listováno | Nesrovnatelné – jiná jednotka (1 340 = ≈ 1,34 bil. $ valuace, ne cena akcie). Kotaci Bybitu po rebase a po listingu jsem nenašel. |
 | Anthropic (ANT) (ipo) | Hyperliquid – trade.xyz xyz:ANT (HIP-3) | 110.48 USD za akcii třídy A | 83.0 USD za akcii (ipo_price) | +33 % | listováno | Kotace 110,48 $ v ≈ 16:44 UTC 19. 11., o 0,91 % pod otevírací cenou akcie 111,50 $. 11. 11. mark 103,93 $ (+33 % nad horní hranici rozpětí 78 $). Cenu kontraktu po 1 a 7 dnech nemám; akcie zavřela 1. den 97,17 $, 27. 11. 91,88 $. |

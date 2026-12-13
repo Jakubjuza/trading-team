@@ -1,17 +1,109 @@
 {
- "updated": "2026-12-12T10:27:01+00:00",
+ "updated": "2026-12-13T10:28:37+00:00",
  "items": [
+  {
+   "kind": "risk",
+   "coin": "BTC",
+   "name": "Ledger – chyba Taproot v aplikaci Bitcoin",
+   "date": null,
+   "title": "Ledger 11. 12. potvrdil chybu ve starších verzích aplikace Bitcoin (Taproot, bc1p); ohroženo ≈ 52 tis. adres s ≈ 1 211 BTC (Galaxy)",
+   "detail": "Oprava ve verzi 2.6.0 (listopad 2026), starší verze zasažené. 1.–10. 12. vyprázdněno 22 Taproot adres (≈ 1,1–1,19 BTC). Ledger radí aktualizovat a přesunout prostředky z ohrožených Taproot adres; seed fráze ani jiné typy adres se netýká. Navazuje na kvantové/bezpečnostní vyprávění kolem BTC.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "neutral",
+   "priced_in": "Ohrožená částka ≈ 1 211 BTC je proti trhu malá; dopad spíš na náladu než na nabídku. Přímý vliv na cenu nevím.",
+   "sources": [
+    {
+     "title": "The Block – Ledger confirms flaw in older Bitcoin app versions, urges Taproot users to move funds",
+     "url": "https://theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711"
+    },
+    {
+     "title": "Crypto Briefing – Ledger ties about one bitcoin to potential exploit of Taproot flaw",
+     "url": "https://cryptobriefing.com/ledger-one-bitcoin-taproot-exploit/"
+    },
+    {
+     "title": "Cointelegraph – Ledger Bitcoin Taproot flaw patched in November",
+     "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november"
+    }
+   ],
+   "confidence": "ověřeno"
+  },
+  {
+   "kind": "upgrade",
+   "coin": "NEAR",
+   "name": "NEAR – protokol v89 (nearcore 2.15.0)",
+   "date": "2026-12-14",
+   "title": "Hlasování validátorů o protokolu v89 od 14. 12. 00:00 UTC: externí volání kontraktů (NEP-667) – peněženky bez klíče a relayeru",
+   "detail": "Při úspěchu v jedné epoše aktivace ≈ 7–14 h po jejím konci. Kontrakt v metodě __external_call rozhodne o přijetí a platí z vlastního zůstatku (limit 20 Tgas, 20 KiB). Uzly potřebují nearcore 2.15.0. Na pozadí: Fidelity S-1 na NEAR ETF (4. 12.), NEAR na CoinGecko trending #3 (13. 12.).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "neutral",
+   "priced_in": "NEAR 13. 12. ≈ 2,52 $, −1 % za 24 h (scout.py/CoinGecko); technický upgrade bez dopadu na supply.",
+   "sources": [
+    {
+     "title": "Coinranking – NEAR votes December 14 on letting smart contracts accept calls",
+     "url": "https://coinranking.com/news/near-votes-december-14-letting-smart-contracts-accept-calls"
+    }
+   ],
+   "confidence": "jeden zdroj"
+  },
+  {
+   "kind": "risk",
+   "coin": "AT",
+   "name": "APRO",
+   "date": null,
+   "title": "APRO (AT) po pákové rally ≈ +266 % (12. 12.) spadl ≈ −49 % za 24 h (CoinGecko trending #10)",
+   "detail": "TokenPost (přes CMC AI): otevřený zájem +1 083 % na ≈ 52 M$, likvidace shortů ≈ 5,7 M$. Konkrétní důvod pádu jsem v žádném zdroji nenašel. Typický vzorec squeeze a návratu – riziko pro kohokoli, kdo honí trending.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "bear",
+   "priced_in": "13. 12. ≈ 0,078 $ (−49 % za 24 h, scout.py/CoinGecko trending).",
+   "sources": [
+    {
+     "title": "CoinMarketCap AI – Latest APRO (AT) news update",
+     "url": "https://coinmarketcap.com/cmc-ai/apro/latest-updates/"
+    },
+    {
+     "title": "CoinGecko – APRO",
+     "url": "https://www.coingecko.com/en/coins/apro"
+    }
+   ],
+   "confidence": "jeden zdroj"
+  },
+  {
+   "kind": "listing",
+   "coin": "PONS",
+   "name": "Pons (launchpad na Robinhood Chain)",
+   "date": "2026-12-09",
+   "title": "PONS spuštěn ke spotovému obchodování na Robinhood Crypto (US) 9.–10. 12.; měřený nárůst zmínek 4× (scout.py)",
+   "detail": "Pons potvrdil dostupnost na Robinhood 9. 12. (@ponsdotfamily). Token launchpadu meme coinů na Robinhood Chain, podle Decryptu +18 000 % od července. Titulky 12. 12.: PONS po listingu klesl (Pluang), příjmy protokolu −97 % (TokenPost).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "13. 12. ≈ 0,148 $, +10 % za 24 h, +70 % za 7 dní (scout.py/CoinGecko), CoinGecko trending #7. Listing už v ceně; rozpor mezi růstem ceny a poklesem příjmů.",
+   "sources": [
+    {
+     "title": "The Cryptonomist – Robinhood lists PONS token",
+     "url": "https://en.cryptonomist.ch/2026/12/11/robinhood-pons-token/"
+    },
+    {
+     "title": "Decrypt – What is Pons? Robinhood Chain meme coin factory token up 18,000% since July",
+     "url": "https://decrypt.co/377349/pons-robinhood-chain-meme-coin-token-factory"
+    }
+   ],
+   "confidence": "ověřeno"
+  },
   {
    "kind": "risk",
    "coin": "BTC",
    "name": "Fed zvýšil sazby, CPI za listopad",
    "date": null,
    "title": "Fed 9. 12. zvýšil sazby na 4,00–4,25 %; CPI za listopad (10. 12.) 3,7 % r/r podle čekání, jádro 2,9 % – lednové zvýšení zůstává ve hře",
-   "detail": "CPI −0,1 % m/m (po +0,4 a +0,6 %), jádro +0,2 % m/m. BTC po CPI pod 48 tis. $ (Crypto Briefing), 11. 12. 00:00 UTC 46,9 tis. $ (−7 % za den, KuCoin). Medián dot plotu na 2027 4,625 %. Další týden: PPI 15. 12. (13:30 UTC), ECB a BoE 17. 12., BoJ 18. 12. Fear & Greed 5 (The Crypto Desk 11. 12.).",
+   "detail": "CPI −0,1 % m/m (po +0,4 a +0,6 %), jádro +0,2 % m/m. BTC po CPI pod 48 tis. $ (Crypto Briefing), 11. 12. 00:00 UTC 46,9 tis. $ (−7 % za den, KuCoin). Medián dot plotu na 2027 4,625 %. Další týden: PPI 15. 12. (13:30 UTC), ECB a BoE 17. 12., BoJ 18. 12. Fear & Greed 5 (The Crypto Desk 11. 12.). Další: BoJ 17.–18. 12. – Kyodo: zvýšení z 1,25 na 1,5 %, v listopadovém průzkumu Reuters to čekalo 61 ze 71 ekonomů; riziko odvinutí jenového carry trade (edgeX/Blockonomi 6. 12.).",
    "size_pct": null,
    "size_usd": null,
    "impact": "bear",
-   "priced_in": "Zvýšení naceněné (FedWatch ≈ 95 %); CPI bez překvapení, trh reagoval poklesem. BTC 12. 12. ≈ 46,9–47,6 tis. $ v úzkém víkendovém pásmu; 9 týdnů v řadě dolů. ETF BTC: 6 týdnů odlivů ≈ 7,8 mld. $ do 4. 12.",
+   "priced_in": "Zvýšení naceněné (FedWatch ≈ 95 %); CPI bez překvapení, trh reagoval poklesem. BTC 12. 12. ≈ 46,9–47,6 tis. $ v úzkém víkendovém pásmu; 9 týdnů v řadě dolů. ETF BTC: 6 týdnů odlivů ≈ 7,8 mld. $ do 4. 12. O víkendu odraz: BTC 12. 12. zpět nad 48 tis. $ přes odliv ETF 197 M$ (CryptoTicker); 13. 12. ≈ 48,4 tis. $, +11,5 % za 7 dní (scout.py/CoinGecko); 9 týdnů v řadě dolů.",
    "sources": [
     {
      "title": "Crypto Briefing – Bitcoin gets little macro relief as inflation keeps January rate hike in play",
@@ -32,6 +124,14 @@
     {
      "title": "StockAnalysis – Bitcoin ETFs lost $1.8B, $7.8B outflows over 6 weeks",
      "url": "https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026"
+    },
+    {
+     "title": "edgeX/Blockonomi – Bank of Japan rate hike to 1.5% puts Bitcoin and yen in focus",
+     "url": "https://pro.edgex.exchange/en-US/news/article/bank-of-japan-rate-hike-1-5-december"
+    },
+    {
+     "title": "CryptoTicker – archiv 12.–13. 12. (Bitcoin climbs back above $48,000; $197M ETF outflow)",
+     "url": "https://cryptoticker.io/en/crypto-news/archiv/2026/12/"
     }
    ],
    "confidence": "ověřeno"
@@ -70,48 +170,6 @@
     }
    ],
    "confidence": "ověřeno"
-  },
-  {
-   "kind": "risk",
-   "coin": "EVAA",
-   "name": "EVAA Protocol (TON)",
-   "date": null,
-   "title": "EVAA +80 % za 24 h (CoinGecko trending #3) bez ověřeného důvodu; páka a malý oběh",
-   "detail": "Třetí prudký nárůst od července. V oběhu jen ≈ 13–36 % z 50 mil. (zdroje se liší), TVL ≈ 6,7 M$ a klesá (−92 % od vrcholu), open interest perpů ≈ 154 M$ – víc než tržní kapitalizace; objem ≈ 1,8× tržní kapitalizace. Žádný listing ani partnerství nenalezeno.",
-   "size_pct": null,
-   "size_usd": null,
-   "impact": "unclear",
-   "priced_in": "12. 12. stále CoinGecko trending #3, +55 % za 24 h (scout.py). Pohyb tažený derivátovou pákou, ne fundamentem (CoinDCX, CoinStats). Hrozí squeeze oběma směry.",
-   "sources": [
-    {
-     "title": "CoinDCX – EVAA climbs 145 % in a week while bitcoin falls",
-     "url": "https://coindcx.com/blog/news/evaa-climbs-145-in-a-week-while-bitcoin-falls"
-    },
-    {
-     "title": "CoinStats – Why EVAA jumped as TVL fell",
-     "url": "https://coinstats.app/news/17ad97d2e38003f073ada5d88fdd967b70f949a601e26764afa3f3db893c679a_What-Is-EVAA-Protocol-Why-the-Token-Jumped-as-TVL-Fell/"
-    }
-   ],
-   "confidence": "ověřeno"
-  },
-  {
-   "kind": "unlock",
-   "coin": "RAIN",
-   "name": "Rain",
-   "date": "2026-12-12",
-   "title": "Velký unlock RAIN ≈ 5,08 % oběžné supply (≈ 74 M$) dnes 12. 12.",
-   "detail": "KuCoin denní report 11. 12. uvádí 12. 12.; dřívější kalendáře měly 10. nebo 12. 12. Počet tokenů a příjemce jsem neviděl.",
-   "size_pct": 5.08,
-   "size_usd": 74230000,
-   "impact": "bear",
-   "priced_in": "nevím",
-   "sources": [
-    {
-     "title": "KuCoin – Crypto daily market report 11. 12. 2026",
-     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026"
-    }
-   ],
-   "confidence": "jeden zdroj (datum dříve sporné)"
   },
   {
    "kind": "unlock",
@@ -235,37 +293,6 @@
     }
    ],
    "confidence": "zdroje se liší (datum)"
-  },
-  {
-   "kind": "listing",
-   "coin": "PREDICT",
-   "name": "Predict.fun",
-   "date": null,
-   "title": "PREDICT: TGE a listing 11. 12. na Binance (seed tag, USDT/USDC, bez TRY) a KuCoin po 42denním odkladu; airdrop sezóny 1 otevřen",
-   "detail": "Supply 1 mld., 16 % odemčeno při TGE, airdrop 70 mil. (7 %). Okamžitý claim jen 35 % alokace (zbytek propadne), jinak vesting 12 měsíců. Start ≈ 0,692 $ (FDV ≈ 692 M$, krátce 0,805 $). Výběry z KuCoin od 12. 12. Měřeno scout.py: zmínky 6× nad průměrem, trending #4, cena ≈ 0,89 $. Pozor na falešné claim stránky.",
-   "size_pct": null,
-   "size_usd": null,
-   "impact": "unclear",
-   "priced_in": "Pre-market (Aspecta) koncem listopadu ≈ 1,10 $ – debut výrazně pod ním (viz pre-market). Polymarket 10. 12.: 47 % na FDV > 800 M$ den po startu.",
-   "sources": [
-    {
-     "title": "Bitcoinist – KuCoin lists PREDICT after Binance's 42-day delay",
-     "url": "https://bitcoinist.com/kucoin-predict-token-listing"
-    },
-    {
-     "title": "Hokanews – Binance reschedules Predict.fun listing, removes TRY pair",
-     "url": "https://www.hokanews.com/2026/12/binance-reschedules-predictfun-listing.html"
-    },
-    {
-     "title": "KuCoin – PREDICT launches with initial price $0.692",
-     "url": "https://www.kucoin.com/news/flash/predict-chain-launches-with-initial-price-of-0-692"
-    },
-    {
-     "title": "KuCoin Insight – Predict.fun airdrop 35 % instant claim",
-     "url": "https://www.kucoin.com/news/insight/PREDICT/6b1ba12947200b0007aa806c"
-    }
-   ],
-   "confidence": "ověřeno"
   },
   {
    "kind": "risk",
@@ -642,64 +669,6 @@
     }
    ],
    "confidence": "jeden zdroj"
-  },
-  {
-   "kind": "unlock",
-   "coin": "UB",
-   "name": "Unibase",
-   "date": "2026-12-12",
-   "title": "Velký unlock 312,5 mil. UB (5,88 % uvolněné supply ≈ 12,5 % oběžné, ≈ 27 M$)",
-   "detail": "Tokenomist: komunita, treasury, tým a poradci, ekosystém. % oběžné je můj výpočet z 2,5 mld. UB; Tokenomist má rozpor (uvolněno 5,31 mld.).",
-   "size_pct": 5.88,
-   "size_usd": 26680000,
-   "impact": "bear",
-   "priced_in": "nevím",
-   "sources": [
-    {
-     "title": "Tokenomist – Unibase",
-     "url": "https://tokenomist.ai/unibase"
-    },
-    {
-     "title": "Wisevoter – Six crypto projects to unlock $69.8M",
-     "url": "https://wisevoter.com/world/2026/12/06/crypto-token-unlocks-december-2026"
-    }
-   ],
-   "confidence": "ověřeno (datum, počet); % oběžné dopočteno"
-  },
-  {
-   "kind": "unlock",
-   "coin": "M",
-   "name": "MemeCore",
-   "date": "2026-12-12",
-   "title": "Velký unlock 56,11 mil. M (2,03 % uvolněné ≈ 2,4 % oběžné supply, ≈ 28–30 M$)",
-   "detail": "Tokenomist: komunita, investoři, nadace, tým. Jiné kalendáře mají jiné datum (Infopovod 2. 12., TokenToria/DefiLlama 1. 1. 2027). KuCoin 8. 12. uvádí také 12. 12. (2,03 %, ≈ 29,8 M$). TokenToria má další tranši 1. 1. 2027 (2,43 % oběžné, ≈ 30 M$).",
-   "size_pct": 2.03,
-   "size_usd": 27930000,
-   "impact": "bear",
-   "priced_in": "nevím",
-   "sources": [
-    {
-     "title": "Tokenomist – MemeCore",
-     "url": "https://tokenomist.ai/memecore"
-    },
-    {
-     "title": "Phemex – Major token unlocks next week",
-     "url": "https://phemex.com/news/article/major-token-unlocks-set-for-next-week-memecore-leads-with-298m-release-105802"
-    },
-    {
-     "title": "TokenToria – MemeCore",
-     "url": "https://tokentoria.com/en/unlocks/memecore/"
-    },
-    {
-     "title": "KuCoin – Daily Market Report 8. 12.",
-     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026?lang=en_US"
-    },
-    {
-     "title": "TokenToria – unlock calendar",
-     "url": "https://tokentoria.com/en/unlocks/"
-    }
-   ],
-   "confidence": "zdroje se liší (datum)"
   },
   {
    "kind": "unlock",
@@ -1352,7 +1321,7 @@
    "outcome": {
     "after_1d": 0.894,
     "after_7d": null,
-    "note": "Kotace 1,10 $ = konec listopadu (rg.org); pre-market start říjen při FDV 800 M$, vrchol ≈ 1,90 $ 28. 10. Debut 0,692 $ (−37 % pod pre-marketem), ≈ 15 h po startu 0,894 $ (scout.py/CoinGecko). Poslední kotaci pre-marketu těsně před TGE jsem neviděl.",
+    "note": "Kotace 1,10 $ = konec listopadu (rg.org); pre-market start říjen při FDV 800 M$, vrchol ≈ 1,90 $ 28. 10. Debut 0,692 $ (−37 % pod pre-marketem), ≈ 15 h po startu 0,894 $ (scout.py/CoinGecko). Poslední kotaci pre-marketu těsně před TGE jsem neviděl. ≈ 1 den po debutu 0,82 $ (−25 % pod pre-marketem 1,10 $, +18 % nad debutem), 7 dní −19,6 %, oběh 160 mil. (16 %), MC ≈ 131 M$ (DropsTab, jeden zdroj).",
     "source": "https://www.coingecko.com/en/coins/predict-fun"
    },
    "risks": "Jednotka jen odvozena z FDV; kotace stará ≈ 2 týdny; tenký pool, riziko nedodání shortů, posunutí TGE (listing odložen o 42 dní).",
@@ -1368,6 +1337,10 @@
     {
      "title": "KuCoin – PREDICT launches with initial price $0.692",
      "url": "https://www.kucoin.com/news/flash/predict-chain-launches-with-initial-price-of-0-692"
+    },
+    {
+     "title": "DropsTab – Predict.fun (PREDICT)",
+     "url": "https://dropstab.com/id/coins/predict-fun"
     }
    ]
   },
@@ -1705,5 +1678,5 @@
    ]
   }
  ],
- "notes": "Běh 12. 12. Ověřeno: CPI za listopad 3,7 % r/r (podle čekání), návrh Cosmos 1063 schválen (67,7 % pro). Smazáno: položka o krádežích přes Optimizely/BGP (listopad, bez nové informace). Ve watch nahrazeny UB, ENA a EVAA (scout.py je měří dál) za SAHARA, PREDICT a XDC. Neověřeno: přesná částka SAHARA v USD (trackery 0,7–1,8 M$ vs. ≥ 416 mil. tokenů); FF, XPL – TokenToria uvádí výrazně menší % než jiné kalendáře; datum GRAM (23. 12. vs. 5. 1.); Caldera ERA 17. 12. (TokenToria projekce 41 % oběhu vs. DropsTab ≈ 16 %, ≈ 1 M$) – nezapsáno; RAIN jen jeden zdroj; poslední kotace PREDICT pre-marketu před TGE; Ledger Taproot – jen The Crypto Desk podle Galaxy, Ledger nepotvrdil. Mimo 30 dní: ONDO 18. 1., DBR 16. 1., Coinbase 100 % BTC ≈ 19. 1. Pod hranicí: XRP escrow 1. 1. (1,57 %, rutina), Q 2. 1. (5,12 %, ≈ 13 M$, projekce). Reddit přímo nečten (vyhledávání nevrací aktuální vlákna). Žádná nová ETF rozhodnutí SEC do 15. 1. (jen GraniteShares 3× ETF k 31. 12.)."
+ "notes": "Běh 13. 12. Nové: Ledger Taproot potvrzen (The Block, Crypto Briefing, Cointelegraph – minule jen jeden zdroj), hlasování NEAR v89 od 14. 12., listing PONS na Robinhood, pád APRO (AT) po squeeze, BoJ 18. 12. doplněna do makro položky, PREDICT ≈ 1 den po TGE 0,82 $. Smazáno (prošlé/bez nové informace): unlocky RAIN, UB a M (12. 12.), listing PREDICT (11. 12., dál ve watch a pre-marketu), EVAA. Watch beze změny (8). Neověřeno: důvod pádu AT (jen CMC AI souhrn, rozporná čísla); NEAR v89 jen jeden zdroj; Tokenomist digest 14.–20. 12. ještě nevyšel; nové TGE s pevným datem do 12. 1. jsem nenašel (Variational, GenLayer, Wire – jen Q4/prosinec bez data); nová pre-IPO/pre-market kotace s ověřenou specifikací nenalezena. Některé stránky (CryptoTicker články o ETF odlivu a XRPL 3.5.0) se nepodařilo otevřít – použity jen titulky z archivu. Reddit přímo nečten. Starší body z minulých běhů (SAHARA USD, GRAM datum, FF/XPL %) stále neověřeny."
 }
