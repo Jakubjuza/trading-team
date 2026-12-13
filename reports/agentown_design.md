@@ -982,6 +982,31 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - „Ve zkratce“ i pro Mozek a Degentown – podle ohlasu na Žebříček.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–11. 12.).
 
+## 2026-12-13 (denní běh designéra)
+
+**Nalezené prvky**
+1. Responzivní tabulky: posuvný rámeček jako pojmenovaná oblast (`role="region"`, `tabindex="0"`, `aria-labelledby`), přilepené záhlaví i první sloupec s vlastním pozadím, pod určitou šířkou kontejneru (`@container`, ne `@media`) řádky jako bloky, záhlaví skryté a popisky sloupců v `::before` – [Chrome for Developers: Responsive tables](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-atoms/responsive-table) (bez data), starší základ [Smashing Magazine: Accessible front-end patterns for responsive tables (12/2022)](https://smashingmagazine.com/2022/12/accessible-front-end-patterns-responsive-tables-part1).
+2. WebMCP: stránka nabídne agentům v prohlížeči vlastní nástroje (`document.modelContext.registerTool`, `readOnlyHint`, `consequentialHint`) – [Chrome for Developers: WebMCP (publ. 18. 5. 2026, akt. 7. 10. 2026)](https://developer.chrome.com/docs/ai/webmcp), [Agentic JavaScript tools](https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/agentic-javascript-tools) (bez data; origin trial od Chrome 149).
+3. Žebříček s pohybem pořadí slovy („Up 4“, „7 to 3“, „Level“, štítek „New“), význam nikdy jen barvou – [shadcn.io: Stats leaderboard with delta](https://www.shadcn.io/blocks/stats-leaderboard-with-delta) (bez data).
+4. Mobilní dashboardy 2026: méně pevných lišt, gesta, přístupnost a nastavitelná velikost písma – [Speculative Chic: Modern dashboard design trends for mobile apps in 2026 (6. 4. 2026)](https://speculativechic.com/modern-dashboard-design-trends-for-mobile-apps-in-2026/).
+
+**Zapojeno – 📱 tabulky Degentownu a Draft City jako karty na mobilu** (bod 1)
+- 8 tabulek (Degentown: Páska obchodů, Nové coiny, Velrybí věž, Co se město naučilo; Draft City: O čem se mluví, Pre-market a pre-IPO, Umí lovec víc než náhoda?, Poslední kandidáti): když je rámeček užší než 520 px, záhlaví zmizí a každý řádek je karta – první sloupec jako nadpis karty, ostatní hodnoty vpravo s popiskem sloupce vlevo; buňky s poznámkou (např. mince + důvod) pod sebou. Na mobilu 375 px dřív 5 tabulek přetékalo do strany (až 770 px v rámečku 341 px), teď žádná.
+- Na širším displeji zůstává tabulka; první sloupec se při posunu do strany drží vlevo (s pozadím).
+- Rámeček tabulky je pojmenovaná oblast podle nadpisu sekce, jde na něj Tab a posouvat šipkami, obrys v barvě čtvrti.
+- Jen vzhled: malý skript doplní buňkám `data-l` z textu záhlaví (i po každém překreslení, přes `MutationObserver`); render, data, kolekce `degen` a `scout`, capabilities, čtvrti, odkazy i 3D město beze změny. Záznam 13. 12. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Degentown“).
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, data ze snímku publikace, `#degentown` a `#draft-city`, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu (jen zablokovaná písma, stejně jako původní verze), bez vodorovného posunu stránky ani tabulek; všech 8 rámečků má roli a název podle nadpisu. Opraveno při kontrole: v kartě se název mince s poznámkou lámal po písmenech. Publikováno jako „Design 13. 12.“ (verze 66).
+
+**Zjištěno (mimo design)**: místní klon se opět rozcházel s `origin/main` (50 × 50 commitů automatů); místní větev zálohována jen v tomto běhu, práce na `origin/main`.
+
+**Odloženo**
+- WebMCP nástroje pro agenty (bod 2) – zatím origin trial s tokenem a Agentown běží v cizím rámu claude.ai, kam agent bez `allow="tools"` nedosáhne; vrátit se, až bude stabilní. Pro město tvůrců agentů by dával smysl jen čtecí nástroj (žebříček, účty), nikdy zápis.
+- Pohyb pořadí slovy (bod 3) – ▲▼ „Od minulé návštěvy“ už v Žebříčku je; doplnit slovní popis až s historií pořadí v datech.
+- Obecné mobilní trendy (bod 4) – bez konkrétní změny; gesta a schovávání lišt už zváženo 9. 12.
+- Kartový vzhled i pro „Rok po roku“ (teplotní mapa let, smysl má jako mřížka) a porovnání strategií (sloupce = strategie).
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–12. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
