@@ -136,7 +136,13 @@ Pravidla:
   na 300 otázkách z regulovaného predikčního trhu Kalshi (výsledky po datu znalostí modelů): přehnaná jistota u všech, nejlepší
   ECE 0,120, kladné Brier skill skóre (lepší než základní četnost) jen u 1 modelu, modely s rozšířeným uvažováním kalibrované
   nebyly lépe – [Nel, KalshiBench, arXiv 2512.16030](https://arxiv.org/abs/2512.16030) (preprint jednoho autora, jen abstrakt;
-  ne finanční trhy). Srovnání: ✅ obdobně u nás statistický model P(T1) – Brier 0,213 vs. 0,2069 bez modelu (donchian_1d),
+  ne finanční trhy). Doplněno 13. 12. 2026: **živé benchmarky bez kontaminace dat – obecná „inteligence“ modelu se
+  nepřenáší do obchodování**: AI-Trader (6 LLM, US akcie, A-akcie a krypto, více frekvencí) – většina agentů slabé výnosy
+  a slabé řízení rizika, robustnost napříč trhy určuje řízení rizika – [Fan et al., arXiv 2512.10971](https://arxiv.org/abs/2512.10971);
+  LiveTradeBench (21 LLM, 50 dní živě, US akcie a Polymarket) – vysoké skóre LMArena nepředpovídá lepší obchodní výsledky –
+  [Yu, Li, You, arXiv 2511.03628](https://arxiv.org/abs/2511.03628) (oba preprinty, otevřen jen abstrakt, čísla výnosů neověřena).
+  Pro desk: lepší/novější model agentů nepovažovat za zlepšení desku bez prospektivního měření (H12, H19).
+  Srovnání: ✅ obdobně u nás statistický model P(T1) – Brier 0,213 vs. 0,2069 bez modelu (donchian_1d),
   0,1909 vs. 0,1875 (pullback_1d), předpověď P(T1) nadsazená o 4 p. b. – `reports/probabilities.md`. Pro desk: P(short)/P(long)
   head-tradera a JISTOTU oddělení měřit proti základní četnosti → H19.
 - **Parametrická „look-ahead“ předpojatost LLM** – model s trénovacími daty obsahujícími testované události „zná“ výsledky;
@@ -154,6 +160,12 @@ Pravidla:
   v reálném čase využít kvůli strukturální nestabilitě – [Cederburg, O'Doherty, Wang, Yan, JFE 138(1) 2020, s. 95–117](https://ideas.repec.org/a/eee/jfinec/v138y2020i1p95-117.html)
   (otevřen abstrakt; akcie, ne krypto). Pro desk: přínos škálování v 🧭 Ensemble nebrat jako samozřejmost – H13 rozhodne,
   a to jen s parametrem škálování zvoleným předem (bez ladění na historii).
+  Doplněno 13. 12. 2026: **výsledek time-series momenta (Moskowitz, Ooi, Pedersen 2012) táhne hlavně škálování volatilitou;
+  bez něj mají TSMOM a „kup a drž“ podobný kumulativní výnos a statisticky nerozlišitelnou alfu** (většina sektorů futures) –
+  [Kim, Tse, Wald, Time series momentum and volatility scaling, J. Financial Markets 30 (2016), s. 103–124](https://ideas.repec.org/a/eee/finmar/v30y2016icp103-124.html)
+  (otevřen abstrakt na RePEc; futures, ne krypto). Srovnání: 🧪 částečná shoda – v `reports/portfolio_review.md` má 🧭 Ensemble
+  Sharpe 1,24 vs. 1,21 u držení 8 mincí (OOS 1,47 vs. 1,25); hlavní rozdíl je propad −26 vs. −88 % při Ø expozici 17 %.
+  Report neodděluje podíl trendového signálu a podílu škálování → H13 (škálování vs. pevná váha) + nová H20 (signál vs. škálované držení).
 
 - **Perpetual futures: odchylky od bezarbitrážní ceny jsou v kryptu velké (|ρ| ~60–90 % p.a.), ale zmenšují se ~11 % ročně
   (po roce 2022 menší a klidnější); příspěvek fundingu k výnosu arbitráže se zmenšuje (u BTC v 2022 a 2023 záporný);
@@ -209,6 +221,14 @@ Pravidla:
   (preprint, otevřen abstrakt; akcie a ETF, ne krypto) – 29. 11. 2026. Původní Deflated Sharpe Ratio (Bailey & López de
   Prado, JPM 40(5) 2014, SSRN 2460551) jsem neotevřel (SSRN 403) – jen odkaz, ne ověřený zdroj. Pro desk: atlas (42 048
   kombinací) a mřížka MA (27 648) jsou „hledání hrubou silou“ → H17; nové strategie (i od ai-scout) jen s počtem pokusů.
+- **Chyby implementace (časování informací, účtování výnosů, pokrytí předpovědí) mohou vytvořit celý „efekt“ i v recenzované
+  studii** – audit kódu trendového faktoru CTREND (JFQA 2025, > 3 000 mincí): po úplné opravě Ø týdenní hrubý výnos
+  4,07 % → 0,05 %, Sharpe 2,08 → 0,01, týdenní alfa −1,38 % (nevýznamná); long-short při nejnižších nákladech čistě −0,87 %
+  týdně; prediktivní koeficienty zůstaly kladné, ale bez obchodovatelného výnosu – [Wang & Pang, The Cryptocurrency Trend
+  Factor Revisited, arXiv 2611.01951 (11/2026)](https://arxiv.org/abs/2611.01951) (preprint bez recenze, otevřen abstrakt;
+  původní článek jsem neotevřel – cambridge.org/jfqa.org nedostupné) – 13. 12. 2026. Srovnání: ✅ u nás atlas nezávisle
+  přepočítán (`reports/strategy_atlas.md`, `research/experiments/atlas_verify.py`); 🧭 Ensemble a 🔺 Pyramida podle reportů
+  nezávislý přepočet nemají → H21. Pro desk: výsledek bez nezávislé reimplementace brát jako předběžný.
 
 
 ## Hypotézy k testu (fronta pro rutinu „Kontrola a ladění skeneru“)
@@ -233,6 +253,8 @@ Pravidla:
 | H17 | Long 12H MACD 19/39/9 (H10) má Deflated Sharpe Ratio ≥ 0,95 (a) při N = 42 048 pokusů (všechny kombinace atlasu) a rozptylu Sharpe ze všech kombinací, (b) při N = počet shluků kombinací (korelace denních výnosů > 0,7 = jeden shluk). DSR ≥ 0,95 v (a) i (b) → H10 zůstává kandidátem; < 0,95 v obou → H10 přijmout jen z nových dat od 27. 10. 2026 (≥ 100 obchodů, nad náhodou); jinak nerozhodnuto. Nic se neladí | Gençay (arXiv 2608.27734); Bailey & López de Prado (JPM 2014, neotevřeno) | výsledky atlasu (`reports/strategy_atlas.md`, `research/experiments/atlas_verify.py`) – IS výnosy každé kombinace (Sharpe, šikmost, špičatost, délka) | k testu (zapsáno 29. 11. 2026) |
 | H18 | Tržně neutrální průřezové momentum na 8 mincích: každé pondělí seřadit podle výnosu za 21 dní, long 2 nejlepší / short 2 nejhorší, stejná váha, držet 7 dní, náklady 0,15 % z obratu + funding perpů. Kandidát jen při OOS Sharpe ≥ 0,5, Ø týdenním výnosu nad 95. percentilem 1 000 náhodných permutací pořadí a kladném OOS i s lookbackem 14 a 28 dní; korelace s 🧭 Ensemble se jen reportuje | Liu, Tsyvinski, Wu (NBER w25882 / JF 2022); jiné než ❌ dual momentum (jen long) | denní data 8 mincí 2019–2026, funding Hyperliquid od 11/2024 (základ `research/experiments/rotation.py`) | k testu (zapsáno 29. 11. 2026); malý průřez – při neúspěchu nezkoušet další lookbacky. 6. 12.: výsledek reportovat zvlášť za long a short nohu a za období BTC nad/pod SMA200; pokud kladný OOS stojí jen na short noze v medvědím období, nepřijmout (Fieberg et al., IRFA 2024) |
 | H19 | Pravděpodobnosti head-tradera jsou informativní: u verdiktů s `two_sided` je Brierovo skóre P(směr signálu) pro událost „1D signál dosáhl T1“ (`t1` v `outcomes.jsonl`, bez +mtf) nižší než Brier základní četnosti P(T1) strategie z `reports/probabilities.md` (donchian_1d 32 %, pullback_1d 27 %). Při ≥ 30 uzavřených verdiktech s `two_sided`: Brier skill > 0 → pravděpodobnosti zůstávají v souhrnu; ≤ 0 → v souhrnu uvádět jen backtestové P(T1). Nic se neladí, prahy předem | Nel (arXiv 2512.16030); naše `reports/probabilities.md` (model P(T1) horší než základní četnost) | `verdicts.jsonl` (`two_sided`, od 31. 10. 2026) × `outcomes.jsonl` | čeká na data (zapsáno 6. 12. 2026; zatím 1 uzavřený – DOGE 29. 10.) |
+| H20 | Trendový signál 🧭 Ensemble přidává nad samotné škálování: ensemble (5 kanálů 10–160 dní, váha × min(1; 40 % / roční vol) / 8, jen long) má OOS Sharpe aspoň o 0,1 vyšší a max. propad menší než „škálované držení“ (stejná váha min(1; 40 % / roční vol) / 8, vždy long) přepočtené na stejnou Ø expozici (17 %); náklady 0,15 % z obratu u obou, OOS a odložený rok jako v reportu. Jinak je zdrojem výhody hlavně škálování / nižší expozice, ne trend. Nic se neladí | Kim, Tse, Wald (JFM 2016): bez škálování TSMOM ≈ kup a drž; `reports/portfolio_review.md`: Sharpe 1,24 vs. 1,21 u držení | denní data 8 mincí, `research/experiments/ensemble.py` | k testu (zapsáno 13. 12. 2026); spustit spolu s H13 (rozklad signál × škálování) |
+| H21 | Nezávislá reimplementace (jiný kód, ne úprava původního skriptu) dá u 🧭 Ensemble OOS Sharpe v rozmezí ±0,15 a u 🔺 Pyramidy (P2) Ø R v rozmezí ±0,10 R od hodnot v `reports/portfolio_review.md` a `reports/pyramid.md`, při stejných datech a nákladech; kontrola časování (signál z uzavřené svíčky, vstup další svíčka). Mimo rozmezí → výsledek reportu označit za neověřený, dokud se rozdíl nevysvětlí | Wang & Pang (arXiv 2611.01951): audit kódu CTREND – Sharpe 2,08 → 0,01 po opravě časování a účtování | denní data 8 mincí; postup jako `research/experiments/atlas_verify.py` | k testu (zapsáno 13. 12. 2026) |
 | H12 | Stupně A/B head-traderu mají vyšší Ø R než všechny signály téže strategie bez AI filtru (rozdíl ≥ 0,15 R) | FINSABER (arXiv 2505.07078) | `verdicts.jsonl` × `outcomes.jsonl` | čeká na data (≥ 50 uzavřených obchodů s verdiktem) |
 
 ## Hodnocení agentů desku
@@ -245,3 +267,6 @@ DOGE – NO_TRADE; vše 29. 10.; SOL 5. 11. – NO_TRADE) + nově LINK 28. 11. (
 LINK short 28. 11. zatím otevřený. `verdicts.jsonl` 8 záznamů (1 SKIPPED, 7 verdiktů: 4× C, 3× NO_TRADE; nově LINK 1. 12. –
 NO_TRADE, neuzavřen). Uzavřeno 5 denních signálů s verdiktem (6 signálů včetně mtf, 11 záznamů), potřeba ≥ 20 – nehodnotím.
 Stupeň A/B zatím nebyl; uzavřené signály jsou shorty jednoho poklesu (korelované).
+Kontrola 13. 12. 2026: beze změny – `outcomes.jsonl` 11 záznamů, `verdicts.jsonl` 8 záznamů (7 verdiktů), žádný nový signál
+od 1. 12. (`scanner/signals.jsonl` 8 záznamů). Uzavřeno 5 denních signálů s verdiktem (6 včetně mtf); otevřené LINK 28. 11.
+(denní, C) a LINK 1. 12. (NO_TRADE). Potřeba ≥ 20 – nehodnotím. H19: 1 uzavřený verdikt s `two_sided` z potřebných 30.
