@@ -1,11 +1,12 @@
-🔭 Lovec talentů – 13. 12. 2026
-Trh: BTC o víkendu zpět nad 48 tis. $; týden PPI 15. 12. a BoJ 17.–18. 12. (čeká se zvýšení 1,25 → 1,5 %, 61 ze 71 ekonomů podle Reuters).
-O čem se mluví: chyba Taprootu u starších Ledgerů potvrzena (The Block, Cointelegraph; ≈ 52 tis. adres, ≈ 1 211 BTC, oprava v aplikaci 2.6.0); PONS na Robinhoodu od 9.–10. 12. (+70 % za 7 d, zmínky 4×).
-Katalyzátory: NEAR v89 – hlasování validátorů od 14. 12. (jen 1 zdroj); Polygon Salvador 14. 12.; testnet Glamsterdam 15. 12.
-Velké unlocky: PIEVERSE 14. 12. (≈ 13 % oběhu, ≈ 100–139 M$); CRO 16. 12. (≈ 2,3 %); SAHARA 26. 12.; HBAR 31. 12. (≈ 8,9 %, ≈ 199 M$); XDC 1. 1.; BTW 2. 1. (≈ 3,2 %, ≈ 350 M$ – největší v USD); ADI 9. 1.
-Rizika: AT (APRO) po rally +266 % propad −49 % za 24 h (příčina neověřena); Binance stahuje GLMR, GNS, HEI, MOVR 22. 12.; Upbit stahuje WAVES 11. 1.
-Plně v oběhu: OKB, NEXO, PEPE, BONK, BEAM, ETHFI, QNT, VET, SKY, RUNE, UNI.
-Pre-market: PREDICT ≈ 0,82 $ den po startu, 25 % pod pre-market cenou 1,10 $ (1 zdroj).
+🔭 Lovec talentů – 14. 12. 2026
+Trh: BTC ≈ 47,3 tis. $ (−2,3 % za 24 h), míří k nejhoršímu prosinci od 2013; ETF BTC po 6 týdnech odlivů +571 M$ za týden. Tento týden PPI 15. 12., ECB a BoE 17. 12., BoJ 18. 12. (čeká se 1,5 %), PCE 23. 12.
+O čem se mluví: BTW (zmínky 6×) – ZachXBT 12. 12. obvinil spoluzakladatele z kontroly ≈ 99 % supply, Gate spustil šetření, cena přesto +20 %; CFX (6×) postkvantový plán + pauza Upbitu; ≈ 19 800 BTC z let 2009–2010 v pohybu (zatím ne na burzy).
+Rizika: Coinbase stahuje 10 tokenů (AXIS, AST, NOICE, SHDW, HONEY 4. 1.; GFI, AERGO, VOXEL, 00, INV 7. 1.); EU navrhuje zákaz transakcí s KuCoin; Binance stahuje GLMR, GNS, HEI, MOVR 22. 12.
+Velké unlocky: PIEVERSE dnes (33–36 mil., počty se liší); STRK 14./15. 12. (po −40 % za týden); CRO 16. 12.; SAHARA 26. 12.; HBAR 31. 12. (≈ 199 M$); XDC 1. 1.; BTW 2. 1. (≈ 101,6 mil., při dnešní ceně ≈ 440 M$ – největší v USD); ADI 9. 1.
+Airdropy: XTEN – podpis podmínek do 31. 12. (300 mil. = 30 % supply); Ondo Perps – nárok do 28. 12., výplata 7. 1. Nové TGE s pevným datem do 13. 1. nenalezeny.
+Plně v oběhu: OKB, NEXO, PEPE, BONK, BEAM, ETHFI, QNT, VET, SKY, RUNE, UNI (+ podle měření APEPE, NFT, KOGE).
+Pre-market: PREDICT 13. 12. 0,858 $, stále ≈ 22 % pod pre-marketem 1,10 $; XTEN 1 den po listingu 0,1415 $, ≈ 11 % pod pre-launch perpem (specifikace neověřena).
 Ke sledování (hypotézy, ne signál): long-watch STRK; short-watch CRO, ZRO, FF, BTW, SAHARA, PREDICT, XDC.
-Neověřeno: příčina propadu AT, NEAR v89 jen 1 zdroj, digest unlocků Tokenomist 14.–20. 12. zatím nevyšel, žádné TGE s pevným datem do 12. 1.
+Úspěšnost: kandidáti AI 50 % lepších než BTC po 7 dnech (Ø +6,1 %, n = 14) proti náhodné kontrole 50 % (Ø −1,7 %); CoinGecko trending jen 18 % (Ø −22,9 %). Malý vzorek.
+Neověřeno: datum lednového unlocku HYPE, pauza CFX na Upbitu (jeden zdroj), první cena XTEN, digest unlocků Tokenomist na 14.–20. 12.
 Nejde o finanční poradenství.
