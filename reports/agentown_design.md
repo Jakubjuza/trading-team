@@ -1007,6 +1007,32 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Kartový vzhled i pro „Rok po roku“ (teplotní mapa let, smysl má jako mřížka) a porovnání strategií (sloupce = strategie).
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–12. 12.).
 
+
+## 2026-12-14 (denní běh designéra)
+
+**Nalezené prvky**
+1. Popisky a anotace přímo v grafu: referenční čáry, pásma, popisky vybraných bodů a přímé popisky na konci křivky – [TanStack Charts: Annotations and overlays](https://tanstack.com/charts/latest/docs/examples/annotations-and-overlays) (docs v1, bez data), obdobně [AG Charts: Annotations](https://ag-grid.com/charts/javascript/annotations.md).
+2. Dashboard „o krok napřed“: data vyložit za uživatele – poznámka přímo v grafu (proč akcie klesla), závěr slovy nad grafem, málo čísel a odkazy do hloubky – [Mobbin: What good dashboard design looks like (25. 8. 2026, akt. 24. 11. 2026)](https://mobbin.com/blog/what-good-dashboard-design-looks-like.md).
+3. Mapování otázka → typ grafu (čára pro trend, sloupce pro srovnání, donut jen do 3 dílů), akce vedle dat, test pěti sekund, prázdný stav, který vytvoří první objekt – [SaaSFrame: The Anatomy of High-Performance SaaS Dashboard Design (15. 9. 2026, akt. 12. 11. 2026)](https://www.saasframe.io/blog/the-anatomy-of-high-performance-saas-dashboard-design-2026-trends-patterns).
+4. Katalog Modern Web Guidance (publ. 7. 12. 2026): hovercard přes interest invokers, náhled akce při najetí, scrollspy, ukazatel postupu čtení, posuvné stíny – [Chrome for Developers: Use cases](https://developer.chrome.com/docs/modern-web-guidance/use-cases).
+
+**Zapojeno – 🏷️ popisky přímo v křivce účtu** (bod 1 + 2)
+- Na každé křivce účtu (Downtown, Laboratoř – společná funkce `spark`) zlatý bod s popiskem „vrchol <měsíc rok>“ (nejvyšší hodnota křivky) a růžový bod „dno <měsíc rok>“ (nejhlubší bod pod předchozím vrcholem, jen když je pokles aspoň 3 %). Popisek nese jen měsíc – přesné hodnoty jsou v dlaždicích a v kurzoru; křivka je vzorkovaná, takže její maximum se může lišit od „Max. účet“ (proto žádné částky v popisku).
+- Jen z pole `curve` (datum, účet, vloženo) a jen když se vklad v čase neměnil (jinak by vrchol i pokles klamaly – stejné pravidlo jako graf Pod vodou). Přesná hodnota a den jsou v `aria-label` křivky.
+- Popisky se rozmístí až ve viditelné kartě (`ResizeObserver`): zkusí pod / nad / o řádek níž a doleva / doprava, nesmí se překrýt ani vyjet z grafu; když se nevejde (hlavně v Kompaktním zobrazení), zůstane jen bod. Při najetí kurzorem popisky zeslábnou.
+- Záznam 14. 12. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Downtown“). Kolekce, pole, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, data ze snímku publikace, `#downtown` a `#laborator`, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý), normální i kompaktní hustota: bez chyb skriptu, bez vodorovného posunu, 0 překryvů popisků (Laboratoř 70 popisků na 35 křivkách, Downtown 4 – ostatní účty Downtownu mají proměnlivý vklad). Opraveno při kontrole: první verze ukazovala částku „max …“, která se kvůli vzorkování lišila od dlaždice Max. účet; popisky u vrcholu na pravém okraji se překrývaly. Publikováno jako „Design 14. 12.“ (verze 67).
+
+**Zjištěno (mimo design)**: místní klon se opět rozcházel s `origin/main` (50 × 50); místní větev zálohována jen v tomto běhu, práce na `origin/main`.
+
+**Odloženo**
+- Hovercard / náhled profilu strategie při najetí (bod 4) – interest invokers jsou zatím jen v Chromu a na dotyku potřebují dlouhý stisk; profil se už rozbaluje v řádku a „Ve zkratce“ skáče na řádek.
+- Scrollspy a ukazatel postupu (bod 4) – přilepená hlavička čtvrti s pásem sekcí už plní obojí.
+- Typy grafů a test pěti sekund (bod 3) – stránka mapování dodržuje (čára pro účet, pruhy pro srovnání, žádné donuty); „Ve zkratce“ odpovídá na test pěti sekund.
+- Popisky i u $1M Future, Mozku a AI Labu – jiné tvary karet; podle ohlasu.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–13. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
