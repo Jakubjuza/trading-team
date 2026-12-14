@@ -1110,6 +1110,54 @@
     "stop": 3.0
    },
    "time_tested": 0
+  },
+  {
+   "n": 35,
+   "date": "2026-12-14",
+   "focus": "jen long",
+   "seed": 20261143,
+   "tested": 4308,
+   "top_oos_ok": 17,
+   "random_oos_ok": 0,
+   "candidates": 1,
+   "best": "LONG když od EMA200 (ATR) > 70. percentil (2.54) a BTC 1 h (σ) < 30. percentil (-0.33) a hodina UTC > 60. percentil (14.00) · stop 3,0 ATR · držení 16 h",
+   "best_splits": {
+    "is": {
+     "n": 3801,
+     "mean_r": 0.126,
+     "t": 7.34
+    },
+    "oos": {
+     "n": 1270,
+     "mean_r": 0.073,
+     "t": 3.01
+    },
+    "hold": {
+     "n": 956,
+     "mean_r": 0.043,
+     "t": 1.45
+    }
+   },
+   "added": "ai35",
+   "reason": "přidáno místo AI #5 · jen long",
+   "repair_genome": {
+    "conds": [
+     [
+      "btc1z",
+      "<",
+      0.2
+     ],
+     [
+      "ema200",
+      ">",
+      0.6
+     ]
+    ],
+    "dir": 1,
+    "hold": 32,
+    "stop": 2.0
+   },
+   "time_tested": 0
   }
  ],
  "registry": [
@@ -1156,47 +1204,6 @@
      "n": 372,
      "mean_r": 0.074,
      "t": 2.4
-    }
-   }
-  },
-  {
-   "id": "ai5",
-   "name": "AI #5 · jen long",
-   "round": 5,
-   "focus": "jen long",
-   "added": "2026-11-13",
-   "genome": {
-    "conds": [
-     [
-      "ema200",
-      ">",
-      0.7
-     ],
-     [
-      "hour",
-      ">",
-      0.5
-     ]
-    ],
-    "dir": 1,
-    "hold": 32,
-    "stop": 3.0
-   },
-   "splits_at_add": {
-    "is": {
-     "n": 3684,
-     "mean_r": 0.181,
-     "t": 7.02
-    },
-    "oos": {
-     "n": 1186,
-     "mean_r": 0.116,
-     "t": 2.95
-    },
-    "hold": {
-     "n": 951,
-     "mean_r": 0.057,
-     "t": 1.16
     }
    }
   },
@@ -1565,6 +1572,52 @@
      "n": 739,
      "mean_r": 0.064,
      "t": 1.16
+    }
+   }
+  },
+  {
+   "id": "ai35",
+   "name": "AI #35 · jen long",
+   "round": 35,
+   "focus": "jen long",
+   "added": "2026-12-14",
+   "genome": {
+    "conds": [
+     [
+      "ema200",
+      ">",
+      0.7
+     ],
+     [
+      "btc1z",
+      "<",
+      0.3
+     ],
+     [
+      "hour",
+      ">",
+      0.6
+     ]
+    ],
+    "dir": 1,
+    "hold": 16,
+    "stop": 3.0
+   },
+   "splits_at_add": {
+    "is": {
+     "n": 3801,
+     "mean_r": 0.126,
+     "t": 7.34
+    },
+    "oos": {
+     "n": 1270,
+     "mean_r": 0.073,
+     "t": 3.01
+    },
+    "hold": {
+     "n": 956,
+     "mean_r": 0.043,
+     "t": 1.45
     }
    }
   }
