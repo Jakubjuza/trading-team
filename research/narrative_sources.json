@@ -1,9 +1,9 @@
 {
  "scores": {
   "Analytici (Google News)": {
-   "hit30": 92,
+   "hit30": 93,
    "hit7": 210,
-   "n30": 193,
+   "n30": 194,
    "n7": 445
   },
   "Bitcoin Magazine": {
@@ -19,9 +19,9 @@
    "n7": 127
   },
   "Cointelegraph": {
-   "hit30": 13,
+   "hit30": 15,
    "hit7": 32,
-   "n30": 30,
+   "n30": 32,
    "n7": 65
   },
   "CryptoSlate": {
@@ -50,9 +50,9 @@
   },
   "Telegram @glassnode": {
    "hit30": 6,
-   "hit7": 26,
+   "hit7": 27,
    "n30": 9,
-   "n7": 45
+   "n7": 46
   },
   "Telegram @wublockchainenglish": {
    "hit30": 16,
