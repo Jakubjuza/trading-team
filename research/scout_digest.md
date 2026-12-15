@@ -1,12 +1,12 @@
-🔭 Lovec talentů – 14. 12. 2026
-Trh: BTC ≈ 47,3 tis. $ (−2,3 % za 24 h), míří k nejhoršímu prosinci od 2013; ETF BTC po 6 týdnech odlivů +571 M$ za týden. Tento týden PPI 15. 12., ECB a BoE 17. 12., BoJ 18. 12. (čeká se 1,5 %), PCE 23. 12.
-O čem se mluví: BTW (zmínky 6×) – ZachXBT 12. 12. obvinil spoluzakladatele z kontroly ≈ 99 % supply, Gate spustil šetření, cena přesto +20 %; CFX (6×) postkvantový plán + pauza Upbitu; ≈ 19 800 BTC z let 2009–2010 v pohybu (zatím ne na burzy).
-Rizika: Coinbase stahuje 10 tokenů (AXIS, AST, NOICE, SHDW, HONEY 4. 1.; GFI, AERGO, VOXEL, 00, INV 7. 1.); EU navrhuje zákaz transakcí s KuCoin; Binance stahuje GLMR, GNS, HEI, MOVR 22. 12.
-Velké unlocky: PIEVERSE dnes (33–36 mil., počty se liší); STRK 14./15. 12. (po −40 % za týden); CRO 16. 12.; SAHARA 26. 12.; HBAR 31. 12. (≈ 199 M$); XDC 1. 1.; BTW 2. 1. (≈ 101,6 mil., při dnešní ceně ≈ 440 M$ – největší v USD); ADI 9. 1.
-Airdropy: XTEN – podpis podmínek do 31. 12. (300 mil. = 30 % supply); Ondo Perps – nárok do 28. 12., výplata 7. 1. Nové TGE s pevným datem do 13. 1. nenalezeny.
-Plně v oběhu: OKB, NEXO, PEPE, BONK, BEAM, ETHFI, QNT, VET, SKY, RUNE, UNI (+ podle měření APEPE, NFT, KOGE).
-Pre-market: PREDICT 13. 12. 0,858 $, stále ≈ 22 % pod pre-marketem 1,10 $; XTEN 1 den po listingu 0,1415 $, ≈ 11 % pod pre-launch perpem (specifikace neověřena).
-Ke sledování (hypotézy, ne signál): long-watch STRK; short-watch CRO, ZRO, FF, BTW, SAHARA, PREDICT, XDC.
-Úspěšnost: kandidáti AI 50 % lepších než BTC po 7 dnech (Ø +6,1 %, n = 14) proti náhodné kontrole 50 % (Ø −1,7 %); CoinGecko trending jen 18 % (Ø −22,9 %). Malý vzorek.
-Neověřeno: datum lednového unlocku HYPE, pauza CFX na Upbitu (jeden zdroj), první cena XTEN, digest unlocků Tokenomist na 14.–20. 12.
+🔭 Lovec talentů – 15. 12. 2026
+Trh: BTC pod 45 tis. $ (intradenně ≈ 43,75 tis.), likvidace ≈ 729 M$ (z toho longy 647 M$), BTC ETF 14. 12. odliv 289 M$, Fear & Greed 5. Kontext: G20 v Miami (Trump zmínil vyšší cla), výprodej čipových akcií. Tento týden: ECB a BoE 17. 12., BoJ 18. 12.
+O čem se mluví: CFX – výpadek tvorby bloků 13. 12., Upbit/Bithumb/Coinone pozastavily převody, na Upbitu +363 % bez arbitráže, nouzový hard fork zatím bez data; ZEC trending #1 před NU8 (17. 12., postkvantové adresy), přesto −12 %; KCS −17,5 % (příčina neuvedena); O +89 % díky korejskému squeezu (jeden zdroj).
+Katalyzátory: Upbit 15. 12. otevřel BNB v KRW (BANK, ZEST jen BTC/USDT); NU8 Zcash 17. 12. ≈ 03:22 UTC; Glamsterdam na testnetu Hoodi dnes.
+Rizika: hacker z útoku na Binance prodal 26 487 ETH (≈ 38 M$), drží dál ≈ 159 tis. ETH (jeden zdroj); Coinbase stahuje 10 tokenů 4. a 7. 1.; Binance stahuje GLMR, GNS, HEI a MOVR 22. 12.
+Velké unlocky: ARB 16. 12.; CRO 16./17. 12. (≈ 2,25 %); BR 20. 12. (7,1 % supply, insideři); ZRO 20. 12. (3,56 %); SAHARA 26. 12.; HBAR 31. 12. (≈ 199 M$); XDC 1. 1.; BTW 2. 1.; ADI 9. 1.; mimo okno ONDO 18. 1. (1,94 mld. = 36 % uvolněné supply, ≈ 388 M$).
+Airdropy: XTEN – podpis podmínek do 31. 12.; Ondo Perps – nárok do 28. 12. Nové TGE s pevným datem do 14. 1. jsem nenašel. Plně v oběhu: OKB, NEXO, PEPE, BONK, BEAM, ETHFI, QNT, VET, SKY, RUNE, UNI.
+Pre-market: OpenAI io:OAI 1 355 mld. $ ≈ +8 % nad kolem 1,25 bil. $; SpaceX po lock-upu 144 $ (IPO 135 $, perpy před IPO 162–180 $); XTEN 1 den po listingu ≈ 11 % pod pre-launch perpem.
+Ke sledování (jde o hypotézy, ne o signál): short-watch BR, ONDO, CRO, ZRO, SAHARA, FF, BTW, XDC.
+Úspěšnost: kandidáti AI po 7 dnech v 50 % lépe než BTC (Ø +6,1 %, n = 14), náhodná kontrola 60 % (Ø −0,9 %), CoinGecko trending 17 % (Ø −22 %). Vzorek je zatím malý.
+Neověřeno: lednový unlock HYPE, SPK 17. 12. (zdroje si odporují), příčina pádu KCS, termín hard forku Conflux.
 Nejde o finanční poradenství.
