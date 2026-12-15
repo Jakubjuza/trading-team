@@ -1033,6 +1033,33 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Popisky i u $1M Future, Mozku a AI Labu – jiné tvary karet; podle ohlasu.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–13. 12.).
 
+## 2026-12-15 (denní běh designéra)
+
+**Nalezené prvky**
+1. Žebříček definovaný uživatelem: pořadí v každé kategorii vedle celku (sloupec na kategorii, teplotní mapa), výběr modelu zvýrazní jeho pořadí v ostatních kategoriích, tooltip s rozsahem chyby; zjištění, že pořadí se mezi kategoriemi výrazně liší a žebříček je „pomůcka k rozhodnutí, ne definitivní odpověď“ – [Jung, Lee, Kim, Choi, Kahng: Who Defines "Best"? Towards Interactive, User-Defined Evaluation of LLM Leaderboards (arXiv 2604.21769, 23. 4. 2026, FAccT '26)](https://www.alphaxiv.org/abs/2604.21769).
+2. Trendy SaaS dashboardů: paleta Cmd+K, tišší rám s jedním akcentem, témata z pár tokenů, tmavý i světlý režim rovnocenně, AI jako šuplík vedle dat, detail záznamu ve vysouvacím panelu (místo v seznamu zůstane), nedávná aktivita a stav vedle KPI – [DEV Community / thekitbase: SaaS Dashboard Design Trends in 2026 (12. 6., upr. 4. 12. 2026)](https://dev.to/thekitbase/saas-dashboard-design-trends-in-2026-with-examples-121m).
+3. UI trendy 2026: viditelné plátno kroků agenta, odladěná odezva, výběrové 3D, „liquid glass“, modulární widgety, retrofuturismus (neon, sci-fi) – [Lazarev: UI trends 2026 (2. 2. 2026)](https://www.lazarev.agency/articles/ui-trends-2026).
+4. Trendy prosinec 2026 (startupy) – [Mean CEO: UI Design Trends December 2026](https://blog.mean.ceo/ui-design-trends-december-2026/) (už zpracováno 12. 12.).
+
+**Zapojeno – 🔀 Pořadí podle pohledu v Žebříčku** (bod 1)
+- Každý aktivní řádek Žebříčku má ve sloupci Backtest tři štítky „Ověř. N. · Závěr N. · Papír N.“ s tenkou dráhou a tečkou, kde v poli strategie stojí; štítek právě zvoleného řazení svítí magentově (`aria-current`). Strategie bez hodnoty v pohledu má „—“ (neaktivní).
+- Klik na jiný štítek přepne řazení a skočí na tutéž strategii (krátké rozsvícení řádku, fokus na štítek) – obdoba „výběr zvýrazní pořadí v ostatních kategoriích“.
+- Když se strategie mezi pohledy posune aspoň o třetinu pole (pořadí normalizované velikostí pole), zlatý štítek „↕ závisí na pohledu“; „Ve zkratce“ přidá větu „Pořadí záleží na pohledu: N strategií se … posune aspoň o třetinu pole“.
+- Pořadí jen mezi aktivními strategiemi s hodnotou (pole `backtest.oos_r`, `backtest.hold_r`, `paper.n`, `paper.sum_r`, `status` z kolekce `strategies`); vyřazené se nepočítají, nic dalšího se nedopočítává. Popisek pro čtečky „Závěrečný test: 9. z 25“.
+- Záznam 15. 12. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Žebříček“). Kolekce, pole, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, data ze snímku publikace, `#zebricek`, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý), všechna tři řazení: bez chyb skriptu (původní verze stejně), bez vodorovného posunu stránky ani čtvrti; 75 štítků na 25 řádcích, 4× „závisí na pohledu“; klik přepne řazení na Závěrečný test a fokus skončí na štítku téže strategie. Opraveno při kontrole: shoda „4 strategie se … posune“ → „posunou“; zúžené štítky, aby se na desktopu víc vešly do sloupce. Publikováno jako „Design 15. 12.“ (verze 68).
+
+**Zjištěno (mimo design)**: místní klon se opět rozcházel s `origin/main` (50 × 50 commitů automatů); místní větev zálohována jen v tomto běhu, práce na `origin/main`.
+
+**Odloženo**
+- Váhy kategorií nastavené uživatelem (bod 1) – registr má jen tři pohledy bez kategorií promptů; vlastní váhy by svádělo k ladění pořadí na přání; zvážit filtr podle rodiny strategie.
+- Vysouvací panel detailu (bod 2) – profil strategie se rozbaluje v řádku a místo v seznamu zůstává; panel by na mobilu zakrýval data.
+- Světlý režim rovnocenně (bod 2) – vzhled je záměrně jen tmavý (neonové město); důvod beze změny.
+- AI šuplík u dat (bod 2) – generovaný text by na stránce nebyl ověřitelný (viz 11. 12.).
+- Obecné trendy (bod 3, 4) – 3D, sklo, retrofuturismus a widgety stránka už má.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–14. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
