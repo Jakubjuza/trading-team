@@ -1,6 +1,6 @@
 {
  "id": "state",
- "updated": "2026-12-15T09:05:42+00:00",
+ "updated": "2026-12-15T10:00:42+00:00",
  "risk_usd": 50.0,
  "account_size": 10000,
  "risk_pct": 0.5,
@@ -19,23 +19,23 @@
      "strategy": "pullback_1d",
      "since": "2026-11-28T00:00:00+00:00",
      "entry": 9.05062,
-     "now": 6.83593,
+     "now": 6.87116,
      "stop": 9.05062,
      "stop_orig": 9.7701545,
      "targets": [
       7.611551,
       6.172482
      ],
-     "r_now": 2.539,
+     "r_now": 2.514,
      "r_loss": 1.0,
      "r_gain": 3.0,
-     "pct_now": 24.47,
+     "pct_now": 24.08,
      "demo": false,
      "notes": [
       "T1 dosažen – polovina vybrána, stop zbytku na vstupu",
       "po T1 trailing 3 ATR"
      ],
-     "usd_now": 126.95,
+     "usd_now": 125.7,
      "usd_loss": 50.0,
      "usd_gain": 150.0
     },
@@ -49,23 +49,23 @@
      "strategy": "pullback_1d",
      "since": "2026-12-01T00:00:00+00:00",
      "entry": 8.94968,
-     "now": 6.83593,
+     "now": 6.87116,
      "stop": 8.94968,
      "stop_orig": 9.49723421,
      "targets": [
       7.85457157,
       6.75946314
      ],
-     "r_now": 2.93,
+     "r_now": 2.898,
      "r_loss": 1.0,
      "r_gain": 3.0,
-     "pct_now": 23.62,
+     "pct_now": 23.22,
      "demo": false,
      "notes": [
       "T1 dosažen – polovina vybrána, stop zbytku na vstupu",
       "po T1 trailing 3 ATR"
      ],
-     "usd_now": 146.5,
+     "usd_now": 144.9,
      "usd_loss": 50.0,
      "usd_gain": 150.0
     },
@@ -79,24 +79,24 @@
      "strategy": "pullback_1d+mtf",
      "since": "2026-12-02T09:00:00+00:00",
      "entry": 8.95335,
-     "now": 6.83593,
+     "now": 6.87116,
      "stop": 8.95335,
      "stop_orig": 9.08798421,
      "targets": [
       7.85457157,
       6.75946314
      ],
-     "r_now": 11.944,
+     "r_now": 11.813,
      "r_loss": 4.081,
      "r_gain": 12.228,
-     "pct_now": 23.65,
+     "pct_now": 23.26,
      "demo": false,
      "notes": [
       "T1 dosažen – polovina vybrána, stop zbytku na vstupu",
       "vstup z nižšího timeframu",
       "po T1 trailing 3 ATR"
      ],
-     "usd_now": 597.2,
+     "usd_now": 590.65,
      "usd_loss": 204.05,
      "usd_gain": 611.4
     }
@@ -116,7 +116,7 @@
      "strategy": "pullback_1d",
      "since": "2026-11-29T00:00:54.534162+00:00",
      "entry": 9.05062,
-     "now": 6.83593,
+     "now": 6.87116,
      "stop": 8.506175,
      "stop_orig": 9.7701545,
      "targets": [],
@@ -127,16 +127,16 @@
       7.96173,
       7.417285
      ],
-     "r_now": 3.886,
+     "r_now": 3.788,
      "r_loss": -0.757,
      "r_gain": null,
-     "pct_now": 24.47,
+     "pct_now": 24.08,
      "demo": false,
      "notes": [
       "4 kus(y) po 0.5 R",
       "bez pevného cíle – trailing 3 ATR"
      ],
-     "usd_now": 194.3,
+     "usd_now": 189.4,
      "usd_loss": -37.85,
      "usd_gain": null
     },
@@ -150,7 +150,7 @@
      "strategy": "pullback_1d",
      "since": "2026-12-03T00:01:11.133881+00:00",
      "entry": 70.56,
-     "now": 55.54,
+     "now": 55.57,
      "stop": 66.56714286,
      "stop_orig": 74.50928571,
      "targets": [],
@@ -161,16 +161,16 @@
       62.57428571,
       58.58142857
      ],
-     "r_now": 4.573,
+     "r_now": 4.558,
      "r_loss": -1.011,
      "r_gain": null,
-     "pct_now": 21.29,
+     "pct_now": 21.24,
      "demo": false,
      "notes": [
       "4 kus(y) po 0.5 R",
       "bez pevného cíle – trailing 3 ATR"
      ],
-     "usd_now": 228.65,
+     "usd_now": 227.9,
      "usd_loss": -50.55,
      "usd_gain": null
     }
@@ -190,18 +190,18 @@
      "strategy": "Keltner průraz 2.5 · 2H short",
      "since": "2026-12-14T20:00:00+00:00",
      "entry": 0.1194,
-     "now": 0.1186,
+     "now": 0.1197,
      "stop": 0.12245397,
      "targets": [
       0.11457301
      ],
-     "r_now": 0.216,
+     "r_now": -0.133,
      "r_loss": -0.969,
      "r_gain": 1.532,
-     "pct_now": 0.57,
+     "pct_now": -0.35,
      "demo": false,
      "notes": [],
-     "usd_now": 10.8,
+     "usd_now": -6.65,
      "usd_loss": -48.45,
      "usd_gain": 76.6
     }
@@ -217,13 +217,13 @@
   "held": []
  },
  "prices": {
-  "BTC": 44601.7,
-  "ETH": 1368.04,
-  "SOL": 55.54,
-  "XRP": 0.73858,
-  "ADA": 0.118201,
-  "LINK": 6.83593,
-  "AVAX": 5.46,
+  "BTC": 44950.0,
+  "ETH": 1374.31,
+  "SOL": 55.57,
+  "XRP": 0.7423,
+  "ADA": 0.119597,
+  "LINK": 6.87116,
+  "AVAX": 5.517,
   "DOGE": 0.04454
  },
  "note": "Papírové pozice skeneru. Možná ztráta = do stopu, možný zisk = do posledního cíle; USD = R × riziko na obchod z nastavení skeneru, bez poplatků (laboratoř teď po poplatcích). Ceny = poslední uzavřené svíčky. Nejde o finanční poradenství."
