@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-16T09:15:08+00:00 · zdroje 12/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-16T10:29:40+00:00 · zdroje 12/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -10,7 +10,7 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 6 | 4 | 0,0 % | -4,98 % | 0 | – % | – |
 | 🔥 CoinGecko trending | 29 | 13 | 15,4 % | -25,47 % | 0 | – % | – |
-| 🤖 kandidáti AI lovce | 29 | 17 | 52,9 % | +3,85 % | 0 | – % | – |
+| 🤖 kandidáti AI lovce | 30 | 17 | 52,9 % | +3,85 % | 0 | – % | – |
 | 🐒 náhodná kontrola | 14 | 7 | 57,1 % | -0,64 % | 0 | – % | – |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
@@ -19,44 +19,44 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| 📣 BNB (BNB) | 7 | 1,3 | 5,4 | 7 | listing, upgrade | +0,9 % |
-| ETH (Ethereum) | 12 | 6,7 | 1,8 | 8 | upgrade, partnership, hack | +0,3 % |
-| BTC (Bitcoin) | 37 | 44,9 | 0,8 | 14 | etf, upgrade, hack | -1,2 % |
-| LINK (Chainlink) | 3 | 0,7 | 4,2 | 3 | etf, partnership | +1,0 % |
-| WLFI (World Liberty Financial) | 2 | 0,3 | 4,0 | 1 | – | -3,9 % |
-| AVAX (Avalanche) | 2 | 0,1 | 4,0 | 2 | partnership | +1,8 % |
-| ZEC (Zcash) | 3 | 1,3 | 2,3 | 3 | upgrade | -2,2 % |
-| XRP (XRP) | 3 | 3,9 | 0,8 | 3 | etf | -0,2 % |
-| FLR (Flare) | 1 | 0,0 | 2,0 | 1 | upgrade | +0,9 % |
-| ARB (Arbitrum) | 1 | 0,3 | 2,0 | 1 | unlock | -0,6 % |
-| SHIB (Shiba Inu) | 1 | 0,3 | 2,0 | 1 | – | -0,1 % |
-| CRO (Cronos) | 1 | 0,3 | 2,0 | 1 | unlock | -2,9 % |
-| BTW (Bitway) | 1 | 0,4 | 2,0 | 1 | – | -5,8 % |
-| AAVE (Aave) | 1 | 0,4 | 2,0 | 1 | – | -2,2 % |
-| XLM (Stellar) | 1 | 0,0 | 2,0 | 1 | – | -2,6 % |
+| 📣 BNB (BNB) | 6 | 1,4 | 4,2 | 6 | listing, upgrade | – |
+| ETH (Ethereum) | 12 | 6,7 | 1,8 | 8 | upgrade, partnership, hack | – |
+| BTC (Bitcoin) | 37 | 44,7 | 0,8 | 14 | etf, upgrade, hack | – |
+| LINK (Chainlink) | 3 | 0,7 | 4,2 | 3 | etf, partnership | – |
+| WLFI (World Liberty Financial) | 2 | 0,3 | 4,0 | 1 | – | – |
+| AVAX (Avalanche) | 2 | 0,1 | 4,0 | 2 | partnership | – |
+| ZEC (Zcash) | 3 | 1,3 | 2,3 | 3 | upgrade | – |
+| XRP (XRP) | 3 | 3,9 | 0,8 | 3 | etf | – |
+| FLR (Flare) | 1 | 0,0 | 2,0 | 1 | upgrade | – |
+| ARB (Arbitrum) | 1 | 0,3 | 2,0 | 1 | unlock | – |
+| SHIB (Shiba Inu) | 1 | 0,3 | 2,0 | 1 | – | – |
+| CRO (Cronos) | 1 | 0,3 | 2,0 | 1 | unlock | – |
+| BTW (Bitway) | 1 | 0,4 | 2,0 | 1 | – | – |
+| AAVE (Aave) | 1 | 0,4 | 2,0 | 1 | – | – |
+| XLM (Stellar) | 1 | 0,0 | 2,0 | 1 | – | – |
 
-## Průzkum AI lovce (2026-12-15)
+## Průzkum AI lovce (2026-12-16)
 
+- **upgrade** CRO 2026-12-17: Hlasování o spálení 50 mld. CRO ze 70mld. Strategic Reserve končí 17. 12. v 18:25 UTC; zároveň dnes měsíční unlock 1,17 mld. CRO (2,25 % oběhu, ≈ 39 M$) – [Coinranking – Cronos votes to burn 50 billion CRO reserve over 40 months](https://coinranking.com/news/cronos-votes-burn-50-billion-cro-reserve-over-40)
+- **upgrade** TAO 2026-12-17: Bittensor 17. 12. přepne klíče pro tvorbu a finalitu bloků na postkvantovou kryptografii; nody musí mít v501 do 22:00 UTC – [Coinranking – Bittensor switches block finality keys to post-quantum on December 17](https://coinranking.com/news/bittensor-switches-block-finality-keys-post-quantum-december-17)
+- **upgrade** SPK 2026-12-17: Exekutivní hlasování Sky 17. 12. o spálení 203,8 mil. SPK (≈ 2,04 % celkové supply 10 mld.); provedení nejdřív 21. 12. – [BitcoinWorld – Spark SPK rewards and burn](https://bitcoinworld.co.in/spark-spk-rewards-burn/)
+- **buzz** S : Sonic 15. 12. spálil 91,7 mil. S (≈ 1,95 % supply) z nevyužitého airdropu; S intradenně +10 % – [KuCoin – Crypto daily market report 16. 12. 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026)
+- **buzz** FRAX : FRAX +77,8 % za 24 h – největší růst v top 200 (CoinCodex 16. 12.); příčinu jsem nenašel – [CoinCodex – Daily market update 16. 12. 2026](https://coincodex.com/article/97018/daily-market-update-for-december-16-2026/)
+- **new_project** Teneo Protocol (TENEO) 2026-12-18: Veřejný prodej TENEO na Kraken Launch 15.–18. 12. (14:00 UTC) za 0,004 $ (FDV 40 M$); TGE a obchodování až Q1 2027 – [Kraken Support – Teneo Protocol (TENEO) token sale on Kraken Launch](https://support.kraken.com/articles/teneo-protocol-teneo-token-sale)
 - **upgrade** ZEC 2026-12-17: NU8 na mainnetu 17. 12. kolem 03:22 UTC (blok 3 685 000): postkvantové transparentní adresy Bonsai – [Crypto Briefing – Zcash plans December 17 NU8 mainnet upgrade](https://cryptobriefing.com/zcash-nu8-mainnet-upgrade-december-17/)
 - **unlock** BR 2026-12-20: Velký unlock 70,83 mil. BR (7,1 % celkové supply, ≈ 11 M$, ≈ 13,5 % tržní kapitalizace) pro insidery a soukromé investory – [Tokenomics.com – Bedrock unlocks](https://app.tokenomics.com/tokenomics/bedrock/unlocks)
 - **unlock** ONDO 2027-01-18: Velký unlock 1,94 mld. ONDO (36,4 % uvolněné supply, ≈ 388 M$) – vývoj protokolu, růst ekosystému, soukromé prodeje – [Tokenomist – Ondo Finance](https://tokenomist.ai/ondo-finance)
-- **listing** BNB 2026-12-15: Upbit 15. 12. otevřel BNB na trzích KRW, BTC a USDT (04:00 UTC); BANK a ZEST jen BTC a USDT (04:30 UTC) – [Coin Insider – BNB, BANK and ZEST set for Upbit trading on Dec. 15](https://www.coininsider.org/news/upbit-adds-bnb-won-trading-and-lists-bank-and-zest/)
-- **buzz** O : O 15. 12. z 0,57 na 1,08 $ (≈ +89 %) na korejských nákupech a short squeezu; objem 58×, Upbit O/KRW až 89,4 % objemu – [KuCoin – Crypto daily market report 15. 12. 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-15-2026)
 - **risk** ETH : Hacker z říjnového útoku na Binance prodal za 24 h 26 487 ETH (≈ 38 M$); drží dál ≈ 158 872 ETH (≈ 219 M$) – [Coinfomania – Binance hacker offloads 26,487 ETH](https://coinfomania.com/massive-eth-dump-binance-hacker-offloads-26487-eth/)
 - **risk** BTW : ZachXBT 12. 12. obvinil spoluzakladatele Shane Qiu z kontroly ≈ 99 % supply BTW a pump-and-dumpu; Gate spustil šetření a varování na spotu i perpech – [BeInCrypto – ZachXBT calls this altcoin a pump and dump. It rose 20 % anyway](https://beincrypto.com/btw-token-rises-zachxbt-pump-and-dump/)
 - **risk** Coinbase stahuje 10 tokenů 2027-01-04: Coinbase končí obchodování AXIS, AST, NOICE, SHDW, HONEY 4. 1. a GFI, AERGO, VOXEL, 00, INV 7. 1. 2027 (≈ 14:00 ET) – [BitcoinWorld – Coinbase to delist ten tokens in first week of 2027](https://bitcoinworld.co.in/coinbase-2027-delisting-ten-tokens/)
 - **risk** KCS : Evropská komise navrhla v 22. sankčním balíčku proti Rusku zákaz transakcí s KuCoin (Reuters, 8. 12.) – [Cointelegraph – EU proposes KuCoin transaction ban in Russia sanctions package](https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package)
 - **risk** BTC : Od 2.–3. 12. se přesunulo ≈ 19 800 BTC z 396 odměn těžby z let 2009–2010 (Galaxy); nic zatím na identifikované burzy – [Crypto Briefing – Galaxy tracks 19,800 early-mined Bitcoin moved to new addresses](https://cryptobriefing.com/galaxy-tracks-19800-early-mined-bitcoin/)
-- **risk** BTC : Výprodej 14.–15. 12.: BTC pod 45 tis. $ (intradenně ≈ 43,75 tis.), likvidace 729 M$ (647 M$ longy), BTC ETF 14. 12. odliv 289 M$ (IBIT −154 M$); Fear & Greed 5 – [FXStreet – Bitcoin bleeds below $44,000 as G20 shakes markets](https://www.fxstreet.com/analysis/bitcoin-bleeds-below-44-000-as-gold-holds-3-700-and-g20-shakes-markets-202612151009)
+- **risk** BTC : Výprodej 14.–15. 12.: BTC pod 45 tis. $ (intradenně ≈ 43,7 tis.), BTC ETF odliv 289 M$ (14. 12.) a 250,8 M$ (15. 12.); Fear & Greed 5–6 – [FXStreet – Bitcoin bleeds below $44,000 as G20 shakes markets](https://www.fxstreet.com/analysis/bitcoin-bleeds-below-44-000-as-gold-holds-3-700-and-g20-shakes-markets-202612151009)
 - **risk** CFX : Conflux: abnormální tvorba bloků (eSpace stál ≥ 2 h 44 min, 13. 12.); Upbit, Bithumb, Coinone pozastavily vklady/výběry, Conflux chystá nouzový hard fork bez data – [Crypto Briefing – Upbit and Bithumb suspend CFX deposits and withdrawals](https://cryptobriefing.com/upbit-bithumb-suspend-cfx-conflux-block-issues/)
 - **buzz** UNI : UNI: měřený nárůst zmínek 6× (scout.py) – Uniswap v postkvantové skupině Tempo (Stripe, Coinbase, Chainlink, Aave…) – [CoinStats/CryptoDaily – UNI holds steady as Uniswap joins Stripe and Coinbase in Tempo's quantum alliance](https://coinstats.app/news/3ac74e236ed220bbd1ac2021fc929a60e5eaf88c6514740bbe956106b057c576_UNI-Holds-Steady-as-Uniswap-Joins-Stripe-and-Coinbase-in-Tempos-Quantum-Alliance/)
 - **airdrop** XTEN 2026-12-31: Extended (XTEN): podpis podmínek airdropu (300 mil. XTEN = 30 % supply) do 31. 12. 23:59 UTC; nevyzvednuté jde do Ecosystem Fund – [CryptoTicker – Die profitabelsten Krypto-Airdrops der Woche (KW 50)](https://cryptoticker.io/de/die-profitabelsten-krypto-airdrops-der-woche-kw-50-2026/)
 - **risk** BTC : Ledger 11. 12. potvrdil chybu ve starších verzích aplikace Bitcoin (Taproot, bc1p); ohroženo ≈ 52 tis. adres s ≈ 1 211 BTC (Galaxy) – [The Block – Ledger confirms flaw in older Bitcoin app versions, urges Taproot users to move funds](https://theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711)
 - **risk** AT : APRO (AT) po pákové rally ≈ +266 % (12. 12.) spadl ≈ −49 % za 24 h (CoinGecko trending #10) – [CoinMarketCap AI – Latest APRO (AT) news update](https://coinmarketcap.com/cmc-ai/apro/latest-updates/)
-- **risk** BTC : Fed 9. 12. zvýšil sazby na 4,00–4,25 %; CPI za listopad (10. 12.) 3,7 % r/r podle čekání, jádro 2,9 % – lednové zvýšení zůstává ve hře – [Crypto Briefing – Bitcoin gets little macro relief as inflation keeps January rate hike in play](https://cryptobriefing.com/inflation-effect-on-bitcoin/)
-- **buzz** BTC : Kvantové vyprávění dál hýbe trhem: 83 firem (Coinbase, Ripple, a16z…) se 9. 12. zavázalo k postkvantovým plánům – [The Block – Coinbase, Ripple and 81 crypto firms commit to post-quantum security](https://theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800)
-- **unlock** SAHARA 2026-12-26: Velký unlock: první cliff týmu 26. 12. – ≥ 416 mil. SAHARA (≈ 9,3 % oběžné supply), pak měsíčně od ledna 2027 – [Sahara AI – $SAHARA Token Unlock and Lockup Calendar](https://saharaai.com/blog/sahara-token-unlock-and-lockup-calendar)
-- **unlock** XDC 2027-01-01: Velký unlock 841,18 mil. XDC (4,22 % oběžné supply, ≈ 20,4 M$) 1. 1. 2027 pro zakladatele, tým a ekosystém – [DefiLlama – XDC Network unlocks](https://defillama.com/unlocks/xdc-network)
 
 ## 🎟️ Pre-market a pre-IPO × skutečnost
 
