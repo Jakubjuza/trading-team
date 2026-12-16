@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:54:17+00:00",
+ "updated": "2026-12-16T21:39:18+00:00",
  "strategies": [
   {
    "id": "macd|19/39/9/signal|12h|none|opp|long",
@@ -1576,12 +1576,17 @@
    "regimes": [
     "boční"
    ],
-   "status": "papír",
+   "status": "vyřazeno",
    "history": [
     {
      "date": "2026-11-04",
      "status": "papír",
      "reason": "combo_study: díl 1, OOS +0.23 R (t +2.1), HOLDOUT +0.23 R (t +2.2), spouštěč sám OOS +0.09 R"
+    },
+    {
+     "date": "2026-12-16",
+     "status": "vyřazeno",
+     "reason": "combo_study: nahrazeno silnější kombinací (min t 2.51 > 2.11)"
     }
    ]
   },
@@ -2419,6 +2424,63 @@
      "date": "2026-12-06",
      "status": "papír",
      "reason": "combo_study: díl 21, OOS +0.48 R (t +2.2), HOLDOUT +0.67 R (t +2.5), spouštěč sám OOS +0.33 R"
+    }
+   ]
+  },
+  {
+   "family": "combo",
+   "params": "boll_break:20/2.5+atrhi:0.5",
+   "tf": "1h",
+   "filter": "none",
+   "exit": "opp",
+   "dir": "long",
+   "id": "combo|boll_break:20/2.5+atrhi:0.5|1h|none|opp|long",
+   "label": "Kombinace: Bollinger průraz 20 2.5 + ATR pctl ≥ 0,5 · 1H long",
+   "added": "2026-12-16",
+   "source": "combo_study díl 26 2026-12-16",
+   "backtest": {
+    "is_r": 0.272,
+    "oos_r": 0.285,
+    "hold_r": 0.266,
+    "oos_t": 3.656,
+    "hold_t": 2.507,
+    "is_n": 1739.0,
+    "oos_n": 533.0,
+    "hold_n": 609.0,
+    "maxdd_r": 71.6,
+    "per_month": 32.2,
+    "trigger_oos_r": 0.113
+   },
+   "regime_stats": {
+    "býčí": {
+     "n": 841,
+     "mean_r": 0.352
+    },
+    "medvědí": {
+     "n": 984,
+     "mean_r": 0.196
+    },
+    "boční": {
+     "n": 505,
+     "mean_r": 0.262
+    },
+    "panika": {
+     "n": 315,
+     "mean_r": 0.207
+    }
+   },
+   "regimes": [
+    "býčí",
+    "medvědí",
+    "boční",
+    "panika"
+   ],
+   "status": "papír",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "status": "papír",
+     "reason": "combo_study: díl 26, OOS +0.28 R (t +3.7), HOLDOUT +0.27 R (t +2.5), spouštěč sám OOS +0.11 R"
     }
    ]
   }

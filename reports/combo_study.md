@@ -2,17 +2,20 @@
 
 Průběžná studie: spouštěč z atlasu + 1–2 potvrzení/filtry z jiných rodin nebo kontextu. Metoda, filtry a pravidla jsou stanoveny předem v hlavičce `research/experiments/combo_study.py`; data, náklady (MEXC 0,05 %/stranu), simulace a dělení IS (do 12/2023) / OOS (1/2024–6/2025) / HOLDOUT (7/2025–) jsou stejné jako v atlasu. Papírově, nic nejde na skutečné peníze. Nejde o finanční poradenství.
 
-- Hotových dílů: **25**, testovaných kombinací celkem (vč. samotných spouštěčů): **4129** – při tolika testech projde pravidlem i něco čistě náhodou, proto jen papír.
-- Poslední díl 25: **pair 1H** (skupiny trend, režim, objem), 132 kombinací + 12 spouštěčů samotných, 4 s; základní pravidlo splnilo 9, prošlo vč. citlivosti a režimů 8.
-- Mřížka (stanovena před výpočtem): spouštěče ma_cross sma/30/200/confirm · opp · long; macd 19/39/9/zero · opp · long; donchian 100 · opp · long; boll_break 20/2.5 · opp · long; price_ma sma/100 · opp_stop · long; supertrend 20/3.0 · opp · long; ma_cross sma/50/100/pullback · trail · short; boll_break 50/2.0 · target · short; price_ma sma/100 · trail · short; macd 19/39/9/zero · trail · short; vol_break 55/2.5 · target · short; donchian 100 · trail · short × filtry ema:50, ema:100, ema:200, d:50, d:200, reg:trend, reg:notpanic, reg:side, vol:1, vol:1.5, vol:2.
-- Další díl: **pair 1H** (skupiny volatilita, momentum, sentiment).
+- Hotových dílů: **26**, testovaných kombinací celkem (vč. samotných spouštěčů): **4393** – při tolika testech projde pravidlem i něco čistě náhodou, proto jen papír.
+- Poslední díl 26: **pair 1H** (skupiny volatilita, momentum, sentiment), 252 kombinací + 12 spouštěčů samotných, 5 s; základní pravidlo splnilo 7, prošlo vč. citlivosti a režimů 6.
+- Mřížka (stanovena před výpočtem): spouštěče ma_cross sma/30/200/confirm · opp · long; macd 19/39/9/zero · opp · long; donchian 100 · opp · long; boll_break 20/2.5 · opp · long; price_ma sma/100 · opp_stop · long; supertrend 20/3.0 · opp · long; ma_cross sma/50/100/pullback · trail · short; boll_break 50/2.0 · target · short; price_ma sma/100 · trail · short; macd 19/39/9/zero · trail · short; vol_break 55/2.5 · target · short; donchian 100 · trail · short × filtry atrlo:0.3, atrlo:0.5, atrlo:0.7, atrhi:0.3, atrhi:0.5, atrhi:0.7, rsi:45, rsi:50, rsi:55, rsi:60, rsix:60, rsix:70, rsix:80, macd:sig, macd:zero, fng:30, fng:45, fng:60, fngg:40, fngg:55, fngg:70.
+- Další díl: **pair 2H** (skupiny trend, režim, objem).
+
+## Změny v registru v tomto běhu
+
+- 🆕 Kombinace: Bollinger průraz 20 2.5 + ATR pctl ≥ 0,5 · 1H long → papír (combo_study: díl 26, OOS +0.28 R (t +3.7), HOLDOUT +0.27 R (t +2.5), spouštěč sám OOS +0.11 R); režimy: býčí, medvědí, boční, panika; nahradila Kombinace: Průraz s objemem 55 2.5 + režim side · 1H short
 
 ## Combo strategie v registru (10 aktivních, limit 10)
 
 | Strategie | Stav | OOS Ø R (t) | HOLDOUT Ø R (t) | Spouštěč sám OOS | Režimy | Papír |
 |---|---|---|---|---|---|---|
 | Kombinace: Bollinger průraz 20 2.5 + trend EMA100 · 1H long | papír | +0,18 (+2,6) | +0,33 (+2,3) | +0,11 | býčí, medvědí, boční | 0 obch., Ø – R |
-| Kombinace: Průraz s objemem 55 2.5 + režim side · 1H short | papír | +0,23 (+2,1) | +0,23 (+2,2) | +0,09 | boční | 0 obch., Ø – R |
 | Kombinace: Bollinger průraz 20 2.5 + ATR pctl ≥ 0,3 · 1H long | papír | +0,22 (+3,4) | +0,32 (+2,8) | +0,11 | býčí, medvědí, boční, panika | 14 obch., Ø -0,07 R |
 | Kombinace: Bollinger průraz 20 2.5 + ATR pctl ≥ 0,7 · 1H long | papír | +0,26 (+2,7) | +0,38 (+2,7) | +0,11 | býčí, medvědí, boční, panika | 0 obch., Ø – R |
 | Kombinace: Bollinger průraz 50 2.5 + trend EMA200 · 2H long | papír | +0,58 (+2,2) | +0,75 (+2,3) | +0,46 | býčí, medvědí, boční, panika | 0 obch., Ø – R |
@@ -21,6 +24,7 @@ Průběžná studie: spouštěč z atlasu + 1–2 potvrzení/filtry z jiných ro
 | Kombinace: Bollinger průraz 50 2.5 + režim notpanic · 4H short | papír | +0,33 (+3,3) | +0,24 (+2,7) | +0,20 | býčí, medvědí, boční | 0 obch., Ø – R |
 | Kombinace: Bollinger průraz 20 2.0 + trend EMA200 · 1H long | papír | +0,15 (+2,7) | +0,20 (+2,3) | +0,09 | býčí, medvědí, boční, panika | 0 obch., Ø – R |
 | Kombinace: Bollinger průraz 20 2.5 + trend EMA200 · 4H long | papír | +0,48 (+2,2) | +0,67 (+2,5) | +0,33 | býčí, medvědí, boční, panika | 0 obch., Ø – R |
+| Kombinace: Bollinger průraz 20 2.5 + ATR pctl ≥ 0,5 · 1H long | papír | +0,28 (+3,7) | +0,27 (+2,5) | +0,11 | býčí, medvědí, boční, panika | 0 obch., Ø – R |
 
 ## Top 10 kombinací (podle min(OOS t, HOLDOUT t), všechny díly)
 
@@ -105,11 +109,11 @@ Průběžná studie: spouštěč z atlasu + 1–2 potvrzení/filtry z jiných ro
 | 1D | vol:1 | 8 | +0,12 | +0,17 | 56% | 0 |
 | 1D | vol:1.5 | 8 | +0,14 | +0,49 | 78% | 0 |
 | 1D | vol:2 | 8 | +0,22 | +1,16 | 89% | 0 |
-| 1H | atrhi:0.3 | 10 | +0,00 | +0,04 | 71% | 3 |
-| 1H | atrhi:0.5 | 11 | +0,06 | +0,05 | 67% | 4 |
-| 1H | atrhi:0.7 | 11 | +0,07 | +0,12 | 73% | 5 |
+| 1H | atrhi:0.3 | 10 | +0,00 | +0,03 | 69% | 4 |
+| 1H | atrhi:0.5 | 11 | +0,05 | +0,04 | 63% | 5 |
+| 1H | atrhi:0.7 | 11 | +0,06 | +0,12 | 70% | 7 |
 | 1H | atrlo:0.3 | 9 | +0,05 | -0,06 | 42% | 0 |
-| 1H | atrlo:0.5 | 9 | +0,00 | -0,05 | 33% | 0 |
+| 1H | atrlo:0.5 | 9 | +0,00 | -0,05 | 33% | 1 |
 | 1H | atrlo:0.7 | 9 | +0,02 | -0,05 | 42% | 0 |
 | 1H | d:200 | 9 | +0,09 | -0,03 | 42% | 0 |
 | 1H | d:50 | 9 | +0,18 | -0,04 | 25% | 0 |
@@ -120,7 +124,7 @@ Průběžná studie: spouštěč z atlasu + 1–2 potvrzení/filtry z jiných ro
 | 1H | fng:45 | 9 | -0,17 | +0,04 | 83% | 0 |
 | 1H | fng:60 | 9 | -0,13 | -0,06 | 58% | 0 |
 | 1H | fngg:40 | 9 | +0,11 | -0,04 | 25% | 0 |
-| 1H | fngg:55 | 9 | +0,26 | -0,11 | 33% | 0 |
+| 1H | fngg:55 | 9 | +0,26 | -0,11 | 33% | 1 |
 | 1H | fngg:70 | 9 | +0,48 | -0,08 | 8% | 0 |
 | 1H | macd:sig | 9 | -0,01 | -0,01 | 33% | 0 |
 | 1H | macd:zero | 9 | -0,01 | +0,01 | 67% | 0 |
@@ -131,8 +135,8 @@ Průběžná studie: spouštěč z atlasu + 1–2 potvrzení/filtry z jiných ro
 | 1H | rsi:50 | 9 | +0,00 | +0,00 | 42% | 0 |
 | 1H | rsi:55 | 9 | -0,01 | -0,00 | 33% | 0 |
 | 1H | rsi:60 | 9 | +0,03 | -0,03 | 25% | 0 |
-| 1H | rsix:60 | 10 | -0,16 | +0,05 | 54% | 1 |
-| 1H | rsix:70 | 10 | -0,02 | -0,04 | 38% | 0 |
+| 1H | rsix:60 | 10 | -0,17 | +0,05 | 56% | 2 |
+| 1H | rsix:70 | 10 | -0,02 | -0,04 | 40% | 0 |
 | 1H | rsix:80 | 9 | -0,00 | +0,01 | 42% | 0 |
 | 1H | vol:1 | 9 | +0,04 | -0,02 | 42% | 0 |
 | 1H | vol:1.5 | 9 | +0,06 | -0,04 | 42% | 0 |
@@ -236,13 +240,13 @@ Průběžná studie: spouštěč z atlasu + 1–2 potvrzení/filtry z jiných ro
 
 ## Proč neprošly (nejčastější důvody)
 
-- pod p95 náhody: 3602×
-- OOS t < 2: 2856×
-- neporáží spouštěč o 0,05 R: 2375×
-- HOLDOUT ≤ 0: 1430×
-- OOS ≤ 0: 554×
-- málo obchodů: 525×
-- IS ≤ 0: 190×
+- pod p95 náhody: 3823×
+- OOS t < 2: 3041×
+- neporáží spouštěč o 0,05 R: 2584×
+- HOLDOUT ≤ 0: 1530×
+- OOS ≤ 0: 591×
+- málo obchodů: 529×
+- IS ≤ 0: 226×
 - reg: bez zlepšení v IS: 7×
 
 ## Plán studie

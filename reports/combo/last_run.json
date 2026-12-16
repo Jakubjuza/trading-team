@@ -1,15 +1,17 @@
 {
- "time": "2026-12-14T21:40:20+00:00",
- "changes": [],
+ "time": "2026-12-16T21:39:13+00:00",
+ "changes": [
+  "🆕 Kombinace: Bollinger průraz 20 2.5 + ATR pctl ≥ 0,5 · 1H long → papír (combo_study: díl 26, OOS +0.28 R (t +3.7), HOLDOUT +0.27 R (t +2.5), spouštěč sám OOS +0.11 R); režimy: býčí, medvědí, boční, panika; nahradila Kombinace: Průraz s objemem 55 2.5 + režim side · 1H short"
+ ],
  "error": null,
  "part": {
-  "no": 25,
+  "no": 26,
   "kind": "pair",
   "tf": "1h",
   "groups": [
-   "trend",
-   "režim",
-   "objem"
+   "volatilita",
+   "momentum",
+   "sentiment"
   ],
   "grid": {
    "triggers": [
@@ -99,52 +101,80 @@
     }
    ],
    "filters": [
-    "ema:50",
-    "ema:100",
-    "ema:200",
-    "d:50",
-    "d:200",
-    "reg:trend",
-    "reg:notpanic",
-    "reg:side",
-    "vol:1",
-    "vol:1.5",
-    "vol:2"
+    "atrlo:0.3",
+    "atrlo:0.5",
+    "atrlo:0.7",
+    "atrhi:0.3",
+    "atrhi:0.5",
+    "atrhi:0.7",
+    "rsi:45",
+    "rsi:50",
+    "rsi:55",
+    "rsi:60",
+    "rsix:60",
+    "rsix:70",
+    "rsix:80",
+    "macd:sig",
+    "macd:zero",
+    "fng:30",
+    "fng:45",
+    "fng:60",
+    "fngg:40",
+    "fngg:55",
+    "fngg:70"
    ]
   },
-  "n_combos": 132,
+  "n_combos": 252,
   "n_baselines": 12,
-  "n_tests": 144,
-  "started": "2026-12-14T21:40:20+00:00",
+  "n_tests": 264,
+  "started": "2026-12-16T21:39:13+00:00",
   "status": "hotovo",
-  "seconds": 4,
-  "n_basic": 9,
-  "n_passed": 8
+  "seconds": 5,
+  "n_basic": 7,
+  "n_passed": 6
  },
  "passed": [
   {
-   "mexc_fut_oos_r": 0.592,
-   "mexc_fut_oos_t": 3.4,
-   "mexc_fut_hold_r": 0.074,
-   "mexc_fut_hold_t": 0.547,
+   "mexc_fut_oos_r": 0.476,
+   "mexc_fut_oos_t": 2.536,
+   "mexc_fut_hold_r": 0.154,
+   "mexc_fut_hold_t": 0.899,
    "tf": "1h",
-   "params": "macd:19/39/9/zero+reg:notpanic",
+   "params": "macd:19/39/9/zero+rsix:60",
    "exit": "opp",
    "dir": "long",
    "base_oos_r": 0.34,
    "regimes": [
     "býčí",
     "medvědí",
-    "boční"
+    "boční",
+    "panika"
    ]
   },
   {
-   "mexc_fut_oos_r": 0.179,
-   "mexc_fut_oos_t": 2.729,
-   "mexc_fut_hold_r": 0.161,
-   "mexc_fut_hold_t": 1.374,
+   "mexc_fut_oos_r": 1.033,
+   "mexc_fut_oos_t": 2.005,
+   "mexc_fut_hold_r": 0.859,
+   "mexc_fut_hold_t": 1.861,
    "tf": "1h",
-   "params": "boll_break:20/2.5+ema:50",
+   "params": "donchian:100+atrhi:0.7",
+   "exit": "opp",
+   "dir": "long",
+   "base_oos_r": 0.533,
+   "regimes": [
+    "býčí",
+    "medvědí",
+    "boční",
+    "panika"
+   ]
+  },
+  {
+   "mexc_fut_oos_r": 0.222,
+   "mexc_fut_oos_t": 3.351,
+   "mexc_fut_hold_r": 0.28,
+   "mexc_fut_hold_t": 2.507,
+   "tf": "1h",
+   "params": "boll_break:20/2.5+atrhi:0.3",
    "exit": "opp",
    "dir": "long",
    "base_oos_r": 0.113,
@@ -156,28 +186,12 @@
    ]
   },
   {
-   "mexc_fut_oos_r": 0.18,
-   "mexc_fut_oos_t": 2.645,
-   "mexc_fut_hold_r": 0.259,
-   "mexc_fut_hold_t": 1.874,
+   "mexc_fut_oos_r": 0.285,
+   "mexc_fut_oos_t": 3.656,
+   "mexc_fut_hold_r": 0.266,
+   "mexc_fut_hold_t": 2.507,
    "tf": "1h",
-   "params": "boll_break:20/2.5+ema:100",
-   "exit": "opp",
-   "dir": "long",
-   "base_oos_r": 0.113,
-   "regimes": [
-    "býčí",
-    "medvědí",
-    "boční"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.193,
-   "mexc_fut_oos_t": 2.587,
-   "mexc_fut_hold_r": 0.183,
-   "mexc_fut_hold_t": 1.666,
-   "tf": "1h",
-   "params": "boll_break:20/2.5+ema:200",
+   "params": "boll_break:20/2.5+atrhi:0.5",
    "exit": "opp",
    "dir": "long",
    "base_oos_r": 0.113,
@@ -189,62 +203,35 @@
    ]
   },
   {
-   "mexc_fut_oos_r": 0.204,
-   "mexc_fut_oos_t": 2.147,
-   "mexc_fut_hold_r": 0.071,
-   "mexc_fut_hold_t": 0.833,
+   "mexc_fut_oos_r": 0.263,
+   "mexc_fut_oos_t": 2.72,
+   "mexc_fut_hold_r": 0.369,
+   "mexc_fut_hold_t": 2.626,
    "tf": "1h",
-   "params": "price_ma:sma/100+reg:notpanic",
-   "exit": "opp_stop",
+   "params": "boll_break:20/2.5+atrhi:0.7",
+   "exit": "opp",
    "dir": "long",
-   "base_oos_r": 0.086,
+   "base_oos_r": 0.113,
    "regimes": [
     "býčí",
     "medvědí",
-    "boční"
+    "boční",
+    "panika"
    ]
   },
   {
-   "mexc_fut_oos_r": 0.159,
-   "mexc_fut_oos_t": 2.728,
-   "mexc_fut_hold_r": 0.083,
-   "mexc_fut_hold_t": 1.773,
+   "mexc_fut_oos_r": 0.398,
+   "mexc_fut_oos_t": 2.593,
+   "mexc_fut_hold_r": 0.192,
+   "mexc_fut_hold_t": 1.224,
    "tf": "1h",
-   "params": "price_ma:sma/100+reg:notpanic",
-   "exit": "trail",
-   "dir": "short",
-   "base_oos_r": 0.073,
+   "params": "supertrend:20/3.0+atrlo:0.5",
+   "exit": "opp",
+   "dir": "long",
+   "base_oos_r": 0.228,
    "regimes": [
-    "medvědí",
-    "boční"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.371,
-   "mexc_fut_oos_t": 2.346,
-   "mexc_fut_hold_r": 0.083,
-   "mexc_fut_hold_t": 0.835,
-   "tf": "1h",
-   "params": "macd:19/39/9/zero+reg:side",
-   "exit": "trail",
-   "dir": "short",
-   "base_oos_r": 0.138,
-   "regimes": [
-    "boční"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.227,
-   "mexc_fut_oos_t": 2.111,
-   "mexc_fut_hold_r": 0.231,
-   "mexc_fut_hold_t": 2.211,
-   "tf": "1h",
-   "params": "vol_break:55/2.5+reg:side",
-   "exit": "target",
-   "dir": "short",
-   "base_oos_r": 0.088,
-   "regimes": [
-    "boční"
+    "býčí",
+    "medvědí"
    ]
   }
  ]
