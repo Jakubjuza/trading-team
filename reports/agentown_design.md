@@ -1060,6 +1060,30 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Obecné trendy (bod 3, 4) – 3D, sklo, retrofuturismus a widgety stránka už má.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–14. 12.).
 
+## 2026-12-16 (denní běh designéra)
+
+**Nalezené prvky**
+1. Viditelný původ obsahu („visible provenance“): rozhraní ukazuje, odkud obsah pochází, jako jeden z pěti vzorů roku 2026 (spolu s generovanými rozhraními, hlasovými kopiloty, výraznou použitelností a prostorovým sklem) – [DEV Community / Sissie Hensley: Five UI Patterns That Look Poised to Define 2026 (5. 5. 2026)](https://dev.to/sissie_hensley_568968e0fb/five-ui-patterns-that-look-poised-to-define-2026-59k3).
+2. Rozhovory s výzkumníky o žebříčcích LLM: chtějí cenu/náklady vedle výsledku, intervaly spolehlivosti, rozpad po úlohách, průhlednost „kdo za čísly stojí“ a návod, jak sloupce číst – [Sadeghi, Crisan, Lin: The Trust Paradox: How CS Researchers Engage LLM Leaderboards (arXiv 2605.28966, 2026)](https://arxiv.org/html/2605.28966).
+3. Dashboard od konkrétní otázky a rozhodnutí, hustota podle publika, radar jen při stejné stupnici os, jednotné barvy kategorií, srovnání dvou vedle sebe – [Smashing Magazine / Meriem Benhabiles: Rethinking Data Visualisation (26. 8. 2026)](https://smashingmagazine.com/2026/08/rethinking-data-visualisation-ux-approach-dashboards/).
+4. CSS Wrapped 2026 – 33 novinek Chromu v pěti skupinách (komponenty, interakce, rozložení a typografie, produktivita CSS, nové API) – [Chrome for Developers: CSS Wrapped 2026 (8. 12. 2026)](https://developer.chrome.com/blog/css-wrapped-2026); seznam funkcí je jen na interaktivní stránce, tady neověřen.
+
+**Zapojeno – 🧬 Původ čísel v každé čtvrti** (bod 1 + 2)
+- V Žebříčku (pod souhrnem), Laboratoři, Mozku, AI Labu, Downtownu, $1M Future, Draft City a Degentownu (pod úvodním upozorněním) je řádek „Původ čísel“ s cestou dat: **Výpočet** (skript + workflow v GitHub Actions a rytmus) → **Soubor v repozitáři** → **Přenos** (naplánovaná úloha, která soubor zapisuje do databáze) → **Databáze** (kolekce). Skript i soubor jsou odkazy na veřejný repozitář na GitHubu; dlaždice kolekce ukazuje živé stáří dat stejnou logikou jako 🩺 Stav dat (čerstvé / zpožděno, tečka) a klik otevře Stav dat.
+- Jen ověřené kroky: skripty a výstupní soubory podle `.github/workflows` (lab, city-accounts, ai-lab, downtown, future-lab, scout, degen) a kódu skriptů; přenosové úlohy podle seznamu naplánovaných úloh („Agentown – aktualizace z laboratoře“ pro `strategies`, `accounts`, `brain`, `ailab`; „Draft City – přenos…“; „Degentown – přenos…“). U Downtownu a $1M Future přenosová úloha v seznamu není, proto krok Přenos chybí (nic se nedomýšlí). Likvidita a Kronika řádek nemají (zdroj Likvidity v repozitáři nenalezen, Kronika skládá ostatní kolekce).
+- Na mobilu chipy v řádcích za sebou bez popisů (kromě Přenosu a stáří kolekce); v Kompaktním zobrazení jen názvy. Barva podle čtvrti (Downtown oranžová, Žebříček magenta).
+- Záznam 16. 12. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Laboratoř“), doplněný popis `claude:search`. Kolekce, pole, čtení databáze, capabilities, čtvrti, odkazy i 3D město beze změny; `dsUpdate` jen navíc překreslí stáří v řádcích původu.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, data ze snímku publikace, 8 čtvrtí, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu (jen zablokovaná písma Google Fonts v sandboxu, stejně jako původní verze), bez vodorovného posunu stránky ani čtvrtí; výška řádku 100–161 px na desktopu, 135–222 px na mobilu; klik na kolekci otevře Stav dat. Opraveno při kontrole: první mobilní verze (svislý postup s popisy) měla až 330 px – zhuštěno; text „beze změn dál“ u souboru nahrazen „výstup výpočtu“ (přenos u `strategies` bere jen vybraná pole a u `ailab` přidává `id`). Publikováno jako „Design 16. 12.“ (verze 69).
+
+**Zjištěno (mimo design)**: místní klon se opět rozcházel s `origin/main` (50 × 50, mělký klon); místní větev zálohována jen v tomto běhu, práce na `origin/main`. V seznamu naplánovaných úloh není přenos kolekcí `downtown`, `future` ani `liquidity` a stránka nemá čtvrť pro Věštírnu (kolekce `predictions` se plní denně) – jen poznámka, design to neřeší.
+
+**Odloženo**
+- Náklady vedle výsledku (bod 2) – kolekce nemají náklady zvlášť (viz 9. 12.); poplatky jsou ve výsledku započtené a říká to úvodní upozornění.
+- Radar profilu strategie (bod 3) – osy registru nemají stejnou stupnici; pořadí podle pohledu (15. 12.) ukazuje totéž poctivěji.
+- Novinky CSS Wrapped 2026 (bod 4) – bez seznamu funkcí z ověřitelné textové stránky; zkusit příště přes jednotlivé články.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–15. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
