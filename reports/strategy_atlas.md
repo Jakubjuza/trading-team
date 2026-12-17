@@ -6,7 +6,7 @@ Otázka: je mezi běžnými pravidlovými strategiemi na kterémkoli timeframu n
 - 12h: 5952 kombinací, 1052 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
 - 15m: 5952 kombinací, 3983 s, data od BTC 01/2022, ETH 01/2022, SOL 01/2022, XRP 01/2022, ADA 01/2022, LINK 01/2022, AVAX 01/2022, DOGE 01/2022
 - 1d: 5952 kombinací, 854 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
-- 1h: 5952 kombinací, 1314 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
+- 1h: 5952 kombinací, 917 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
 - 2h: 5952 kombinací, 833 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
 - 4h: 5952 kombinací, 1195 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
 - 6h: 5952 kombinací, 761 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
@@ -21,38 +21,38 @@ Otázka: je mezi běžnými pravidlovými strategiemi na kterémkoli timeframu n
 
 | Rodina | Směr | Kombinací | OOS > 0 | HOLDOUT > 0 | OOS nad náhodou | HOLDOUT nad náhodou | Obě nad p95 | Medián OOS R | Medián HOLDOUT R |
 |---|---|---|---|---|---|---|---|---|---|
-| Bollinger průraz | long | 336 | 81% | 74% | 95% | 90% | 53,3% | +0,25 | +0,14 |
-| Bollinger průraz | short | 336 | 32% | 81% | 57% | 77% | 10,7% | -0,06 | +0,15 |
-| Bollinger návrat | long | 336 | 21% | 24% | 18% | 31% | 0,3% | -0,11 | -0,10 |
-| Bollinger návrat | short | 336 | 33% | 62% | 42% | 31% | 2,4% | -0,05 | +0,05 |
-| svíčkové vzory | long | 168 | 50% | 35% | 62% | 52% | 2,4% | -0,00 | -0,04 |
-| svíčkové vzory | short | 168 | 23% | 76% | 60% | 55% | 2,4% | -0,06 | +0,11 |
-| Donchian průraz | long | 420 | 80% | 61% | 94% | 82% | 33,6% | +0,25 | +0,06 |
-| Donchian průraz | short | 420 | 30% | 78% | 48% | 54% | 1,7% | -0,08 | +0,16 |
+| Bollinger průraz | long | 336 | 81% | 74% | 95% | 91% | 53,9% | +0,25 | +0,14 |
+| Bollinger průraz | short | 336 | 32% | 80% | 57% | 77% | 11,0% | -0,06 | +0,15 |
+| Bollinger návrat | long | 336 | 21% | 24% | 18% | 32% | 0,3% | -0,11 | -0,10 |
+| Bollinger návrat | short | 336 | 33% | 63% | 43% | 32% | 2,4% | -0,05 | +0,05 |
+| svíčkové vzory | long | 168 | 50% | 35% | 61% | 52% | 1,8% | -0,00 | -0,04 |
+| svíčkové vzory | short | 168 | 23% | 77% | 60% | 55% | 2,4% | -0,06 | +0,11 |
+| Donchian průraz | long | 420 | 80% | 61% | 94% | 82% | 34,0% | +0,25 | +0,05 |
+| Donchian průraz | short | 420 | 30% | 79% | 49% | 53% | 1,7% | -0,08 | +0,16 |
 | strach a chamtivost | long | 192 | 35% | 19% | 26% | 18% | 0,0% | -0,16 | -0,40 |
 | strach a chamtivost | short | 192 | 41% | 18% | 48% | 17% | 1,0% | +0,04 | -0,18 |
-| Keltner průraz | long | 252 | 80% | 68% | 96% | 90% | 53,2% | +0,19 | +0,11 |
-| Keltner průraz | short | 252 | 40% | 75% | 57% | 72% | 9,1% | -0,05 | +0,14 |
-| protnutí 2 průměrů | long | 16128 | 66% | 51% | 70% | 69% | 9,9% | +0,16 | +0,00 |
-| protnutí 2 průměrů | short | 16128 | 31% | 79% | 69% | 49% | 4,4% | -0,07 | +0,19 |
-| MACD | long | 504 | 63% | 45% | 77% | 59% | 10,3% | +0,10 | -0,01 |
-| MACD | short | 504 | 45% | 73% | 81% | 35% | 3,6% | -0,01 | +0,07 |
-| cena × průměr | long | 840 | 54% | 48% | 55% | 51% | 4,9% | +0,02 | -0,00 |
-| cena × průměr | short | 840 | 37% | 74% | 89% | 38% | 5,6% | -0,02 | +0,07 |
-| momentum ROC | long | 336 | 56% | 46% | 57% | 56% | 3,0% | +0,02 | -0,02 |
-| momentum ROC | short | 336 | 32% | 75% | 81% | 36% | 6,5% | -0,04 | +0,08 |
-| RSI momentum | long | 252 | 62% | 56% | 73% | 70% | 12,3% | +0,06 | +0,02 |
-| RSI momentum | short | 252 | 37% | 82% | 87% | 58% | 10,7% | -0,02 | +0,09 |
-| RSI návrat | long | 336 | 23% | 18% | 22% | 26% | 0,0% | -0,09 | -0,12 |
-| RSI návrat | short | 336 | 24% | 56% | 36% | 42% | 4,5% | -0,07 | +0,03 |
+| Keltner průraz | long | 252 | 80% | 68% | 96% | 90% | 54,0% | +0,19 | +0,11 |
+| Keltner průraz | short | 252 | 40% | 74% | 57% | 71% | 7,9% | -0,05 | +0,14 |
+| protnutí 2 průměrů | long | 16128 | 66% | 50% | 70% | 69% | 9,9% | +0,16 | +0,00 |
+| protnutí 2 průměrů | short | 16128 | 31% | 80% | 70% | 49% | 4,3% | -0,07 | +0,19 |
+| MACD | long | 504 | 63% | 45% | 76% | 59% | 10,3% | +0,10 | -0,01 |
+| MACD | short | 504 | 45% | 73% | 79% | 35% | 3,8% | -0,01 | +0,07 |
+| cena × průměr | long | 840 | 54% | 48% | 55% | 51% | 4,8% | +0,02 | -0,00 |
+| cena × průměr | short | 840 | 37% | 75% | 89% | 38% | 5,7% | -0,02 | +0,08 |
+| momentum ROC | long | 336 | 56% | 46% | 56% | 55% | 3,3% | +0,02 | -0,02 |
+| momentum ROC | short | 336 | 32% | 75% | 81% | 36% | 6,2% | -0,04 | +0,08 |
+| RSI momentum | long | 252 | 62% | 56% | 73% | 71% | 11,5% | +0,06 | +0,02 |
+| RSI momentum | short | 252 | 37% | 82% | 86% | 56% | 11,1% | -0,02 | +0,09 |
+| RSI návrat | long | 336 | 23% | 18% | 22% | 26% | 0,0% | -0,09 | -0,11 |
+| RSI návrat | short | 336 | 24% | 57% | 35% | 43% | 4,5% | -0,07 | +0,03 |
 | Stochastic | long | 168 | 22% | 13% | 18% | 14% | 0,0% | -0,11 | -0,11 |
-| Stochastic | short | 168 | 11% | 65% | 30% | 58% | 1,8% | -0,07 | +0,06 |
-| Supertrend | long | 252 | 67% | 47% | 81% | 62% | 4,0% | +0,14 | -0,01 |
-| Supertrend | short | 252 | 55% | 79% | 79% | 47% | 4,8% | +0,02 | +0,13 |
-| sweep & reclaim | long | 168 | 34% | 10% | 17% | 9% | 0,6% | -0,10 | -0,15 |
-| sweep & reclaim | short | 168 | 12% | 64% | 23% | 29% | 0,6% | -0,11 | +0,05 |
-| průraz s objemem | long | 336 | 80% | 67% | 96% | 84% | 42,3% | +0,36 | +0,15 |
-| průraz s objemem | short | 336 | 27% | 73% | 42% | 55% | 3,0% | -0,14 | +0,15 |
+| Stochastic | short | 168 | 11% | 65% | 30% | 60% | 1,8% | -0,07 | +0,06 |
+| Supertrend | long | 252 | 67% | 46% | 81% | 63% | 4,4% | +0,14 | -0,01 |
+| Supertrend | short | 252 | 55% | 79% | 78% | 48% | 4,4% | +0,02 | +0,13 |
+| sweep & reclaim | long | 168 | 34% | 10% | 17% | 12% | 0,6% | -0,10 | -0,15 |
+| sweep & reclaim | short | 168 | 12% | 64% | 23% | 28% | 0,6% | -0,11 | +0,05 |
+| průraz s objemem | long | 336 | 80% | 67% | 96% | 85% | 42,9% | +0,36 | +0,15 |
+| průraz s objemem | short | 336 | 27% | 72% | 42% | 55% | 3,0% | -0,14 | +0,14 |
 
 ## 2. Podle timeframu (všechny rodiny dohromady)
 
@@ -60,8 +60,8 @@ Otázka: je mezi běžnými pravidlovými strategiemi na kterémkoli timeframu n
 |---|---|---|---|---|---|---|---|
 | 15m | long | 22% | 21% | 81% | 65% | -0,08 | 144 |
 | 15m | short | 32% | 12% | 88% | 45% | -0,03 | 205 |
-| 1h | long | 61% | 56% | 77% | 56% | +0,05 | 40 |
-| 1h | short | 54% | 78% | 71% | 41% | +0,01 | 44 |
+| 1h | long | 61% | 54% | 76% | 56% | +0,05 | 40 |
+| 1h | short | 54% | 80% | 72% | 40% | +0,01 | 44 |
 | 2h | long | 69% | 59% | 71% | 60% | +0,10 | 20 |
 | 2h | short | 41% | 86% | 61% | 34% | -0,02 | 22 |
 | 4h | long | 75% | 61% | 70% | 68% | +0,17 | 10 |
@@ -79,9 +79,9 @@ Podíl všech kombinací s kladným Ø R v OOS a v HOLDOUT podle výše poplatk�
 
 | Poplatky na stranu | OOS > 0 long | OOS > 0 short | HOLDOUT > 0 long | HOLDOUT > 0 short | Projde pravidlem (ze všech) |
 |---|---|---|---|---|---|
-| 0 % (maker, optimisticky) | 76% | 47% | 63% | 93% | 1012 z 33875 |
-| 0,05 % (MEXC futures taker) | 64% | 31% | 50% | 77% | 221 z 33875 |
-| 0,08 % (MEXC spot taker) | 60% | 23% | 44% | 71% | 147 z 33875 |
+| 0 % (maker, optimisticky) | 76% | 47% | 63% | 93% | 1015 z 33875 |
+| 0,05 % (MEXC futures taker) | 64% | 31% | 49% | 78% | 220 z 33875 |
+| 0,08 % (MEXC spot taker) | 60% | 23% | 44% | 72% | 147 z 33875 |
 | 0,15 % (dřívější testy) | 54% | 14% | 36% | 61% | 67 z 33875 |
 
 ## 4. Výběr podle předem stanoveného pravidla (50 nejlepších podle IS t-statistiky na směr)
@@ -89,49 +89,49 @@ Podíl všech kombinací s kladným Ø R v OOS a v HOLDOUT podle výše poplatk�
 | Směr | Kombinace | IS n / Ø R | OOS n / Ø R | OOS t | Náhoda OOS p95 | HOLDOUT n / Ø R | Náhoda HOLD p95 | Max. propad R | Obch./měs. | Prošlo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | long | 2h MACD 19/39/9/signal · d50 · opp | 2019 / +0,31 | 635 / +0,07 | +1,1 | +0,03 | 460 / +0,12 | +0,16 | 64 | 35 | ❌ |
-| long | 1h protnutí 2 průměrů sma/30/200/confirm · none · opp | 1178 / +1,67 | 420 / +0,61 | +1,9 | +1,01 | 400 / -0,01 | +0,33 | 245 | 22 | ❌ |
+| long | 1h protnutí 2 průměrů sma/30/200/confirm · none · opp | 1178 / +1,67 | 420 / +0,61 | +1,9 | +1,26 | 405 / -0,03 | +0,41 | 245 | 22 | ❌ |
 | long | 12h MACD 5/35/5/signal · none · opp | 1591 / +0,32 | 573 / +0,16 | +2,4 | +0,28 | 559 / -0,01 | +0,05 | 73 | 30 | ❌ |
-| long | 1h protnutí 2 průměrů sma/40/200/confirm · none · opp | 1071 / +1,82 | 379 / +0,83 | +2,1 | +1,13 | 351 / -0,02 | +0,26 | 246 | 20 | ❌ |
+| long | 1h protnutí 2 průměrů sma/40/200/confirm · none · opp | 1071 / +1,82 | 379 / +0,83 | +2,1 | +1,09 | 356 / -0,04 | +0,36 | 246 | 20 | ❌ |
 | long | 6h MACD 12/26/9/signal · none · opp | 1904 / +0,35 | 660 / +0,24 | +2,9 | +0,30 | 694 / -0,03 | +0,01 | 123 | 36 | ❌ |
-| long | 1h protnutí 2 průměrů sma/10/30/cross · d50 · opp | 2795 / +0,39 | 867 / +0,06 | +0,8 | +0,06 | 618 / +0,10 | +0,35 | 107 | 48 | ❌ |
+| long | 1h protnutí 2 průměrů sma/10/30/cross · d50 · opp | 2795 / +0,39 | 867 / +0,06 | +0,8 | +0,07 | 618 / +0,10 | +0,42 | 107 | 48 | ❌ |
 | long | 6h MACD 19/39/9/signal · none · opp | 1450 / +0,54 | 506 / +0,26 | +2,5 | +0,38 | 525 / +0,02 | +0,05 | 107 | 28 | ❌ |
 | long | 4h MACD 5/35/5/signal · d50 · opp | 2312 / +0,18 | 748 / +0,04 | +1,0 | +0,03 | 508 / +0,08 | +0,17 | 43 | 40 | ❌ |
 | long | 12h MACD 5/35/5/signal · none · opp_stop | 1591 / +0,41 | 573 / +0,19 | +2,3 | +0,16 | 559 / +0,01 | +0,11 | 93 | 30 | ❌ |
-| long | 1h protnutí 2 průměrů sma/10/200/confirm · none · opp | 1773 / +1,05 | 609 / +0,47 | +2,1 | +0,87 | 604 / +0,15 | +0,31 | 253 | 33 | ❌ |
-| long | 1h protnutí 2 průměrů sma/30/200/confirm · d50 · opp | 740 / +2,10 | 254 / +0,60 | +1,2 | +1,18 | 178 / +0,87 | +1,34 | 117 | 13 | ❌ |
-| long | 1h protnutí 2 průměrů ema/50/200/confirm · none · opp | 1029 / +1,86 | 357 / +0,69 | +2,0 | +0,99 | 345 / -0,06 | +0,42 | 295 | 19 | ❌ |
-| long | 1h protnutí 2 průměrů ema/50/60/confirm · none · opp | 1682 / +1,28 | 596 / +0,59 | +2,4 | +0,93 | 617 / +0,01 | +0,18 | 288 | 32 | ❌ |
+| long | 1h protnutí 2 průměrů sma/10/200/confirm · none · opp | 1773 / +1,05 | 609 / +0,47 | +2,1 | +0,79 | 612 / +0,14 | +0,29 | 253 | 33 | ❌ |
+| long | 1h protnutí 2 průměrů sma/30/200/confirm · d50 · opp | 740 / +2,10 | 254 / +0,60 | +1,2 | +1,20 | 178 / +0,87 | +1,58 | 117 | 13 | ❌ |
+| long | 1h protnutí 2 průměrů ema/50/200/confirm · none · opp | 1029 / +1,86 | 357 / +0,69 | +2,0 | +1,01 | 345 / -0,06 | +0,08 | 295 | 19 | ❌ |
+| long | 1h protnutí 2 průměrů ema/50/60/confirm · none · opp | 1682 / +1,28 | 596 / +0,59 | +2,4 | +0,97 | 627 / -0,02 | +0,05 | 288 | 32 | ❌ |
 | long | 2h protnutí 2 průměrů sma/20/200/confirm · none · opp | 633 / +2,38 | 229 / +1,69 | +2,2 | +1,95 | 212 / -0,27 | -0,53 | 192 | 12 | ❌ |
-| long | 1h protnutí 2 průměrů sma/20/200/confirm · none · opp | 1381 / +1,36 | 479 / +0,52 | +1,8 | +1,01 | 467 / -0,05 | +0,29 | 289 | 26 | ❌ |
-| long | 1h protnutí 2 průměrů ema/40/100/confirm · none · opp | 1515 / +1,24 | 528 / +0,54 | +2,0 | +0,87 | 536 / +0,05 | +0,19 | 291 | 29 | ❌ |
+| long | 1h protnutí 2 průměrů sma/20/200/confirm · none · opp | 1381 / +1,36 | 479 / +0,52 | +1,8 | +0,99 | 472 / -0,06 | +0,26 | 289 | 26 | ❌ |
+| long | 1h protnutí 2 průměrů ema/40/100/confirm · none · opp | 1515 / +1,24 | 528 / +0,54 | +2,0 | +0,90 | 544 / +0,03 | +0,06 | 291 | 29 | ❌ |
 | long | 2h protnutí 2 průměrů sma/5/200/confirm · none · opp | 1075 / +1,58 | 361 / +1,05 | +2,5 | +1,37 | 371 / +0,08 | -0,25 | 180 | 20 | ❌ |
-| long | 1h protnutí 2 průměrů ema/40/200/confirm · none · opp | 1125 / +1,64 | 400 / +0,65 | +2,1 | +1,13 | 379 / +0,01 | +0,46 | 283 | 21 | ❌ |
-| long | 1h protnutí 2 průměrů sma/40/200/confirm · d50 · opp | 681 / +2,26 | 228 / +0,75 | +1,3 | +0,99 | 157 / +1,40 | +1,67 | 105 | 12 | ❌ |
+| long | 1h protnutí 2 průměrů ema/40/200/confirm · none · opp | 1125 / +1,64 | 400 / +0,65 | +2,1 | +1,15 | 379 / +0,01 | +0,04 | 283 | 21 | ❌ |
+| long | 1h protnutí 2 průměrů sma/40/200/confirm · d50 · opp | 681 / +2,26 | 228 / +0,75 | +1,3 | +1,22 | 157 / +1,40 | +1,92 | 105 | 12 | ❌ |
 | long | 4h protnutí 2 průměrů sma/10/100/confirm · none · opp | 558 / +1,95 | 209 / +1,51 | +2,2 | +2,14 | 198 / -0,11 | -0,44 | 123 | 11 | ❌ |
 | long | 4h protnutí 2 průměrů sma/10/100/cross · none · opp | 596 / +1,83 | 216 / +1,48 | +2,2 | +2,54 | 208 / -0,09 | -0,58 | 121 | 11 | ❌ |
-| long | 1h protnutí 2 průměrů ema/30/100/confirm · none · opp | 1709 / +1,08 | 594 / +0,48 | +2,1 | +0,69 | 616 / +0,07 | +0,13 | 270 | 33 | ❌ |
+| long | 1h protnutí 2 průměrů ema/30/100/confirm · none · opp | 1709 / +1,08 | 594 / +0,48 | +2,1 | +0,88 | 627 / +0,04 | +0,18 | 270 | 33 | ❌ |
 | long | 2h protnutí 2 průměrů ema/10/30/confirm · none · opp | 2543 / +0,51 | 916 / +0,30 | +2,5 | +0,36 | 931 / +0,04 | -0,03 | 191 | 49 | ❌ |
 | long | 2h protnutí 2 průměrů ema/10/30/cross · none · opp | 2538 / +0,51 | 916 / +0,30 | +2,5 | +0,40 | 931 / +0,04 | -0,04 | 191 | 49 | ❌ |
 | long | 4h protnutí 2 průměrů sma/5/30/cross · none · opp | 1771 / +0,57 | 639 / +0,26 | +2,4 | +0,41 | 650 / -0,02 | -0,10 | 137 | 34 | ❌ |
 | long | 2h protnutí 2 průměrů ema/40/150/confirm · none · opp | 589 / +2,55 | 225 / +1,68 | +2,0 | +1,70 | 200 / +0,06 | -0,48 | 142 | 11 | ❌ |
 | long | 2h protnutí 2 průměrů sma/5/60/cross · none · opp | 2311 / +0,64 | 813 / +0,33 | +2,5 | +0,58 | 825 / +0,01 | -0,05 | 210 | 44 | ❌ |
-| long | 1h protnutí 2 průměrů sma/10/150/confirm · none · opp | 2011 / +1,01 | 696 / +0,43 | +2,2 | +0,81 | 726 / +0,03 | -0,08 | 302 | 38 | ❌ |
-| long | 1h protnutí 2 průměrů sma/20/150/confirm · none · opp | 1581 / +1,23 | 530 / +0,61 | +2,2 | +1,01 | 559 / +0,04 | +0,18 | 288 | 30 | ❌ |
+| long | 1h protnutí 2 průměrů sma/10/150/confirm · none · opp | 2011 / +1,01 | 696 / +0,43 | +2,2 | +0,75 | 736 / +0,01 | -0,02 | 302 | 38 | ❌ |
+| long | 1h protnutí 2 průměrů sma/20/150/confirm · none · opp | 1581 / +1,23 | 530 / +0,61 | +2,2 | +0,85 | 568 / +0,01 | +0,08 | 288 | 30 | ❌ |
 | long | 2h protnutí 2 průměrů sma/10/200/confirm · none · opp | 851 / +1,89 | 292 / +1,27 | +2,4 | +2,05 | 289 / -0,06 | -0,30 | 194 | 16 | ❌ |
 | long | 4h MACD 19/39/9/signal · none · opp | 2222 / +0,35 | 767 / +0,24 | +3,1 | +0,21 | 810 / -0,04 | -0,01 | 152 | 42 | ❌ |
-| long | 1h protnutí 2 průměrů sma/10/30/confirm · d50 · opp | 2938 / +0,36 | 963 / +0,08 | +1,1 | +0,04 | 684 / +0,16 | +0,37 | 124 | 51 | ❌ |
+| long | 1h protnutí 2 průměrů sma/10/30/confirm · d50 · opp | 2938 / +0,36 | 963 / +0,08 | +1,1 | +0,06 | 684 / +0,16 | +0,35 | 124 | 51 | ❌ |
 | long | 2h protnutí 2 průměrů sma/5/200/pullback · none · opp | 832 / +1,73 | 277 / +1,34 | +2,1 | +1,64 | 264 / +0,14 | -0,01 | 139 | 15 | ❌ |
 | long | 2h MACD 12/26/9/zero · none · opp | 2512 / +0,50 | 916 / +0,28 | +2,4 | +0,37 | 908 / +0,05 | -0,04 | 187 | 49 | ❌ |
 | long | 4h protnutí 2 průměrů sma/10/60/confirm · none · opp | 837 / +1,26 | 298 / +0,77 | +2,0 | +1,13 | 308 / -0,05 | -0,17 | 110 | 16 | ❌ |
-| long | 1h protnutí 2 průměrů ema/40/150/confirm · none · opp | 1297 / +1,37 | 464 / +0,55 | +1,8 | +1,15 | 434 / -0,05 | +0,47 | 279 | 25 | ❌ |
-| long | 1h protnutí 2 průměrů sma/50/200/confirm · none · opp | 1028 / +1,82 | 346 / +0,71 | +1,8 | +1,11 | 329 / +0,12 | +0,54 | 236 | 19 | ❌ |
+| long | 1h protnutí 2 průměrů ema/40/150/confirm · none · opp | 1297 / +1,37 | 464 / +0,55 | +1,8 | +0,89 | 437 / -0,05 | +0,53 | 279 | 25 | ❌ |
+| long | 1h protnutí 2 průměrů sma/50/200/confirm · none · opp | 1028 / +1,82 | 346 / +0,71 | +1,8 | +0,96 | 333 / +0,09 | +0,37 | 236 | 19 | ❌ |
 | long | 4h protnutí 2 průměrů sma/5/30/confirm · none · opp | 1686 / +0,59 | 600 / +0,28 | +2,5 | +0,37 | 614 / -0,02 | +0,01 | 134 | 32 | ❌ |
 | long | 2h protnutí 2 průměrů sma/5/60/confirm · none · opp | 2201 / +0,67 | 775 / +0,33 | +2,4 | +0,47 | 780 / +0,01 | -0,06 | 202 | 42 | ❌ |
 | long | 2h protnutí 2 průměrů sma/5/50/cross · none · opp | 2572 / +0,56 | 905 / +0,26 | +2,5 | +0,36 | 908 / +0,02 | +0,04 | 213 | 49 | ❌ |
 | long | 2h protnutí 2 průměrů sma/10/60/cross · none · opp | 1777 / +0,82 | 631 / +0,40 | +2,3 | +0,62 | 650 / -0,04 | +0,02 | 210 | 34 | ❌ |
 | long | 2h protnutí 2 průměrů sma/10/60/confirm · none · opp | 1699 / +0,85 | 592 / +0,44 | +2,4 | +0,73 | 612 / -0,02 | -0,06 | 201 | 32 | ❌ |
 | long | 4h protnutí 2 průměrů ema/20/30/cross · none · opp | 925 / +1,15 | 338 / +0,69 | +2,0 | +1,14 | 331 / -0,06 | -0,21 | 139 | 18 | ❌ |
-| long | 1h protnutí 2 průměrů ema/50/60/cross · none · opp | 1621 / +1,27 | 582 / +0,56 | +2,2 | +0,95 | 610 / +0,02 | +0,02 | 288 | 31 | ❌ |
+| long | 1h protnutí 2 průměrů ema/50/60/cross · none · opp | 1621 / +1,27 | 582 / +0,56 | +2,2 | +0,84 | 620 / -0,01 | -0,10 | 288 | 32 | ❌ |
 | long | 2h protnutí 2 průměrů sma/5/50/confirm · none · opp | 2445 / +0,59 | 859 / +0,27 | +2,5 | +0,31 | 869 / +0,02 | -0,02 | 210 | 47 | ❌ |
 | long | 12h MACD 19/39/9/signal · none · opp | 698 / +0,78 | 240 / +0,65 | +2,9 | +0,72 | 231 / +0,03 | -0,06 | 49 | 13 | ❌ |
 | long | 4h protnutí 2 průměrů ema/10/60/confirm · none · opp | 846 / +1,33 | 313 / +0,70 | +2,0 | +1,39 | 303 / +0,03 | -0,26 | 126 | 16 | ❌ |
@@ -145,28 +145,28 @@ Podíl všech kombinací s kladným Ø R v OOS a v HOLDOUT podle výše poplatk�
 | short | 4h průraz s objemem 20/1.5 · d200 · target | 526 / +0,19 | 188 / -0,01 | -0,1 | +0,09 | 335 / +0,05 | +0,21 | 44 | 12 | ❌ |
 | short | 4h průraz s objemem 55/2.5 · none · target | 363 / +0,23 | 179 / +0,08 | +0,9 | +0,07 | 204 / +0,11 | +0,21 | 36 | 8 | ❌ |
 | short | 4h průraz s objemem 20/2.5 · d200 · target | 283 / +0,26 | 115 / +0,07 | +0,6 | +0,09 | 200 / +0,07 | +0,24 | 38 | 7 | ❌ |
-| short | 1h protnutí 2 průměrů sma/50/60/pullback · d50 · trail | 1481 / +0,18 | 597 / -0,11 | -1,7 | +0,10 | 646 / +0,07 | +0,13 | 121 | 30 | ❌ |
+| short | 1h protnutí 2 průměrů sma/50/60/pullback · d50 · trail | 1481 / +0,18 | 597 / -0,11 | -1,7 | +0,04 | 660 / +0,07 | +0,12 | 121 | 31 | ❌ |
 | short | 4h průraz s objemem 20/2.5 · d50 · target | 324 / +0,23 | 169 / +0,02 | +0,2 | +0,06 | 198 / +0,11 | +0,20 | 32 | 8 | ❌ |
 | short | 4h průraz s objemem 55/2.5 · d200 · target | 219 / +0,28 | 91 / +0,02 | +0,1 | +0,05 | 167 / +0,10 | +0,28 | 26 | 5 | ❌ |
 | short | 2h Bollinger průraz 50/2.5 · d50 · target | 725 / +0,15 | 291 / +0,11 | +1,5 | +0,13 | 357 / +0,06 | +0,25 | 44 | 15 | ❌ |
 | short | 4h MACD 19/39/9/signal · d50 · opp_stop | 916 / +0,20 | 362 / +0,07 | +0,9 | +0,02 | 507 / +0,00 | +0,25 | 82 | 20 | ❌ |
 | short | 6h MACD 19/39/9/signal · d50 · opp | 585 / +0,20 | 224 / +0,07 | +0,8 | +0,11 | 318 / +0,10 | +0,29 | 45 | 13 | ❌ |
-| short | 1h protnutí 2 průměrů sma/50/100/confirm · d50 · trail | 2117 / +0,13 | 869 / -0,02 | -0,3 | +0,09 | 974 / +0,03 | +0,14 | 110 | 44 | ❌ |
+| short | 1h protnutí 2 průměrů sma/50/100/confirm · d50 · trail | 2117 / +0,13 | 869 / -0,02 | -0,3 | +0,12 | 999 / +0,02 | +0,13 | 110 | 44 | ❌ |
 | short | 6h MACD 19/39/9/signal · d200 · opp_stop | 620 / +0,24 | 178 / +0,04 | +0,4 | +0,00 | 373 / +0,15 | +0,24 | 57 | 13 | ❌ |
-| short | 1h protnutí 2 průměrů sma/40/50/pullback · d50 · trail | 1678 / +0,15 | 626 / -0,07 | -1,0 | +0,09 | 711 / +0,16 | +0,11 | 112 | 34 | ❌ |
+| short | 1h protnutí 2 průměrů sma/40/50/pullback · d50 · trail | 1678 / +0,15 | 626 / -0,07 | -1,0 | +0,09 | 727 / +0,15 | +0,10 | 112 | 34 | ❌ |
 | short | 6h protnutí 2 průměrů ema/50/100/cross · none · target | 178 / +0,27 | 74 / -0,16 | -1,2 | +0,17 | 57 / +0,28 | +0,24 | 26 | 3 | ❌ |
-| short | 1h Bollinger průraz 50/2.0 · d50 · trail | 1557 / +0,16 | 656 / +0,07 | +0,9 | +0,10 | 776 / +0,09 | +0,15 | 102 | 33 | ❌ |
+| short | 1h Bollinger průraz 50/2.0 · d50 · trail | 1557 / +0,16 | 656 / +0,07 | +0,9 | +0,09 | 801 / +0,09 | +0,14 | 102 | 34 | ❌ |
 | short | 2h protnutí 2 průměrů ema/30/200/cross · none · target | 482 / +0,17 | 202 / +0,21 | +2,5 | +0,08 | 175 / +0,04 | +0,12 | 30 | 10 | ❌ |
-| short | 1h protnutí 2 průměrů ema/20/100/cross · d50 · opp_stop | 785 / +0,46 | 327 / +0,15 | +0,9 | -0,02 | 421 / +0,19 | +0,49 | 116 | 17 | ❌ |
+| short | 1h protnutí 2 průměrů ema/20/100/cross · d50 · opp_stop | 785 / +0,46 | 327 / +0,15 | +0,9 | +0,01 | 433 / +0,19 | +0,50 | 116 | 17 | ❌ |
 | short | 12h protnutí 2 průměrů ema/5/150/cross · none · trail | 162 / +0,37 | 86 / -0,24 | -2,2 | +0,10 | 53 / +1,27 | +0,73 | 33 | 3 | ❌ |
 | short | 4h Bollinger průraz 50/2.5 · d200 · target | 302 / +0,21 | 98 / +0,16 | +1,3 | +0,04 | 184 / +0,20 | +0,21 | 23 | 7 | ❌ |
-| short | 1h protnutí 2 průměrů sma/30/50/pullback · d50 · trail | 1797 / +0,14 | 706 / +0,04 | +0,6 | +0,05 | 830 / +0,15 | +0,14 | 77 | 37 | ❌ |
-| short | 1h Bollinger průraz 50/2.0 · d200 · trail | 1419 / +0,15 | 469 / +0,07 | +0,9 | +0,10 | 832 / +0,06 | +0,10 | 101 | 30 | ❌ |
-| short | 1h protnutí 2 průměrů sma/50/60/confirm · d50 · trail | 2279 / +0,12 | 902 / -0,01 | -0,2 | +0,08 | 1003 / +0,10 | +0,14 | 85 | 47 | ❌ |
+| short | 1h protnutí 2 průměrů sma/30/50/pullback · d50 · trail | 1797 / +0,14 | 706 / +0,04 | +0,6 | +0,14 | 848 / +0,14 | +0,13 | 77 | 37 | ❌ |
+| short | 1h Bollinger průraz 50/2.0 · d200 · trail | 1419 / +0,15 | 469 / +0,07 | +0,9 | +0,09 | 857 / +0,06 | +0,12 | 101 | 31 | ❌ |
+| short | 1h protnutí 2 průměrů sma/50/60/confirm · d50 · trail | 2279 / +0,12 | 902 / -0,01 | -0,2 | +0,09 | 1028 / +0,10 | +0,17 | 85 | 47 | ❌ |
 | short | 2h protnutí 2 průměrů sma/20/30/pullback · d50 · trail | 1045 / +0,17 | 373 / -0,02 | -0,2 | +0,18 | 442 / +0,14 | +0,22 | 58 | 21 | ❌ |
-| short | 1h protnutí 2 průměrů ema/50/60/confirm · d50 · trail | 2341 / +0,12 | 963 / +0,02 | +0,3 | +0,08 | 1165 / +0,07 | +0,12 | 108 | 50 | ❌ |
+| short | 1h protnutí 2 průměrů ema/50/60/confirm · d50 · trail | 2341 / +0,12 | 963 / +0,02 | +0,3 | +0,05 | 1191 / +0,08 | +0,11 | 108 | 50 | ❌ |
 | short | 6h MACD 12/26/9/signal · d200 · opp_stop | 790 / +0,17 | 244 / +0,04 | +0,5 | +0,00 | 484 / +0,07 | +0,17 | 69 | 17 | ❌ |
-| short | 1h cena × průměr ema/50 · d50 · trail | 2984 / +0,10 | 1190 / +0,04 | +0,7 | +0,05 | 1467 / +0,10 | +0,11 | 114 | 63 | ❌ |
+| short | 1h cena × průměr ema/50 · d50 · trail | 2984 / +0,10 | 1190 / +0,04 | +0,7 | +0,05 | 1498 / +0,10 | +0,13 | 114 | 63 | ❌ |
 | short | 2h protnutí 2 průměrů ema/40/150/cross · none · target | 496 / +0,15 | 203 / +0,09 | +1,1 | +0,07 | 190 / -0,03 | +0,04 | 38 | 10 | ❌ |
 | short | 6h protnutí 2 průměrů ema/20/200/cross · none · target | 178 / +0,25 | 91 / -0,06 | -0,5 | +0,19 | 64 / +0,04 | +0,30 | 25 | 4 | ❌ |
 | short | 2h protnutí 2 průměrů sma/5/60/pullback · d50 · trail | 1551 / +0,13 | 637 / -0,01 | -0,1 | +0,10 | 783 / +0,02 | +0,20 | 124 | 33 | ❌ |
@@ -174,24 +174,24 @@ Podíl všech kombinací s kladným Ø R v OOS a v HOLDOUT podle výše poplatk�
 | short | 12h MACD 5/35/5/signal · d50 · opp_stop | 622 / +0,13 | 256 / -0,03 | -0,5 | -0,01 | 334 / +0,11 | +0,20 | 33 | 14 | ❌ |
 | short | 2h protnutí 2 průměrů sma/40/50/cross · d50 · opp_stop | 995 / +0,24 | 407 / -0,01 | -0,1 | +0,10 | 475 / +0,24 | +0,34 | 87 | 21 | ❌ |
 | short | 2h protnutí 2 průměrů sma/10/60/pullback · d50 · opp | 786 / +0,25 | 312 / -0,10 | -1,0 | -0,10 | 360 / +0,15 | +0,34 | 100 | 16 | ❌ |
-| short | 1h protnutí 2 průměrů sma/50/100/pullback · d50 · trail | 1638 / +0,14 | 673 / -0,10 | -1,6 | +0,10 | 714 / +0,01 | +0,13 | 148 | 34 | ❌ |
+| short | 1h protnutí 2 průměrů sma/50/100/pullback · d50 · trail | 1638 / +0,14 | 673 / -0,10 | -1,6 | +0,09 | 729 / +0,01 | +0,16 | 148 | 34 | ❌ |
 | short | 6h Supertrend 20/3.0 · d200 · opp | 198 / +0,42 | 70 / +0,21 | +1,3 | -0,35 | 119 / +0,27 | +0,69 | 48 | 4 | ❌ |
 | short | 4h průraz s objemem 20/1.5 · none · target | 1021 / +0,10 | 423 / +0,09 | +1,6 | +0,02 | 432 / +0,06 | +0,18 | 61 | 21 | ❌ |
-| short | 1h protnutí 2 průměrů ema/50/60/confirm · d50 · opp | 915 / +0,35 | 385 / -0,13 | -0,9 | -0,16 | 456 / +0,22 | +0,65 | 169 | 20 | ❌ |
-| short | 1h protnutí 2 průměrů ema/30/150/cross · d50 · opp_stop | 551 / +0,52 | 233 / +0,14 | +0,7 | +0,08 | 283 / +0,05 | +0,71 | 116 | 12 | ❌ |
+| short | 1h protnutí 2 průměrů ema/50/60/confirm · d50 · opp | 915 / +0,35 | 385 / -0,13 | -0,9 | +0,09 | 468 / +0,21 | +0,80 | 169 | 20 | ❌ |
+| short | 1h protnutí 2 průměrů ema/30/150/cross · d50 · opp_stop | 551 / +0,52 | 233 / +0,14 | +0,7 | -0,04 | 285 / +0,11 | +0,71 | 116 | 12 | ❌ |
 | short | 12h MACD 5/35/5/signal · d200 · opp_stop | 652 / +0,13 | 198 / +0,05 | +0,7 | +0,03 | 397 / +0,09 | +0,15 | 39 | 14 | ❌ |
-| short | 1h protnutí 2 průměrů ema/30/60/pullback · d50 · trail | 2032 / +0,12 | 849 / -0,02 | -0,3 | +0,08 | 957 / +0,06 | +0,11 | 106 | 43 | ❌ |
+| short | 1h protnutí 2 průměrů ema/30/60/pullback · d50 · trail | 2032 / +0,12 | 849 / -0,02 | -0,3 | +0,10 | 977 / +0,05 | +0,11 | 106 | 43 | ❌ |
 | short | 6h protnutí 2 průměrů ema/30/150/cross · none · target | 178 / +0,24 | 84 / +0,03 | +0,2 | +0,20 | 58 / +0,25 | +0,24 | 20 | 4 | ❌ |
-| short | 1h protnutí 2 průměrů ema/30/50/confirm · d50 · opp_stop | 1745 / +0,23 | 722 / -0,02 | -0,2 | -0,02 | 818 / +0,34 | +0,31 | 177 | 37 | ❌ |
-| short | 1h protnutí 2 průměrů sma/30/100/pullback · d50 · trail | 2023 / +0,12 | 816 / -0,03 | -0,4 | +0,13 | 968 / -0,02 | +0,14 | 173 | 43 | ❌ |
+| short | 1h protnutí 2 průměrů ema/30/50/confirm · d50 · opp_stop | 1745 / +0,23 | 722 / -0,02 | -0,2 | -0,03 | 837 / +0,33 | +0,33 | 177 | 37 | ❌ |
+| short | 1h protnutí 2 průměrů sma/30/100/pullback · d50 · trail | 2023 / +0,12 | 816 / -0,03 | -0,4 | +0,06 | 992 / -0,02 | +0,11 | 173 | 43 | ❌ |
 | short | 6h protnutí 2 průměrů ema/30/100/cross · d50 · target | 155 / +0,26 | 65 / +0,11 | +0,8 | +0,11 | 60 / -0,14 | +0,44 | 21 | 3 | ❌ |
-| short | 1h protnutí 2 průměrů sma/50/100/pullback · none · trail | 2778 / +0,10 | 1029 / -0,04 | -0,7 | +0,08 | 988 / +0,06 | +0,08 | 152 | 54 | ❌ |
-| short | 1h protnutí 2 průměrů ema/30/200/cross · d50 · opp_stop | 459 / +0,61 | 211 / +0,25 | +1,1 | +0,23 | 261 / -0,27 | +0,73 | 129 | 10 | ❌ |
+| short | 1h protnutí 2 průměrů sma/50/100/pullback · none · trail | 2778 / +0,10 | 1029 / -0,04 | -0,7 | +0,08 | 1003 / +0,06 | +0,09 | 152 | 54 | ❌ |
+| short | 1h protnutí 2 průměrů ema/30/200/cross · d50 · opp_stop | 459 / +0,61 | 211 / +0,25 | +1,1 | +0,04 | 263 / -0,24 | +0,69 | 129 | 10 | ❌ |
 | short | 2h protnutí 2 průměrů sma/40/50/confirm · d50 · trail | 1240 / +0,14 | 500 / +0,03 | +0,4 | +0,08 | 625 / +0,03 | +0,27 | 90 | 26 | ❌ |
 
 ## 5. Všechny kombinace, které splní kritéria (bez pořadí v IS) – kandidáti, ne důkaz
 
-Splní je **221** z 33875 způsobilých kombinací. Čistou náhodou by to bylo řádově 25 (OOS i HOLDOUT nad p95 ≈ 0,25 %, k tomu t ≥ 2 a kladné IS). Kombinace v rámci rodiny jsou si podobné, takže skutečně nezávislých nálezů je méně.
+Splní je **220** z 33875 způsobilých kombinací. Čistou náhodou by to bylo řádově 25 (OOS i HOLDOUT nad p95 ≈ 0,25 %, k tomu t ≥ 2 a kladné IS). Kombinace v rámci rodiny jsou si podobné, takže skutečně nezávislých nálezů je méně.
 
 | Směr | Kombinace | IS Ø R | OOS n / Ø R / t | HOLDOUT n / Ø R | Max. propad R | Obch./měs. | Ø % na obchod (OOS) |
 |---|---|---|---|---|---|---|---|
@@ -199,44 +199,44 @@ Splní je **221** z 33875 způsobilých kombinací. Čistou náhodou by to bylo 
 | short | 6h Supertrend 10/3.0 · d200 · target | +0,14 | 71 / +0,58 / +4,1 | 113 / +0,24 | 19 | 4 | +3,68 |
 | short | 6h Supertrend 10/3.0 · d50 · target | +0,09 | 80 / +0,52 / +3,9 | 94 / +0,25 | 24 | 4 | +3,45 |
 | short | 2h Keltner průraz 2.5 · none · target | +0,03 | 430 / +0,20 / +3,5 | 449 / +0,16 | 55 | 22 | +0,44 |
-| long | 1h Bollinger průraz 50/2.5 · none · opp_stop | +0,40 | 733 / +0,57 / +3,2 | 724 / +0,30 | 135 | 43 | +0,78 |
+| long | 1h Bollinger průraz 50/2.5 · none · opp_stop | +0,40 | 733 / +0,57 / +3,2 | 735 / +0,29 | 135 | 43 | +0,78 |
 | long | 2h RSI momentum 60 · none · opp | +0,32 | 927 / +0,24 / +3,2 | 932 / +0,03 | 156 | 51 | +0,67 |
 | long | 6h MACD 5/35/5/signal · none · opp | +0,13 | 1140 / +0,12 / +3,1 | 1136 / +0,01 | 90 | 64 | +0,62 |
 | short | 2h protnutí 2 průměrů ema/20/200/cross · none · target | +0,06 | 234 / +0,24 / +3,1 | 208 / +0,12 | 25 | 11 | +0,72 |
-| long | 1h Bollinger průraz 50/2.5 · none · opp | +0,43 | 645 / +0,49 / +3,1 | 632 / +0,19 | 141 | 37 | +0,91 |
+| long | 1h Bollinger průraz 50/2.5 · none · opp | +0,43 | 645 / +0,49 / +3,1 | 643 / +0,16 | 141 | 37 | +0,91 |
 | short | 6h protnutí 2 průměrů ema/50/100/pullback · none · target | +0,02 | 177 / +0,28 / +3,1 | 173 / +0,25 | 41 | 8 | +1,83 |
 | long | 2h RSI momentum 55 · none · opp_stop | +0,24 | 1524 / +0,19 / +3,0 | 1536 / +0,02 | 226 | 86 | +0,37 |
-| long | 1h Bollinger průraz 50/2.0 · none · opp | +0,37 | 906 / +0,37 / +3,0 | 883 / +0,07 | 182 | 50 | +0,67 |
+| long | 1h Bollinger průraz 50/2.0 · none · opp | +0,37 | 906 / +0,37 / +3,0 | 899 / +0,05 | 182 | 50 | +0,67 |
 | long | 2h RSI momentum 60 · none · opp_stop | +0,36 | 984 / +0,28 / +3,0 | 980 / +0,09 | 169 | 55 | +0,56 |
 | long | 2h protnutí 2 průměrů ema/5/50/cross · none · trail | +0,18 | 797 / +0,22 / +2,9 | 828 / +0,05 | 111 | 43 | +0,50 |
-| short | 1h protnutí 2 průměrů sma/50/100/cross · none · trail | +0,02 | 575 / +0,23 / +2,9 | 570 / +0,12 | 103 | 31 | +0,37 |
-| long | 1h protnutí 2 průměrů sma/5/60/pullback · d50 · opp | +0,49 | 608 / +0,38 / +2,9 | 439 / +0,30 | 117 | 33 | +0,93 |
-| long | 1h Bollinger průraz 50/2.0 · none · opp_stop | +0,36 | 1067 / +0,38 / +2,9 | 1056 / +0,13 | 201 | 60 | +0,48 |
+| long | 1h Bollinger průraz 50/2.0 · none · opp_stop | +0,36 | 1067 / +0,38 / +2,9 | 1072 / +0,12 | 201 | 60 | +0,48 |
 | short | 2h Bollinger průraz 50/2.0 · none · target | +0,00 | 690 / +0,13 / +2,8 | 674 / +0,09 | 71 | 36 | +0,26 |
 | long | 6h Bollinger průraz 50/2.5 · d50 · target | +0,19 | 122 / +0,31 / +2,8 | 88 / +0,07 | 34 | 7 | +1,84 |
-| long | 1h průraz s objemem 55/1.5 · none · opp | +0,78 | 553 / +0,57 / +2,7 | 499 / +0,34 | 195 | 29 | +0,95 |
-| long | 1h průraz s objemem 55/2.5 · none · opp | +1,06 | 434 / +0,65 / +2,7 | 399 / +0,42 | 125 | 22 | +1,18 |
+| long | 1h průraz s objemem 55/1.5 · none · opp | +0,78 | 553 / +0,57 / +2,7 | 510 / +0,30 | 195 | 29 | +0,95 |
+| long | 1h protnutí 2 průměrů ema/10/50/confirm · none · opp | +0,42 | 1392 / +0,27 / +2,7 | 1398 / +0,01 | 290 | 77 | +0,44 |
+| long | 1h průraz s objemem 55/2.5 · none · opp | +1,06 | 434 / +0,65 / +2,7 | 409 / +0,37 | 125 | 22 | +1,18 |
 | long | 2h MACD 19/39/9/signal · none · opp | +0,15 | 1528 / +0,12 / +2,7 | 1522 / +0,01 | 174 | 84 | +0,42 |
-| long | 1h protnutí 2 průměrů sma/10/50/confirm · none · opp | +0,30 | 1347 / +0,26 / +2,7 | 1330 / +0,01 | 310 | 75 | +0,51 |
 | long | 2h protnutí 2 průměrů ema/5/30/confirm · none · opp | +0,33 | 1267 / +0,20 / +2,7 | 1277 / +0,01 | 207 | 69 | +0,49 |
 | long | 6h Donchian průraz 10 · none · opp | +0,47 | 428 / +0,38 / +2,7 | 412 / +0,03 | 85 | 23 | +1,58 |
-| long | 1h Supertrend 20/3.0 · none · opp | +0,26 | 1223 / +0,23 / +2,7 | 1255 / +0,02 | 209 | 67 | +0,47 |
+| long | 1h Supertrend 20/3.0 · none · opp | +0,26 | 1223 / +0,23 / +2,7 | 1279 / +0,01 | 209 | 67 | +0,47 |
 | short | 6h protnutí 2 průměrů ema/50/150/pullback · none · target | +0,02 | 174 / +0,24 / +2,6 | 184 / +0,22 | 41 | 9 | +1,56 |
-| long | 1h protnutí 2 průměrů sma/10/60/confirm · none · opp | +0,41 | 1199 / +0,29 / +2,6 | 1192 / +0,07 | 245 | 66 | +0,55 |
+| long | 1h protnutí 2 průměrů ema/10/100/cross · none · opp_stop | +0,57 | 957 / +0,37 / +2,6 | 1016 / +0,13 | 249 | 52 | +0,48 |
+| long | 1h protnutí 2 průměrů sma/10/60/cross · none · opp | +0,39 | 1255 / +0,28 / +2,6 | 1278 / +0,05 | 258 | 70 | +0,53 |
 | long | 2h Bollinger průraz 50/2.0 · none · opp | +0,77 | 448 / +0,46 / +2,6 | 411 / +0,26 | 120 | 24 | +1,21 |
 | long | 2h protnutí 2 průměrů sma/5/150/cross · none · trail | +0,20 | 434 / +0,28 / +2,6 | 426 / +0,22 | 60 | 23 | +0,69 |
-| long | 1h protnutí 2 průměrů sma/5/50/pullback · d50 · opp | +0,41 | 678 / +0,29 / +2,6 | 486 / +0,27 | 112 | 36 | +0,79 |
 | long | 6h protnutí 2 průměrů ema/50/60/cross · none · target | +0,05 | 88 / +0,34 / +2,6 | 84 / +0,40 | 29 | 5 | +1,80 |
+| long | 1h Donchian průraz 55 · none · opp | +0,75 | 607 / +0,51 / +2,6 | 580 / +0,19 | 205 | 33 | +0,81 |
 | long | 2h protnutí 2 průměrů sma/5/60/cross · none · trail | +0,18 | 715 / +0,20 / +2,6 | 743 / +0,03 | 142 | 39 | +0,56 |
-| long | 1h protnutí 2 průměrů ema/10/60/confirm · none · opp | +0,51 | 1267 / +0,27 / +2,6 | 1269 / +0,00 | 303 | 69 | +0,49 |
 | long | 6h Bollinger průraz 50/2.5 · none · target | +0,20 | 170 / +0,25 / +2,6 | 135 / +0,07 | 35 | 10 | +1,41 |
-| long | 1h protnutí 2 průměrů ema/10/60/cross · none · opp | +0,51 | 1266 / +0,27 / +2,6 | 1267 / +0,00 | 303 | 69 | +0,49 |
-| long | 1h Bollinger průraz 50/2.5 · none · trail | +0,20 | 738 / +0,22 / +2,5 | 718 / +0,11 | 94 | 43 | +0,44 |
+| long | 1h Bollinger průraz 50/2.5 · none · trail | +0,20 | 738 / +0,22 / +2,5 | 729 / +0,10 | 94 | 43 | +0,44 |
+| long | 1h Bollinger průraz 50/2.0 · none · trail | +0,16 | 1057 / +0,17 / +2,5 | 1041 / +0,04 | 133 | 60 | +0,35 |
 | long | 6h RSI momentum 60 · none · opp | +0,76 | 310 / +0,52 / +2,5 | 290 / +0,16 | 77 | 17 | +2,28 |
 | long | 6h Bollinger průraz 20/2.0 · none · opp | +0,61 | 322 / +0,42 / +2,5 | 277 / +0,25 | 60 | 17 | +1,69 |
-| short | 1h protnutí 2 průměrů sma/20/30/pullback · d200 · trail | +0,01 | 537 / +0,20 / +2,5 | 937 / +0,10 | 82 | 37 | +0,25 |
+| short | 1h protnutí 2 průměrů sma/20/30/pullback · d200 · trail | +0,01 | 537 / +0,20 / +2,5 | 959 / +0,11 | 82 | 37 | +0,25 |
+| short | 1h protnutí 2 průměrů sma/40/50/cross · none · trail | +0,02 | 1251 / +0,13 / +2,5 | 1261 / +0,09 | 119 | 70 | +0,09 |
+| long | 6h RSI momentum 60 · none · opp_stop | +0,87 | 325 / +0,64 / +2,5 | 309 / +0,24 | 93 | 18 | +2,13 |
 
-Podle rodiny a timeframu: protnutí 2 průměrů 4h long: 21; protnutí 2 průměrů 2h long: 20; protnutí 2 průměrů 1h long: 18; protnutí 2 průměrů 6h long: 15; Bollinger průraz 2h long: 12; Bollinger průraz 6h long: 10; Bollinger průraz 4h long: 9; protnutí 2 průměrů 12h long: 9; Bollinger průraz 1h long: 8; protnutí 2 průměrů 1h short: 8; Keltner průraz 6h long: 7; Bollinger průraz 12h long: 7; MACD 2h long: 6; Donchian průraz 6h long: 6; protnutí 2 průměrů 6h short: 5.
+Podle rodiny a timeframu: protnutí 2 průměrů 4h long: 21; protnutí 2 průměrů 2h long: 20; protnutí 2 průměrů 1h long: 16; protnutí 2 průměrů 6h long: 15; Bollinger průraz 2h long: 12; Bollinger průraz 1h long: 10; Bollinger průraz 6h long: 10; Bollinger průraz 4h long: 9; protnutí 2 průměrů 12h long: 9; Keltner průraz 6h long: 7; Bollinger průraz 12h long: 7; průraz s objemem 1h long: 6; Donchian průraz 6h long: 6; Donchian průraz 1h long: 6; MACD 2h long: 6.
 
 ## Závěr
 
