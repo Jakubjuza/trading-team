@@ -1084,6 +1084,35 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Novinky CSS Wrapped 2026 (bod 4) – bez seznamu funkcí z ověřitelné textové stránky; zkusit příště přes jednotlivé články.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–15. 12.).
 
+## 2026-12-17 (denní běh designéra)
+
+**Nalezené prvky**
+1. Odznaky ověření se zveřejněnými kritérii (Verified / Certified: kolik dní měření, jaké prahy), odebrání odznaku při nesplnění, trendy kvality a živý stav na kartě agenta – [AgentStatus: Agent marketplace trust](https://agentstatus.dev/blog/agent-marketplace-trust) (bez data na stránce).
+2. Skóre důvěry s odkazem „Show the math ↓“, datem výpočtu a rozpadem na signály s vahami a prahy; poznámka, že dataovaná historie skóre je teprve v plánu – [RNWY: profil agenta v průzkumníku](https://rnwy.com/explorer/base/17885) (skóre počítáno 28. 11. 2026).
+3. Komunitní žebříček s pódiem pro první tři, kartou „tvé pořadí z N“, připnutým řádkem „N do předstižení“ a časovými okny 7/30/90 dní – [AgentsRoom: Community leaderboard (ověřeno 10. 11. 2026)](https://agentsroom.dev/docs/community-leaderboard.md).
+4. Hustá tabulka žebříčku se skóre a písmennou známkou (A+ až B), kategoriemi v pilulkách a hledáním – [SaaSFrame: Ora Agent Readiness Leaderboard (zachyceno 7. 12. 2026)](https://www.saasframe.io/examples/ora-agent-readiness-leaderboard).
+5. Kalendář P&L: denní buňky zelená / červená / šedá, týdenní součty, roční teplotní mapa, přepínač R místo částky – [TradesViz: Calendar tab (publ. 2. 3. 2024, akt. 6. 9. 2026)](https://tradesviz.com/blog/tab-calendar/).
+6. Plovoucí prvky (např. „nahoru“) jen po posunu přes `@container scroll-state(scrollable: top)`, záloha přes IntersectionObserver – [Chrome for Developers: Scroll Position Aware Elements (akt. 12. 11. 2026)](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-atoms/scroll-position-aware-elements).
+
+**Zapojeno – 🎓 Laťka registru v Žebříčku** (bod 1 + 2)
+- Nová sekce pod souhrnem a Původem čísel: tři karty s veřejnými pravidly registru – **Ověřeno**: ≥ 30 papírových obchodů, Ø R > 0 a t ≥ 1,5; **Vyřazení od 15 obchodů**: Ø R pod −0,50; **Vyřazení od 30 obchodů**: Ø R pod 0 – přesně podle funkce `transition` v `research/registry.py` (odkaz na soubor na GitHubu).
+- Graf „cesta k rozhodnutí“: osa 0 → 30+ papírových obchodů, od 15 obchodů vyznačené pásmo „kontrola vyřazení“; každá aktivní strategie s papírovým obchodem je tečka (stejný počet obchodů = tečky nad sebou): mint Ø ≥ 0, zlatá Ø pod 0, růžové kolečko Ø pod −0,50 R, plná růžová = už splňuje pravidlo vyřazení, bílý obrys = ověřeno. Tečka je tlačítko s popisem (jméno, počet obchodů, Ø R, co z pravidel plyne); klik posune na řádek, otevře Profil a krátce rozsvítí řádek.
+- Legenda s počty (Ø ≥ 0 / pod 0 / pod −0,50 R / bez obchodu / ověřeno) a „Nejblíž rozhodnutí“ – 3 strategie s nejvíc obchody a větou, co jim podle pravidel chybí („Do rozhodnutí chybí 13 obchodů“, „Ø −0,81 R je pod hranicí −0,50 R; když tam zůstane, od 15 obchodů vypadne (chybí 1)“).
+- V Profilu každé aktivní strategie blok „Laťka registru“: čipy obchodů n/30, Ø R > 0 a t ≥ 1,5 (✓ / ✕, „…“ = posuzuje se až od 30 obchodů) a stejná věta.
+- Jen pole `status` a `paper.n / mean_r / t` z kolekce `strategies`; počítá se ze všech aktivních strategií bez ohledu na filtry; nic se nevymýšlí ani nepředpovídá. Na mobilu menší tečky a pravidla na jednom řádku; v Kompaktním zobrazení bez karet pravidel a poznámky. Záznam 17. 12. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Žebříček“). Kolekce, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, `#zebricek`, `#laborator` i město, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý), i Kompaktní zobrazení: bez chyb skriptu (jen zablokovaná písma Google Fonts, stejně jako původní verze), bez vodorovného posunu stránky ani čtvrti. Testováno se snímkem publikace (25 aktivních, 9 teček) i s aktuálními daty kolekce (35 aktivních, 18 teček, nejvíc 17 obchodů); klik na tečku otevře profil a dá fokus na jeho souhrn. Opraveno při kontrole: „1 papírových obchodů“ v popisku, tečky se na mobilu u 2–4 obchodů překrývaly (zmenšeny), nadpis sekce bral barvu obecného `h3`. Publikováno jako „Design 17. 12.“ (verze 70).
+
+**Zjištěno (mimo design)**: aktuální data: Keltner průraz 2.5 · 2H short má 17 papírových obchodů s Ø +0,67 R (nejdál k ověření); MACD 19 39 9 signal · 2H long má 14 obchodů s Ø −0,81 R, takže při 15. obchodu s průměrem pod −0,50 R ho laboratoř podle pravidel vyřadí. Kolekce `predictions` (Věštírna) je zatím prázdná (0 predikcí), proto čtvrť pro ni zatím nemá smysl. Místní klon se opět rozcházel s `origin/main` (50 × 50 commitů automatů); zápis proběhl z čisté kopie `origin/main`.
+
+**Odloženo**
+- Pódium pro první tři (bod 3) – u překrývajících se intervalů by stupně vítězů klamaly (viz 14. 11.: shluk, ne pořadí).
+- Písmenná známka / složené skóre (bod 1, 4) – vlastní váhy by byly vymyšlená metodika; registr má jen tři pravidla, ta teď stránka ukazuje.
+- Živý stav agenta a trend za 30 dní (bod 1) – kolekce nemají stav běhů ani denní historii metrik (viz 30. 11.).
+- Kalendář P&L po dnech (bod 5) – účty mají jen `years`, řídkou `curve` a posledních 12 obchodů; stejný důvod jako měsíční mapa výnosů.
+- Prvky jen po posunu (bod 6) – přilepená hlavička čtvrti s „↑ Nahoru“ už je (20. 11.).
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–16. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
