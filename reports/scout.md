@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-17T15:13:36+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-17T20:39:04+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -9,7 +9,7 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 7 | 5 | 20,0 % | -3,90 % | 0 | – % | – |
-| 🔥 CoinGecko trending | 31 | 15 | 13,3 % | -28,91 % | 0 | – % | – |
+| 🔥 CoinGecko trending | 32 | 15 | 13,3 % | -28,91 % | 0 | – % | – |
 | 🤖 kandidáti AI lovce | 31 | 19 | 57,9 % | +3,78 % | 0 | – % | – |
 | 🐒 náhodná kontrola | 15 | 8 | 62,5 % | -0,04 % | 0 | – % | – |
 
@@ -19,21 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| 📣 ZEC (Zcash) | 5 | 1,4 | 3,5 | 5 | upgrade | +11,5 % |
-| BTC (Bitcoin) | 43 | 41,0 | 1,1 | 15 | etf, upgrade, listing | +5,6 % |
-| CRV (Curve DAO) | 3 | 0,4 | 6,0 | 3 | – | +8,5 % |
-| ETH (Ethereum) | 7 | 6,7 | 1,0 | 7 | partnership, hack | +10,8 % |
-| SOSO (SoSoValue) | 1 | 0,0 | 2,0 | 1 | unlock | -1,1 % |
-| ZRO (LayerZero) | 1 | 0,4 | 2,0 | 1 | – | +7,3 % |
+| BTC (Bitcoin) | 45 | 41,6 | 1,1 | 18 | etf, hack, upgrade, listing | +4,8 % |
+| ETH (Ethereum) | 11 | 6,9 | 1,6 | 9 | partnership | +10,0 % |
+| SOL (Solana) | 5 | 2,0 | 2,5 | 4 | – | +7,2 % |
+| ZEC (Zcash) | 4 | 1,6 | 2,5 | 4 | upgrade | +6,0 % |
+| CRV (Curve DAO) | 2 | 0,6 | 3,5 | 2 | – | +9,5 % |
+| XRP (XRP) | 4 | 3,4 | 1,2 | 4 | – | +7,7 % |
+| LINK (Chainlink) | 2 | 1,1 | 1,8 | 2 | – | +10,9 % |
+| SOSO (SoSoValue) | 1 | 0,0 | 2,0 | 1 | unlock | -6,4 % |
+| CRO (Cronos) | 1 | 0,4 | 2,0 | 1 | – | +8,6 % |
+| ONDO (Ondo) | 1 | 0,4 | 2,0 | 1 | – | +7,1 % |
+| ZRO (LayerZero) | 1 | 0,4 | 2,0 | 1 | – | +5,1 % |
 | AAVE (Aave) | 1 | 0,4 | 2,0 | 1 | listing | +10,7 % |
-| XLM (Stellar) | 1 | 0,3 | 2,0 | 1 | – | +6,6 % |
-| OP (Optimism) | 1 | 0,1 | 2,0 | 1 | – | +6,1 % |
-| WBT (WhiteBIT Coin) | 1 | 0,1 | 2,0 | 1 | – | +6,7 % |
-| TAO (Bittensor) | 1 | 0,1 | 2,0 | 1 | – | +8,3 % |
-| WIF (dogwifhat) | 1 | 0,0 | 2,0 | 1 | – | +10,3 % |
-| EURCV (EUR CoinVertible) | 1 | 0,0 | 2,0 | 1 | – | -0,1 % |
-| WLFI (World Liberty Financial) | 1 | 0,6 | 1,8 | 1 | – | +5,4 % |
-| ARB (Arbitrum) | 1 | 0,6 | 1,8 | 1 | – | +8,4 % |
+| XLM (Stellar) | 1 | 0,3 | 2,0 | 1 | – | +7,2 % |
+| OP (Optimism) | 1 | 0,1 | 2,0 | 1 | – | +6,4 % |
+| FF (Falcon Finance) | 1 | 0,1 | 2,0 | 1 | – | +8,6 % |
 
 ## Průzkum AI lovce (2026-12-17)
 
@@ -92,24 +92,24 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 ## Supply (150 největších mincí)
 
-Plně v oběhu (≥ 99 % max. supply): OKB, QNT, PEPE, SKY, NEXO, 币安人生, ETHFI, APEPE, VET, BEAM, BONK, NFT, KOGE
+Plně v oběhu (≥ 99 % max. supply): QNT, OKB, PEPE, SKY, NEXO, 币安人生, ETHFI, APEPE, VET, BEAM, BONK, KOGE, NFT
 
-Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, PI 11 %, STABLE 18 %, PEARL 20 %, SENT 21 %, M 23 %, HYPE 24 %, LIT 25 %, UB 25 %, WLFI 27 %, PIEVERSE 27 %, WBT 30 %, ASTER 32 %, JUP 33 %
+Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, PI 11 %, O 16 %, STABLE 18 %, PEARL 20 %, SENT 21 %, M 23 %, HYPE 24 %, LIT 25 %, UB 25 %, WLFI 27 %, PIEVERSE 27 %, WBT 30 %, ASTER 32 %
 
 ## Zdroje
 
 - CoinGecko trhy: ok (228)
-- CoinGecko trending: ok (15)
+- CoinGecko trending: ok (14)
 - CoinDesk: chyba: HTTPError
 - Cointelegraph: ok (30)
 - The Block: ok (20)
-- Decrypt: ok (36)
+- Decrypt: ok (34)
 - CryptoSlate: ok (10)
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
 - Google News: altcoiny: ok (40)
 - Google News: airdropy: ok (29)
-- Google News: unlocky: ok (9)
+- Google News: unlocky: ok (8)
 - Google News: partnerství: ok (40)
 - Google News: listingy: ok (40)
 - Reddit r/CryptoCurrency: chyba: HTTPError
