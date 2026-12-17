@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-17T06:10:43+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-17T10:29:30+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -19,24 +19,30 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| CRV (Curve DAO) | 4 | 0,1 | 8,0 | 4 | partnership | +4,2 % |
-| BTC (Bitcoin) | 38 | 43,7 | 0,9 | 16 | etf, upgrade, listing | +0,7 % |
-| ETH (Ethereum) | 8 | 7,1 | 1,1 | 7 | upgrade, hack | -0,1 % |
-| ZRO (LayerZero) | 2 | 0,3 | 4,0 | 2 | partnership | +7,4 % |
-| ZEC (Zcash) | 3 | 1,1 | 2,6 | 2 | – | +5,2 % |
-| CASH (CASH) | 3 | 1,7 | 1,8 | 2 | – | +0,0 % |
-| LINK (Chainlink) | 2 | 1,1 | 1,8 | 2 | partnership | +5,2 % |
-| XRP (XRP) | 3 | 3,9 | 0,8 | 3 | listing | +1,1 % |
-| BNB (BNB) | 2 | 2,0 | 1,0 | 2 | upgrade, listing | +0,1 % |
-| WLFI (World Liberty Financial) | 1 | 0,4 | 2,0 | 1 | lawsuit | +1,1 % |
-| INJ (Injective) | 1 | 0,0 | 2,0 | 1 | – | +2,6 % |
-| ARB (Arbitrum) | 1 | 0,4 | 2,0 | 1 | unlock | +1,7 % |
-| AAVE (Aave) | 1 | 0,4 | 2,0 | 1 | listing | +4,7 % |
-| XLM (Stellar) | 1 | 0,3 | 2,0 | 1 | – | +0,3 % |
-| DOGE (Dogecoin) | 1 | 0,4 | 2,0 | 1 | listing | +1,6 % |
+| CRV (Curve DAO) | 3 | 0,3 | 6,0 | 3 | partnership | – |
+| BTC (Bitcoin) | 32 | 43,1 | 0,7 | 13 | etf, upgrade, listing | – |
+| ETH (Ethereum) | 8 | 6,7 | 1,2 | 7 | upgrade, hack | – |
+| ZRO (LayerZero) | 2 | 0,3 | 4,0 | 2 | partnership | – |
+| LINK (Chainlink) | 2 | 1,1 | 1,8 | 2 | partnership | – |
+| ZEC (Zcash) | 2 | 1,3 | 1,6 | 1 | – | – |
+| XRP (XRP) | 3 | 3,4 | 0,9 | 3 | listing | – |
+| CASH (CASH) | 2 | 1,9 | 1,1 | 2 | – | – |
+| WLFI (World Liberty Financial) | 1 | 0,4 | 2,0 | 1 | lawsuit | – |
+| INJ (Injective) | 1 | 0,0 | 2,0 | 1 | – | – |
+| AAVE (Aave) | 1 | 0,4 | 2,0 | 1 | listing | – |
+| XLM (Stellar) | 1 | 0,3 | 2,0 | 1 | – | – |
+| DOGE (Dogecoin) | 1 | 0,4 | 2,0 | 1 | listing | – |
+| WBT (WhiteBIT Coin) | 1 | 0,1 | 2,0 | 1 | – | – |
+| TAO (Bittensor) | 1 | 0,1 | 2,0 | 1 | – | – |
 
-## Průzkum AI lovce (2026-12-16)
+## Průzkum AI lovce (2026-12-17)
 
+- **listing** NOT 2026-12-17: Upbit zalistoval NOT (KRW a USDT trh) 17. 12. ve 13:00 KST; NOT +70–120 % za 24 h, pak −25 % od maxima – [Cryptonews.net – Upbit announces: NOT, AEON and COOKIE to be listed on the spot market](https://cryptonews.net/news/market/33912622/)
+- **listing** GEN 2026-12-17: Bithumb otevřel GEN/KRW 17. 12. v 06:00 UTC; GEN +53 % za 24 h, v oběhu jen ≈ 16 % celkové supply – [CoinGabbar – GenLayer price prediction after Bithumb listing](https://www.coingabbar.com/en/genlayer-price-prediction)
+- **risk** INIT : Initia 16. 12.: útočník přes chybu MoveVM vyvedl ≈ 3,47 M$ USDC (převedeno na DAI), L1 stojí od 12:56 UTC; Upbit a Bithumb pozastavily výběry INIT – [The Crypto Times – Initia hacker swapped 3.47M USDC to DAI minutes before L1 halt](https://www.cryptotimes.io/2026/12/17/initia-hacker-swapped-3-47m-usdc-to-dai-minutes-before-l1-halt/)
+- **airdrop** Jumper (JUMP) 2026-12-18: Jumper: volba Red/Blue Pill u airdropu 50 mil. JUMP (5 % supply, 7 748 adres) končí 18. 12. ve 13:00 UTC; TGE bez data – [CryptoTicker – Crypto airdrops week 51: Jumper choice ends Friday, StandX closes at year-end](https://cryptoticker.io/en/crypto-airdrops-week-51-2026-jumper-standx-deadlines/)
+- **risk** StandX – zrušený token, konec platformy 2027-01-15: StandX zrušil token a místo airdropu rozdává stablecoin DUSD (claim do 31. 12. 08:00 UTC); otevřené pozice zavře 15. 1., výběry a redempce DUSD končí 31. 1. 2027 – [CryptoTicker – Crypto airdrops week 51](https://cryptoticker.io/en/crypto-airdrops-week-51-2026-jumper-standx-deadlines/)
+- **upgrade** ETH 2027-01-26: Glamsterdam na mainnetu předběžně 26. 1. 2027 (ePBS EIP-7732, block-level access lists, přecenění gasu, limit bloku až 200 mil.) – [Coinranking – Ethereum targets January 26 Glamsterdam mainnet](https://coinranking.com/news/ethereum-targets-january-26-glamsterdam-mainnet-hoodi-test-december)
 - **upgrade** CRO 2026-12-17: Hlasování o spálení 50 mld. CRO ze 70mld. Strategic Reserve končí 17. 12. v 18:25 UTC; zároveň dnes měsíční unlock 1,17 mld. CRO (2,25 % oběhu, ≈ 39 M$) – [Coinranking – Cronos votes to burn 50 billion CRO reserve over 40 months](https://coinranking.com/news/cronos-votes-burn-50-billion-cro-reserve-over-40)
 - **upgrade** TAO 2026-12-17: Bittensor 17. 12. přepne klíče pro tvorbu a finalitu bloků na postkvantovou kryptografii; nody musí mít v501 do 22:00 UTC – [Coinranking – Bittensor switches block finality keys to post-quantum on December 17](https://coinranking.com/news/bittensor-switches-block-finality-keys-post-quantum-december-17)
 - **upgrade** SPK 2026-12-17: Exekutivní hlasování Sky 17. 12. o spálení 203,8 mil. SPK (≈ 2,04 % celkové supply 10 mld.); provedení nejdřív 21. 12. – [BitcoinWorld – Spark SPK rewards and burn](https://bitcoinworld.co.in/spark-spk-rewards-burn/)
@@ -51,12 +57,6 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 - **risk** Coinbase stahuje 10 tokenů 2027-01-04: Coinbase končí obchodování AXIS, AST, NOICE, SHDW, HONEY 4. 1. a GFI, AERGO, VOXEL, 00, INV 7. 1. 2027 (≈ 14:00 ET) – [BitcoinWorld – Coinbase to delist ten tokens in first week of 2027](https://bitcoinworld.co.in/coinbase-2027-delisting-ten-tokens/)
 - **risk** KCS : Evropská komise navrhla v 22. sankčním balíčku proti Rusku zákaz transakcí s KuCoin (Reuters, 8. 12.) – [Cointelegraph – EU proposes KuCoin transaction ban in Russia sanctions package](https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package)
 - **risk** BTC : Od 2.–3. 12. se přesunulo ≈ 19 800 BTC z 396 odměn těžby z let 2009–2010 (Galaxy); nic zatím na identifikované burzy – [Crypto Briefing – Galaxy tracks 19,800 early-mined Bitcoin moved to new addresses](https://cryptobriefing.com/galaxy-tracks-19800-early-mined-bitcoin/)
-- **risk** BTC : Výprodej 14.–15. 12.: BTC pod 45 tis. $ (intradenně ≈ 43,7 tis.), BTC ETF odliv 289 M$ (14. 12.) a 250,8 M$ (15. 12.); Fear & Greed 5–6 – [FXStreet – Bitcoin bleeds below $44,000 as G20 shakes markets](https://www.fxstreet.com/analysis/bitcoin-bleeds-below-44-000-as-gold-holds-3-700-and-g20-shakes-markets-202612151009)
-- **risk** CFX : Conflux: abnormální tvorba bloků (eSpace stál ≥ 2 h 44 min, 13. 12.); Upbit, Bithumb, Coinone pozastavily vklady/výběry, Conflux chystá nouzový hard fork bez data – [Crypto Briefing – Upbit and Bithumb suspend CFX deposits and withdrawals](https://cryptobriefing.com/upbit-bithumb-suspend-cfx-conflux-block-issues/)
-- **buzz** UNI : UNI: měřený nárůst zmínek 6× (scout.py) – Uniswap v postkvantové skupině Tempo (Stripe, Coinbase, Chainlink, Aave…) – [CoinStats/CryptoDaily – UNI holds steady as Uniswap joins Stripe and Coinbase in Tempo's quantum alliance](https://coinstats.app/news/3ac74e236ed220bbd1ac2021fc929a60e5eaf88c6514740bbe956106b057c576_UNI-Holds-Steady-as-Uniswap-Joins-Stripe-and-Coinbase-in-Tempos-Quantum-Alliance/)
-- **airdrop** XTEN 2026-12-31: Extended (XTEN): podpis podmínek airdropu (300 mil. XTEN = 30 % supply) do 31. 12. 23:59 UTC; nevyzvednuté jde do Ecosystem Fund – [CryptoTicker – Die profitabelsten Krypto-Airdrops der Woche (KW 50)](https://cryptoticker.io/de/die-profitabelsten-krypto-airdrops-der-woche-kw-50-2026/)
-- **risk** BTC : Ledger 11. 12. potvrdil chybu ve starších verzích aplikace Bitcoin (Taproot, bc1p); ohroženo ≈ 52 tis. adres s ≈ 1 211 BTC (Galaxy) – [The Block – Ledger confirms flaw in older Bitcoin app versions, urges Taproot users to move funds](https://theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711)
-- **risk** AT : APRO (AT) po pákové rally ≈ +266 % (12. 12.) spadl ≈ −49 % za 24 h (CoinGecko trending #10) – [CoinMarketCap AI – Latest APRO (AT) news update](https://coinmarketcap.com/cmc-ai/apro/latest-updates/)
 
 ## 🎟️ Pre-market a pre-IPO × skutečnost
 
@@ -67,7 +67,7 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 | Predict.fun (PREDICT) (token) | Aspecta Pre-Market (V3) | 1.1 USD za token (≈ FDV 1,1 mld. $ při 1 mld. supply) | 0.692 USD za token (listing_price) | +59 % | listováno | Kotace 1,10 $ = konec listopadu (rg.org); pre-market start říjen při FDV 800 M$, vrchol ≈ 1,90 $ 28. 10. Debut 0,692 $ (−37 % pod pre-marketem), ≈ 15 h po startu 0,894 $ (scout.py/CoinGecko). Poslední kotaci pre-marketu těsně před TGE jsem neviděl. ≈ 1 den po debutu 0,82 $ (−25 % pod pre-marketem 1,10 $, +18 % nad debutem), 7 dní −19,6 %, oběh 160 mil. (16 %), MC ≈ 131 M$ (DropsTab, jeden zdroj). 13. 12. 12:14 UTC 0,858 $ (+9,1 % za 24 h), ATH 0,946 $, ATL 0,550 $, MC ≈ 137 M$ – stále ≈ 22 % pod pre-marketem 1,10 $, +24 % nad debutem (CoinGecko). |
 | Anthropic (ANT) (ipo) | MEXC ANTUSDT Pre-IPO Futures | 100.6 USD za akcii (po rebase 17. 11.) | 83.0 USD za akcii (ipo_price) | +21 % | listováno | Kotace 100,60 $ v 02:50 UTC 19. 11. (před prvním obchodem). Perp zavřel 1. den na 98,33 $ (+18 % nad IPO), ≈ 1 % od uzávěru akcie 97,17 $. Po 7 dnech cenu kontraktu nemám; akcie 24. 11. pod 83 $, 27. 11. uzávěr 91,88 $. |
 | Anthropic (ANT) (ipo) | Bybit ANTHROPICUSDT → ANTUSDT Pre-IPO perpetual | 1340.0 USD za 1/1 000 000 000 odhadované tržní kapitalizace (≈ implikovaná valuace v mld. $) | 83.0 USD za akcii (ipo_price) | nesrovnatelné | listováno | Nesrovnatelné – jiná jednotka (1 340 = ≈ 1,34 bil. $ valuace, ne cena akcie). Kotaci Bybitu po rebase a po listingu jsem nenašel. |
-| Anthropic (ANT) (ipo) | Hyperliquid – trade.xyz xyz:ANT (HIP-3) | 110.48 USD za akcii třídy A | 83.0 USD za akcii (ipo_price) | +33 % | listováno | Kotace 110,48 $ v ≈ 16:44 UTC 19. 11., o 0,91 % pod otevírací cenou akcie 111,50 $. 11. 11. mark 103,93 $ (+33 % nad horní hranici rozpětí 78 $). Cenu kontraktu po 1 a 7 dnech nemám; akcie zavřela 1. den 97,17 $, 27. 11. 91,88 $. |
+| Anthropic (ANT) (ipo) | Hyperliquid – trade.xyz xyz:ANT (HIP-3) | 110.48 USD za akcii třídy A | 83.0 USD za akcii (ipo_price) | +33 % | listováno | Kotace 110,48 $ v ≈ 16:44 UTC 19. 11., o 0,91 % pod otevírací cenou akcie 111,50 $. 11. 11. mark 103,93 $ (+33 % nad horní hranici rozpětí 78 $). Cenu kontraktu po 1 a 7 dnech nemám; akcie zavřela 1. den 97,17 $, 27. 11. 91,88 $. Akcie 14. 12. intradenně rekord 131,18 $, uzávěr 123,21 $ (+48 % nad IPO); 15. 12. konec lock-upu až 303 mil. akcií (≈ 2,2 %), další 5. 1. (303 mil.) a 19. 1. 2027 (353 mil.) – riziko i pro equity perpy. Robinhood stock token ANT na Uniswapu 15. 12. ≈ 129–130 $ (mcap jen ≈ 3,5 M$). |
 | SpaceX (SPCX) (ipo) | Hyperliquid SPCX pre-IPO perps | None USD za akcii (podle titulků, specifikaci kontraktu jsem neověřil) | 135.0 USD za akcii (ipo_price) | nesrovnatelné | listováno | Perps večer před IPO 162–180 $ za akcii (≈ +20 až +33 % nad IPO 135 $, Yahoo Finance/Barchart); akcie 1. den +19 % (Morningstar). Závěr 4. 12.: 132,01 $ – pod IPO i pod kotací perpů. Poslední 180denní lock-up skončil po závěru 8. 12.: až 797,6 mil. akcií (≈ 105 mld. $) volných od 9. 12. Po konci lock-upu: xyz:SPCX (trade.xyz, převedený na listovanou akcii) mark 144,05 $ k 14. 12. (Castle Labs) – ≈ +6,7 % nad IPO, pod kotací pre-IPO perpů. |
 | OpenAI (ipo) | Hyperliquid – Entropy io:OAI (HIP-3) | 1355.5 mld. USD plně zředěné valuace (1 175 = 1,175 bil. $), ne cena akcie | 1250.0 mld. USD valuace (last_round) | +8 % | před listingem | – |
 | Unitree Robotics (688836) (ipo) | Hyperliquid – trade.xyz xyz:UNITREE (HIP-3) | 93.0 USD za akcii (odvozeno: 92–94 $ ≈ 38 mld. $ valuace, Allium) | 22.37 USD za akcii (150,80 CNY) (ipo_price) | +316 % | listováno | Akcie otevřela na 1 100 CNY (163,12 $, +629 % nad IPO) – o ≈ 75 % výš než pre-market; kontrakt pak ≈ 121 $ (krátce > 140 $). Pre-market tedy výrazně PODCENIL debut. Cenu po 7 dnech nemám. |

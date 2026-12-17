@@ -1,6 +1,140 @@
 {
- "updated": "2026-12-16T10:29:37+00:00",
+ "updated": "2026-12-17T10:55:00+00:00",
  "items": [
+  {
+   "kind": "listing",
+   "coin": "NOT",
+   "name": "Notcoin",
+   "date": "2026-12-17",
+   "title": "Upbit zalistoval NOT (KRW a USDT trh) 17. 12. ve 13:00 KST; NOT +70–120 % za 24 h, pak −25 % od maxima",
+   "detail": "Oznámení Upbitu 16. 12. večer (KST), spolu s AEON a COOKIE (BTC/USDT trh). NOT #1 v CoinGecko trending (+138 % za 24 h, scout.py 06:10 UTC). Maximum kolem 14:00 KST, v další hodině ≈ −24,6 %; korejská prémie nenalezena. Dno 5. 12. 2026 (0,000195 $).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "Ano – pohyb proběhl před a během otevření trhu; MEXC 15:35 KST 0,000377 $ (−29,6 % od 24h maxima 0,000535 $).",
+   "sources": [
+    {
+     "title": "Cryptonews.net – Upbit announces: NOT, AEON and COOKIE to be listed on the spot market",
+     "url": "https://cryptonews.net/news/market/33912622/"
+    },
+    {
+     "title": "DEV Community – Screening MEXC's 24h gainer list on 17 Dec 2026: NOT +71 % on the Upbit listing",
+     "url": "https://dev.to/globalcryptoguide/screening-mexcs-24h-gainer-list-on-17-dec-2026-not-71-on-the-upbit-listing-clo-76-without-a-36lc"
+    }
+   ],
+   "confidence": "ověřeno (dva zdroje)"
+  },
+  {
+   "kind": "listing",
+   "coin": "GEN",
+   "name": "GenLayer",
+   "date": "2026-12-17",
+   "title": "Bithumb otevřel GEN/KRW 17. 12. v 06:00 UTC; GEN +53 % za 24 h, v oběhu jen ≈ 16 % celkové supply",
+   "detail": "Podle oficiálního X Bithumbu (přes CoinGabbar). Oběh 673,24 mil. GEN = 16,03 % celkové supply (self-reported), rozvrh unlocků jsem nenašel. CoinGecko trending #4 (+23 %, scout.py).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "0,03986 $ (+53,5 % za 24 h) v 07:06 UTC 17. 12.; vliv listingu na pohyb článek nepotvrzuje.",
+   "sources": [
+    {
+     "title": "CoinGabbar – GenLayer price prediction after Bithumb listing",
+     "url": "https://www.coingabbar.com/en/genlayer-price-prediction"
+    },
+    {
+     "title": "CoinMarketCal – GenLayer (GEN) Bithumb KRW listing",
+     "url": "https://coinmarketcal.com/event/bithumb-krw-listing-78323180-1"
+    }
+   ],
+   "confidence": "jeden zdroj (CoinMarketCal jen ve výsledku vyhledávání)"
+  },
+  {
+   "kind": "risk",
+   "coin": "INIT",
+   "name": "Initia – exploit MoveVM a zastavená L1",
+   "date": null,
+   "title": "Initia 16. 12.: útočník přes chybu MoveVM vyvedl ≈ 3,47 M$ USDC (převedeno na DAI), L1 stojí od 12:56 UTC; Upbit a Bithumb pozastavily výběry INIT",
+   "detail": "Útočník se vydával za libovolnou adresu vč. governance a zvedl limity odchozích USDC; ≈ 1,44 M$ z kolaterálu stablecoinu iUSD. K 05:30 UTC 17. 12. bez data restartu. Druhý incident Initie za ≈ 2 měsíce (říjen: mint exploit).",
+   "size_pct": null,
+   "size_usd": 3470000,
+   "impact": "bear",
+   "priced_in": "INIT 0,1576 $ (Kraken, 16. 12. 19:52 UTC), denní rozpětí 0,152–0,176 $ – zatím malá reakce.",
+   "sources": [
+    {
+     "title": "The Crypto Times – Initia hacker swapped 3.47M USDC to DAI minutes before L1 halt",
+     "url": "https://www.cryptotimes.io/2026/12/17/initia-hacker-swapped-3-47m-usdc-to-dai-minutes-before-l1-halt/"
+    },
+    {
+     "title": "Cryptonews.net – Initia hack: attacker drains $3.5 million in USDC through a MoveVM flaw",
+     "url": "https://cryptonews.net/news/security/33911673/"
+    }
+   ],
+   "confidence": "ověřeno (dva zdroje)"
+  },
+  {
+   "kind": "airdrop",
+   "coin": null,
+   "name": "Jumper (JUMP)",
+   "date": "2026-12-18",
+   "title": "Jumper: volba Red/Blue Pill u airdropu 50 mil. JUMP (5 % supply, 7 748 adres) končí 18. 12. ve 13:00 UTC; TGE bez data",
+   "detail": "Red Pill = vše odemčeno při TGE (výchozí volba), Blue Pill = část při TGE, zbytek 4 měsíce; nevyzvednuté JUMP jdou Blue Pill. Snapshot 1. 12. Claim jen přes oficiální checker.",
+   "size_pct": 5.0,
+   "size_usd": null,
+   "impact": "neutral",
+   "priced_in": "nevím – token se zatím neobchoduje",
+   "sources": [
+    {
+     "title": "CryptoTicker – Crypto airdrops week 51: Jumper choice ends Friday, StandX closes at year-end",
+     "url": "https://cryptoticker.io/en/crypto-airdrops-week-51-2026-jumper-standx-deadlines/"
+    },
+    {
+     "title": "RootData – Jumper allocated 50 million JUMP airdrops to 7,748 users",
+     "url": "https://www.rootdata.com/news/864905"
+    }
+   ],
+   "confidence": "ověřeno (dva zdroje)"
+  },
+  {
+   "kind": "risk",
+   "coin": null,
+   "name": "StandX – zrušený token, konec platformy",
+   "date": "2027-01-15",
+   "title": "StandX zrušil token a místo airdropu rozdává stablecoin DUSD (claim do 31. 12. 08:00 UTC); otevřené pozice zavře 15. 1., výběry a redempce DUSD končí 31. 1. 2027",
+   "detail": "Claim jen na standx.com/airdrop po přihlášení; nevyzvednuté propadá. Kolem ukončení platforem bývají falešné claim stránky (CryptoTicker u Galxe).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "neutral",
+   "priced_in": "nevím",
+   "sources": [
+    {
+     "title": "CryptoTicker – Crypto airdrops week 51",
+     "url": "https://cryptoticker.io/en/crypto-airdrops-week-51-2026-jumper-standx-deadlines/"
+    }
+   ],
+   "confidence": "jeden zdroj"
+  },
+  {
+   "kind": "upgrade",
+   "coin": "ETH",
+   "name": "Ethereum Glamsterdam",
+   "date": "2027-01-26",
+   "title": "Glamsterdam na mainnetu předběžně 26. 1. 2027 (ePBS EIP-7732, block-level access lists, přecenění gasu, limit bloku až 200 mil.)",
+   "detail": "Datum potvrdil ACD 10. 12.; závisí na stabilitě forku Hoodi (15. 12. 19:12 UTC) a vydání klientů do konce roku. Aplikace mají na úpravy kompatibility čas do 10. 1. 2027. Hegotá míří na registraci postkvantových klíčů validátorů, bez data (EF spíš Q1 2027).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "nevím",
+   "sources": [
+    {
+     "title": "Coinranking – Ethereum targets January 26 Glamsterdam mainnet",
+     "url": "https://coinranking.com/news/ethereum-targets-january-26-glamsterdam-mainnet-hoodi-test-december"
+    },
+    {
+     "title": "Lookonchain – Glamsterdam keeps Jan 26, 2027 mainnet target",
+     "url": "https://www.lookonchain.com/feeds/85425"
+    }
+   ],
+   "confidence": "ověřeno (dva zdroje); datum předběžné"
+  },
   {
    "kind": "upgrade",
    "coin": "CRO",
@@ -348,8 +482,8 @@
    "coin": "BTC",
    "name": "Spotová BTC ETF – konec odlivů",
    "date": null,
-   "title": "Výprodej 14.–15. 12.: BTC pod 45 tis. $ (intradenně ≈ 43,7 tis.), BTC ETF odliv 289 M$ (14. 12.) a 250,8 M$ (15. 12.); Fear & Greed 5–6",
-   "detail": "Po týdnu přílivů (571 M$ do 11. 12.) se toky obrátily. Kontext: G20 v Miami (Trump o vyšších clech), růst sazeb Fedu 9. 12., výprodej čipových akcií. ETH ≈ 1 370 $ (−6,7 %), 74 z 88 největších mincí v minusu. 16. 12. ≈ 44,9 tis. $ (+0,9 % za 24 h), rozpětí 43 666–45 936 $; hashrate ≈ 980 EH/s z > 1 100 (The Crypto Times). Strategy koupila minulý týden jen 500 BTC (KuCoin).",
+   "title": "Výprodej 14.–16. 12.: BTC pod 45 tis. $ (intradenně ≈ 43,7 tis.); BTC ETF odliv 5. den v řadě – 289 M$ (14. 12.), 250,8 M$ (15. 12.), 282 M$ (16. 12.); Fear & Greed 5–6",
+   "detail": "Po týdnu přílivů (571 M$ do 11. 12.) se toky obrátily. Kontext: G20 v Miami (Trump o vyšších clech), růst sazeb Fedu 9. 12., výprodej čipových akcií. ETH ≈ 1 370 $ (−6,7 %), 74 z 88 největších mincí v minusu. 16. 12. ≈ 44,9 tis. $ (+0,9 % za 24 h), rozpětí 43 666–45 936 $; hashrate ≈ 980 EH/s z > 1 100 (The Crypto Times). Strategy koupila minulý týden jen 500 BTC (KuCoin). 16. 12. (SoSoValue přes KuCoin): FBTC ≈ −138 M$, IBIT ≈ −121 M$; kumulativní čistý přítok spotových BTC ETF 49,15 mld. $, aktiva 50,47 mld. $ (5,72 % tržní kapitalizace BTC).",
    "size_pct": null,
    "size_usd": 571000000,
    "impact": "bear",
@@ -374,6 +508,10 @@
     {
      "title": "The Crypto Times – Bitcoin price today 16. 12. 2026",
      "url": "https://www.cryptotimes.io/2026/12/16/bitcoin-price-today-btc-trades-near-45k-peter-schiffs-25000-prediction-sparks-buzz/"
+    },
+    {
+     "title": "KuCoin – Bitcoin spot ETFs record $282M net outflow on Dec 16, fifth consecutive day",
+     "url": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-record-282m-net-outflow-on-dec-16-fifth-consecutive-day-of-outflows"
     }
    ],
    "confidence": "ověřeno (cena a pokles); likvidace a ETF jeden zdroj"
@@ -1717,7 +1855,7 @@
    "outcome": {
     "after_1d": null,
     "after_7d": null,
-    "note": "Kotace 110,48 $ v ≈ 16:44 UTC 19. 11., o 0,91 % pod otevírací cenou akcie 111,50 $. 11. 11. mark 103,93 $ (+33 % nad horní hranici rozpětí 78 $). Cenu kontraktu po 1 a 7 dnech nemám; akcie zavřela 1. den 97,17 $, 27. 11. 91,88 $.",
+    "note": "Kotace 110,48 $ v ≈ 16:44 UTC 19. 11., o 0,91 % pod otevírací cenou akcie 111,50 $. 11. 11. mark 103,93 $ (+33 % nad horní hranici rozpětí 78 $). Cenu kontraktu po 1 a 7 dnech nemám; akcie zavřela 1. den 97,17 $, 27. 11. 91,88 $. Akcie 14. 12. intradenně rekord 131,18 $, uzávěr 123,21 $ (+48 % nad IPO); 15. 12. konec lock-upu až 303 mil. akcií (≈ 2,2 %), další 5. 1. (303 mil.) a 19. 1. 2027 (353 mil.) – riziko i pro equity perpy. Robinhood stock token ANT na Uniswapu 15. 12. ≈ 129–130 $ (mcap jen ≈ 3,5 M$).",
     "source": "https://cointelegraph.com/markets/hyperliquid-anthropic-futures-nasdaq-opening-price"
    },
    "risks": "Pákový krypto trh, ne institucionální kniha; OI ≈ 73 M$; funding a squeeze kolem otevření.",
@@ -1737,6 +1875,14 @@
     {
      "title": "FourWeekMBA – Anthropic closes day one at $97.17",
      "url": "https://fourweekmba.com/ai-anthropic-closes-day-one-at-97-17-up-17-from-83-ipo/"
+    },
+    {
+     "title": "FinanceFeeds – Anthropic stock at $123 as 303 million shares unlock",
+     "url": "https://financefeeds.com/anthropic-ant-stock-123-tuesday-303-million-share-unlock-day-bull-131-bear-110/"
+    },
+    {
+     "title": "Crypto Briefing – Robinhood's Anthropic stock token trades at $129 on Uniswap V3",
+     "url": "https://cryptobriefing.com/robinhood-anthropic-stock-token-uniswap-v3/"
     }
    ]
   },
@@ -1992,5 +2138,5 @@
    ]
   }
  ],
- "notes": "Běh 16. 12. Smazáno (prošlé): unlocky ARB a CRO (16. 12., Tokenomist), STRK (15. 12.), listing BNB na Upbitu (15. 12.), konec sítě Abstract (15. 12.), testnet Glamsterdam (15. 12.), pump O (15. 12.). Nové: hlasování Cronos o burnu 50 mld. CRO (17. 12. 18:25 UTC), postkvantové klíče Bittensor (17. 12.), exekutivní hlasování o burnu 203,8 mil. SPK (17. 12.), burn 91,7 mil. S (15. 12., S +10 %), FRAX +77,8 % bez známé příčiny, prodej TENEO na Kraken Launch (do 18. 12., TGE Q1 2027). Aktualizováno: ZEC (Sapling vklady, ZF 11. 12. výšku nepotvrdila), BR (Tokenomist 4,92 mil. vs. Tokenomics.com 70,83 mil.), KCS další −16,5 %, BTC ETF odliv 250,8 M$ 15. 12., PPI 5,7 % r/r, VVV +9–13 %, LIT trending, OpenAI pre-IPO šance IPO. Watch: CRO nahrazen LIT (unlock CRO už proběhl, kandidát CRO se měří od 14. 12.). Neověřeno: příčina růstu FRAX a pádu KCS; výsledek hlasování Cronos a Sky; velikost unlocku BR (dva kalendáře si odporují); lednový unlock HYPE (vyhledávání vrací jen leden 2025); SPK cliff 17. 12. (KuCoin 7,8 % vs. DefiLlama lineárně) – nezapsáno; RTX 19. 12. (53 % mcap) a ERA 17. 12. (6–16 %) jen KuCoin/TechFlow, malé částky ≈ 1–5 M$ – nezapsáno; článek The Block o Zama na BNB Chain se nepodařilo otevřít; Reddit přímo nečten; nové pre-market trhy tokenů s datem TGE do 15. 1. nenalezeny."
+ "notes": "Běh 17. 12. Prošlé položky (datum < 17. 12.) v minulém zápisu nebyly; CRO, TAO, SPK, ZEC (17. 12.) ponechány – výsledek hlasování Cronos (konec 18:25 UTC) a Sky ani aktivaci NU8/klíčů Bittensor jsem v době běhu nepotvrdil (TechFlow 15. 12.: návrh 38 100 % pro, účast 34,65 % > kvórum 33,4 %). Nové: listing NOT na Upbitu (NOT #1 trending), listing GEN na Bithumbu (oběh 16 %), exploit Initia + zastavená L1, airdrop Jumper (do 18. 12.), StandX (token zrušen, konec 15./31. 1.), Glamsterdam 26. 1. 2027. Aktualizováno: BTC ETF odliv 282 M$ 16. 12. (5. den), Anthropic akcie 123–131 $ a lock-upy 5. a 19. 1. Watch beze změny (8 kandidátů). Neověřeno: lednový unlock HYPE – btc-pulse (podle Tokenomist) uvádí 6. 1. 2027 9,92 mil. HYPE (≈ 622 M$), vyhledávání vrací jen leden 2026 (1,2 mil.) a stránka Tokenomist nebyla povolena – nezapsáno; příčina růstu FRAX (CMC: jen burn engine z 13. 11.) a CLO (+76 %, bez zprávy, 92 % objemu na jednom DEX poolu) – nezapsáno; CoinMarketCal GEN neotevřen. Nepodařilo se otevřít (oprávnění nebylo včas potvrzeno): tokenomist.ai/hyperliquid, Cointelegraph (Justin Drake/Tornado Cash), CryptoSlate (ETF), The Block Daily 16. 12. Nové pre-market trhy tokenů s TGE do 16. 1. nenalezeny; Reddit a X přímo nečteny."
 }
