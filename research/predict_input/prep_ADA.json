@@ -1,0 +1,35 @@
+{
+ "coin": "ADA",
+ "as_of": "2026-12-18T06:44:46+00:00",
+ "price": 0.1204179972410202,
+ "last_close_date": "2026-12-16",
+ "sigma_daily_pct": 3.72,
+ "horizons": {
+  "7d": {
+   "days": 7,
+   "thr_pct": 4.32,
+   "up_above": 0.125617,
+   "down_below": 0.115434,
+   "base_rates": {
+    "n": 3288,
+    "up": 0.291,
+    "down": 0.337,
+    "side": 0.372
+   }
+  },
+  "30d": {
+   "days": 30,
+   "thr_pct": 9.14,
+   "up_above": 0.131429,
+   "down_below": 0.110329,
+   "base_rates": {
+    "n": 3265,
+    "up": 0.285,
+    "down": 0.39,
+    "side": 0.326
+   }
+  }
+ },
+ "layer_track_record": {},
+ "definition": "růst = close za h dní > up_above, pokles < down_below, jinak do strany (práh 0.43·σ30d·√h; při normálním rozdělení ~1/3 každý)"
+}

@@ -1,0 +1,35 @@
+{
+ "coin": "DOGE",
+ "as_of": "2026-12-18T06:44:46+00:00",
+ "price": 0.044050998985767365,
+ "last_close_date": "2026-12-16",
+ "sigma_daily_pct": 4.56,
+ "horizons": {
+  "7d": {
+   "days": 7,
+   "thr_pct": 5.33,
+   "up_above": 0.046398,
+   "down_below": 0.041823,
+   "base_rates": {
+    "n": 3288,
+    "up": 0.259,
+    "down": 0.323,
+    "side": 0.418
+   }
+  },
+  "30d": {
+   "days": 30,
+   "thr_pct": 11.34,
+   "up_above": 0.049048,
+   "down_below": 0.039563,
+   "base_rates": {
+    "n": 3265,
+    "up": 0.293,
+    "down": 0.368,
+    "side": 0.338
+   }
+  }
+ },
+ "layer_track_record": {},
+ "definition": "růst = close za h dní > up_above, pokles < down_below, jinak do strany (práh 0.43·σ30d·√h; při normálním rozdělení ~1/3 každý)"
+}

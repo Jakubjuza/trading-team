@@ -1,0 +1,35 @@
+{
+ "coin": "BTC",
+ "as_of": "2026-12-18T06:44:46+00:00",
+ "price": 43988.5390625,
+ "last_close_date": "2026-12-16",
+ "sigma_daily_pct": 4.43,
+ "horizons": {
+  "7d": {
+   "days": 7,
+   "thr_pct": 5.17,
+   "up_above": 46264.441867,
+   "down_below": 41824.595538,
+   "base_rates": {
+    "n": 3611,
+    "up": 0.336,
+    "down": 0.272,
+    "side": 0.392
+   }
+  },
+  "30d": {
+   "days": 30,
+   "thr_pct": 11.01,
+   "up_above": 48830.702231,
+   "down_below": 39626.535774,
+   "base_rates": {
+    "n": 3588,
+    "up": 0.386,
+    "down": 0.275,
+    "side": 0.339
+   }
+  }
+ },
+ "layer_track_record": {},
+ "definition": "růst = close za h dní > up_above, pokles < down_below, jinak do strany (práh 0.43·σ30d·√h; při normálním rozdělení ~1/3 každý)"
+}
