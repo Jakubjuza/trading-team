@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-18T15:08:40+00:00 · zdroje 12/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-18T20:38:29+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -9,7 +9,7 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 8 | 5 | 20,0 % | -3,90 % | 0 | – % | – |
-| 🔥 CoinGecko trending | 33 | 16 | 12,5 % | -28,51 % | 0 | – % | – |
+| 🔥 CoinGecko trending | 35 | 16 | 12,5 % | -28,51 % | 0 | – % | – |
 | 🤖 kandidáti AI lovce | 32 | 19 | 57,9 % | +3,78 % | 0 | – % | – |
 | 🐒 náhodná kontrola | 16 | 9 | 55,6 % | -0,82 % | 0 | – % | – |
 
@@ -19,21 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| 📣 SOL (Solana) | 6 | 1,6 | 3,8 | 5 | upgrade | -3,7 % |
-| ETH (Ethereum) | 19 | 7,0 | 2,7 | 14 | upgrade, etf, partnership | -1,3 % |
-| BTC (Bitcoin) | 48 | 41,6 | 1,1 | 18 | upgrade, hack, etf | -2,4 % |
-| ALGO (Algorand) | 2 | 0,0 | 4,0 | 1 | – | +3,1 % |
-| XRP (XRP) | 5 | 3,6 | 1,4 | 4 | etf, upgrade | -1,7 % |
-| KCS (KuCoin) | 2 | 0,6 | 3,5 | 2 | – | -4,4 % |
-| CASH (CASH) | 2 | 1,6 | 1,3 | 2 | – | -0,9 % |
-| BGB (Bitget Token) | 1 | 0,3 | 2,0 | 1 | – | -0,8 % |
-| ONDO (Ondo) | 1 | 0,4 | 2,0 | 1 | – | -2,6 % |
-| AAVE (Aave) | 1 | 0,4 | 2,0 | 1 | – | -0,8 % |
-| FF (Falcon Finance) | 1 | 0,1 | 2,0 | 1 | – | +8,4 % |
-| LTC (Litecoin) | 1 | 0,1 | 2,0 | 1 | – | -0,9 % |
-| DRV (Derive) | 1 | 0,0 | 2,0 | 1 | – | +3,0 % |
-| SKY (Sky) | 1 | 0,0 | 2,0 | 1 | – | +4,9 % |
-| TRUMP (Official Trump) | 1 | 0,0 | 2,0 | 1 | etf | -9,0 % |
+| ETH (Ethereum) | 14 | 7,6 | 1,9 | 11 | upgrade, etf, partnership | +0,6 % |
+| BTC (Bitcoin) | 41 | 42,3 | 1,0 | 18 | upgrade, etf | -0,9 % |
+| CASH (CASH) | 4 | 1,4 | 2,8 | 4 | – | -0,0 % |
+| ALGO (Algorand) | 2 | 0,0 | 4,0 | 1 | – | +1,5 % |
+| WLFI (World Liberty Financial) | 2 | 0,6 | 3,5 | 2 | – | +2,7 % |
+| SOL (Solana) | 3 | 2,0 | 1,5 | 2 | upgrade | -0,6 % |
+| XRP (XRP) | 4 | 3,9 | 1,0 | 3 | etf, upgrade | -2,3 % |
+| BGB (Bitget Token) | 1 | 0,3 | 2,0 | 1 | – | -0,2 % |
+| SOON (SOON) | 1 | 0,3 | 2,0 | 1 | – | +1,4 % |
+| AAVE (Aave) | 1 | 0,3 | 2,0 | 1 | – | +0,4 % |
+| LTC (Litecoin) | 1 | 0,1 | 2,0 | 1 | – | -0,3 % |
+| BP (Backpack) | 1 | 0,1 | 2,0 | 1 | – | +0,8 % |
+| DRV (Derive) | 1 | 0,0 | 2,0 | 1 | – | +6,9 % |
+| SKY (Sky) | 1 | 0,0 | 2,0 | 1 | – | -7,1 % |
+| TRUMP (Official Trump) | 1 | 0,0 | 2,0 | 1 | etf | -5,9 % |
 
 ## Průzkum AI lovce (2026-12-18)
 
@@ -103,12 +103,12 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, 
 - CoinDesk: chyba: HTTPError
 - Cointelegraph: ok (30)
 - The Block: ok (20)
-- Decrypt: chyba: ReadTimeout
+- Decrypt: ok (36)
 - CryptoSlate: ok (10)
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
 - Google News: altcoiny: ok (40)
-- Google News: airdropy: ok (32)
+- Google News: airdropy: ok (31)
 - Google News: unlocky: ok (7)
 - Google News: partnerství: ok (40)
 - Google News: listingy: ok (40)
