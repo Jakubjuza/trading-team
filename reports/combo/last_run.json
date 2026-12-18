@@ -1,15 +1,15 @@
 {
- "time": "2026-12-17T21:38:46+00:00",
+ "time": "2026-12-18T21:39:42+00:00",
  "changes": [],
  "error": null,
  "part": {
-  "no": 27,
+  "no": 28,
   "kind": "pair",
   "tf": "2h",
   "groups": [
-   "trend",
-   "režim",
-   "objem"
+   "volatilita",
+   "momentum",
+   "sentiment"
   ],
   "grid": {
    "triggers": [
@@ -99,39 +99,66 @@
     }
    ],
    "filters": [
-    "ema:50",
-    "ema:100",
-    "ema:200",
-    "d:50",
-    "d:200",
-    "reg:trend",
-    "reg:notpanic",
-    "reg:side",
-    "vol:1",
-    "vol:1.5",
-    "vol:2"
+    "atrlo:0.3",
+    "atrlo:0.5",
+    "atrlo:0.7",
+    "atrhi:0.3",
+    "atrhi:0.5",
+    "atrhi:0.7",
+    "rsi:45",
+    "rsi:50",
+    "rsi:55",
+    "rsi:60",
+    "rsix:60",
+    "rsix:70",
+    "rsix:80",
+    "macd:sig",
+    "macd:zero",
+    "fng:30",
+    "fng:45",
+    "fng:60",
+    "fngg:40",
+    "fngg:55",
+    "fngg:70"
    ]
   },
-  "n_combos": 132,
+  "n_combos": 252,
   "n_baselines": 12,
-  "n_tests": 144,
-  "started": "2026-12-17T21:38:46+00:00",
+  "n_tests": 264,
+  "started": "2026-12-18T21:39:42+00:00",
   "status": "hotovo",
   "seconds": 3,
-  "n_basic": 8,
-  "n_passed": 7
+  "n_basic": 4,
+  "n_passed": 3
  },
  "passed": [
   {
-   "mexc_fut_oos_r": 0.491,
-   "mexc_fut_oos_t": 2.741,
-   "mexc_fut_hold_r": 0.103,
-   "mexc_fut_hold_t": 0.816,
+   "mexc_fut_oos_r": 0.675,
+   "mexc_fut_oos_t": 2.544,
+   "mexc_fut_hold_r": 0.382,
+   "mexc_fut_hold_t": 1.608,
    "tf": "2h",
-   "params": "macd:12/26/9/zero+reg:notpanic",
+   "params": "boll_break:50/2.5+atrhi:0.3",
    "exit": "opp",
    "dir": "long",
-   "base_oos_r": 0.285,
+   "base_oos_r": 0.456,
+   "regimes": [
+    "býčí",
+    "medvědí",
+    "boční",
+    "panika"
+   ]
+  },
+  {
+   "mexc_fut_oos_r": 0.899,
+   "mexc_fut_oos_t": 2.378,
+   "mexc_fut_hold_r": 0.345,
+   "mexc_fut_hold_t": 1.311,
+   "tf": "2h",
+   "params": "boll_break:50/2.5+atrhi:0.5",
+   "exit": "opp",
+   "dir": "long",
+   "base_oos_r": 0.456,
    "regimes": [
     "býčí",
     "medvědí",
@@ -139,12 +166,12 @@
    ]
   },
   {
-   "mexc_fut_oos_r": 0.585,
-   "mexc_fut_oos_t": 2.218,
-   "mexc_fut_hold_r": 0.751,
-   "mexc_fut_hold_t": 2.34,
+   "mexc_fut_oos_r": 0.517,
+   "mexc_fut_oos_t": 2.176,
+   "mexc_fut_hold_r": 1.471,
+   "mexc_fut_hold_t": 3.307,
    "tf": "2h",
-   "params": "boll_break:50/2.5+ema:200",
+   "params": "boll_break:50/2.5+fngg:40",
    "exit": "opp",
    "dir": "long",
    "base_oos_r": 0.456,
@@ -152,85 +179,6 @@
     "býčí",
     "medvědí",
     "boční",
-    "panika"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.604,
-   "mexc_fut_oos_t": 2.202,
-   "mexc_fut_hold_r": 1.245,
-   "mexc_fut_hold_t": 2.765,
-   "tf": "2h",
-   "params": "boll_break:50/2.5+d:50",
-   "exit": "opp",
-   "dir": "long",
-   "base_oos_r": 0.456,
-   "regimes": [
-    "býčí",
-    "boční",
-    "panika"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.798,
-   "mexc_fut_oos_t": 2.088,
-   "mexc_fut_hold_r": 0.649,
-   "mexc_fut_hold_t": 1.444,
-   "tf": "2h",
-   "params": "boll_break:50/2.5+reg:trend",
-   "exit": "opp",
-   "dir": "long",
-   "base_oos_r": 0.456,
-   "regimes": [
-    "býčí"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.197,
-   "mexc_fut_oos_t": 2.65,
-   "mexc_fut_hold_r": 0.138,
-   "mexc_fut_hold_t": 2.052,
-   "tf": "2h",
-   "params": "vol_break:55/2.5+reg:notpanic",
-   "exit": "target",
-   "dir": "short",
-   "base_oos_r": 0.14,
-   "regimes": [
-    "býčí",
-    "medvědí",
-    "boční"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.112,
-   "mexc_fut_oos_t": 2.068,
-   "mexc_fut_hold_r": 0.103,
-   "mexc_fut_hold_t": 1.921,
-   "tf": "2h",
-   "params": "price_ma:sma/50+vol:1.5",
-   "exit": "target",
-   "dir": "short",
-   "base_oos_r": 0.025,
-   "regimes": [
-    "býčí",
-    "medvědí",
-    "boční",
-    "panika"
-   ]
-  },
-  {
-   "mexc_fut_oos_r": 0.161,
-   "mexc_fut_oos_t": 2.409,
-   "mexc_fut_hold_r": 0.085,
-   "mexc_fut_hold_t": 1.278,
-   "tf": "2h",
-   "params": "price_ma:sma/50+vol:2",
-   "exit": "target",
-   "dir": "short",
-   "base_oos_r": 0.025,
-   "regimes": [
-    "býčí",
-    "medvědí",
     "panika"
    ]
   }
