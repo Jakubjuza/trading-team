@@ -1269,6 +1269,59 @@
     "stop": 3.0
    },
    "time_tested": 0
+  },
+  {
+   "n": 39,
+   "date": "2026-12-18",
+   "focus": "pomalé obchody 16–32 h",
+   "seed": 20261147,
+   "tested": 4024,
+   "top_oos_ok": 18,
+   "random_oos_ok": 1,
+   "candidates": 1,
+   "best": "LONG když hodina UTC > 60. percentil (14.00) a od EMA200 (ATR) > 70. percentil (2.54) · stop 3,0 ATR · držení 32 h",
+   "best_splits": {
+    "is": {
+     "n": 3469,
+     "mean_r": 0.176,
+     "t": 6.83
+    },
+    "oos": {
+     "n": 1096,
+     "mean_r": 0.103,
+     "t": 2.61
+    },
+    "hold": {
+     "n": 883,
+     "mean_r": 0.051,
+     "t": 1.05
+    }
+   },
+   "added": null,
+   "reason": "registr plný a kandidát není silnější než nejslabší",
+   "repair_genome": {
+    "conds": [
+     [
+      "btc1z",
+      "<",
+      0.1
+     ],
+     [
+      "comp",
+      ">",
+      0.8
+     ],
+     [
+      "ema200",
+      ">",
+      0.5
+     ]
+    ],
+    "dir": 1,
+    "hold": 16,
+    "stop": 3.0
+   },
+   "time_tested": 0
   }
  ],
  "registry": [
