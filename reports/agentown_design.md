@@ -1113,6 +1113,34 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Prvky jen po posunu (bod 6) – přilepená hlavička čtvrti s „↑ Nahoru“ už je (20. 11.).
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–16. 12.).
 
+## 2026-12-18 (denní běh designéra)
+
+**Nalezené prvky**
+1. Štítek AI s vysvětlením (toggletip): malé „AI“ u obsahu od AI, po kliknutí panel Přehled · Podrobnosti · Zdroje · Akce; v tabulkách u nadpisu sekce / sloupce / řádku podle rozsahu AI – [Carbon Design System: AI label – usage](https://carbondesignsystem.com/components/ai-label/usage/) (bez data).
+2. Označování obsahu od AI podle pokynů EU: konkrétní značka „AI“ (ne ✨), vždy s textem, tři úrovně (AI, plně vytvořeno AI, částečně upraveno AI), štítek nesmí být schovaný v patičce – [Smashing Magazine / Vitaly Friedman: New EU Guidelines For AI Labelling (13. 8. 2026)](https://smashingmagazine.com/2026/08/eu-guidelines-ai-labelling/).
+3. Tabulka metrik strategie s ikonou splněno / varování / nesplněno podle pevných prahů – [TradingView: StrategyScorecard (Pine knihovna, 5. 10. 2026)](https://tw.tradingview.com/script/WqiazUh4-StrategyScorecard/).
+4. Metrika série výher a proher (Streak) vedle P&L a poklesu – [MQL5 blog: Trading Streaks on Myfxbook (23. 11. 2026)](https://www.mql5.com/en/blogs/post/781895).
+5. Tři různé prázdné stavy tabulky (první použití / prázdné po filtru / chyba načtení s časem a „zkusit znovu“) – [DEV Community / 137foundry: Why the empty states in a data table deserve three separate designs](https://dev.to/137foundry/why-the-empty-states-in-a-data-table-deserve-three-separate-designs-instead-of-one-generic-message-1il4) (bez data).
+6. Komponenta Trace a AI Elements (21 vzorů agentních rozhraní) – [shadcn/ui changelog (říjen 2026)](https://ui.shadcn.com/docs/changelog).
+
+**Zapojeno – 🤖 Štítek AI u každé čtvrti** (bod 1 + 2)
+- V řádku „Původ čísel“ (16. 12.) má každá čtvrť štítek se značkou „AI“ a textem úrovně: **Bez AI** (Žebříček/`strategies`, Laboratoř, Mozek, Downtown, $1M Future, Degentown – čárkovaná prázdná značka), **Částečně AI** (AI Lab) a **AI + měření** (Draft City – značka napůl barevná).
+- Klik otevře vysvětlení (toggletip pod hlavičkou, zavře se klikem jinam nebo Esc s návratem fokusu): **Co dělá AI · Co počítá kód · Jak to číst** + odkaz na zdrojový soubor na GitHubu.
+- Úrovně ověřené v kódu: v `research/lab.py`, `city_accounts.py`, `brain.py`, `downtown.py`, `future_lab.py` ani `degen/*.py` není volání jazykového modelu; AI Lab – nápady A1–A4 navrhl Claude a pravidla stanovena předem 8. 11. 2026, další strategie hledá genetický algoritmus v kódu (hlavička `research/ai_lab.py`); Draft City – měření `research/scout.py` bez AI + zápisy AI lovce `research/scout_ai.json`.
+- V Draft City štítek „AI“ přímo u nadpisů sekcí, které plní AI lovec (Kalendář, Draft – „vybrala AI · měří kód“, O čem se mluví · AI lovec, Katalyzátory, Rizika, Pre-market; Plně v oběhu = „AI + měření“). Měřené sekce bez štítku. Popis pro čtečky skrytým textem; přilepená navigace sekcí bere čistý název (`data-nav`).
+- Záznam 18. 12. v okně ✨ Co je nového (tlačítko „Vyzkoušet: Draft City“), doplněný popis `claude:search`. Kolekce, pole, čtení databáze, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, data ze snímku publikace, `#draft-city`, `#ai-lab`, `#downtown`, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu (původní i nová verze), bez vodorovného posunu stránky ani čtvrtí; 8 štítků čtvrtí, 7 štítků sekcí; vysvětlení se otevře. Opraveno při kontrole: text štítku se propisoval do přilepené navigace sekcí („…skutečnostAInapsala AI“), štítek stál uprostřed hlavičky, „kroky výše“ → „kroky níže“. Publikováno jako „Design 18. 12.“ (verze 71).
+
+**Zjištěno (mimo design)**: kolekce `predictions` (Věštírna) je stále prázdná (0 predikcí, aktualizace 18. 12. 06:38 UTC), čtvrť zatím nemá smysl. Místní klon se opět rozcházel s `origin/main` (50 × 50 commitů automatů); místní větev zálohována (`backup-local-main-1812`) jen v tomto běhu, práce na `origin/main`.
+
+**Odloženo**
+- Scorecard splněno / varování / nesplněno (bod 3) – vlastní prahy by byly vymyšlená metodika; veřejná pravidla registru ukazuje Laťka registru (17. 12.).
+- Série výher a proher (bod 4) – karty mají jen posledních 12 obchodů (`last_trades`); délka série z nich by klamala.
+- Tři prázdné stavy (bod 5) – prázdný stav po filtru a „data se nenačetla“ už jsou, stáří dat hlídá 🩺 Stav dat; tlačítko „zkusit znovu“ zvážit, až bude načítání selhávat.
+- Trace / AI Elements (bod 6) – stopa kol výzkumu v AI Labu je zapojena (30. 11.).
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–17. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
