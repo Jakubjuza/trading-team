@@ -1,12 +1,11 @@
-🔭 Lovec talentů 17. 12. 2026
-O čem se mluví: NOT (Upbit KRW/USDT 17. 12., +70–120 % za 24 h, pak −25 % od maxima), GEN (Bithumb KRW 17. 12., +53 %, v oběhu jen 16 %), CRV (měřeno 8×: Chainlink v Block Oracle), LIT (+7–14 % bez ověřené zprávy).
-Rizika: Initia – exploit ≈ 3,47 M$ a stojící L1 od 16. 12., Upbit/Bithumb stoply výběry INIT; BTC ETF odliv 5. den v řadě (282 M$ 16. 12.), BTC ≈ 45 tis. $.
-Dnes: konec hlasování Cronos o burnu 50 mld. CRO (18:25 UTC), hlasování Sky o burnu SPK, postkvantové klíče Bittensor.
-Velké unlocky: BR 20. 12. (7,1 % supply, velikost sporná), ZRO 20. 12. (3,6 %), SAHARA 26. 12. (≈ 9,3 % oběhu), LIT 27. 12. (konec zámku), FF 29. 12., HBAR 31. 12. (≈ 199 M$), XDC 1. 1. (4,2 %), BTW 2. 1., ONDO 18. 1. (36,4 %, ≈ 388 M$).
-Airdropy: Jumper – volba do 18. 12. 13:00 UTC (5 % supply); XTEN podmínky do 31. 12.; StandX token zrušen, claim DUSD do 31. 12., pozice zavře 15. 1.
-Katalyzátory: Ethereum Glamsterdam předběžně 26. 1. 2027; Coinbase stahuje 10 tokenů 4. a 7. 1.; Binance GLMR/MOVR 22. 12.
-Plně v oběhu: RUNE, UNI, FET, ENS, INJ, OKB, PEPE, BONK, QNT, ETHFI.
-Pre-IPO: Anthropic akcie 123–131 $ (+48 % nad IPO 83 $); lock-upy 5. a 19. 1. 2027; OpenAI perp ≈ 1,36–1,42 bil. $ (≈ +8–13 % nad kolem 1,25 bil.). Nové pre-market tokeny s TGE do 16. 1. nenalezeny.
-Sledujeme (short-watch, unlock): BR, ZRO, SAHARA, LIT, FF, XDC, BTW, ONDO.
-Úspěšnost 7 d proti BTC: AI kandidáti 57,9 % (Ø +3,8 %, 19 změřeno) vs. náhodná mince 57,1 % – zatím bez náskoku; trending 13,3 % (Ø −28,9 %). Malý vzorek. Neověřeno: lednový unlock HYPE (jen jeden zdroj), příčina růstu FRAX a CLO.
+🔭 Lovec talentů 18. 12. 2026 – BTC po pádu na ≈ 42,7 tis. $ (nejníž od 2/2024) zpět ≈ 44,7 tis.; Fear & Greed 8; ETF −780 M$ za 4 dny.
+📣 Mluví se: SOL (3,2× zmínek, SIMD-0550 rychlejší disinflace čeká na aktivaci), ZEC (NU8 postkvantové adresy aktivní 17. 12.), ENA trending +7,6 % (Tether investice, opce na 3 % ENA), EGLD +30 % (Upbit zrušil varování), EIGEN +13 % (návrh: odkupy místo emisí).
+🔓 Velké unlocky: ZRO 20. 12. (≈ 3,6 %), LISTA 20. 12. (4,8 % oběhu), SAHARA 26. 12. (cliff týmu, velikost se v kalendářích liší), HBAR 31. 12. (≈ 199 M$), XDC 1. 1., BTW 2. 1., PIEVERSE 14. 1. (≈ 146 M$, ≈ 13 % oběhu), STRK 15. 1., ONDO 18. 1. (≈ 388 M$).
+🎁 Airdropy: Extended XTEN podpis do 31. 12., Ondo Perps nárok do 28. 12. (výplata 7. 1.); nové TGE do 17. 1. nenalezeny.
+⚠️ Rizika: Tornado Cash/BN254 (Drake: výběr „v příštích dnech“), Velocity (Drift) končí 31. 12., BoJ +25 bb (platí 21. 12.) a ECB +25 bb, EU 22. sankční balíček, delisting Binance 22. 12. a Coinbase 4./7. 1.
+🧊 Plně v oběhu (beze změny): RUNE, UNI, OKB, NEXO, BONK, PEPE, QNT, SKY, VET, ETHFI.
+🏷️ Pre-IPO: OpenAI – registrace nejdřív koncem února, IPO na jaře/1. pol. 2027 (poslední kolo 1,25 bil. $); ceny kontraktů tento běh neaktualizovány.
+👀 Kandidáti (short-watch, unlocky): BR, ZRO, SAHARA, LIT, XDC, BTW, PIEVERSE (nový, místo FF), ONDO.
+📊 Úspěšnost 7 d proti BTC: AI lovec 57,9 % (19 změřeno, Ø +3,8 %), náhodná kontrola 62,5 %, trending 13,3 %, buzz 20 % – malý vzorek, nic neověřeno.
+❓ Neověřeno: výsledek hlasování Cronos (50 mld. CRO) a Sky (SPK burn), lednový unlock HYPE.
 Nejde o finanční poradenství.

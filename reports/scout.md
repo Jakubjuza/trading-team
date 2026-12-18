@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-18T05:39:17+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-18T10:29:56+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -10,7 +10,7 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 8 | 5 | 20,0 % | -3,90 % | 0 | – % | – |
 | 🔥 CoinGecko trending | 32 | 15 | 13,3 % | -28,91 % | 0 | – % | – |
-| 🤖 kandidáti AI lovce | 31 | 19 | 57,9 % | +3,78 % | 0 | – % | – |
+| 🤖 kandidáti AI lovce | 32 | 19 | 57,9 % | +3,78 % | 0 | – % | – |
 | 🐒 náhodná kontrola | 16 | 8 | 62,5 % | -0,04 % | 0 | – % | – |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
@@ -19,44 +19,44 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| 📣 SOL (Solana) | 6 | 1,9 | 3,2 | 5 | – | +0,1 % |
-| 📣 ZEC (Zcash) | 5 | 1,6 | 3,2 | 5 | upgrade | -0,9 % |
-| ETH (Ethereum) | 13 | 6,9 | 1,9 | 10 | partnership, upgrade | +2,3 % |
-| BTC (Bitcoin) | 44 | 41,4 | 1,1 | 14 | hack, etf, listing, upgrade | -0,5 % |
-| XRP (XRP) | 3 | 3,7 | 0,8 | 2 | – | +2,2 % |
-| CASH (CASH) | 2 | 1,9 | 1,1 | 2 | – | -0,0 % |
-| CRO (Cronos) | 1 | 0,4 | 2,0 | 1 | – | +5,6 % |
-| ONDO (Ondo) | 1 | 0,4 | 2,0 | 1 | – | -0,7 % |
-| OP (Optimism) | 1 | 0,1 | 2,0 | 1 | – | +1,1 % |
-| FF (Falcon Finance) | 1 | 0,1 | 2,0 | 1 | – | +14,6 % |
-| EURCV (EUR CoinVertible) | 1 | 0,0 | 2,0 | 1 | – | +0,5 % |
-| BP (Backpack) | 1 | 0,0 | 2,0 | 1 | – | -1,9 % |
-| DRV (Derive) | 1 | 0,0 | 2,0 | 1 | – | +9,1 % |
-| WLFI (World Liberty Financial) | 1 | 0,6 | 1,8 | 1 | – | +4,9 % |
-| CRV (Curve DAO) | 1 | 0,6 | 1,8 | 1 | – | +2,2 % |
+| ETH (Ethereum) | 12 | 6,9 | 1,8 | 9 | upgrade, partnership | – |
+| BTC (Bitcoin) | 42 | 41,1 | 1,0 | 14 | hack, etf, listing, upgrade | – |
+| SOL (Solana) | 5 | 1,7 | 2,9 | 4 | – | – |
+| XRP (XRP) | 3 | 3,6 | 0,8 | 2 | – | – |
+| CASH (CASH) | 2 | 1,7 | 1,2 | 2 | – | – |
+| ZEC (Zcash) | 2 | 2,0 | 1,0 | 2 | upgrade | – |
+| CRO (Cronos) | 1 | 0,4 | 2,0 | 1 | – | – |
+| ONDO (Ondo) | 1 | 0,4 | 2,0 | 1 | – | – |
+| FF (Falcon Finance) | 1 | 0,1 | 2,0 | 1 | – | – |
+| BP (Backpack) | 1 | 0,0 | 2,0 | 1 | – | – |
+| DRV (Derive) | 1 | 0,0 | 2,0 | 1 | – | – |
+| CRV (Curve DAO) | 1 | 0,6 | 1,8 | 1 | – | – |
+| AVAX (Avalanche) | 1 | 0,6 | 1,8 | 1 | – | – |
+| KCS (KuCoin) | 1 | 0,6 | 1,8 | 1 | – | – |
+| ENA (Ethena) | 1 | 0,6 | 1,8 | 1 | – | – |
 
-## Průzkum AI lovce (2026-12-17)
+## Průzkum AI lovce (2026-12-18)
 
-- **listing** NOT 2026-12-17: Upbit zalistoval NOT (KRW a USDT trh) 17. 12. ve 13:00 KST; NOT +70–120 % za 24 h, pak −25 % od maxima – [Cryptonews.net – Upbit announces: NOT, AEON and COOKIE to be listed on the spot market](https://cryptonews.net/news/market/33912622/)
-- **listing** GEN 2026-12-17: Bithumb otevřel GEN/KRW 17. 12. v 06:00 UTC; GEN +53 % za 24 h, v oběhu jen ≈ 16 % celkové supply – [CoinGabbar – GenLayer price prediction after Bithumb listing](https://www.coingabbar.com/en/genlayer-price-prediction)
+- **unlock** PIEVERSE 2027-01-14: Velký měsíční unlock 36,19 mil. PIEVERSE (≈ 146 M$, 8,96 % uvolněné supply, ≈ 13 % oběžné) pro nadaci, investory, tým a komunitu – [Tokenomist – Pieverse unlock events](https://tokenomist.ai/pieverse/unlock-events)
+- **unlock** LISTA 2026-12-20: Velký unlock ≈ 33,44 mil. LISTA (4,82 % oběžné supply, ≈ 2,7 M$) – [TechFlow – This week Pieverse, CRO, ZRO unlocks (Tokenomist)](https://www.techflowpost.com/en-US/newsletter/149634/this-week-pieverse-cro-zro-token-unlocks-269m)
+- **unlock** STRK 2027-01-15: Měsíční unlock 127 mil. STRK (1,27 % celkové supply; prosincová tranše = 3,15 % oběžné, ≈ 4,9 M$) – [CoinGabbar – Upcoming crypto token unlocks 2027](https://www.coingabbar.com/en/upcoming-crypto-token-unlocks-2027-verified-dates-and-gaps)
+- **upgrade** SOL : SIMD-0550: rychlejší disinflace SOL (pokles inflace 15 % → 30 % ročně) čeká na aktivaci na mainnetu – [Solana.com – Faster SOL Disinflation (SIMD-0550)](https://solana.com/upgrades/faster-sol-disinflation)
+- **partnership** ENA : Tether plánuje strategickou investici do Ethena Labs (8. 12.), opce na až 3 % supply ENA na 1 rok; ENA dnes CoinGecko trending #5 (+7,6 %) – [BYDFi – Tether Ethena investment plan (Dec 2026)](https://www.bydfi.com/market-intelligence/article/ethena-tether-investment-plans-institutional-lending-update-december-2026-1-2442)
+- **buzz** EGLD : EGLD +30 % po zrušení varování Upbitu (trading caution od 21. 9. kvůli bezpečnostnímu incidentu, kontrola 14.–18. 12.) – [KuCoin – Crypto Market Report Dec 18 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026)
+- **upgrade** EIGEN : Eigen navrhuje konec emisí přes Programmatic Incentives: 20 % poplatků z odměn AVS na zpětné odkupy; EIGEN +13 % – [KuCoin – Crypto Market Report Dec 18 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026)
+- **risk** DRIFT 2026-12-31: Velocity (nástupce Driftu) končí: od 16. 12. jen zavírání pozic, aplikace se vypne 31. 12., zbylé pozice zavře 1.–7. 1. 2027 za vlastní ceny – [Unchained – Drift's relaunched exchange Velocity is shutting down on Dec 31](https://unchainedcrypto.com/drifts-relaunched-exchange-velocity-is-shutting-down-on-dec-31/)
+- **risk** ETH : Justin Drake 16. 12.: vážný útok na křivku BN254 je „pravděpodobný“, výběry z Tornado Cash „v příštích dnech“; EF varovala už 6. 12. – [Cointelegraph – Today in crypto (17. 12.)](https://cointelegraph.com/news/what-happened-in-crypto-today)
+- **risk** BTC 2026-12-21: BoJ 18. 12. zvýšila sazbu ≈ 1,25 → 1,5 % (7:2, platí od 21. 12.); ECB 17. 12. +25 bb na 2,75 %, BoE drží 4 % (5:4) – [Cryptoticker – Crypto market December 18, 2026](https://cryptoticker.io/en/crypto-market-december-18-2026/)
+- **risk** EU – 22. sankční balíček : EU přijala 22. balíček sankcí proti Rusku: zákaz transakcí s krypto platformami v Kyrgyzstánu, cíl síť A7 a stablecoin A7A5 – [Cointelegraph – Today in crypto (17. 12.)](https://cointelegraph.com/news/what-happened-in-crypto-today)
 - **risk** INIT : Initia 16. 12.: útočník přes chybu MoveVM vyvedl ≈ 3,47 M$ USDC (převedeno na DAI), L1 stojí od 12:56 UTC; Upbit a Bithumb pozastavily výběry INIT – [The Crypto Times – Initia hacker swapped 3.47M USDC to DAI minutes before L1 halt](https://www.cryptotimes.io/2026/12/17/initia-hacker-swapped-3-47m-usdc-to-dai-minutes-before-l1-halt/)
 - **airdrop** Jumper (JUMP) 2026-12-18: Jumper: volba Red/Blue Pill u airdropu 50 mil. JUMP (5 % supply, 7 748 adres) končí 18. 12. ve 13:00 UTC; TGE bez data – [CryptoTicker – Crypto airdrops week 51: Jumper choice ends Friday, StandX closes at year-end](https://cryptoticker.io/en/crypto-airdrops-week-51-2026-jumper-standx-deadlines/)
 - **risk** StandX – zrušený token, konec platformy 2027-01-15: StandX zrušil token a místo airdropu rozdává stablecoin DUSD (claim do 31. 12. 08:00 UTC); otevřené pozice zavře 15. 1., výběry a redempce DUSD končí 31. 1. 2027 – [CryptoTicker – Crypto airdrops week 51](https://cryptoticker.io/en/crypto-airdrops-week-51-2026-jumper-standx-deadlines/)
 - **upgrade** ETH 2027-01-26: Glamsterdam na mainnetu předběžně 26. 1. 2027 (ePBS EIP-7732, block-level access lists, přecenění gasu, limit bloku až 200 mil.) – [Coinranking – Ethereum targets January 26 Glamsterdam mainnet](https://coinranking.com/news/ethereum-targets-january-26-glamsterdam-mainnet-hoodi-test-december)
-- **upgrade** CRO 2026-12-17: Hlasování o spálení 50 mld. CRO ze 70mld. Strategic Reserve končí 17. 12. v 18:25 UTC; zároveň dnes měsíční unlock 1,17 mld. CRO (2,25 % oběhu, ≈ 39 M$) – [Coinranking – Cronos votes to burn 50 billion CRO reserve over 40 months](https://coinranking.com/news/cronos-votes-burn-50-billion-cro-reserve-over-40)
-- **upgrade** TAO 2026-12-17: Bittensor 17. 12. přepne klíče pro tvorbu a finalitu bloků na postkvantovou kryptografii; nody musí mít v501 do 22:00 UTC – [Coinranking – Bittensor switches block finality keys to post-quantum on December 17](https://coinranking.com/news/bittensor-switches-block-finality-keys-post-quantum-december-17)
-- **upgrade** SPK 2026-12-17: Exekutivní hlasování Sky 17. 12. o spálení 203,8 mil. SPK (≈ 2,04 % celkové supply 10 mld.); provedení nejdřív 21. 12. – [BitcoinWorld – Spark SPK rewards and burn](https://bitcoinworld.co.in/spark-spk-rewards-burn/)
-- **buzz** S : Sonic 15. 12. spálil 91,7 mil. S (≈ 1,95 % supply) z nevyužitého airdropu; S intradenně +10 % – [KuCoin – Crypto daily market report 16. 12. 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026)
-- **buzz** FRAX : FRAX +77,8 % za 24 h – největší růst v top 200 (CoinCodex 16. 12.); příčinu jsem nenašel – [CoinCodex – Daily market update 16. 12. 2026](https://coincodex.com/article/97018/daily-market-update-for-december-16-2026/)
 - **new_project** Teneo Protocol (TENEO) 2026-12-18: Veřejný prodej TENEO na Kraken Launch 15.–18. 12. (14:00 UTC) za 0,004 $ (FDV 40 M$); TGE a obchodování až Q1 2027 – [Kraken Support – Teneo Protocol (TENEO) token sale on Kraken Launch](https://support.kraken.com/articles/teneo-protocol-teneo-token-sale)
-- **upgrade** ZEC 2026-12-17: NU8 na mainnetu 17. 12. kolem 03:22 UTC (blok 3 685 000): postkvantové transparentní adresy Bonsai – [Crypto Briefing – Zcash plans December 17 NU8 mainnet upgrade](https://cryptobriefing.com/zcash-nu8-mainnet-upgrade-december-17/)
 - **unlock** BR 2026-12-20: Velký unlock 70,83 mil. BR (7,1 % celkové supply, ≈ 11 M$, ≈ 13,5 % tržní kapitalizace) pro insidery a soukromé investory – [Tokenomics.com – Bedrock unlocks](https://app.tokenomics.com/tokenomics/bedrock/unlocks)
 - **unlock** ONDO 2027-01-18: Velký unlock 1,94 mld. ONDO (36,4 % uvolněné supply, ≈ 388 M$) – vývoj protokolu, růst ekosystému, soukromé prodeje – [Tokenomist – Ondo Finance](https://tokenomist.ai/ondo-finance)
 - **risk** ETH : Hacker z říjnového útoku na Binance prodal za 24 h 26 487 ETH (≈ 38 M$); drží dál ≈ 158 872 ETH (≈ 219 M$) – [Coinfomania – Binance hacker offloads 26,487 ETH](https://coinfomania.com/massive-eth-dump-binance-hacker-offloads-26487-eth/)
 - **risk** BTW : ZachXBT 12. 12. obvinil spoluzakladatele Shane Qiu z kontroly ≈ 99 % supply BTW a pump-and-dumpu; Gate spustil šetření a varování na spotu i perpech – [BeInCrypto – ZachXBT calls this altcoin a pump and dump. It rose 20 % anyway](https://beincrypto.com/btw-token-rises-zachxbt-pump-and-dump/)
-- **risk** Coinbase stahuje 10 tokenů 2027-01-04: Coinbase končí obchodování AXIS, AST, NOICE, SHDW, HONEY 4. 1. a GFI, AERGO, VOXEL, 00, INV 7. 1. 2027 (≈ 14:00 ET) – [BitcoinWorld – Coinbase to delist ten tokens in first week of 2027](https://bitcoinworld.co.in/coinbase-2027-delisting-ten-tokens/)
-- **risk** KCS : Evropská komise navrhla v 22. sankčním balíčku proti Rusku zákaz transakcí s KuCoin (Reuters, 8. 12.) – [Cointelegraph – EU proposes KuCoin transaction ban in Russia sanctions package](https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package)
-- **risk** BTC : Od 2.–3. 12. se přesunulo ≈ 19 800 BTC z 396 odměn těžby z let 2009–2010 (Galaxy); nic zatím na identifikované burzy – [Crypto Briefing – Galaxy tracks 19,800 early-mined Bitcoin moved to new addresses](https://cryptobriefing.com/galaxy-tracks-19800-early-mined-bitcoin/)
 
 ## 🎟️ Pre-market a pre-IPO × skutečnost
 
