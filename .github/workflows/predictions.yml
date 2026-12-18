@@ -1,12 +1,14 @@
-name: 🔮 Predikce – vyhodnocení
+name: 🔮 Predikce – data a vyhodnocení
 
-# Každý den vyhodnotí predikce agenta price-predictor, kterým uplynul horizont (7 / 30 dní):
+# Každé ráno (před naplánovanou úlohou „Věštírna“ v 6:37 UTC) stáhne denní svíčky a datové listy 8 mincí desku
+# do research/predict_input/ – sandbox úlohy nemusí mít přístup k Yahoo/Krakenu, tak je přečte odsud.
+# Pak vyhodnotí predikce agenta price-predictor, kterým uplynul horizont (7 / 30 dní):
 # research/predictions_stats.json, reports/predictions.md a research/predict_city.json (Agentown, kolekce `predictions`).
 # Jen měření – na skener, riziko ani peníze nesahá.
 on:
   workflow_dispatch:
   schedule:
-    - cron: "23 6 * * *"
+    - cron: "41 5 * * *"
 
 permissions:
   contents: write
@@ -14,7 +16,7 @@ permissions:
 jobs:
   score:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,6 +24,13 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -q -r scanner/requirements.txt
+      - name: Svíčky a podklady pro Věštírnu
+        run: |
+          python3 research/predictions.py snapshot BTC ETH SOL XRP DOGE AVAX LINK ADA
+          for c in BTC ETH SOL XRP DOGE AVAX LINK ADA; do
+            timeout 240 python3 research/factsheet.py "$c/USDT" --out "research/predict_input/fs_$c.json" \
+              || echo "::warning::datový list $c selhal"
+          done
       - name: Vyhodnotit predikce
         run: |
           [ -s research/predictions.jsonl ] || { echo "Zatím žádné predikce"; exit 0; }
@@ -30,6 +39,6 @@ jobs:
         run: |
           git config user.name "trading-team predikce"
           git config user.email "predikce@users.noreply.github.com"
-          git add research/predictions_stats.json reports/predictions.md research/predict_city.json 2>/dev/null || true
-          git commit -q -m "predikce: vyhodnocení" || exit 0
+          git add research/predict_input research/predictions_stats.json reports/predictions.md research/predict_city.json 2>/dev/null || true
+          git commit -q -m "predikce: data a vyhodnocení" || exit 0
           for i in 1 2 3; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin HEAD:"${GITHUB_REF_NAME}" && break; sleep 5; done

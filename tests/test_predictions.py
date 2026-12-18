@@ -96,3 +96,15 @@ def test_city_state_keeps_latest_per_coin():
     st = pr.city_state([a, b], {"n": 0})
     assert len(st["coins"]) == 1 and st["coins"][0]["price"] == 120
     json.dumps(st, ensure_ascii=False)
+
+
+def test_snapshot_roundtrip_used_as_fallback(tmp_path, monkeypatch):
+    df = daily()
+    done = pr.snapshot(["BTC", "ETH"], input_dir=tmp_path, frames={"BTC": df})
+    assert done == ["BTC"]
+    assert (tmp_path / "prep_BTC.json").exists() and not (tmp_path / "prep_ETH.json").exists()
+    monkeypatch.setattr(pr, "live_frames", lambda coins: {})
+    close = pr.load_close("BTC", input_dir=tmp_path)
+    assert len(close) == len(df) and abs(close.iloc[-1] - df["Close"].iloc[-1]) < 1e-6
+    with pytest.raises(SystemExit):
+        pr.load_close("ETH", input_dir=tmp_path)

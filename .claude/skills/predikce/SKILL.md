@@ -10,8 +10,12 @@ Vstup: jedna nebo více mincí (výchozí = 8 mincí desku: BTC, ETH, SOL, XRP, 
 1. Nejdřív vyhodnoť staré predikce: `python3 research/predictions.py score` (obnoví research/predictions_stats.json,
    reports/predictions.md a research/predict_city.json).
 2. Pro každou minci:
-   - `python3 research/predictions.py prepare COIN > /tmp/prep_COIN.json`
-   - `python3 research/factsheet.py COIN/USDT --out /tmp/fs_COIN.json`
+   - `python3 research/predictions.py prepare COIN > /tmp/prep_COIN.json` (když živá data nejdou, vezme sám
+     svíčky z `research/predict_input/candles/`, které každé ráno ukládá workflow predictions.yml)
+   - `python3 research/factsheet.py COIN/USDT --out /tmp/fs_COIN.json`; když selže nebo má většinu sekcí
+     s `error`, použij `research/predict_input/fs_COIN.json` (dnešní ranní běh v GitHub Actions – zkontroluj datum)
+     a v rozboru napiš, že datový list je z rána.
+   - Minci vynech jen tehdy, když chybí živá data i záloha v `research/predict_input/`.
    - spusť agenta **price-predictor** s oběma cestami (u více mincí paralelně, max. 4 najednou).
    - `python3 research/predictions.py log /tmp/pred_COIN.json` – když hlásí CHYBU, vrať agentovi k opravě (max. 1×).
 3. Commit `predikce: COIN… (datum)` – research/predictions.jsonl, research/predict_city.json, reports/predikce_*.md.

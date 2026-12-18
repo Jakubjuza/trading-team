@@ -26,6 +26,11 @@ proto se každá vrstva měří zvlášť a vrstva bez přidané hodnoty se to d
     python3 research/predictions.py prepare BTC
     python3 research/predictions.py log /tmp/pred_BTC.json
     python3 research/predictions.py score
+    python3 research/predictions.py snapshot BTC ETH …   (GitHub Actions: svíčky + podklady do research/predict_input/)
+
+Sandbox naplánované úlohy nemusí mít přístup k Yahoo/Krakenu. Proto workflow predictions.yml každé ráno uloží
+denní close do research/predict_input/candles/COIN.csv a podklady prep_COIN.json; `prepare` i `score` je použijí,
+když živé stažení selže.
 """
 import argparse
 import json
@@ -44,6 +49,8 @@ LOG = ROOT / "research" / "predictions.jsonl"
 STATS = ROOT / "research" / "predictions_stats.json"
 CITY = ROOT / "research" / "predict_city.json"
 REPORT = ROOT / "reports" / "predictions.md"
+INPUT = ROOT / "research" / "predict_input"
+DESK_COINS = ("BTC", "ETH", "SOL", "XRP", "DOGE", "AVAX", "LINK", "ADA")
 
 HORIZONS = {"7d": 7, "30d": 30}
 K = 0.43
@@ -107,11 +114,54 @@ def normalize(p):
 
 
 # ---------------------------------------------------------------- data
-def load_close(coin, frames=None):
+def snapshot_close(coin, input_dir=None):
+    """Denní close uložené workflow predictions.yml (záloha, když sandbox nemá přístup k datům)."""
+    f = Path(input_dir or INPUT) / "candles" / f"{coin}.csv"
+    if not f.exists():
+        return None
+    df = pd.read_csv(f, index_col=0)
+    df.index = pd.to_datetime(df.index, utc=True)
+    return df["Close"].astype(float)
+
+
+def live_frames(coins):
+    try:
+        from research import scenarios
+        return scenarios.load_frames(coins)
+    except Exception as exc:  # chybějící knihovna, síť …
+        print(f"živá data nedostupná ({exc.__class__.__name__})", file=sys.stderr)
+        return {}
+
+
+def load_close(coin, frames=None, input_dir=None):
     if frames is not None:
         return frames[coin]["Close"]
-    from research import scenarios
-    return scenarios.load_frames([coin])[coin]["Close"]
+    fr = live_frames([coin])
+    if coin in fr:
+        return fr[coin]["Close"]
+    close = snapshot_close(coin, input_dir)
+    if close is None:
+        raise SystemExit(f"CHYBA: {coin} – svíčky nejsou dostupné živě ani v {INPUT.relative_to(ROOT)}/candles/")
+    print(f"[{coin}] použita záloha svíček z predict_input (poslední close {close.index[-1].date()})", file=sys.stderr)
+    return close
+
+
+def snapshot(coins, input_dir=None, frames=None, now=None):
+    """Uloží denní close a podklad prepare pro každou minci (běží v GitHub Actions s přístupem k síti)."""
+    d = Path(input_dir or INPUT)
+    (d / "candles").mkdir(parents=True, exist_ok=True)
+    frames = frames if frames is not None else live_frames(list(coins))
+    done = []
+    for c in coins:
+        if c not in frames:
+            print(f"[{c}] svíčky se nepodařilo stáhnout", file=sys.stderr)
+            continue
+        close = frames[c]["Close"].astype(float)
+        close.round(8).to_frame("Close").to_csv(d / "candles" / f"{c}.csv", index_label="Date")
+        prep = prepare(c, frames=frames, now=now)
+        (d / f"prep_{c}.json").write_text(json.dumps(prep, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        done.append(c)
+    return done
 
 
 # ---------------------------------------------------------------- prepare
@@ -316,9 +366,11 @@ def run_score(frames=None):
     preds = read_log()
     coins = sorted({p["coin"] for p in preds})
     if frames is None and coins:
-        from research import scenarios
-        frames = scenarios.load_frames(coins)
+        frames = live_frames(coins)
     closes = {c: f["Close"] for c, f in (frames or {}).items()}
+    for c in coins:
+        if c not in closes and (sc := snapshot_close(c)) is not None:
+            closes[c] = sc
     rows, stats = score(preds, closes)
     STATS.write_text(json.dumps(stats, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     REPORT.parent.mkdir(parents=True, exist_ok=True)
@@ -335,6 +387,8 @@ def main():
     p = sub.add_parser("log")
     p.add_argument("file", type=Path)
     sub.add_parser("score")
+    p = sub.add_parser("snapshot")
+    p.add_argument("coins", nargs="*", default=list(DESK_COINS))
     a = ap.parse_args()
     if a.cmd == "prepare":
         print(json.dumps(prepare(a.coin.upper().split("/")[0]), ensure_ascii=False, indent=1))
@@ -345,6 +399,11 @@ def main():
             sys.exit(f"CHYBA: {e}")
         CITY.write_text(json.dumps(city_state(read_log(), json.loads(STATS.read_text()) if STATS.exists() else {}),
                                    ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    elif a.cmd == "snapshot":
+        done = snapshot([c.upper() for c in a.coins])
+        print("OK:", " ".join(done) or "nic")
+        if not done:
+            sys.exit(1)
     else:
         s = run_score()
         print(json.dumps(s.get("horizons", {}), ensure_ascii=False))
