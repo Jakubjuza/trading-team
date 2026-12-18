@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-17T20:39:04+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-18T05:39:17+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -8,10 +8,10 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 📣 o čem se mluví | 7 | 5 | 20,0 % | -3,90 % | 0 | – % | – |
+| 📣 o čem se mluví | 8 | 5 | 20,0 % | -3,90 % | 0 | – % | – |
 | 🔥 CoinGecko trending | 32 | 15 | 13,3 % | -28,91 % | 0 | – % | – |
 | 🤖 kandidáti AI lovce | 31 | 19 | 57,9 % | +3,78 % | 0 | – % | – |
-| 🐒 náhodná kontrola | 15 | 8 | 62,5 % | -0,04 % | 0 | – % | – |
+| 🐒 náhodná kontrola | 16 | 8 | 62,5 % | -0,04 % | 0 | – % | – |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
 
@@ -19,21 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| BTC (Bitcoin) | 45 | 41,6 | 1,1 | 18 | etf, hack, upgrade, listing | +4,8 % |
-| ETH (Ethereum) | 11 | 6,9 | 1,6 | 9 | partnership | +10,0 % |
-| SOL (Solana) | 5 | 2,0 | 2,5 | 4 | – | +7,2 % |
-| ZEC (Zcash) | 4 | 1,6 | 2,5 | 4 | upgrade | +6,0 % |
-| CRV (Curve DAO) | 2 | 0,6 | 3,5 | 2 | – | +9,5 % |
-| XRP (XRP) | 4 | 3,4 | 1,2 | 4 | – | +7,7 % |
-| LINK (Chainlink) | 2 | 1,1 | 1,8 | 2 | – | +10,9 % |
-| SOSO (SoSoValue) | 1 | 0,0 | 2,0 | 1 | unlock | -6,4 % |
-| CRO (Cronos) | 1 | 0,4 | 2,0 | 1 | – | +8,6 % |
-| ONDO (Ondo) | 1 | 0,4 | 2,0 | 1 | – | +7,1 % |
-| ZRO (LayerZero) | 1 | 0,4 | 2,0 | 1 | – | +5,1 % |
-| AAVE (Aave) | 1 | 0,4 | 2,0 | 1 | listing | +10,7 % |
-| XLM (Stellar) | 1 | 0,3 | 2,0 | 1 | – | +7,2 % |
-| OP (Optimism) | 1 | 0,1 | 2,0 | 1 | – | +6,4 % |
-| FF (Falcon Finance) | 1 | 0,1 | 2,0 | 1 | – | +8,6 % |
+| 📣 SOL (Solana) | 6 | 1,9 | 3,2 | 5 | – | +0,1 % |
+| 📣 ZEC (Zcash) | 5 | 1,6 | 3,2 | 5 | upgrade | -0,9 % |
+| ETH (Ethereum) | 13 | 6,9 | 1,9 | 10 | partnership, upgrade | +2,3 % |
+| BTC (Bitcoin) | 44 | 41,4 | 1,1 | 14 | hack, etf, listing, upgrade | -0,5 % |
+| XRP (XRP) | 3 | 3,7 | 0,8 | 2 | – | +2,2 % |
+| CASH (CASH) | 2 | 1,9 | 1,1 | 2 | – | -0,0 % |
+| CRO (Cronos) | 1 | 0,4 | 2,0 | 1 | – | +5,6 % |
+| ONDO (Ondo) | 1 | 0,4 | 2,0 | 1 | – | -0,7 % |
+| OP (Optimism) | 1 | 0,1 | 2,0 | 1 | – | +1,1 % |
+| FF (Falcon Finance) | 1 | 0,1 | 2,0 | 1 | – | +14,6 % |
+| EURCV (EUR CoinVertible) | 1 | 0,0 | 2,0 | 1 | – | +0,5 % |
+| BP (Backpack) | 1 | 0,0 | 2,0 | 1 | – | -1,9 % |
+| DRV (Derive) | 1 | 0,0 | 2,0 | 1 | – | +9,1 % |
+| WLFI (World Liberty Financial) | 1 | 0,6 | 1,8 | 1 | – | +4,9 % |
+| CRV (Curve DAO) | 1 | 0,6 | 1,8 | 1 | – | +2,2 % |
 
 ## Průzkum AI lovce (2026-12-17)
 
@@ -99,17 +99,17 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, 
 ## Zdroje
 
 - CoinGecko trhy: ok (228)
-- CoinGecko trending: ok (14)
+- CoinGecko trending: ok (15)
 - CoinDesk: chyba: HTTPError
 - Cointelegraph: ok (30)
 - The Block: ok (20)
-- Decrypt: ok (34)
+- Decrypt: ok (35)
 - CryptoSlate: ok (10)
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
 - Google News: altcoiny: ok (40)
-- Google News: airdropy: ok (29)
-- Google News: unlocky: ok (8)
+- Google News: airdropy: ok (28)
+- Google News: unlocky: ok (9)
 - Google News: partnerství: ok (40)
 - Google News: listingy: ok (40)
 - Reddit r/CryptoCurrency: chyba: HTTPError
