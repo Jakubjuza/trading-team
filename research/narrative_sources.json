@@ -4,7 +4,7 @@
    "hit30": 104,
    "hit7": 226,
    "n30": 213,
-   "n7": 476
+   "n7": 477
   },
   "Bitcoin Magazine": {
    "hit30": 11,
@@ -13,9 +13,9 @@
    "n7": 62
   },
   "CoinDesk": {
-   "hit30": 58,
+   "hit30": 59,
    "hit7": 75,
-   "n30": 79,
+   "n30": 80,
    "n7": 127
   },
   "Cointelegraph": {
@@ -27,7 +27,7 @@
   "CryptoSlate": {
    "hit30": 23,
    "hit7": 48,
-   "n30": 42,
+   "n30": 43,
    "n7": 104
   },
   "Decrypt": {
@@ -46,7 +46,7 @@
    "hit30": 13,
    "hit7": 28,
    "n30": 17,
-   "n7": 44
+   "n7": 45
   },
   "Telegram @glassnode": {
    "hit30": 9,
@@ -56,9 +56,9 @@
   },
   "Telegram @wublockchainenglish": {
    "hit30": 19,
-   "hit7": 38,
+   "hit7": 39,
    "n30": 29,
-   "n7": 61
+   "n7": 62
   },
   "The Block": {
    "hit30": 10,
