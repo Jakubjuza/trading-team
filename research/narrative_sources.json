@@ -3,7 +3,7 @@
   "Analytici (Google News)": {
    "hit30": 109,
    "hit7": 233,
-   "n30": 220,
+   "n30": 221,
    "n7": 490
   },
   "Bitcoin Magazine": {
@@ -31,9 +31,9 @@
    "n7": 106
   },
   "Decrypt": {
-   "hit30": 12,
+   "hit30": 13,
    "hit7": 26,
-   "n30": 22,
+   "n30": 23,
    "n7": 42
   },
   "Telegram @WatcherGuru": {
@@ -64,7 +64,7 @@
    "hit30": 12,
    "hit7": 35,
    "n30": 21,
-   "n7": 59
+   "n7": 60
   }
  }
 }
