@@ -1141,6 +1141,34 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Trace / AI Elements (bod 6) – stopa kol výzkumu v AI Labu je zapojena (30. 11.).
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–17. 12.).
 
+## 2026-12-19 (denní běh designéra)
+
+**Nalezené prvky**
+1. Vizuální sdělování pravděpodobností předpovědi: šest zásad (přístupnost, rozložení, obsah, barva, typografie, vizuální prvky), konzistentní barvy a pravděpodobnost vždy spolu s jasnou slovní větou – [Heggli, Hatchett, Tolby a kol.: Visual communication of probabilistic information to enhance decision support (BAMS, 5. 9. 2023)](https://www.preventionweb.net/quick/106197).
+2. Smíšená nejistota v jednom pohledu: kvalitativní jistota (nízká / střední / vysoká) vedle statistického rozptylu; text nejsrozumitelnější, barva se čte jako „nebezpečí“, rozostření a průhlednost jako nejistota (3 studie, n = 923) – [Fygenson, Padilla, Matzen: Mixed Uncertainty in One View (arXiv 2608.05487, 2026)](https://arxiv.org/pdf/2608.05487).
+3. Vzory průhlednosti AI: odkaz „ukaž práci“ / auditní stopa (jak výsledek vznikl, z jakých zdrojů), částečný úspěch po dílčích úkolech, rozbalovací log – [Smashing Magazine / Victor Yocco: Practical Interface Patterns For AI Transparency, Part 2 (13. 5. 2026)](https://smashingmagazine.com/2026/05/practical-interface-patterns-ai-transparency/).
+4. Dashboard: „so what“ nahoře (souhrnná věta nad grafem), slovník pro pokrok, vynechat nepodstatné – [Mobbin / Rebekah Bek: What good dashboard design looks like (25. 8. 2026, akt. 24. 11. 2026)](https://mobbin.com/blog/what-good-dashboard-design-looks-like).
+5. CSS Wrapped 2026 – textová verze stránky opět bez seznamu funkcí (jen 5 skupin) – [Chrome for Developers: CSS Wrapped 2026 (md)](https://developer.chrome.com/blog/css-wrapped-2026.md.txt).
+
+**Zapojeno – 🔮 Věštírna: nová čtvrť pro predikce cen** (bod 1 + 2 + 3 + 4; splněno „čtvrť pro Věštírnu“, odložené 16.–18. 12., protože kolekce `predictions` byla prázdná – teď má 8 predikcí z 19. 12.)
+- Záložka „Věštírna“ v horní liště (na desktopu ve „Více ▾“), v paletě (Ctrl K), odkaz `#vestirna`, řádek v 🩺 Stavu dat (rytmus denně), 🧬 Původ čísel (research/predictions.py → research/predict_city.json → úloha „Věštírna – denní predikce cen“ → kolekce `predictions`) a 🤖 štítek **AI + měření** (AI píše pravděpodobnosti, scénáře a shrnutí; práh, historický základ a Brierovo vyhodnocení počítá kód – ověřeno v hlavičce `research/predictions.py`). Záznam 19. 12. v ✨ Co je nového, doplněný `claude:search`.
+- **Ve zkratce**: kolik mincí má nejpravděpodobnější růst / do strany / pokles (rozdíl pod 3 b. = „vyrovnané“), nejvyšší šance na růst a pokles (jméno skočí na rozbor) a kdy se predikce změří.
+- **Přehled mincí**: přepínač 7 / 30 dní, každá mince jako 100% pruh ↑ / → / ↓ ve stejných barvách v celé čtvrti, slovně nejpravděpodobnější výsledek; klik posune na rozbor mince a krátce ho rozsvítí.
+- **Rozbor po vrstvách** (karta mince): velký pruh, práh „do strany“ (±x % z volatility) a datum vyhodnocení, rozdíl proti historickému základu v procentních bodech, shrnutí od AI se značkou AI, 6 vrstev jako malé pruhy s jistotou **slovy** (nízká = čárkovaný štítek a jemné šrafování, ne barva – bod 2), vrstva Historie zvlášť se štítkem „kód“; rozbalovací Scénáře: cenové pásmo každého scénáře na společné ose s bílou čarou ceny v den predikce, pravděpodobnost, spouštěč a „neplatí, když“, plus „co říkají trhy“ od AI.
+- **Měření dopředu**: dokud `track_record.n` = 0, prázdný stav s daty prvních vyhodnocení (26. 12. a 18. 1. 2027) a třemi kroky měření; po vyhodnocení tabulky horizontů (n, Brier AI / základ, lepší než základ, trefa, verdikt) a vrstev – jen pole z `track_record`, která zapisuje `summarize()`.
+- Jen data kolekce `predictions` (dokument `state`, živě přes `onSnapshot`); v publikaci snímek z 19. 12. pro zobrazení bez databáze. Nic se nedomýšlí kromě normalizace pruhů na 100 %, rozdílu proti Historii a dat vyhodnocení. Bez 3D budovy ve městě (zvážit příště). Ostatní kolekce, pole, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, data ze snímku, `#vestirna` i město, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu (jen zablokovaná písma Google Fonts v sandboxu), bez vodorovného posunu stránky ani čtvrti; 8 řádků přehledu, 8 karet, přepnutí na 30 dní, klik na SOL posune a dá fokus na kartu, zavření vrátí `#mesto`, otevření Draft City a pak Věštírny nechá otevřenou jen Věštírnu, řádek ve Stavu dat. Opraveno při kontrole: šrafování „nízké“ jistoty přepsalo barvu pruhu (teď vrstva přes `::after`), dvojitá tečka za datem, podnadpis v přilepené hlavičce, useknuté názvy vrstev na mobilu. Publikováno jako „Design 19. 12.“ (verze 72).
+
+**Zjištěno (mimo design)**: místní klon se opět rozcházel s `origin/main`; místní větev zálohována jen v tomto běhu, práce na `origin/main`. Pole `price` u predikcí je cena z podkladu `prepare` a v textu shrnutí agent místy uvádí jinou referenční cenu (např. ADA $0,1204 vs. „1H close $0.1270“) – stránka ukazuje obojí tak, jak je v datech.
+
+**Odloženo**
+- 3D budova Věštírny ve městě – čtvrť zatím jen jako tabule; zvážit kupoli, až bude měření mít první výsledky.
+- Ikonová pole / četnostní zobrazení („4 z 10“) (bod 1) – u tří výsledků a 8 mincí by zabrala víc místa než pruh; vrátit se, kdyby čtenáři četli procenta špatně.
+- Rozostření jako značka nejistoty (bod 2) – studie ho u překryvu ukazuje jako méně srozumitelné než text; šrafování a slovní štítek stačí.
+- Novinky CSS Wrapped 2026 (bod 5) – stále bez ověřitelného seznamu funkcí.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–18. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
