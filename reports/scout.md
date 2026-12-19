@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-19T19:54:02+00:00 · zdroje 12/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-19T23:12:18+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -19,21 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| BTC (Bitcoin) | 23 | 42,3 | 0,5 | 15 | etf, partnership | +3,3 % |
-| ETH (Ethereum) | 10 | 9,3 | 1,1 | 9 | hack | +3,5 % |
-| AAVE (Aave) | 2 | 0,4 | 4,0 | 1 | hack | +0,8 % |
-| PEPE (Pepe) | 2 | 0,0 | 4,0 | 2 | – | +9,5 % |
-| BP (Backpack) | 2 | 0,3 | 4,0 | 1 | – | +3,8 % |
-| ADA (Cardano) | 2 | 0,6 | 3,5 | 1 | – | +2,7 % |
-| KCS (KuCoin) | 2 | 0,6 | 3,5 | 2 | – | +3,9 % |
-| DOGE (Dogecoin) | 2 | 0,6 | 3,5 | 1 | – | +5,0 % |
-| XRP (XRP) | 5 | 4,3 | 1,2 | 4 | – | +2,9 % |
-| MORPHO (Morpho) | 1 | 0,0 | 2,0 | 1 | – | +16,8 % |
-| XLM (Stellar) | 1 | 0,4 | 2,0 | 1 | – | +1,4 % |
-| FLR (Flare) | 1 | 0,1 | 2,0 | 1 | – | +3,7 % |
-| LIT (Lighter) | 1 | 0,3 | 2,0 | 1 | – | +3,7 % |
-| USELESS (Useless Coin) | 1 | 0,0 | 2,0 | 1 | – | +22,4 % |
-| USDY (Ondo US Dollar Yield) | 1 | 0,0 | 2,0 | 1 | – | -0,1 % |
+| BTC (Bitcoin) | 21 | 42,0 | 0,5 | 14 | etf, upgrade | +3,1 % |
+| ETH (Ethereum) | 9 | 9,6 | 0,9 | 7 | hack | +2,9 % |
+| CC (Canton) | 2 | 0,1 | 4,0 | 2 | upgrade | +2,9 % |
+| PEPE (Pepe) | 2 | 0,0 | 4,0 | 2 | – | +6,9 % |
+| BP (Backpack) | 2 | 0,3 | 4,0 | 1 | – | +0,9 % |
+| ADA (Cardano) | 2 | 0,6 | 3,5 | 1 | – | +3,0 % |
+| DOGE (Dogecoin) | 2 | 0,6 | 3,5 | 1 | – | +4,9 % |
+| XRP (XRP) | 5 | 4,3 | 1,2 | 4 | – | +3,0 % |
+| ARB (Arbitrum) | 2 | 0,7 | 2,8 | 2 | – | +1,7 % |
+| SOL (Solana) | 3 | 2,1 | 1,4 | 3 | – | +4,6 % |
+| MORPHO (Morpho) | 1 | 0,0 | 2,0 | 1 | – | +11,7 % |
+| XLM (Stellar) | 1 | 0,4 | 2,0 | 1 | – | +2,6 % |
+| OKB (OKB) | 1 | 0,0 | 2,0 | 1 | – | +1,6 % |
+| FLR (Flare) | 1 | 0,1 | 2,0 | 1 | – | +4,4 % |
+| LIT (Lighter) | 1 | 0,3 | 2,0 | 1 | – | +2,7 % |
 
 ## Průzkum AI lovce (2026-12-19)
 
@@ -94,7 +94,7 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 Plně v oběhu (≥ 99 % max. supply): QNT, PEPE, OKB, SKY, NEXO, 币安人生, ETHFI, VET, APEPE, BEAM, BONK, KOGE
 
-Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, PI 11 %, STABLE 18 %, PEARL 20 %, SENT 21 %, M 23 %, HYPE 24 %, LIT 25 %, UB 25 %, BP 25 %, WLFI 27 %, PIEVERSE 27 %, WBT 30 %, ASTER 32 %
+Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, PI 11 %, STABLE 18 %, PEARL 20 %, SENT 21 %, M 23 %, HYPE 24 %, KITE 24 %, LIT 25 %, UB 25 %, BP 25 %, WLFI 27 %, PIEVERSE 27 %, WBT 30 %
 
 ## Zdroje
 
@@ -103,13 +103,13 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, 
 - CoinDesk: chyba: HTTPError
 - Cointelegraph: ok (30)
 - The Block: ok (20)
-- Decrypt: chyba: ReadTimeout
+- Decrypt: ok (37)
 - CryptoSlate: ok (10)
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
 - Google News: altcoiny: ok (40)
-- Google News: airdropy: ok (28)
-- Google News: unlocky: ok (10)
+- Google News: airdropy: ok (27)
+- Google News: unlocky: ok (8)
 - Google News: partnerství: ok (40)
 - Google News: listingy: ok (40)
 - Reddit r/CryptoCurrency: chyba: HTTPError
