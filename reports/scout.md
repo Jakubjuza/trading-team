@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-19T05:29:10+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-19T10:30:47+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -19,24 +19,29 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| BTC (Bitcoin) | 42 | 41,6 | 1,0 | 18 | upgrade, etf | +5,4 % |
-| AAVE (Aave) | 3 | 0,3 | 6,0 | 2 | hack | +5,5 % |
-| ETH (Ethereum) | 12 | 8,1 | 1,5 | 10 | etf, partnership, hack | +9,2 % |
-| ALGO (Algorand) | 2 | 0,0 | 4,0 | 1 | – | +2,2 % |
-| WLFI (World Liberty Financial) | 2 | 0,6 | 3,5 | 2 | – | +4,4 % |
-| KCS (KuCoin) | 2 | 0,7 | 2,8 | 2 | – | +2,6 % |
-| XRP (XRP) | 3 | 3,7 | 0,8 | 3 | etf, upgrade | +4,4 % |
-| CASH (CASH) | 2 | 1,7 | 1,2 | 2 | – | +0,0 % |
-| SOL (Solana) | 2 | 2,0 | 1,0 | 2 | upgrade | +8,3 % |
-| SOON (SOON) | 1 | 0,3 | 2,0 | 1 | – | +1,0 % |
-| MORPHO (Morpho) | 1 | 0,0 | 2,0 | 1 | – | +12,9 % |
-| BGB (Bitget Token) | 1 | 0,3 | 2,0 | 1 | – | +2,4 % |
-| LTC (Litecoin) | 1 | 0,1 | 2,0 | 1 | – | +6,5 % |
-| BP (Backpack) | 1 | 0,1 | 2,0 | 1 | – | +8,7 % |
-| SKY (Sky) | 1 | 0,0 | 2,0 | 1 | – | -1,2 % |
+| AAVE (Aave) | 3 | 0,3 | 6,0 | 2 | hack | – |
+| BTC (Bitcoin) | 34 | 41,9 | 0,8 | 14 | upgrade, etf | – |
+| WLFI (World Liberty Financial) | 2 | 0,6 | 3,5 | 2 | – | – |
+| ETH (Ethereum) | 7 | 8,6 | 0,8 | 6 | etf, hack | – |
+| CASH (CASH) | 2 | 1,7 | 1,2 | 2 | – | – |
+| SOON (SOON) | 1 | 0,3 | 2,0 | 1 | – | – |
+| MORPHO (Morpho) | 1 | 0,0 | 2,0 | 1 | – | – |
+| ALGO (Algorand) | 1 | 0,1 | 2,0 | 1 | – | – |
+| BGB (Bitget Token) | 1 | 0,3 | 2,0 | 1 | – | – |
+| BP (Backpack) | 1 | 0,1 | 2,0 | 1 | – | – |
+| SKY (Sky) | 1 | 0,0 | 2,0 | 1 | – | – |
+| TRUMP (Official Trump) | 1 | 0,0 | 2,0 | 1 | etf | – |
+| SOFID (SoFiUSD) | 1 | 0,0 | 2,0 | 1 | partnership | – |
+| XEC (eCash) | 1 | 0,0 | 2,0 | 1 | – | – |
+| FLOKI (FLOKI) | 1 | 0,0 | 2,0 | 1 | – | – |
 
-## Průzkum AI lovce (2026-12-18)
+## Průzkum AI lovce (2026-12-19)
 
+- **buzz** AAVE : SEC (Corporation Finance) 16. 12.: permissionless lending pooly bez privilegovaných kontraktů nejsou nabídkou cenných papírů – [The Block – SEC clarifies certain lending pools fall outside securities registration requirements](https://theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866)
+- **upgrade** LDO 2026-12-21: Lido DAO hlasuje do 21. 12. o misi, cílech 2027 (GOOSE-4), grantovém rozpočtu 30 M$ a mandátu na správu až 21 M$ treasury – [Crypto Briefing – Lido DAO opens voting on mission, 2027 goals and funding until December 21](https://cryptobriefing.com/lido-dao-voting-mission-2027-goals/)
+- **risk** 0G 2026-12-24: Upbit rozhodne 21.–24. 12. o 0G: zrušení varování, prodloužení, nebo delisting – [edgeX – Upbit suspends 0G deposits ahead of December delisting review](https://pro.edgex.exchange/en-US/news/article/upbit-suspends-0g-deposits)
+- **risk** BNB 2027-01-31: Binance do konce ledna upgraduje vybraná spojení a správu klíčů; studené peněženky (BTC a top mince) přejdou na jednorázové adresy do konce Q1 2027 – [The Block – Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding](https://theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008)
+- **buzz** PONS : PONS v CoinGecko trending (#6, +7,4 %) po spotovém listingu na Robinhood Crypto (9.–10. 12.) – [The Cryptonomist – Robinhood lists PONS token (11. 12. 2026)](https://en.cryptonomist.ch/2026/12/11/robinhood-pons-token/)
 - **unlock** PIEVERSE 2027-01-14: Velký měsíční unlock 36,19 mil. PIEVERSE (≈ 146 M$, 8,96 % uvolněné supply, ≈ 13 % oběžné) pro nadaci, investory, tým a komunitu – [Tokenomist – Pieverse unlock events](https://tokenomist.ai/pieverse/unlock-events)
 - **unlock** LISTA 2026-12-20: Velký unlock ≈ 33,44 mil. LISTA (4,82 % oběžné supply, ≈ 2,7 M$) – [TechFlow – This week Pieverse, CRO, ZRO unlocks (Tokenomist)](https://www.techflowpost.com/en-US/newsletter/149634/this-week-pieverse-cro-zro-token-unlocks-269m)
 - **unlock** STRK 2027-01-15: Měsíční unlock 127 mil. STRK (1,27 % celkové supply; prosincová tranše = 3,15 % oběžné, ≈ 4,9 M$) – [CoinGabbar – Upcoming crypto token unlocks 2027](https://www.coingabbar.com/en/upcoming-crypto-token-unlocks-2027-verified-dates-and-gaps)
@@ -49,14 +54,9 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 - **risk** BTC 2026-12-21: BoJ 18. 12. zvýšila sazbu ≈ 1,25 → 1,5 % (7:2, platí od 21. 12.); ECB 17. 12. +25 bb na 2,75 %, BoE drží 4 % (5:4) – [Cryptoticker – Crypto market December 18, 2026](https://cryptoticker.io/en/crypto-market-december-18-2026/)
 - **risk** EU – 22. sankční balíček : EU přijala 22. balíček sankcí proti Rusku: zákaz transakcí s krypto platformami v Kyrgyzstánu, cíl síť A7 a stablecoin A7A5 – [Cointelegraph – Today in crypto (17. 12.)](https://cointelegraph.com/news/what-happened-in-crypto-today)
 - **risk** INIT : Initia 16. 12.: útočník přes chybu MoveVM vyvedl ≈ 3,47 M$ USDC (převedeno na DAI), L1 stojí od 12:56 UTC; Upbit a Bithumb pozastavily výběry INIT – [The Crypto Times – Initia hacker swapped 3.47M USDC to DAI minutes before L1 halt](https://www.cryptotimes.io/2026/12/17/initia-hacker-swapped-3-47m-usdc-to-dai-minutes-before-l1-halt/)
-- **airdrop** Jumper (JUMP) 2026-12-18: Jumper: volba Red/Blue Pill u airdropu 50 mil. JUMP (5 % supply, 7 748 adres) končí 18. 12. ve 13:00 UTC; TGE bez data – [CryptoTicker – Crypto airdrops week 51: Jumper choice ends Friday, StandX closes at year-end](https://cryptoticker.io/en/crypto-airdrops-week-51-2026-jumper-standx-deadlines/)
 - **risk** StandX – zrušený token, konec platformy 2027-01-15: StandX zrušil token a místo airdropu rozdává stablecoin DUSD (claim do 31. 12. 08:00 UTC); otevřené pozice zavře 15. 1., výběry a redempce DUSD končí 31. 1. 2027 – [CryptoTicker – Crypto airdrops week 51](https://cryptoticker.io/en/crypto-airdrops-week-51-2026-jumper-standx-deadlines/)
 - **upgrade** ETH 2027-01-26: Glamsterdam na mainnetu předběžně 26. 1. 2027 (ePBS EIP-7732, block-level access lists, přecenění gasu, limit bloku až 200 mil.) – [Coinranking – Ethereum targets January 26 Glamsterdam mainnet](https://coinranking.com/news/ethereum-targets-january-26-glamsterdam-mainnet-hoodi-test-december)
-- **new_project** Teneo Protocol (TENEO) 2026-12-18: Veřejný prodej TENEO na Kraken Launch 15.–18. 12. (14:00 UTC) za 0,004 $ (FDV 40 M$); TGE a obchodování až Q1 2027 – [Kraken Support – Teneo Protocol (TENEO) token sale on Kraken Launch](https://support.kraken.com/articles/teneo-protocol-teneo-token-sale)
 - **unlock** BR 2026-12-20: Velký unlock 70,83 mil. BR (7,1 % celkové supply, ≈ 11 M$, ≈ 13,5 % tržní kapitalizace) pro insidery a soukromé investory – [Tokenomics.com – Bedrock unlocks](https://app.tokenomics.com/tokenomics/bedrock/unlocks)
-- **unlock** ONDO 2027-01-18: Velký unlock 1,94 mld. ONDO (36,4 % uvolněné supply, ≈ 388 M$) – vývoj protokolu, růst ekosystému, soukromé prodeje – [Tokenomist – Ondo Finance](https://tokenomist.ai/ondo-finance)
-- **risk** ETH : Hacker z říjnového útoku na Binance prodal za 24 h 26 487 ETH (≈ 38 M$); drží dál ≈ 158 872 ETH (≈ 219 M$) – [Coinfomania – Binance hacker offloads 26,487 ETH](https://coinfomania.com/massive-eth-dump-binance-hacker-offloads-26487-eth/)
-- **risk** BTW : ZachXBT 12. 12. obvinil spoluzakladatele Shane Qiu z kontroly ≈ 99 % supply BTW a pump-and-dumpu; Gate spustil šetření a varování na spotu i perpech – [BeInCrypto – ZachXBT calls this altcoin a pump and dump. It rose 20 % anyway](https://beincrypto.com/btw-token-rises-zachxbt-pump-and-dump/)
 
 ## 🎟️ Pre-market a pre-IPO × skutečnost
 
