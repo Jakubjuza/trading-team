@@ -1,17 +1,17 @@
 {
  "coin": "BTC",
- "as_of": "2026-12-18T06:44:46+00:00",
- "price": 43988.5390625,
- "last_close_date": "2026-12-16",
- "sigma_daily_pct": 4.43,
+ "as_of": "2026-12-19T11:00:25+00:00",
+ "price": 45702.828125,
+ "last_close_date": "2026-12-18",
+ "sigma_daily_pct": 4.49,
  "horizons": {
   "7d": {
    "days": 7,
-   "thr_pct": 5.17,
-   "up_above": 46264.441867,
-   "down_below": 41824.595538,
+   "thr_pct": 5.24,
+   "up_above": 48097.860015,
+   "down_below": 43427.056796,
    "base_rates": {
-    "n": 3611,
+    "n": 3612,
     "up": 0.336,
     "down": 0.272,
     "side": 0.392
@@ -19,13 +19,13 @@
   },
   "30d": {
    "days": 30,
-   "thr_pct": 11.01,
-   "up_above": 48830.702231,
-   "down_below": 39626.535774,
+   "thr_pct": 11.15,
+   "up_above": 50800.218828,
+   "down_below": 41116.919313,
    "base_rates": {
-    "n": 3588,
+    "n": 3589,
     "up": 0.386,
-    "down": 0.275,
+    "down": 0.276,
     "side": 0.339
    }
   }
