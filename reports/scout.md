@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-20T20:11:38+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-20T23:43:26+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -19,16 +19,20 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| CC (Canton) | 2 | 0,0 | 4,0 | 2 | upgrade | -1,9 % |
-| BTC (Bitcoin) | 18 | 41,9 | 0,4 | 15 | upgrade, etf, partnership | +0,1 % |
-| ENA (Ethena) | 2 | 0,6 | 3,5 | 2 | – | +0,7 % |
-| HYPE (Hyperliquid) | 2 | 0,7 | 2,8 | 1 | – | +1,5 % |
-| KCS (KuCoin) | 2 | 1,0 | 2,0 | 1 | – | -5,1 % |
-| XRP (XRP) | 3 | 4,3 | 0,7 | 3 | partnership | -0,1 % |
-| SHIB (Shiba Inu) | 1 | 0,1 | 2,0 | 1 | – | -1,1 % |
-| EURCV (EUR CoinVertible) | 1 | 0,1 | 2,0 | 1 | – | -0,0 % |
-| SOL (Solana) | 2 | 2,3 | 0,9 | 2 | – | +1,1 % |
-| ETH (Ethereum) | 2 | 10,6 | 0,2 | 2 | – | +0,9 % |
+| BTC (Bitcoin) | 24 | 42,3 | 0,6 | 18 | etf, partnership, upgrade | -1,7 % |
+| HYPE (Hyperliquid) | 2 | 0,7 | 2,8 | 1 | – | +0,2 % |
+| KCS (KuCoin) | 2 | 1,0 | 2,0 | 1 | – | -6,1 % |
+| XRP (XRP) | 4 | 4,4 | 0,9 | 4 | partnership | -2,3 % |
+| EURCV (EUR CoinVertible) | 1 | 0,1 | 2,0 | 1 | – | +0,1 % |
+| BGB (Bitget Token) | 1 | 0,6 | 1,8 | 1 | – | -1,8 % |
+| ETH (Ethereum) | 4 | 10,7 | 0,4 | 4 | – | -1,8 % |
+| ONDO (Ondo) | 1 | 0,7 | 1,4 | 1 | – | -14,4 % |
+| ENA (Ethena) | 1 | 0,7 | 1,4 | 1 | – | -6,5 % |
+| DOGE (Dogecoin) | 1 | 0,9 | 1,2 | 1 | – | -3,0 % |
+| STRK (Starknet) | 1 | 1,0 | 1,0 | 1 | – | +21,2 % |
+| CASH (CASH) | 1 | 2,3 | 0,4 | 1 | – | +0,0 % |
+| BNB (BNB) | 1 | 2,3 | 0,4 | 1 | – | -0,8 % |
+| SOL (Solana) | 1 | 2,4 | 0,4 | 1 | – | -1,8 % |
 
 ## Průzkum AI lovce (2026-12-20)
 
@@ -88,7 +92,7 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 ## Supply (150 největších mincí)
 
-Plně v oběhu (≥ 99 % max. supply): QNT, PEPE, OKB, SKY, NEXO, 币安人生, VET, ETHFI, APEPE, BEAM, BONK, KOGE, NFT
+Plně v oběhu (≥ 99 % max. supply): QNT, OKB, PEPE, SKY, NEXO, 币安人生, VET, ETHFI, APEPE, BEAM, BONK, KOGE, NFT
 
 Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, PI 11 %, STABLE 18 %, PEARL 20 %, SENT 21 %, M 23 %, HYPE 24 %, LIT 25 %, UB 25 %, BP 25 %, WLFI 27 %, PIEVERSE 27 %, WBT 30 %, ASTER 32 %
 
@@ -104,8 +108,8 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, 
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
 - Google News: altcoiny: ok (40)
-- Google News: airdropy: ok (25)
-- Google News: unlocky: ok (5)
+- Google News: airdropy: ok (24)
+- Google News: unlocky: ok (8)
 - Google News: partnerství: ok (40)
 - Google News: listingy: ok (40)
 - Reddit r/CryptoCurrency: chyba: HTTPError
