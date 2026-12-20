@@ -1,17 +1,17 @@
 {
  "coin": "XRP",
- "as_of": "2026-12-19T11:00:25+00:00",
- "price": 0.769993007183075,
- "last_close_date": "2026-12-18",
- "sigma_daily_pct": 3.82,
+ "as_of": "2026-12-20T11:10:33+00:00",
+ "price": 0.7935900092124939,
+ "last_close_date": "2026-12-19",
+ "sigma_daily_pct": 3.88,
  "horizons": {
   "7d": {
    "days": 7,
-   "thr_pct": 4.44,
-   "up_above": 0.804189,
-   "down_below": 0.737251,
+   "thr_pct": 4.51,
+   "up_above": 0.829416,
+   "down_below": 0.759311,
    "base_rates": {
-    "n": 3290,
+    "n": 3291,
     "up": 0.26,
     "down": 0.318,
     "side": 0.422
@@ -19,11 +19,11 @@
   },
   "30d": {
    "days": 30,
-   "thr_pct": 9.41,
-   "up_above": 0.84247,
-   "down_below": 0.703751,
+   "thr_pct": 9.57,
+   "up_above": 0.869551,
+   "down_below": 0.724265,
    "base_rates": {
-    "n": 3267,
+    "n": 3268,
     "up": 0.259,
     "down": 0.356,
     "side": 0.385
