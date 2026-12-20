@@ -1,12 +1,11 @@
-🔭 Lovec talentů 19. 12. 2026 – BTC z ≈ 42,7 tis. $ (17. 12.) zpět nad 47 tis. $; likvidace 24 h ≈ 503 M$ (shorty ≈ 374 M$), OI futures v 97. percentilu roku, ETF dál v odlivu (≈ −1,15 mld. $ za 6 seancí). Odraz táhne páka, ne ETF.
-📣 Mluví se: INIT +26 % i přes třetí hack a stojící L1 (futures ≈ 15× spot, spíš squeeze), SOL zrychlil postkvantové upgrady na únor 2027 (oficiální blog), SEC: permissionless DeFi lending pooly nejsou cenné papíry (AAVE +5,5 %, MORPHO +12,9 %), PONS trending po listingu na Robinhoodu.
-🗳️ Katalyzátory: hlasování Lido DAO do 21. 12. (cíle 2027, granty 30 M$), Upbit rozhodne o 0G 21.–24. 12., Binance postkvantový upgrade do konce ledna (velké přesuny studených peněženek nejsou prodeje), Glamsterdam 26. 1. stále nepotvrzen.
-🔓 Velké unlocky: ZRO, LISTA, BR 20. 12., SAHARA 26. 12. (cliff týmu), HBAR 31. 12. (≈ 199 M$), XDC 1. 1., BTW 2. 1., PIEVERSE 14. 1. (≈ 146 M$, ≈ 13 % oběhu), STRK 15. 1., ONDO 18. 1. (≈ 388 M$).
-🎁 Airdropy: XTEN podpis do 31. 12., Ondo Perps nárok do 28. 12.; nová potvrzená TGE do 18. 1. nenalezena.
-⚠️ Rizika: Tornado Cash/BN254, Velocity (Drift) končí 31. 12., BoJ 1,5 % platí od 21. 12., delisting Binance 22. 12. a Coinbase 4./7. 1., WAVES na Upbitu 11. 1.
-🧊 Plně v oběhu (beze změny): RUNE, UNI, OKB, NEXO, BONK, PEPE, QNT, SKY, VET, ETHFI.
-🏷️ Pre-IPO: OpenAI io:OAI naposledy ≈ 1,36 bil. $ proti poslednímu kolu 1,25 bil. $ (+8 %); dřívější IPO se ocenila o 11–38 % níž než pre-IPO perp den předem. Ceny dnes neaktualizovány.
-👀 Kandidáti (short-watch, unlocky, beze změny): BR, ZRO, SAHARA, LIT, XDC, BTW, PIEVERSE, ONDO.
-📊 Úspěšnost 7 d proti BTC: AI lovec 61,9 % (21 změřeno, Ø +2,1 %), náhodná kontrola 60 % (Ø −0,2 %), trending 11,8 % (Ø −26,8 %), buzz 20 %. Malý vzorek, nic ověřeno.
-❓ Neověřeno: výsledek forku Hoodi, lednový unlock HYPE, proč trendují GALA, RIVER a JUP.
+🔭 Lovec talentů – 20. 12. 2026
+📣 O čem se mluví: kvantová bezpečnost dál – Canton 19. 12. zapnul postkvantové podpisy na MainNetu (CC 4× víc zmínek, +11 % za 7 d), Bittensor převedl klíče validátorů (TAO trending #5); Standard Chartered drží býčí výhled na ARB (cíl 10 $ do 2030, cena ≈ 0,10 $).
+⚠️ Rizika: Justin Sun varuje před USD1 (oběh −51 % za 2 měsíce, spor s WLFI); Fed 9. 12. zvýšil sazby, FedWatch ≈ 80 % na další zvýšení v lednu; BoJ platí od 21. 12.; Upbit rozhodne o 0G 21.–24. 12.
+🔓 Velké unlocky: ZRO dnes 15:00 UTC (≈ 3,6 %), SAHARA 26. 12. (≈ 9,3 % oběhu, první cliff týmu), LIT 27. 12. (konec zámku týmu a investorů, lineárně), HBAR 31. 12. (≈ 199 M$), XDC 1. 1. (4,2 %), BTW 2. 1., PIEVERSE 14. 1. (≈ 13 % oběhu), ONDO 18. 1. (1,94 mld., ≈ 388 M$).
+🎁 Airdropy a termíny: Ondo Perps nárok do 28. 12., XTEN podpis do 31. 12., StandX DUSD claim do 31. 12.; potvrzené TGE do 20. 1. nenalezeno.
+🚀 Katalyzátory: Lido hlasuje do 21. 12.; Glamsterdam předběžně 26. 1.; Solana postkvantově v únoru 2027.
+🧊 Plně v oběhu (≥ 99 %): UNI, RUNE, FET, ENS, INJ, OKB, NEXO, PEPE, BONK, ETHFI, QNT, VET, SKY.
+💹 Pre-IPO: Anduril na Polymarketu 131,6 mld. $ = +116 % nad posledním kolem (61 mld., květen; firma prý cílí až 120 mld.), likvidita jen desítky tisíc $; OpenAI ≈ 1,33 bil. $ (+7 % nad kolem), registrační dokumenty možná koncem února.
+👀 Ke sledování (short-watch, měří se proti BTC): BR, ZRO, SAHARA, LIT, XDC, BTW, PIEVERSE, ONDO.
+📊 Úspěšnost po 7 dnech: kandidáti AI lovce 60 % lepší než BTC (Ø +2,4 %, n = 25), stejně jako náhodná kontrola (60 %, Ø −0,2 %); trending jen 21 % (Ø −23,8 %), „o čem se mluví“ 20 %. Malý vzorek.
 Nejde o finanční poradenství.

@@ -1,6 +1,117 @@
 {
- "updated": "2026-12-19T10:30:47+00:00",
+ "updated": "2026-12-20T10:28:10+00:00",
  "items": [
+  {
+   "kind": "upgrade",
+   "coin": "CC",
+   "name": "Canton Network – postkvantové podpisy",
+   "date": "2026-12-19",
+   "title": "Canton 19. 12. aktivoval na MainNetu postkvantové podpisy ML-DSA-65 (mimořádný upgrade, 11 dní po zrychlení plánu)",
+   "detail": "DevNet 14. 12., TestNet 15. 12.; uzly bez Splice 0.10.6 se zastaví, dokud neupgradují. Zrychlení zdůvodněno doporučením NSA; plná postkvantová podpora algoritmů do července 2027 (Coinranking). Aktivaci potvrdila The Block (19. 12.).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "CC 20. 12. −1,6 % za 24 h, +11 % za 7 dní; scout.py: 4× víc zmínek než obvykle (jen 2 zmínky). Coinranking 19. 12.: CC 0,0784 $ (+6,2 % 24 h), bez vazby na zprávu.",
+   "sources": [
+    {
+     "title": "Coinranking – Canton Network activates post-quantum ML-DSA signatures on mainnet December 19",
+     "url": "https://coinranking.com/news/canton-network-activates-post-quantum-ml-dsa-signatures-mainnet-december-19"
+    },
+    {
+     "title": "The Block – Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
+    }
+   ],
+   "confidence": "ověřeno (dva zdroje)"
+  },
+  {
+   "kind": "upgrade",
+   "coin": "TAO",
+   "name": "Bittensor – postkvantové klíče validátorů",
+   "date": "2026-12-18",
+   "title": "Bittensor převedl klíče validátorů a governance na postkvantové podpisy ML-DSA (NIST), nouzové vypnutí starých podpisů do 5 minut",
+   "detail": "Držitelé TAO nemusí migrovat peněženky; dobrovolná výměna klíčů bez změny adres a stakingu, ZK obnova bez odhalení seed fráze (Cointelegraph 18. 12.). Další ze sítí v kvantovém vyprávění (Solana, Canton, Binance, Ethereum).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "TAO 20. 12. CoinGecko trending #5, +1,1 % za 24 h (scout.py); reakci ceny zdroje neuvádějí.",
+   "sources": [
+    {
+     "title": "Cointelegraph – Bittensor upgrades to quantum-resistant signatures with emergency kill switch",
+     "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch"
+    },
+    {
+     "title": "The Block – Bittensor moves validators to post-quantum signatures (18. 12.)",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121"
+    }
+   ],
+   "confidence": "ověřeno (dva zdroje)"
+  },
+  {
+   "kind": "risk",
+   "coin": "WLFI",
+   "name": "World Liberty – stablecoin USD1",
+   "date": null,
+   "title": "Justin Sun 18. 12.: „Držet USD1 prostě není bezpečné“ – vyzval k přesunu do jiných stablecoinů; oběh USD1 za 2 měsíce −51 % (> 2 mld. $)",
+   "detail": "Sun tvrdí, že vývojáři mohou nasadit škodlivý kód a omezit přístup k prostředkům. WLFI obvinění odmítá, v květnu na Suna podala žalobu pro pomluvu (Florida). Pokles oběhu podle BSCN; odkupy u emitenta nemusí znamenat ztráty (crypto.news). Spor Witkoff × Sun pokračuje (The Block).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "bear",
+   "priced_in": "nevím – cenu WLFI zdroje neuvádějí.",
+   "sources": [
+    {
+     "title": "crypto.news – Justin Sun warns against holding USD1 as stablecoin supply falls 51%",
+     "url": "https://crypto.news/justin-sun-warns-against-holding-usd1-as-stablecoin-supply-falls-51/"
+    },
+    {
+     "title": "The Block – 'Serial liar': Witkoff and Justin Sun continue to clash over USD1",
+     "url": "https://theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171"
+    }
+   ],
+   "confidence": "ověřeno (dva zdroje)"
+  },
+  {
+   "kind": "buzz",
+   "coin": "ARB",
+   "name": "Arbitrum – Standard Chartered",
+   "date": null,
+   "title": "Standard Chartered (Kendrick) potvrdil býčí výhled na Arbitrum i po výprodeji; cíl 10 $ do konce 2030 při ceně ≈ 0,10 $",
+   "detail": "Ve zprávě Arbitrum Foundation o institucionální adopci: > 7 000 nasazení RWA v 2026, tokenizované akcie na Arbitru 25 M$ (leden) → 207 M$ (listopad), příjem DAO 7,4 M$ za Q3 (víc než celé H1). Konkrétní cenové cíle zpráva neřeší.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "ARB 20. 12. +1,3 % za 24 h; scout.py 2,8× víc zmínek než obvykle (2 zmínky, pod prahem).",
+   "sources": [
+    {
+     "title": "The Block – Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
+     "url": "https://theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108"
+    },
+    {
+     "title": "RootData – Standard Chartered maintains a bullish outlook on Arbitrum",
+     "url": "https://www.rootdata.com/news/872986"
+    }
+   ],
+   "confidence": "ověřeno (druhý zdroj jen titulek)"
+  },
+  {
+   "kind": "upgrade",
+   "coin": "ETH",
+   "name": "Ethereum – Hegota",
+   "date": null,
+   "title": "Vývojáři Etherea vyřadili 20 návrhů pro upgrade Hegota a dají přednost postkvantové bezpečnosti (18. 12.)",
+   "detail": "Jen titulek The Block, článek nešel otevřít – podrobnosti a dopad na harmonogram nevím.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "nevím",
+   "sources": [
+    {
+     "title": "The Block – Ethereum developers dump 20 Hegota proposals, prioritize post-quantum security",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159"
+    }
+   ],
+   "confidence": "jeden zdroj"
+  },
   {
    "kind": "buzz",
    "coin": "AAVE",
@@ -150,25 +261,6 @@
     }
    ],
    "confidence": "ověřeno"
-  },
-  {
-   "kind": "unlock",
-   "coin": "LISTA",
-   "name": "Lista DAO",
-   "date": "2026-12-20",
-   "title": "Velký unlock ≈ 33,44 mil. LISTA (4,82 % oběžné supply, ≈ 2,7 M$)",
-   "detail": "Podle tabulky TechFlow ze zdroje Tokenomist; příjemce neuvádí.",
-   "size_pct": 4.82,
-   "size_usd": 2660000,
-   "impact": "bear",
-   "priced_in": "nevím",
-   "sources": [
-    {
-     "title": "TechFlow – This week Pieverse, CRO, ZRO unlocks (Tokenomist)",
-     "url": "https://www.techflowpost.com/en-US/newsletter/149634/this-week-pieverse-cro-zro-token-unlocks-269m"
-    }
-   ],
-   "confidence": "jeden zdroj"
   },
   {
    "kind": "unlock",
@@ -341,7 +433,7 @@
    "name": "Makro: centrální banky",
    "date": "2026-12-21",
    "title": "BoJ 18. 12. zvýšila sazbu ≈ 1,25 → 1,5 % (7:2, platí od 21. 12.); ECB 17. 12. +25 bb na 2,75 %, BoE drží 4 % (5:4)",
-   "detail": "Po Fedu (9. 12., 4,00–4,25 %) další utahování; žádosti o podporu v USA 181 tis. (čekání 195 tis.). Nasdaq +4,1 % na Nvidii, BTC zisky přes noc vrátil.",
+   "detail": "Po Fedu (9. 12., 4,00–4,25 %) další utahování; žádosti o podporu v USA 181 tis. (čekání 195 tis.). Nasdaq +4,1 % na Nvidii, BTC zisky přes noc vrátil. Tokenomist (digest 14.–20. 12.): Fed 9. 12. druhé zvýšení v roce 2026, medián čeká další dvě do konce 2027, CME FedWatch ≈ 80 % na zvýšení v lednu; CPI listopad 3,7 % r/r.",
    "size_pct": null,
    "size_usd": null,
    "impact": "bear",
@@ -354,6 +446,10 @@
     {
      "title": "KuCoin – Crypto Market Report Dec 18 2026",
      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+    },
+    {
+     "title": "Tokenomist – Weekly unlock digest Dec 14–20, 2026",
+     "url": "https://tokenomist.ai/research/weekly-unlock-digest-dec-14-20-2026-pieverses-165m-unlock-leads-a-263m-week-as-the-fed-hikes-again-2"
     }
    ],
    "confidence": "ověřeno"
@@ -453,37 +549,6 @@
     }
    ],
    "confidence": "ověřeno (dva zdroje); datum předběžné"
-  },
-  {
-   "kind": "unlock",
-   "coin": "BR",
-   "name": "Bedrock",
-   "date": "2026-12-20",
-   "title": "Velký unlock 70,83 mil. BR (7,1 % celkové supply, ≈ 11 M$, ≈ 13,5 % tržní kapitalizace) pro insidery a soukromé investory",
-   "detail": "Příjemci: insideři 70,6 %, soukromí investoři 29,4 % (Tokenomics.com). Čas 20. 12. 17:00 (UTC+3). Podíl na mcap se liší: 13,5–13,7 % (KuCoin, Cryptonews.net) vs. 26,5 % (Tokenomics.com). Rozpor: Tokenomist (přes TechFlow 14. 12.) uvádí 20. 12. jen 4,92 mil. BR (1,44 % oběhu, ≈ 1,35 M$); Tokenomics.com a KuCoin (13. 12.) 70,83 mil. BR (≈ 10,9 M$, 13,5 % mcap) – kvartální tranše insiderů.",
-   "size_pct": 7.1,
-   "size_usd": 11000000,
-   "impact": "bear",
-   "priced_in": "nevím",
-   "sources": [
-    {
-     "title": "Tokenomics.com – Bedrock unlocks",
-     "url": "https://app.tokenomics.com/tokenomics/bedrock/unlocks"
-    },
-    {
-     "title": "KuCoin – Crypto daily market report 15. 12. 2026",
-     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-15-2026"
-    },
-    {
-     "title": "Cryptonews.net – unlocks 14.–20. 12. 2026",
-     "url": "https://cryptonews.net/news/altcoins/33893683/"
-    },
-    {
-     "title": "TechFlow – This week PIEVERSE, CRO, ZRO unlocks (Tokenomist data)",
-     "url": "https://www.techflowpost.com/en-US/newsletter/149634/this-week-pieverse-cro-zro-token-unlocks-269m"
-    }
-   ],
-   "confidence": "zdroje se liší ve velikosti (Tokenomics.com + KuCoin 70,8 mil. vs. Tokenomist 4,9 mil.)"
   },
   {
    "kind": "unlock",
@@ -610,7 +675,7 @@
    "name": "Pohyb nejstarších BTC (2009–2010)",
    "date": null,
    "title": "Od 2.–3. 12. se přesunulo ≈ 19 800 BTC z 396 odměn těžby z let 2009–2010 (Galaxy); nic zatím na identifikované burzy",
-   "detail": "5 600 BTC je spojeno se 112 adresami, které v květnu 2020 podepsaly zprávu proti Craigu Wrightovi. Galaxy odhaduje, že držitel může mít celkem 21–23 tis. BTC. Přesuny na P2WSH adresy. CryptoQuant: 3.–10. 12. raní těžaři přesunuli 20 250 BTC (≈ 964 M$) na SegWit adresy, na burzy nic do 13. 12. (The Crypto Times 16. 12.).",
+   "detail": "5 600 BTC je spojeno se 112 adresami, které v květnu 2020 podepsaly zprávu proti Craigu Wrightovi. Galaxy odhaduje, že držitel může mít celkem 21–23 tis. BTC. Přesuny na P2WSH adresy. CryptoQuant: 3.–10. 12. raní těžaři přesunuli 20 250 BTC (≈ 964 M$) na SegWit adresy, na burzy nic do 13. 12. (The Crypto Times 16. 12.). Nově 18. 12.: čtyři adresy spící přes 10 let přesunuly ≈ 92 M$ v BTC (The Block, jen titulek – článek nešel otevřít).",
    "size_pct": null,
    "size_usd": null,
    "impact": "unclear",
@@ -627,6 +692,10 @@
     {
      "title": "The Crypto Times – Bitcoin price today 16. 12. 2026",
      "url": "https://www.cryptotimes.io/2026/12/16/bitcoin-price-today-btc-trades-near-45k-peter-schiffs-25000-prediction-sparks-buzz/"
+    },
+    {
+     "title": "The Block – Four dormant bitcoin addresses move nearly $92 million in BTC (18. 12.)",
+     "url": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093"
     }
    ],
    "confidence": "ověřeno"
@@ -1292,29 +1361,6 @@
   },
   {
    "kind": "unlock",
-   "coin": "KAITO",
-   "name": "KAITO",
-   "date": "2026-12-20",
-   "title": "Unlock 17,6 mil. KAITO (3,43 % uvolněné supply, ≈ 2,8 M$)",
-   "detail": "Ekosystém, přispěvatelé, raní investoři, nadace. Velký jen podle procent. TokenToria: 19. 12., 7,29 % oběžné, ≈ 1,98 M$.",
-   "size_pct": 3.43,
-   "size_usd": 2800000,
-   "impact": "bear",
-   "priced_in": "nevím",
-   "sources": [
-    {
-     "title": "BTC Pulse – Token unlocks December 2026",
-     "url": "https://btc-pulse.com/market/token-unlocks-december-2026/"
-    },
-    {
-     "title": "TokenToria – unlock calendar",
-     "url": "https://tokentoria.com/en/unlocks/"
-    }
-   ],
-   "confidence": "jeden zdroj"
-  },
-  {
-   "kind": "unlock",
    "coin": "XPL",
    "name": "Plasma",
    "date": "2026-12-25",
@@ -1757,6 +1803,46 @@
  ],
  "premarket": [
   {
+   "asset": "Anduril",
+   "type": "ipo",
+   "venue": "Polymarket Perps (pre-IPO perp)",
+   "url": "https://defillama.com/pre-ipo/anduril",
+   "quote": 131.59,
+   "unit": "mld. USD plně zředěné valuace (1 $ = 1 mld. $), ne cena akcie",
+   "spec_checked": true,
+   "settlement": "V hotovosti, bez expirace a bez akcií; páka až 3× (Crypto Briefing, 9. 12.)",
+   "reference": {
+    "kind": "last_round",
+    "value": 61.0,
+    "unit": "mld. USD valuace (Series H, 5 mld. $)",
+    "date": "2026-05-13",
+    "source": "https://defillama.com/pre-ipo/anduril"
+   },
+   "premium_pct": 115.7,
+   "status": "před listingem",
+   "event_date": null,
+   "outcome": null,
+   "risks": "Kolo je 7 měsíců staré; firma podle zpráv cílí na valuaci až 120 mld. $ (Augment, titulek) – proti tomu jen ≈ +10 %. Ceny mezi trhy se liší: Gate 108,61, tokenizovaný SPV PreStocks ≈ 114,41 mld. $ (DefiLlama 20. 12.). Nízká likvidita: objem 24 h ≈ 61 tis. $, OI ≈ 46 tis. $; 17. 12. 125,46 (+2,9 %). U reference nevím pre/post-money. Termín IPO nevím.",
+   "sources": [
+    {
+     "title": "DefiLlama – Anduril pre-IPO",
+     "url": "https://defillama.com/pre-ipo/anduril"
+    },
+    {
+     "title": "Polymarket – Pre-IPO perps",
+     "url": "https://polymarket.com/perps/pre-ipo"
+    },
+    {
+     "title": "Crypto Briefing – Polymarket launches pre-IPO perpetual futures for Cognition, Anduril and Perplexity",
+     "url": "https://cryptobriefing.com/polymarket-pre-ipo-perpetual-futures-cognition-anduril-perplexity/"
+    },
+    {
+     "title": "Augment – Anduril reportedly eyes a valuation of up to $120B",
+     "url": "https://augment.market/pulse/anduril-reportedly-eyes-valuation-up-to-120b"
+    }
+   ]
+  },
+  {
    "asset": "Predict.fun (PREDICT)",
    "type": "token",
    "venue": "Aspecta Pre-Market (V3)",
@@ -2021,7 +2107,7 @@
    "status": "před listingem",
    "event_date": null,
    "outcome": null,
-   "risks": "Jediný živý pre-IPO perp (Castle Labs, 14. 12.): mark 1 355,5 (≈ 1,36 bil. $), objem 24 h ≈ 1,7 M$, OI ≈ 4,9 M$, funding ≈ +1,4 % p. a., −4,7 % za 24 h; 12. 12. 21:00 UTC 1 418,5 (FourWeekMBA). IPO podle WSJ (přes Crypto Briefing) odloženo na 2027. U reference není pre/post-money, prémie je orientační. Ceny mezi platformami se lišily až o 569 b. b. (Castle, říjen). Perp nedává nárok na akcie. Crypto Briefing (14. 12.): kontrakt na Liquid +11,5 % za týden na implikovaných 1,35 bil. $ po GPT-6.3 Astra; trh šancí na IPO: 0,7 % do 31. 12. 2026, 15,5 % do 1. 4. 2027, 48,5 % do 1. 7. 2027. Aktualizace 18. 12.: The Information (přes Stocktwits 16. 12.) – veřejné registrační dokumenty nejdřív koncem února 2027, debut na jaře; kolo 20 mld. $ při valuaci 1,25 bil. $ (Series D); Business Insider: IPO v 1. pololetí 2027. Termín se může posunout. Kontext (dopis Hyperliquid Policy Center a trade[XYZ] SEC, 18. 8. 2026): u pěti dřívějších pre-IPO trhů se skutečné US IPO ocenilo o 10,8–38,4 % níž než IPOP den předem. Cena kontraktu 19. 12. neaktualizována (zdroje cen nešlo otevřít).",
+   "risks": "Jediný živý pre-IPO perp (Castle Labs, 14. 12.): mark 1 355,5 (≈ 1,36 bil. $), objem 24 h ≈ 1,7 M$, OI ≈ 4,9 M$, funding ≈ +1,4 % p. a., −4,7 % za 24 h; 12. 12. 21:00 UTC 1 418,5 (FourWeekMBA). IPO podle WSJ (přes Crypto Briefing) odloženo na 2027. U reference není pre/post-money, prémie je orientační. Ceny mezi platformami se lišily až o 569 b. b. (Castle, říjen). Perp nedává nárok na akcie. Crypto Briefing (14. 12.): kontrakt na Liquid +11,5 % za týden na implikovaných 1,35 bil. $ po GPT-6.3 Astra; trh šancí na IPO: 0,7 % do 31. 12. 2026, 15,5 % do 1. 4. 2027, 48,5 % do 1. 7. 2027. Aktualizace 18. 12.: The Information (přes Stocktwits 16. 12.) – veřejné registrační dokumenty nejdřív koncem února 2027, debut na jaře; kolo 20 mld. $ při valuaci 1,25 bil. $ (Series D); Business Insider: IPO v 1. pololetí 2027. Termín se může posunout. Kontext (dopis Hyperliquid Policy Center a trade[XYZ] SEC, 18. 8. 2026): u pěti dřívějších pre-IPO trhů se skutečné US IPO ocenilo o 10,8–38,4 % níž než IPOP den předem. Cena kontraktu 19. 12. neaktualizována (zdroje cen nešlo otevřít). Aktualizace 20. 12.: Polymarket pre-IPO perp OpenAI 1 333,7 (= 1,334 bil. $ valuace, stejná jednotka; 17. 12., +2 % za 24 h, objem 203 tis. $, páka 10×) ≈ +6,7 % nad kolem 1,25 bil. $.",
    "sources": [
     {
      "title": "Perpys – OpenAI (OAI) pre-IPO perp, 8. 12.",
@@ -2066,6 +2152,10 @@
     {
      "title": "CryptoTicker – Hyperliquid at the SEC: pre-IPO futures for the US",
      "url": "https://cryptoticker.io/en/hyperliquid-hype-sec-pre-ipo-push/"
+    },
+    {
+     "title": "Polymarket – Pre-IPO perps",
+     "url": "https://polymarket.com/perps/pre-ipo"
     }
    ]
   },
@@ -2216,5 +2306,5 @@
    ]
   }
  ],
- "notes": "Běh 19. 12. Smazáno (prošlé): airdrop Jumper (volba do 18. 12.) a prodej TENEO na Kraken Launch (do 18. 12.). Nové: SEC staff statement k DeFi lending poolům (AAVE/MORPHO), hlasování Lido DAO do 21. 12. (dřív jen jeden zdroj, teď dva), revize 0G na Upbitu 21.–24. 12., postkvantový plán Binance (přesuny studených peněženek do konce Q1), PONS trending po listingu na Robinhoodu. Aktualizováno: Solana postkvantově zrychlena na únor 2027 (oficiální blog 17. 12., nahrazuje cíl 31. 3.), INIT +26 % i přes třetí hack a stojící L1 (futures 15× spot), BTC odraz nad 47 tis. $ přes short squeeze, Glamsterdam 26. 1. stále nepotvrzen. Watch beze změny (8 kandidátů: BR, ONDO, SAHARA, BTW, XDC, ZRO, LIT, PIEVERSE) – nový kandidát se silnějšími důkazy nenalezen. Neověřeno: výsledek forku Glamsterdam na Hoodi (15. 12.); lednový unlock HYPE (zdroje jen k lednu 2026, den v měsíci 6.); proč trendují GALA (−9,5 %), RIVER (+20,7 %) a JUP – aktuální zdroj nenalezen; výsledky hlasování Cronos a Sky (SPK). Nepodařilo se otevřít: fundingrates.app a perpys.com (povolení nepřišlo včas) – ceny pre-IPO kontraktů neaktualizovány; coingabbar prosincový kalendář (chyba serveru). Tokenomist zatím nemá digest na 21.–27. 12.; AirdropAlert leden 2027 bez položek, Bitrue: žádné potvrzené TGE do 18. 1. (Soul Labs mainnet 5. 1., TGE nepotvrzené). Reddit a X přímo nečteny (scout.py: Reddit HTTPError)."
+ "notes": "Běh 20. 12. Smazáno (prošlé): unlocky LISTA, BR a KAITO z 20. 12. (plánované na 00:00 UTC; přesný čas jsem neověřil). ZRO (20. 12. 15:00 UTC) zatím ponechán. Nové: Canton aktivoval postkvantové podpisy (CC, měřený nárůst zmínek 4×), Bittensor postkvantové klíče (TAO trending), Sun × WLFI o USD1 (oběh −51 %), Standard Chartered k ARB, Ethereum Hegota (jen titulek), pre-IPO Anduril na Polymarketu ≈ +116 % nad posledním kolem. Doplněno: Fed a FedWatch k makru, 92 M$ ze spících BTC adres, Polymarket cena OpenAI. Watch beze změny (BR, ONDO, SAHARA, BTW, XDC, ZRO, LIT, PIEVERSE) – nový kandidát se silnějšími důkazy nenalezen. Neověřeno: výsledek hlasování Lido (končí 21. 12.) a rozhodnutí Upbitu o 0G (21.–24. 12.) – zatím nic; proč trendují VVV, ANTS a JELLYJELLY (−67 %) – aktuální zdroj nenalezen (výsledky o JELLYJELLY jsou z března 2025); lednový unlock HYPE 2027; datum GRAM (23. 12. vs. 5. 1.). Nepodařilo se otevřít: coingabbar prosincový kalendář (chyba serveru), články The Block o Hegota a o spících BTC (povolení nepřišlo včas). Tokenomist digest na 21.–27. 12. zatím nevyšel; AirdropAlert a Bitrue bez potvrzeného TGE do 20. 1. Reddit a X přímo nečteny (scout.py: Reddit HTTPError)."
 }
