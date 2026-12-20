@@ -1169,6 +1169,31 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Novinky CSS Wrapped 2026 (bod 5) – stále bez ověřitelného seznamu funkcí.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–18. 12.).
 
+## 2026-12-20 (denní běh designéra)
+
+**Nalezené prvky**
+1. Ternární diagram pravděpodobnostních předpovědí tří kategorií (pod / kolem / nad normálem): předpověď = bod v trojúhelníku (barycentrické souřadnice), klimatologie = pevný bod uprostřed, barva podle směru od klimatologie, sytost podle informačního zisku; ternární diagram spolehlivosti jako „dipóly“ předpověď × pozorování – [Jupp, Lowe, Coelho, Stephenson: On the visualisation, verification and recalibration of ternary probabilistic forecasts (arXiv 1103.1303)](https://arxiv.org/pdf/1103.1303).
+2. Jak lidé čtou víc předpovědí najednou: mnozí vizuálně průměrují, jiní berou „vítěz bere vše“ a opírají se o průsečíky a konce čar (2 experimenty, n = 500) – [Padilla, Fygenson, Wilson, Potter, Castro: Examining Interpretation Strategies for Multiple Forecast Visualizations (CHI 2026)](https://vis.khoury.northeastern.edu/pubs/Padilla2026ExaminingInterpretationStrategies/).
+3. Nativní nápovědy při najetí: atribut `interestfor` + `popover="hint"` + anchor positioning, s detekcí podpory a zálohou – [Chrome for Developers: Show a tooltip when hovering](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-behaviors/interest-triggered-tooltips) (bez data), [MDN: Using interest invokers](https://developer.mozilla.org/en-US/docs/Web/API/Popover_API/Using_interest_invokers).
+4. SaaS dashboard 2026: jedna hlavní otázka určuje hierarchii, souhrn oddělit od průzkumu, 3–5 hlavních metrik, graf podle otázky, kontrola „za pět sekund“ – [SaaSFrame: SaaS Dashboard Design: 12 Real Examples and UX Patterns (15. 9. 2026, akt. 12. 11. 2026)](https://www.saasframe.io/blog/the-anatomy-of-high-performance-saas-dashboard-design-2026-trends-patterns).
+
+**Zapojeno – 🔺 Trojúhelník šancí ve Věštírně** (bod 1 + 2; navazuje na čtvrť z 19. 12.)
+- Nová sekce mezi Přehledem mincí a Rozborem po vrstvách: SVG trojúhelník s rohy ↑ růst (vpravo dole), → do strany (nahoře), ↓ pokles (vlevo dole). Každá mince je tečka podle `final` pro zvolený horizont (barva = nejpravděpodobnější výsledek ve stejných barvách jako pruhy; dvoubarevná = vyrovnané, rozdíl pod 3 b.), prázdné azurové kolečko = vrstva `historie` (základ počítaný kódem) a tečkovaná spojnice = jak daleko AI uhýbá od základu (vzor „dipólu“ z bodu 1). Barevná pole ukazují oblast, kde je daný výsledek nejpravděpodobnější; křížek uprostřed = 33 / 33 / 33 %.
+- Body jsou namačkané kolem středu (pravděpodobnosti 21–43 %), proto je trojúhelník přiblížený kolem středu po krocích 1 / 1,5 / 2 / 2,5 / 3 / 4 / 5 tak, aby se vešly všechny body i základy; rohy poctivě píší, kolik procent odpovídají (dnes 7 dní: roh 60 %, 30 dní: roh 50 %), poznámka pod legendou to vysvětluje.
+- Tečky jsou tlačítka s popisem (AI i základ v %), klik skočí na rozbor mince (stejně jako řádek přehledu); najetí nebo fokus zvýrazní spojnici. Popisky mincí se umisťují bez překryvu (8 pozic), když se nevejdou, zůstane jen tečka s popisem. Věta „Nejdál od základu je X (posun N procentních bodů), nejblíž Y“ – posun = polovina součtu rozdílů tří pravděpodobností. Přepínač 7 / 30 dní platí i tady. Výslovně: bez vyhodnocení trojúhelník nic neříká o přesnosti (bod 2 – nečíst jako „vítěz“).
+- Štítek AI u nadpisu („AI proti historickému základu“), sekce v přilepené navigaci, záznam 20. 12. v ✨ Co je nového, doplněný `claude:search`. Na mobilu trojúhelník nad legendou; v Kompaktním zobrazení bez vysvětlivky přiblížení. Jen pole `horizons.*.final` a `layers.historie` z kolekce `predictions`; kolekce, pole, čtení databáze, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, data ze snímku publikace, `#vestirna`, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu (jen zablokovaná písma Google Fonts v sandboxu, stejně jako původní verze), bez vodorovného posunu stránky ani čtvrti; 8 teček, 6–7 popisků, klik na XRP dá fokus na kartu `pr-XRP`, přepnutí na 30 dní přepočte přiblížení. Opraveno při kontrole: příliš malé přiblížení (body splývaly), „vyrovnané“ tečky byly k nerozeznání od šedé „do strany“, překrývající se tečky blokovaly najetí (zmenšeny). Publikováno jako „Design 20. 12.“ (verze 73).
+
+**Zjištěno (mimo design)**: místní klon se opět rozcházel s `origin/main` (50 × 50 commitů automatů); místní větev zálohována (`backup-local-main-2012`) jen v tomto běhu, práce na `origin/main`. Kolekce `predictions` má ve snímku stále predikce z 19. 12.; vyhodnocení zatím 0.
+
+**Odloženo**
+- Sytost barvy podle informačního zisku a ternární diagram spolehlivosti (bod 1) – dokud `track_record.n` = 0, není co ověřovat; diagram spolehlivosti zapojit do Měření dopředu, až bude ≥ 30 vyhodnocení.
+- Nativní `interestfor` / `popover="hint"` (bod 3) – podpora je podle zdroje zatím nerovnoměrná a čtečky hint nehlásí konzistentně; stránka má vlastní toggletipy (18. 12.), vrátit se, až bude podpora plná.
+- Dashboard „jedna otázka“ (bod 4) – čtvrti už mají Ve zkratce nahoře a souhrn oddělený od průzkumu (9.–12. 12.).
+- 3D budova Věštírny ve městě – stále jen tabule (viz 19. 12.).
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–19. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
