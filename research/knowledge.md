@@ -63,10 +63,17 @@ Pravidla:
   odhadne hůř než „cena se nezmění“ (MAE poměr 1,26); po nákladech 0,30 % −0,27 % na obchod, ani nad náhodou – NEPROJDE –
   `reports/kronos.md` – 6. 11. 2026. Podnět: virální příspěvek (getintoai); model [arXiv 2508.02739](https://arxiv.org/abs/2508.02739).
 
-- **15M vstup do začínajícího uptrendu po krachu a panice (vyšší maxima/minima, malé svíčky)** – 60 vstupů, trailing
-  Ø −0,04 ± 0,42 R ≈ náhoda; nízký objem −0,36 R, cíle 10–20R se netrefí – `reports/recovery.md` – 25. 10. 2026.
-- **Obrat po prudkém pohybu (≥ 4 ATR za 4 h) s těsným stopem na 15M, cíle 10–50R** – 1 177 pokusů, Ø −0,22 až −0,42 R,
-  horší než náhoda; výzva 100 USD → ztráta účtu ve 100 % simulací – `reports/reversal.md` – 25. 10. 2026.
+- **15M vstupy po krachu a prudkém pohybu s těsným stopem a cíli 10–50R** (sloučeno 20. 12. 2026): začínající uptrend po
+  panice – 60 vstupů, Ø −0,04 ± 0,42 R ≈ náhoda (`reports/recovery.md`); obrat po ≥ 4 ATR za 4 h – 1 177 pokusů, Ø −0,22 až
+  −0,42 R, horší než náhoda, výzva 100 USD → ztráta účtu ve 100 % simulací (`reports/reversal.md`) – 25. 10. 2026.
+- **Index křehkosti BTC (reakce na špatné vs. dobré zprávy) jako filtr denních obchodů** – T1 NEPROŠLO: obchody „proti stavu“
+  1. pol. +0,19 R, 2. pol. −0,35 R (n = 59), znaménko rozdílu se v polovinách obrací – `reports/fragility.md` – 5. 11. 2026.
+  Vnější shoda (20. 12. 2026): u 7 velkých likvidačních kaskád BTC perpů 2022–2025 (vč. 10. 10. 2025) žádná proměnná
+  (cena, páka, order flow; rozptyl a autokorelace, 39 nastavení) nedává konzistentní varování; cena „funguje“ u 5 ze 7, ne u
+  dvou kaskád spuštěných náhlou zprávou o clech; jediný společný vzorec (pokles rozptylu taker order flow) jen na úrovni
+  populace, ne jako alarm pro jednotlivou událost – [Garcia Seuma, arXiv 2607.27070 (7/2026)](https://arxiv.org/abs/2607.27070)
+  (preprint jednoho autora, otevřen jen abstrakt). Pro desk: křehkost a „předzvěsti krachu“ brát jako popis, ne jako
+  předpověď; proti exogenním šokům (cla, geopolitika) chrání velikost pozice a stop, ne odhad načasování.
 - **Průraz ve směru pohybu na 15M s těsným stopem (0,3–1,5 %) a posouváním stopu (BE + trailing, schody, chandelier)** –
   10 280 spouštěčů, Ø −0,07 až −0,12 R po nákladech 0,07 %, o 0,02–0,05 R lepší než náhoda, ale záporné; účet 1 000 USD
   při riziku 1 % → 103–421 USD, při **5–10 % → 0–2 USD** – `reports/scalp15.md` – 26. 10. 2026.
@@ -206,6 +213,21 @@ Pravidla:
   (otevřen abstrakt na RePEc). Pro desk: shoda s naším ❌ „shorty slabé“ (`reports/strategy_atlas.md`, `reports/ma_grid.md`);
   H18 proto doplněna o rozklad na long/short nohu.
 
+- **Nulové poplatky neznamenají nižší náklady: po zrušení maker–taker poplatků na Binance (BTC, 7/2022) market makeři
+  rozšířili spread a ztenčili hloubku knihy; celkové transakční náklady zákazníků (takerů) vzrostly** –
+  [Galati, Journal of Banking & Finance 165 (2024), 107222](https://ideas.repec.org/a/eee/jbfina/v165y2024ics0378426624001390.html)
+  (otevřen abstrakt na RePEc; jedna burza, jeden pár, čísla neověřena) – 20. 12. 2026. Srovnání: 🧪 – naše testy počítají
+  náklad jako poplatek + pevný skluz (`reports/setup_library.md`: 0,10 % + 0,05 %; atlas a kombinace jen poplatek MEXC
+  0,05 %/stranu bez spreadu – `reports/strategy_atlas.md`, `reports/combo_study.md`); skutečný spread a dopad příkazu
+  na knihu neměříme → H22. Pro desk: u burz a párů s nulovým poplatkem nepočítat s nulovým nákladem.
+- **Rozklad multi-agentního LLM desku: v leave-one-out ablaci většina analytických agentů přidávala šum** – 5 agentů
+  (technický, kvantitativní, kvalitativní, zprávy, makro), TOPIX 100, 9/2023–11/2025 (po datu znalostí GPT-4o), měsíční
+  long-short: při jemně rozepsaných úkolech odebrání technického agenta snížilo Sharpe (až o 0,66), odebrání ostatních ho
+  většinou zvýšilo (+0,12 až +0,50); při hrubých úkolech byl klíčový agent zpráv (odebrání −0,26 až −0,75); jemné rozepsání
+  úkolů zlepšilo rizikově vážený výnos; ablace bez nákladů – [Miyazaki, Kawahara, Roberts, Zohren, arXiv 2602.23330 (2/2026)](https://arxiv.org/abs/2602.23330)
+  (preprint, otevřeno HTML; akcie, ne krypto) – 20. 12. 2026. Pro desk: přínos oddělení se nedá předpokládat a závisí na
+  zadání – hodnotit každé oddělení vynecháním z váženého skóre na vlastních uzavřených obchodech → H23 (doplňuje H12, H19).
+
 ## Metodika (proč testujeme přísně)
 
 - **Zpětné testy se snadno přeladí**; klasický hold-out nestačí, když se zkouší hodně variant –
@@ -255,6 +277,8 @@ Pravidla:
 | H19 | Pravděpodobnosti head-tradera jsou informativní: u verdiktů s `two_sided` je Brierovo skóre P(směr signálu) pro událost „1D signál dosáhl T1“ (`t1` v `outcomes.jsonl`, bez +mtf) nižší než Brier základní četnosti P(T1) strategie z `reports/probabilities.md` (donchian_1d 32 %, pullback_1d 27 %). Při ≥ 30 uzavřených verdiktech s `two_sided`: Brier skill > 0 → pravděpodobnosti zůstávají v souhrnu; ≤ 0 → v souhrnu uvádět jen backtestové P(T1). Nic se neladí, prahy předem | Nel (arXiv 2512.16030); naše `reports/probabilities.md` (model P(T1) horší než základní četnost) | `verdicts.jsonl` (`two_sided`, od 31. 10. 2026) × `outcomes.jsonl` | čeká na data (zapsáno 6. 12. 2026; zatím 1 uzavřený – DOGE 29. 10.) |
 | H20 | Trendový signál 🧭 Ensemble přidává nad samotné škálování: ensemble (5 kanálů 10–160 dní, váha × min(1; 40 % / roční vol) / 8, jen long) má OOS Sharpe aspoň o 0,1 vyšší a max. propad menší než „škálované držení“ (stejná váha min(1; 40 % / roční vol) / 8, vždy long) přepočtené na stejnou Ø expozici (17 %); náklady 0,15 % z obratu u obou, OOS a odložený rok jako v reportu. Jinak je zdrojem výhody hlavně škálování / nižší expozice, ne trend. Nic se neladí | Kim, Tse, Wald (JFM 2016): bez škálování TSMOM ≈ kup a drž; `reports/portfolio_review.md`: Sharpe 1,24 vs. 1,21 u držení | denní data 8 mincí, `research/experiments/ensemble.py` | k testu (zapsáno 13. 12. 2026); spustit spolu s H13 (rozklad signál × škálování) |
 | H21 | Nezávislá reimplementace (jiný kód, ne úprava původního skriptu) dá u 🧭 Ensemble OOS Sharpe v rozmezí ±0,15 a u 🔺 Pyramidy (P2) Ø R v rozmezí ±0,10 R od hodnot v `reports/portfolio_review.md` a `reports/pyramid.md`, při stejných datech a nákladech; kontrola časování (signál z uzavřené svíčky, vstup další svíčka). Mimo rozmezí → výsledek reportu označit za neověřený, dokud se rozdíl nevysvětlí | Wang & Pang (arXiv 2611.01951): audit kódu CTREND – Sharpe 2,08 → 0,01 po opravě časování a účtování | denní data 8 mincí; postup jako `research/experiments/atlas_verify.py` | k testu (zapsáno 13. 12. 2026) |
+| H22 | Skutečný náklad vstupu je v rámci předpokladu testů: z OKX order booku (20 úrovní) ukládaného každou hodinu pro 8 mincí spočítat polovinu spreadu + dopad tržního příkazu o velikosti dnešní papírové pozice (nominál podle risk-managera, a pro srovnání 10 000 USD). Předpoklad drží, když medián ≤ 0,05 %/stranu a 90. percentil ve dnech „paniky“ (ATR % v horních 20 % roku) ≤ 0,15 %/stranu u všech 8 mincí. Jinak přepočítat `reports/setup_library.md` a atlas s naměřeným nákladem (90. percentil) – nic jiného se nemění. Doplňkově (jen orientačně, demo plní simulovaně): rozdíl `price` vs. `paper_price` v `research/demo_trades.jsonl` | Galati (JBF 2024): spread a hloubka se mění s poplatky a celkový náklad může růst | snímky order booku OKX ≥ 8 týdnů včetně ≥ 10 dní paniky (hodinový sběr zatím neběží; `research/factsheet.py` měří hloubku knihy jen při signálu); `research/demo_trades.jsonl` (16 záznamů) | k testu (zapsáno 20. 12. 2026) |
+| H23 | Leave-one-out oddělení: při ≥ 50 uzavřených denních signálech s verdiktem přepočítat vážené skóre bez každého oddělení zvlášť (stejné váhy, přenormované) a změřit Spearmanovu korelaci se skutečným R (`outcomes.jsonl`, denní varianta, bez +mtf). Oddělení, jehož vynechání zvýší korelaci o ≥ 0,05 v obou polovinách vzorku (podle data), je kandidát na „snížit váhu“; vynechání, které korelaci sníží o ≥ 0,05 v obou polovinách, = oddělení přispívá. Návrh jde uživateli, žádná změna vah automaticky; prahy předem, nic se neladí | Miyazaki et al. (arXiv 2602.23330): v ablaci většina agentů přidávala šum | `verdicts.jsonl` (`scores`, `weighted_score`) × `outcomes.jsonl` | čeká na data (zapsáno 20. 12. 2026; teď 6 uzavřených denních signálů, z toho 3 se `scores`) |
 | H12 | Stupně A/B head-traderu mají vyšší Ø R než všechny signály téže strategie bez AI filtru (rozdíl ≥ 0,15 R) | FINSABER (arXiv 2505.07078) | `verdicts.jsonl` × `outcomes.jsonl` | čeká na data (≥ 50 uzavřených obchodů s verdiktem) |
 
 ## Hodnocení agentů desku
@@ -270,3 +294,8 @@ Stupeň A/B zatím nebyl; uzavřené signály jsou shorty jednoho poklesu (korel
 Kontrola 13. 12. 2026: beze změny – `outcomes.jsonl` 11 záznamů, `verdicts.jsonl` 8 záznamů (7 verdiktů), žádný nový signál
 od 1. 12. (`scanner/signals.jsonl` 8 záznamů). Uzavřeno 5 denních signálů s verdiktem (6 včetně mtf); otevřené LINK 28. 11.
 (denní, C) a LINK 1. 12. (NO_TRADE). Potřeba ≥ 20 – nehodnotím. H19: 1 uzavřený verdikt s `two_sided` z potřebných 30.
+Kontrola 20. 12. 2026: `outcomes.jsonl` 12 záznamů – nově uzavřen denní LINK short 28. 11. (C) časovým výstupem +1,816 R (T1
+dosažen). Uzavřeno **6 denních signálů s verdiktem** (12 záznamů včetně +mtf): 4× C (ETH −1,039; SOL +2,294; XRP +1,782;
+LINK +1,816 R), 2× NO_TRADE (DOGE +2,267; SOL 5. 11. +1,981 R); Ø 1D +1,517 R – jen popis, vše shorty jednoho poklesu
+(korelované), stupeň A/B zatím nebyl. `verdicts.jsonl` 8 záznamů (7 verdiktů), `scanner/signals.jsonl` 8 záznamů – od 2. 12.
+žádný nový signál; otevřený LINK 1. 12. (NO_TRADE). Potřeba ≥ 20 – nehodnotím. H19: 2 uzavřené verdikty s `two_sided` z 30.
