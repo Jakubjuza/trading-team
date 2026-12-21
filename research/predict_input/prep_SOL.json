@@ -1,17 +1,17 @@
 {
  "coin": "SOL",
- "as_of": "2026-12-20T11:10:33+00:00",
- "price": 60.28197479248047,
- "last_close_date": "2026-12-19",
- "sigma_daily_pct": 4.52,
+ "as_of": "2026-12-21T13:32:42+00:00",
+ "price": 59.44287872314453,
+ "last_close_date": "2026-12-20",
+ "sigma_daily_pct": 4.4,
  "horizons": {
   "7d": {
    "days": 7,
-   "thr_pct": 5.28,
-   "up_above": 63.463062,
-   "down_below": 57.26034,
+   "thr_pct": 5.14,
+   "up_above": 62.497578,
+   "down_below": 56.537484,
    "base_rates": {
-    "n": 2408,
+    "n": 2409,
     "up": 0.337,
     "down": 0.311,
     "side": 0.352
@@ -19,11 +19,11 @@
   },
   "30d": {
    "days": 30,
-   "thr_pct": 11.23,
-   "up_above": 67.053633,
-   "down_below": 54.194177,
+   "thr_pct": 10.93,
+   "up_above": 65.940808,
+   "down_below": 53.585268,
    "base_rates": {
-    "n": 2385,
+    "n": 2386,
     "up": 0.377,
     "down": 0.317,
     "side": 0.306
