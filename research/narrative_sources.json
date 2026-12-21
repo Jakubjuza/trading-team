@@ -1,9 +1,9 @@
 {
  "scores": {
   "Analytici (Google News)": {
-   "hit30": 127,
+   "hit30": 128,
    "hit7": 244,
-   "n30": 244,
+   "n30": 246,
    "n7": 507
   },
   "Bitcoin Magazine": {
@@ -37,9 +37,9 @@
    "n7": 42
   },
   "Telegram @WatcherGuru": {
-   "hit30": 31,
+   "hit30": 32,
    "hit7": 54,
-   "n30": 34,
+   "n30": 35,
    "n7": 84
   },
   "Telegram @cointelegraph": {
@@ -62,9 +62,9 @@
   },
   "The Block": {
    "hit30": 13,
-   "hit7": 35,
+   "hit7": 36,
    "n30": 22,
-   "n7": 60
+   "n7": 61
   }
  }
 }
