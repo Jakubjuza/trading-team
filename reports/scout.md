@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-20T23:43:26+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-21T05:56:06+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -9,9 +9,9 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 8 | 5 | 20,0 % | -3,90 % | 0 | – % | – |
-| 🔥 CoinGecko trending | 41 | 21 | 19,0 % | -24,15 % | 0 | – % | – |
-| 🤖 kandidáti AI lovce | 35 | 25 | 60,0 % | +2,40 % | 0 | – % | – |
-| 🐒 náhodná kontrola | 18 | 11 | 63,6 % | +0,00 % | 0 | – % | – |
+| 🔥 CoinGecko trending | 43 | 23 | 21,7 % | -21,86 % | 0 | – % | – |
+| 🤖 kandidáti AI lovce | 36 | 27 | 55,6 % | +2,72 % | 0 | – % | – |
+| 🐒 náhodná kontrola | 19 | 12 | 66,7 % | +0,59 % | 0 | – % | – |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
 
@@ -19,20 +19,20 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| BTC (Bitcoin) | 24 | 42,3 | 0,6 | 18 | etf, partnership, upgrade | -1,7 % |
-| HYPE (Hyperliquid) | 2 | 0,7 | 2,8 | 1 | – | +0,2 % |
-| KCS (KuCoin) | 2 | 1,0 | 2,0 | 1 | – | -6,1 % |
-| XRP (XRP) | 4 | 4,4 | 0,9 | 4 | partnership | -2,3 % |
+| ONDO (Ondo) | 3 | 0,7 | 4,2 | 3 | – | -14,4 % |
+| BTC (Bitcoin) | 22 | 42,6 | 0,5 | 15 | etf, partnership, upgrade | -1,4 % |
+| XRP (XRP) | 6 | 4,3 | 1,4 | 5 | partnership | -1,5 % |
+| DOGE (Dogecoin) | 2 | 0,9 | 2,3 | 2 | – | -2,1 % |
+| KCS (KuCoin) | 2 | 1,0 | 2,0 | 1 | – | -3,6 % |
+| ETH (Ethereum) | 6 | 10,9 | 0,6 | 5 | – | -2,0 % |
+| VVV (Venice Token) | 1 | 0,0 | 2,0 | 1 | – | +4,3 % |
+| ASTER (Aster) | 1 | 0,1 | 2,0 | 1 | airdrop | -3,5 % |
 | EURCV (EUR CoinVertible) | 1 | 0,1 | 2,0 | 1 | – | +0,1 % |
-| BGB (Bitget Token) | 1 | 0,6 | 1,8 | 1 | – | -1,8 % |
-| ETH (Ethereum) | 4 | 10,7 | 0,4 | 4 | – | -1,8 % |
-| ONDO (Ondo) | 1 | 0,7 | 1,4 | 1 | – | -14,4 % |
-| ENA (Ethena) | 1 | 0,7 | 1,4 | 1 | – | -6,5 % |
-| DOGE (Dogecoin) | 1 | 0,9 | 1,2 | 1 | – | -3,0 % |
-| STRK (Starknet) | 1 | 1,0 | 1,0 | 1 | – | +21,2 % |
+| ADA (Cardano) | 1 | 0,7 | 1,4 | 1 | – | +0,0 % |
+| STRK (Starknet) | 1 | 1,0 | 1,0 | 1 | – | +13,3 % |
 | CASH (CASH) | 1 | 2,3 | 0,4 | 1 | – | +0,0 % |
-| BNB (BNB) | 1 | 2,3 | 0,4 | 1 | – | -0,8 % |
-| SOL (Solana) | 1 | 2,4 | 0,4 | 1 | – | -1,8 % |
+| BNB (BNB) | 1 | 2,3 | 0,4 | 1 | – | -0,9 % |
+| SOL (Solana) | 1 | 2,4 | 0,4 | 1 | – | +0,0 % |
 
 ## Průzkum AI lovce (2026-12-20)
 
@@ -77,6 +77,7 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 ## Titulky o airdropech a unlockech (7 dní, měřeno)
 
+- airdrop · ASTER · [Aster Token Slips 4% as Buyback Pause and 96 Million-Token Airdrop Loom - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9zd0VnWTVoVlpDdlBOSlBRV2I0YjRrUmQtY1dLUnlYVHRVcnlLeU5pODQ0am1vX2ptQjV5QlV4RGFNT2dLc3Q3eHBxclRCdlJwVmRXWGc4VXRoOVNPZk16Y0FRNGNpNTdVMUJjNUhtN0luYTRlcXc?oc=5) (BigGo Finance)
 - unlock · nový projekt · [Attention: Token Unlocks in 12 Altcoins This Week! Here’s the List, Day by Day, Hour by Hour - Cryptonews.net](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UTXByaUZSRmJZY3NEeHlfNnBlaE9UME5IZXg2N09VbnBsaWxnOEpBVkFidzBLVzBDYXBUN2JaUVR6dko5YmI1bzlqZldNNWdWOVNHMHYxZmRhdw?oc=5) (Cryptonews.net)
 - unlock · nový projekt · [Upcoming Token Unlocks: Why Market Cap Matters - CryptoRank](https://news.google.com/rss/articles/CBMif0FVX3lxTE5zSktfSkV6NkNvdjlxZG5oRFctY2ZFZXd5b2FHdnczQzl0ZTdaczF3TFNQTTB4M3hoLWpiYjh4bDNTY0FfTlYwYmE1aExhbkpCT1R1dW04d1VsUlpld0RzcGRGaF9jVVhRZWs4X2xBUENnYU1KRUQ2WFY0d1RFMXc?oc=5) (CryptoRank)
 - unlock · nový projekt · [LiquidV Removes Vesting Contract Revocation Rights and Plans to Adjust Token Unlock Schedule - TradingView](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRlE0OVZkSGhWMWQ4Ukg5MHgtanI0TTEwZnlZZTdLWTVWblhleHNIX3ZkcloxRWNwWVMzRzFJcjREenp6aEM1QjdSR0htN2w2emQwZWh2dFRmYXdIV0oycXlhZ2RRSjlHVjRxVUJySTVWWVNsb1BWZ3dmNzNhTkpTcUJDRlNxbktwYmJLNmU4UEJXVFhzcl9mSWFzRU82aWpFbVVZZzB4OGRidmwzNjVHd2RtMU13Y2RBYzBURTNFbXFnUjZZVWpnMlBPN1dISEFHUVlBei15T3FLV1VIVjZORXFRRVV1bmdVRnNJ?oc=5) (TradingView)
@@ -88,11 +89,10 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 - airdrop · nový projekt · [3 Crypto Exchange Airdrop Programs Compared by What You Have to Do to Qualify - HackerNoon](https://news.google.com/rss/articles/CBMiogFBVV95cUxNLThVbDZreWVVY2JvakpCc2YwZENpY0dvR0Y2dkdPanpoODJLdzNTaWFrUmRUZGtsaEhmb2N5VnkwLWxsN3JvU0VsS2pIT2s2NTFvUjFQeDZoU0Q3UHVMV0s3MElfQjRzRmNmYmlWRmN5SDc0WEFFRnVtMjNUN2lrTVVvTEF4bnJxV2N3QlUtcGo1d1R0R1NlRzVZM2RPZVlFSlE?oc=5) (HackerNoon)
 - airdrop · nový projekt · [AF TGE Postponed After Market Maker Said No: Are Your Points Safe? - CoinGabbar](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1FTVk9odUNlTW1XQlMwRzU5UHJZRWhYR3l5M0F5Rmp6a0dkVFE4MFRPbm1KMHhjMktidG9CLXRiRk9rTzZRQVQyYVlIZHFJY3FRNkhoZVYzdmpaQVlpWXJOTWVQT2tJeFZjcGNReGxPMTJWdzRrcUNON0lPRzdDYmVGUDhkeDJqaGtaLWxxd1VDdw?oc=5) (CoinGabbar)
 - airdrop · nový projekt · [Crypto Airdrops: Things To Keep In Mind Before Claiming Free Tokens - Outlook India](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbjJVTjZ2bHdfTHdhT0hPY0JBS3BEcUR0dUtLb25GdHpDMFJpYlFTU25MSk5td0NuZ3lXZTRFQ21wejlrRUkzclJJVUFQdUlCZjkwLW5aNklqUDE4akJiTmdTeThVUkVwU2RtMUZHNWVWOEdfRXp4STBiQXUtZjRHY3h1ckFKVEhLREhnaWxNdG9XSGh3S1JCWnJtbUFpRE0zdURsVmppcDlLbFJLY3VvNGlDNEJuZkpRdnfSAboBQVVfeXFMUG4yVU42dmx3X0x3YU9IT2NCQUtwRHFEdHVLS29uRnR6QzBSaWJRU1NuTEpObXdDbmd5V2U0RUNtcHo5a0VJM3JSSVVBUHVJQmY5MC1uWjZJalAxOGpCYk5nU3k4VVJFcFNkbTFGRzVlVjhHX0V6eEkwYkF1LWY0R2N4dXJBSlRIS0RIZ2lsTXRvV0hod0tSQlpybW1BaURNM3VEbFZqaXA5S2xSS2N1bzRpQzRCbmZKUXZ3?oc=5) (Outlook India)
-- unlock · SOSO · [SoSoValue (SOSO) to Unlock Tokens Worth About $6.81 Million in One Week - TradingView](https://news.google.com/rss/articles/CBMiywFBVV95cUxQS3pZY3BhUDM4VDl6MVlPUVRrcXU0NVl6RjNlWWhxYjJRdXlvT3JIQ1NsYWJjLXAxNS0wN2FKM1d3Y0ZxRFNKTkJLUF9lelQtQW95SjRDV1RXWDhvSVVXSHNXdmtyV3BiM1hsd3FaWnM3M0hGc3RqeXNNbFRhZFVENkpwLWJmZlB5aXVJVFVrYTdiVWx1M3F3c01xT04zckJOa0VkdGliYzM0bmt0R3N5V19PSnN1b3Y4YVFkYWFUMjllNnpwTm1GeVJYcw?oc=5) (TradingView)
 
 ## Supply (150 největších mincí)
 
-Plně v oběhu (≥ 99 % max. supply): QNT, OKB, PEPE, SKY, NEXO, 币安人生, VET, ETHFI, APEPE, BEAM, BONK, KOGE, NFT
+Plně v oběhu (≥ 99 % max. supply): QNT, PEPE, OKB, SKY, NEXO, 币安人生, VET, ETHFI, APEPE, BEAM, BONK, KOGE, NFT
 
 Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, PI 11 %, STABLE 18 %, PEARL 20 %, SENT 21 %, M 23 %, HYPE 24 %, LIT 25 %, UB 25 %, BP 25 %, WLFI 27 %, PIEVERSE 27 %, WBT 30 %, ASTER 32 %
 
