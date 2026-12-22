@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-22T10:32:27+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-22T11:50:32+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -9,7 +9,7 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 9 | 5 | 20,0 % | -3,90 % | 0 | – % | – |
-| 🔥 CoinGecko trending | 44 | 24 | 20,8 % | -21,16 % | 0 | – % | – |
+| 🔥 CoinGecko trending | 45 | 24 | 20,8 % | -21,16 % | 0 | – % | – |
 | 🤖 kandidáti AI lovce | 36 | 27 | 55,6 % | +2,72 % | 0 | – % | – |
 | 🐒 náhodná kontrola | 20 | 12 | 66,7 % | +0,59 % | 0 | – % | – |
 
@@ -19,21 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| BTC (Bitcoin) | 45 | 42,4 | 1,1 | 22 | upgrade, etf, hack | – |
-| ETH (Ethereum) | 13 | 11,9 | 1,1 | 11 | etf | – |
-| XRP (XRP) | 4 | 5,0 | 0,8 | 3 | etf | – |
-| LINK (Chainlink) | 2 | 1,6 | 1,3 | 2 | – | – |
-| GT (Gate) | 1 | 0,1 | 2,0 | 1 | airdrop | – |
-| VVV (Venice Token) | 1 | 0,1 | 2,0 | 1 | – | – |
-| OP (Optimism) | 1 | 0,3 | 2,0 | 1 | hack | – |
-| APT (Aptos) | 1 | 0,0 | 2,0 | 1 | – | – |
-| QNT (Quant) | 1 | 0,1 | 2,0 | 1 | – | – |
-| NEAR (NEAR Protocol) | 1 | 0,1 | 2,0 | 1 | – | – |
-| MON (Monad) | 1 | 0,3 | 2,0 | 1 | – | – |
-| MORPHO (Morpho) | 1 | 0,1 | 2,0 | 1 | – | – |
-| JUP (Jupiter) | 1 | 0,0 | 2,0 | 1 | airdrop | – |
-| GRASS (Grass) | 1 | 0,0 | 2,0 | 1 | airdrop | – |
-| MET (Meteora) | 1 | 0,0 | 2,0 | 1 | – | – |
+| BTC (Bitcoin) | 56 | 42,1 | 1,3 | 25 | upgrade, etf, hack | +0,7 % |
+| ETH (Ethereum) | 15 | 12,3 | 1,2 | 11 | etf, upgrade | -1,4 % |
+| SOL (Solana) | 6 | 2,3 | 2,6 | 5 | partnership | -0,5 % |
+| OP (Optimism) | 2 | 0,3 | 4,0 | 2 | hack, listing | -0,7 % |
+| BGB (Bitget Token) | 2 | 1,1 | 1,8 | 2 | – | +0,1 % |
+| LINK (Chainlink) | 2 | 1,6 | 1,3 | 2 | – | -1,5 % |
+| CC (Canton) | 1 | 0,3 | 2,0 | 1 | – | +10,6 % |
+| GT (Gate) | 1 | 0,1 | 2,0 | 1 | airdrop | -0,8 % |
+| APT (Aptos) | 1 | 0,0 | 2,0 | 1 | – | -2,2 % |
+| QNT (Quant) | 1 | 0,1 | 2,0 | 1 | – | -1,0 % |
+| NEAR (NEAR Protocol) | 1 | 0,1 | 2,0 | 1 | – | -5,4 % |
+| MON (Monad) | 1 | 0,3 | 2,0 | 1 | – | -5,1 % |
+| MORPHO (Morpho) | 1 | 0,3 | 2,0 | 1 | – | -5,9 % |
+| JUP (Jupiter) | 1 | 0,0 | 2,0 | 1 | airdrop | -0,3 % |
+| GRASS (Grass) | 1 | 0,0 | 2,0 | 1 | airdrop | +2,4 % |
 
 ## Průzkum AI lovce (2026-12-22)
 
@@ -93,9 +93,9 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 ## Supply (150 největších mincí)
 
-Plně v oběhu (≥ 99 % max. supply): QNT, OKB, PEPE, SKY, 币安人生, NEXO, APEPE, VET, ETHFI, BEAM, BONK, KOGE, NFT
+Plně v oběhu (≥ 99 % max. supply): QNT, OKB, PEPE, SKY, NEXO, 币安人生, APEPE, VET, ETHFI, BEAM, BONK, NFT, KOGE
 
-Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, PI 11 %, CAP 16 %, STABLE 18 %, PEARL 20 %, SENT 21 %, M 23 %, HYPE 24 %, LIT 25 %, UB 25 %, BP 25 %, WLFI 27 %, PIEVERSE 27 %, WBT 30 %
+Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, PI 11 %, CAP 16 %, STABLE 18 %, PEARL 20 %, SENT 21 %, M 23 %, HYPE 24 %, BP 25 %, WLFI 27 %, LIT 27 %, PIEVERSE 28 %, WBT 30 %, ASTER 32 %
 
 ## Zdroje
 
@@ -109,8 +109,8 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, 
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
 - Google News: altcoiny: ok (40)
-- Google News: airdropy: ok (26)
-- Google News: unlocky: ok (8)
+- Google News: airdropy: ok (28)
+- Google News: unlocky: ok (7)
 - Google News: partnerství: ok (40)
 - Google News: listingy: ok (40)
 - Reddit r/CryptoCurrency: chyba: HTTPError
