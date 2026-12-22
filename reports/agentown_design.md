@@ -1194,6 +1194,35 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - 3D budova Věštírny ve městě – stále jen tabule (viz 19. 12.).
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–19. 12.).
 
+## 2026-12-22 (denní běh designéra)
+
+**Nalezené prvky**
+1. Vzory rozhraní prediktivních trhů: tlumené směrové ukazatele změny pravděpodobnosti („+2 %“, desaturovaná zelená/červená), malý čas aktualizace, pruhy podílu více výsledků, viditelná pravidla vyhodnocení, stav nezávislý na barvě (tvar, šipky) – [Avark: Prediction market design patterns (akt. 12. 5. 2026)](https://avark.agency/learn/prediction-market-design-patterns).
+2. Stránka agenta „AI-native“: jednovětý závěr nahoře u každé sekce, ke každému verdiktu odkaz na důkaz („cited evidence, not vibes“), jistota u každé predikce, posuvník „stav k datu“ s 90denní historií, prstenec životního cyklu – [Runtime Judgement cookbook: What's an AI-native agent page? (akt. 26. 5. 2026)](https://runtime-judgement-app.vercel.app/cookbook/whats-an-ai-native-agent-page).
+3. Nativní scroll-spy: `scroll-target-group: auto` + `:target-current`, záloha přes IntersectionObserver a ruční `aria-current` – [Chrome for Developers: Build a Scrollspy Navigation](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-components/scrollspy) (bez data).
+4. Přehled novinek webového UI 2026 (35 funkcí: `contrast-color()`, `text-box`, gap decorations, scroll-triggered animations, `text-fit`…) – [Chrome for Developers: What's new in web UI (1. 7. 2026)](https://developer.chrome.com/blog/new-in-web-ui-io26); první ověřitelný textový seznam místo CSS Wrapped 2026.
+5. 18 vizuálních stylů 2026 (sklo, chrom, datově husté utilitární UI, editorial…) – [daisyUI: 18 UI design trends for 2026](https://trends.daisyui.com/ui-design-trends-2026/) (bez data).
+
+**Zapojeno – 🧭 Posun odhadu od minulé návštěvy ve Věštírně** (bod 1; navazuje na Věštírnu 19.–20. 12. a na „Od minulé návštěvy“ v Žebříčku z 11. 11.)
+- Prohlížeč si (v `localStorage`, klíč `agentown-pred-seen-v1`) pamatuje predikce, které čtenář ve Věštírně viděl – zapíše je po 5 s otevřené čtvrti, při zavření (po > 2 s) nebo při opuštění stránky. Když agent zapíše novou predikci (jiné `created`), porovná se nová s tou minule viděnou; dokud nepřijde další, zůstává srovnání s předchozí.
+- **Pás pod „Ve zkratce“**: „Od minulé návštěvy · predikce 19. 12. → 22. 12. · 7 dní“, kolik mincí má nový odhad, kolik změnilo nejpravděpodobnější výsledek a největší posun (jméno skočí na rozbor). Při první návštěvě čárkovaný pás s vysvětlením (v Kompaktním zobrazení skrytý).
+- **Přehled mincí**: pod nejpravděpodobnějším výsledkem tlumený ukazatel největší změny slovy („od minule růst −12 b.“, tlumená mint/růžová) a zlatý čárkovaný štítek „dřív ↑ růst“, když se změnil nejpravděpodobnější výsledek; plné znění pro čtečky.
+- **Rozbor mince**: řádek „Od vaší minulé návštěvy (predikce 19. 12.): ↑ … · → … · ↓ …“ a případně „nejpravděpodobnější výsledek dřív …, teď …“.
+- **Trojúhelník šancí**: šedý čárkovaný kroužek a čára = kde byl minule viděný odhad (přiblížení trojúhelníku ho zahrne), legenda s datem, popis tečky pro čtečky.
+- Jen pole `horizons.*.final` a `created` z kolekce `predictions`; posun = polovina součtu rozdílů tří pravděpodobností (stejně jako v trojúhelníku). Snímek pro zobrazení bez databáze obnoven na aktuální dokument `predictions/state` (22. 12.). Záznam 22. 12. v ✨ Co je nového, doplněný `claude:search`. Kolekce, pole, čtení databáze, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, `#vestirna`, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý), s minule viděnou predikcí z 19. 12. (snímek předchozí publikace) i bez ní: bez chyb skriptu (jen zablokovaná písma Google Fonts v sandboxu), bez vodorovného posunu stránky ani čtvrti; 8 ukazatelů v přehledu, 8 řádků v kartách, 8 stínů v trojúhelníku (30 dní: 7, jeden posun pod 1 b.), klik na „XRP“ v pásu dá fokus na kartu `pr-XRP`, po 5 s se uloží nová predikce a stará přejde do `prev`. Opraveno při kontrole: ukazatel „↑ −12 b.“ (šipka růstu se záporným číslem mátla) → „růst −12 b.“. Publikováno jako „Design 22. 12.“ (verze 74).
+
+**Zjištěno (mimo design)**: místní klon se opět rozcházel s `origin/main` (50 × 50 commitů automatů); místní větev zálohována (`backup-local-main-1222`) jen v tomto běhu, práce na `origin/main`. Agent mezi 19. a 22. 12. u 7 z 8 mincí změnil nejpravděpodobnější výsledek za 7 dní (většinou z růstu na „do strany“ / vyrovnané); vyhodnocení zatím 0.
+
+**Odloženo**
+- Graf vývoje pravděpodobnosti v čase (bod 1, 2 – posuvník „stav k datu“) – dokument `predictions/state` drží jen poslední predikci každé mince; historie je jen v `research/predictions.jsonl`, který se do databáze nepřenáší. Zapojit, až přenos přidá historii.
+- Odkaz na důkaz u každého verdiktu (bod 2) – Původ čísel a štítek AI (16.–18. 12.) to pro čtvrti pokrývají; texty agenta zdroje uvádějí v řádku „co říkají trhy“.
+- Nativní scroll-spy (bod 3) – přilepená navigace sekcí už aktivní sekci značí (`aria-current`) skriptem; nativní varianta by nic viditelného nepřidala.
+- Novinky web UI (bod 4) – `text-box`, `contrast-color()`, gap decorations: bez viditelného přínosu pro stávající rozložení, zvážit při revizi typografie.
+- Vizuální styly (bod 5) – sklo, chrom i datově hustý režim (Kompaktní zobrazení) stránka už má.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–20. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
