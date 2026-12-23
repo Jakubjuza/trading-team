@@ -1,6 +1,6 @@
 {
  "id": "state",
- "updated": "2026-12-23T19:41:44+00:00",
+ "updated": "2026-12-23T20:36:45+00:00",
  "risk_usd": 50.0,
  "account_size": 10000,
  "risk_pct": 0.5,
@@ -115,7 +115,7 @@
   }
  ],
  "ensemble": {
-  "value": 4810.69,
+  "value": 4810.37,
   "start": 5000.0,
   "pct": -3.79,
   "cash": 4552.01,
@@ -124,10 +124,10 @@
    {
     "coin": "ADA",
     "qty": 509.52957538,
-    "now": 0.127358,
+    "now": 0.126888,
     "avg": 0.13388152,
-    "value": 64.89,
-    "pct": -4.87
+    "value": 64.65,
+    "pct": -5.22
    },
    {
     "coin": "AVAX",
@@ -140,30 +140,30 @@
    {
     "coin": "ETH",
     "qty": 0.03882307,
-    "now": 1512.44,
+    "now": 1515.02,
     "avg": 1566.676495,
-    "value": 58.72,
-    "pct": -3.46
+    "value": 58.82,
+    "pct": -3.3
    },
    {
     "coin": "LINK",
     "qty": 8.78343178,
-    "now": 7.71889,
+    "now": 7.69821,
     "avg": 7.83839999,
-    "value": 67.8,
-    "pct": -1.52
+    "value": 67.62,
+    "pct": -1.79
    }
   ]
  },
  "prices": {
-  "BTC": 46934.4,
-  "ETH": 1512.44,
-  "SOL": 59.59,
-  "XRP": 0.77332,
-  "ADA": 0.127358,
-  "LINK": 7.71889,
+  "BTC": 47072.6,
+  "ETH": 1515.02,
+  "SOL": 59.41,
+  "XRP": 0.77145,
+  "ADA": 0.126888,
+  "LINK": 7.69821,
   "AVAX": 5.761,
-  "DOGE": 0.04919
+  "DOGE": 0.04925
  },
  "note": "Papírové pozice skeneru. Možná ztráta = do stopu, možný zisk = do posledního cíle; USD = R × riziko na obchod z nastavení skeneru, bez poplatků (laboratoř teď po poplatcích). Ceny = poslední uzavřené svíčky. Nejde o finanční poradenství."
 }
