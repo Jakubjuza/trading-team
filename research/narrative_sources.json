@@ -2,9 +2,9 @@
  "scores": {
   "Analytici (Google News)": {
    "hit30": 134,
-   "hit7": 253,
+   "hit7": 254,
    "n30": 257,
-   "n7": 525
+   "n7": 526
   },
   "Bitcoin Magazine": {
    "hit30": 16,
@@ -61,10 +61,10 @@
    "n7": 65
   },
   "The Block": {
-   "hit30": 13,
+   "hit30": 14,
    "hit7": 37,
-   "n30": 23,
-   "n7": 64
+   "n30": 24,
+   "n7": 65
   }
  }
 }
