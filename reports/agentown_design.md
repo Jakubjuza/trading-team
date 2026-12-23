@@ -1249,7 +1249,7 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Hádání před odhalením (bod 1 – Ente nechá nejdřív tipnout) – u účtů by tipování svádělo k sázení na jména; zvážit u Věštírny, až bude měření.
 - Sdílení karty jako obrázku (bod 2) – stahování a Web Share rámec artefaktu blokuje; místo toho kopírování účtenky.
 - Filtr podle aktiva, „proti Buy & Hold“ a Sharpe v žebříčku (bod 4) – kolekce nemají výsledek Buy & Hold za stejné období ani Sharpe papíru; korunka nejlepšímu by u malých vzorků klamala (viz pódium 17. 12.).
-- Responzivní tabulky, hledání ve skrytém obsahu, dynamické řazení (bod 5) – zapojeno nebo zamítnuto už 22. 11., 26. 11. a 13. 12.
+- Responzivní tabulky, hledání ve skrytém obsahu, dynamické řazení (bod 5) – zvážené už 22.–23. 11., 27. 11. a 13. 12.
 - Mobilní trendy (bod 6) – gesta, mikrointerakce i tmavý vzhled stránka má; adaptivní světlý režim zamítnut (vzhled záměrně jen tmavý).
 - Ohlédnutí i pro Degentown a Draft City – samostatná města s vlastními daty; podle ohlasu.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–22. 12.).
