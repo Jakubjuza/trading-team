@@ -1,18 +1,18 @@
 {
  "coin": "LINK",
- "as_of": "2026-12-22T12:58:47+00:00",
- "price": 7.690449237823486,
- "last_close_date": "2026-12-21",
+ "as_of": "2026-12-23T12:41:46+00:00",
+ "price": 7.882870197296143,
+ "last_close_date": "2026-12-22",
  "sigma_daily_pct": 3.79,
  "horizons": {
   "7d": {
    "days": 7,
    "thr_pct": 4.41,
-   "up_above": 8.02942,
-   "down_below": 7.365788,
+   "up_above": 8.230391,
+   "down_below": 7.550023,
    "base_rates": {
-    "n": 3293,
-    "up": 0.34,
+    "n": 3294,
+    "up": 0.341,
     "down": 0.309,
     "side": 0.351
    }
@@ -20,10 +20,10 @@
   "30d": {
    "days": 30,
    "thr_pct": 9.34,
-   "up_above": 8.408754,
-   "down_below": 7.033505,
+   "up_above": 8.619295,
+   "down_below": 7.209365,
    "base_rates": {
-    "n": 3270,
+    "n": 3271,
     "up": 0.344,
     "down": 0.305,
     "side": 0.351
