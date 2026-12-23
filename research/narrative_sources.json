@@ -4,12 +4,12 @@
    "hit30": 138,
    "hit7": 255,
    "n30": 267,
-   "n7": 528
+   "n7": 529
   },
   "Bitcoin Magazine": {
    "hit30": 16,
    "hit7": 31,
-   "n30": 33,
+   "n30": 34,
    "n7": 67
   },
   "CoinDesk": {
@@ -49,9 +49,9 @@
    "n7": 49
   },
   "Telegram @glassnode": {
-   "hit30": 11,
+   "hit30": 12,
    "hit7": 33,
-   "n30": 16,
+   "n30": 17,
    "n7": 61
   },
   "Telegram @wublockchainenglish": {
@@ -63,7 +63,7 @@
   "The Block": {
    "hit30": 14,
    "hit7": 37,
-   "n30": 24,
+   "n30": 25,
    "n7": 65
   }
  }
