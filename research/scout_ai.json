@@ -1,18 +1,126 @@
 {
- "updated": "2026-12-22T10:31:48Z",
+ "updated": "2026-12-23T10:31:01Z",
  "items": [
+  {
+   "kind": "buzz",
+   "coin": "ZEC",
+   "name": "Zcash",
+   "date": null,
+   "title": "ZEC +18 až +28 % (22.–23. 12., intradenně 589 → 835 $) po poznámkách Anthropic o postkvantové kryptografii Zcash; CoinGecko trending #1",
+   "detail": "Anthropic 22. 12. zveřejnil ≈ 222 výzkumných poznámek napsaných modelem Claude; jedna („Exploring post-quantum cryptography through Zcash“) píše, že Zcash má „snad nejsofistikovanější nasazenou kryptografii“, a zkoumá 12 experimentálních postkvantových návrhů. Není to formální návrh upgradu Zcash.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "bull",
+   "priced_in": "ZEC ≈ 709–714 $ (mcap 12,1 mld. $); OI futures +35 až +49 % na 1,8–1,96 mld. $, objem futures 12 mld. $ (+278 %), likvidace 46,6 M$ (≈ 30 M$ shorty). Nárůst OI = růst táhne páka (u ETH, XRP, HYPE OI nerostl). Měřené zmínky jen 1,4× (scout.py).",
+   "sources": [
+    {
+     "title": "crypto.news – Zcash price rallies 18 % after Anthropic praises its cryptography",
+     "url": "https://crypto.news/zcash-price-rally-anthropic-quantum-research/"
+    },
+    {
+     "title": "EdaFace – Why is Zcash price up today? ZEC rally 19 %",
+     "url": "https://news.edaface.com/2026/12/23/why-is-zcash-price-up-today-zec-rally-19-outperform-bitcoin/"
+    },
+    {
+     "title": "CoinCodex – Daily market update Dec 23, 2026",
+     "url": "https://coincodex.com/article/97390/daily-market-update-for-december-23-2026/"
+    }
+   ],
+   "confidence": "ověřeno (tři zdroje)"
+  },
+  {
+   "kind": "buzz",
+   "coin": "BTC",
+   "name": "Bitcoin",
+   "date": null,
+   "title": "BTC +3,6 až +5 % na 47,1–48,5 tis. $ (krátce 49 tis.) – trh čte poznámky Anthropic k zabezpečení Bitcoinu jako uklidnění kvantových obav; likvidace shortů 239–362 M$",
+   "detail": "Poznámky (22. 12.) Anthropic označil za „hrubé poznámky a pracovní nápady“; vývojáři BTC už podkladový návrh přepracovali na „Waystone“. Spotová ETF BTC 22. 12. odtok 77,4 M$. Celý trh +2,9 % na 1,72 bil. $, dominance BTC 55,1 %. Další růst dne: ALGO +14 %, MON, STRK, ATOM (důvod nenalezen).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "bull",
+   "priced_in": "Odraz bez růstu OI (OI futures BTC −1 % na 773 tis. BTC) – zavírání shortů, ne nové longy (crypto.news). Opce před expirací 25. 12. dál cení BTC pod 50 tis. $ (viz makro).",
+   "sources": [
+    {
+     "title": "Finwire – Why is Bitcoin price up today, December 23?",
+     "url": "https://finwire.io/news/crypto-news/why-is-bitcoin-price-up-today-december-23"
+    },
+    {
+     "title": "Bitcoin Magazine – Bitcoin price soars past $48,000 as traders point to Anthropic's Claude notes",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
+    },
+    {
+     "title": "CoinCodex – Daily market update Dec 23, 2026",
+     "url": "https://coincodex.com/article/97390/daily-market-update-for-december-23-2026/"
+    }
+   ],
+   "confidence": "ověřeno (tři zdroje; likvidace se mezi zdroji liší)"
+  },
+  {
+   "kind": "upgrade",
+   "coin": "CRO",
+   "name": "Cronos",
+   "date": "2027-01-12",
+   "title": "Upgrade sítě 12. 1. 2027: konec nové emise CRO a start pálení 50 mld. CRO ze strategické rezervy (1,25 mld./měsíc do března 2030)",
+   "detail": "Návrh 38 schválen 17. 12. (99,99 %). Nejdřív dorovnávací pálení, pak 1,25 mld. CRO měsíčně; mechanismus ražby se odstraní. Rezerva je většinou mimo oběh (≈ 53,17 mld. CRO v oběhu), oběžnou supply to hned nesníží.",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "CRO ≈ 0,0335 $, 20. 12. −4 % za 24 h a −65 % za rok – trh na schválení nereagoval (Coinpaper).",
+   "sources": [
+    {
+     "title": "Coinpaper – Why is Cronos down despite its biggest tokenomics overhaul",
+     "url": "https://coinpaper.com/40860/why-is-cronos-cro-down-today-despite-its-biggest-tokenomics-overhaul-in-years"
+    },
+    {
+     "title": "Tokenomist – Weekly Unlock Digest Dec 21–27, 2026",
+     "url": "https://tokenomist.ai/research/weekly-unlock-digest-dec-21-27-2026-5-97m-xpl-unlock-leads-christmas-week-2"
+    }
+   ],
+   "confidence": "ověřeno (dva zdroje; oficiální blog Cronos jsem neotevřel)"
+  },
+  {
+   "kind": "partnership",
+   "coin": "SOL",
+   "name": "Solana",
+   "date": null,
+   "title": "Solana Foundation a Stage Five (Jižní Korea): blockchainové služby v mobilních tarifech a platby stablecoiny",
+   "detail": "Oznámeno 22. 12.; měřený nárůst zmínek SOL 2,3× (scout.py, téma partnership). Navazuje na dřívější korejská partnerství (Shinhan Card, Toss Bank, KG Inicis).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "neutral",
+   "priced_in": "SOL ≈ 60 $, +2,7 % za 24 h, +8,4 % za 7 dní (scout.py); CoinGecko trending #5.",
+   "sources": [
+    {
+     "title": "PrimeXBT – Solana and Stage Five plan blockchain services for South Korean mobile plans - PrimeXBT",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUjM3a3EyX1N5ZHlXQUpGalV2NXJjSmZpWHNkYUF1UEE0Y280YUpHdllCdnlIWkFWeWJwT0tGU1FxTGM0ZmlSRko4bkUxek90UHZWRFpoSGdQUF92WW5MSUQzM2dwanAxZG1YeXQ3TVlvUlNtTUdUcUE0RzM1cDNkWmhncFdTSkVKc0U1Rm1DNklGSWxnTnhmXzVzY2dDcWgzRmRHUW53?oc=5"
+    },
+    {
+     "title": "bloomingbit – StageFive, Solana Foundation Team Up on Web3 Telecom Services, Pursue Stablecoin Payments - bloomingbit",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByTWpVWmZUN0puMTJOU09CRXdWWTJyRGZSZ3ZfR01Zc1NUM0h4U2J0X1J6bWhBVVUxb0xsaS1ZMU9FQWlUMzJtM2p5YmRyYmhVSVNYYQ?oc=5"
+    },
+    {
+     "title": "Crypto Briefing – Solana Foundation partners with Stage Five for stablecoin payments, Web3 plans - Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObWotWDJmdUFnWGhPMGJfeDNKNjBRXzlVSlpVcDgyV0Q2TUpmUWpDNUtFZDhnSEdSa0wzVFhNcnR6VndOS19ma1N0LXNubGIzUmVteldIYVlNeEFYUnI4MzNuYVYwa2t4Q1RiYW4xOUhEWXVrOU1MWVIxMXVETXhfeURNMFlyQjA4Z3NIZFhnMWVjWFhfN1dkMzZtNEhhbDBBZkNOTnBrLVc?oc=5"
+    }
+   ],
+   "confidence": "jeden zdroj (titulky čtyř médií, článek neotevřen)"
+  },
   {
    "kind": "risk",
    "coin": "ONDO",
    "name": "Ondo Finance – spor o vedení a dědictví",
    "date": null,
-   "title": "ONDO −20 až −23 % za 24 h (21.–22. 12.) po rozhodnutí soudu v Delaware: prezident Ian De Bode „platně nepřevzal“ funkci CEO",
-   "detail": "Soud (18. 12.) dal v části sporů za pravdu vdově po zakladateli Nathanu Allmanovi (zemřel v květnu). Dědictví oceněno na 1,1 mld. $ (při ONDO ≈ 0,44 $), daň z dědictví může přesáhnout 500 M$ se splatností v únoru 2027 – možný prodej ONDO, ale potvrzení prodeje není. Soud o porušení povinností koncem ledna. Spolu s cliffem 18. 1. (viz unlock ONDO) dva tlaky na nabídku.",
+   "title": "ONDO 21.–22. 12. −16 až −23 % po rozhodnutí soudu v Delaware: Kathleen Allman (matka zesnulého zakladatele) se platně jmenovala CEO a sestavila board",
+   "detail": "Oprava proti 22. 12.: Kathleen Allman je matka zakladatele Nathana Allmana (zemřel v květnu), ne vdova. Soud (18. 12.): pozůstalost přes ni ovládá většinu hlasů; Ian De Bode zůstává úřadujícím CEO podle příkazu ze 3. 9. (prozatímní tříčlenný board). Soud o zbylých nárocích v lednu; daň z dědictví může přesáhnout 500 M$ se splatností v únoru 2027 – možný prodej ONDO, potvrzení prodeje není. Firma: „podnikání pokračuje běžně“. Spolu s cliffem 18. 1. dva tlaky na nabídku.",
    "size_pct": null,
    "size_usd": null,
    "impact": "bear",
-   "priced_in": "ONDO ≈ 0,156–0,157 $, objem 24 h ≈ 232–263 M$, OI perpů ≈ 178 M$, likvidace ≈ 4,4 M$ (hlavně longy); −73 % od zářijového maxima. CoinGecko trending #1 (scout.py), CoinCodex: největší ztráta dne −19,8 %.",
+   "priced_in": "22. 12. 10:00 UTC 0,1814 $ (−16 % za 24 h, Cointelegraph); 23. 12. ≈ 0,156 $, CoinGecko trending #2 (+8 % za 24 h, scout.py). −73 % od zářijového maxima.",
    "sources": [
+    {
+     "title": "Cointelegraph – Ondo founder's mother wins battle for control",
+     "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control"
+    },
     {
      "title": "PrimeXBT – ONDO falls below $0.16 after Delaware court ruling",
      "url": "https://primexbt.com/news/ondo-falls-below-0-16-after-delaware-court-ruling-in-ondo-finance-leadership-dis/"
@@ -20,13 +128,9 @@
     {
      "title": "The Crypto Times – Ondo price drops 23% in 24 hours",
      "url": "https://www.cryptotimes.io/2026/12/21/ondo-price-drops-23-in-24-hours-as-trading-volume-reaches-232-million/"
-    },
-    {
-     "title": "CoinCodex – Daily market update Dec 22, 2026",
-     "url": "https://coincodex.com/article/97322/daily-market-update-for-december-22-2026/"
     }
    ],
-   "confidence": "ověřeno (tři zdroje; příčinu poklesu žádný nepotvrzuje jako jedinou)"
+   "confidence": "ověřeno (tři zdroje)"
   },
   {
    "kind": "buzz",
@@ -75,29 +179,6 @@
    "confidence": "ověřeno (dva zdroje)"
   },
   {
-   "kind": "airdrop",
-   "coin": "GEN",
-   "name": "GenLayer",
-   "date": null,
-   "title": "GEN +20 % (intradenně +44 %) po airdropové kampani a přesunu Collective Memory na GenLayer; v CoinGecko trending #3",
-   "detail": "Listing GEN/KRW na Bithumbu 17. 12. (06:00 UTC). V oběhu jen ≈ 16 % supply (673 mil. GEN), FDV ≈ 167 M$ – zbytek přijde postupně (vesting airdropu a dalších alokací).",
-   "size_pct": null,
-   "size_usd": null,
-   "impact": "unclear",
-   "priced_in": "GEN ≈ 0,035 $ (+20,5 %, KuCoin 22. 12.); scout.py: +33 % za 24 h, rank 621. Malá mince, vysoká volatilita.",
-   "sources": [
-    {
-     "title": "KuCoin – Crypto Daily Market Report Dec 22, 2026",
-     "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-22-2026"
-    },
-    {
-     "title": "CoinGabbar – GenLayer price prediction after Bithumb listing",
-     "url": "https://www.coingabbar.com/en/genlayer-price-prediction"
-    }
-   ],
-   "confidence": "ověřeno (dva zdroje)"
-  },
-  {
    "kind": "unlock",
    "coin": "SOSO",
    "name": "SoSoValue",
@@ -129,8 +210,8 @@
    "coin": "SENT",
    "name": "Sentient",
    "date": "2027-01-22",
-   "title": "22. 12. unlock 318,4 mil. SENT (≈ 4,4 % oběžné, ≈ 8 M$, komunita); 22. 1. 2027 větší tranše 512,5 mil. (≈ 7,1 % oběžné, ≈ 12,8 M$) – 20 % insideři, 17 % investoři",
-   "detail": "Podle Tokenomics.com; měsíčně stejné tranše i 22. 2. a 22. 3. 2027. % oběžné je výpočet (oběh 7,24 mld.). Lednová tranše je den za 30denním oknem, zapsána kvůli podílu insiderů.",
+   "title": "Unlock 512,5 mil. SENT (≈ 7,1 % oběžné, ≈ 12,8 M$) 22. 1. 2027 – 20 % insideři, 17 % investoři",
+   "detail": "Podle Tokenomics.com; prosincová tranše 22. 12. (318,4 mil., komunita) proběhla. Měsíčně stejné tranše i 22. 2. a 22. 3. 2027. % oběžné je výpočet (oběh 7,24 mld.).",
    "size_pct": 7.1,
    "size_usd": 12800000,
    "impact": "bear",
@@ -139,13 +220,9 @@
     {
      "title": "Tokenomics.com – Sentient unlocks",
      "url": "https://app.tokenomics.com/tokenomics/sentient/unlocks"
-    },
-    {
-     "title": "KuCoin – Crypto Daily Market Report Dec 22, 2026",
-     "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-22-2026"
     }
    ],
-   "confidence": "ověřeno (22. 12. dva zdroje, leden jeden)"
+   "confidence": "jeden zdroj"
   },
   {
    "kind": "unlock",
@@ -185,9 +262,13 @@
     {
      "title": "MrNasDog – Token unlocks January 2027",
      "url": "https://mrnasdog.com/token-unlocks/january-2027"
+    },
+    {
+     "title": "MrNasDog – Token unlocks, next 90 days",
+     "url": "https://mrnasdog.com/token-unlocks"
     }
    ],
-   "confidence": "jeden zdroj"
+   "confidence": "jeden tracker (MrNasDog, dvě stránky)"
   },
   {
    "kind": "unlock",
@@ -213,27 +294,31 @@
    "coin": "BTC",
    "name": "Makro: PCE a riziko lednového zvýšení sazeb",
    "date": "2026-12-23",
-   "title": "23. 12. PCE za listopad; CME FedWatch 85 % na +25 bb v lednu, 10letý výnos ≈ 5 %, Hormuz: zasažena dvě plavidla (21. 12.)",
-   "detail": "Fed zvedl 9. 12. na 4,00–4,25 % (druhé zvýšení 2026). Ropa Brent ≈ 90 $ po útocích v Hormuzském průlivu a na saúdský přístav Jizan; IRGC hrozí narušit americkou blokádu íránských přístavů. 24. 12. žádosti o podporu v nezaměstnanosti.",
+   "title": "Dnes 13:30 UTC PCE za listopad (konsenzus jádro ≈ 0,2 % m/m, 3,3–3,4 % r/r); 25. 12. vánoční expirace opcí BTC (max pain 64–66 tis. $)",
+   "detail": "Fed zvedl 9. 12. na 4,00–4,25 % (12:0), projekce ≥ 2 další zvýšení v 2027, další rozhodnutí koncem ledna. Opce (Reuters přes CoinLive) cenily 74–81 % šanci BTC pod 50 tis. $ k expiraci 25. 12.; 41 % OI opcí BTC na Coinbase expiruje 25. 12. Brent ≈ 90 $ po útocích v Hormuzu (21. 12.). 24. 12. žádosti o podporu v nezaměstnanosti.",
    "size_pct": null,
    "size_usd": null,
    "impact": "bear",
-   "priced_in": "BTC ≈ 44,7–45 tis. $, v prosinci −24 %, za rok ≈ −50 %; Fear & Greed 12 (extrémní strach); 21. 12. likvidace ≈ 270 M$ (80 % BTC longy). Strategy přikoupila 1 500 BTC (14.–20. 12.).",
+   "priced_in": "BTC 21. 12. ≈ 46,4 tis. $, 22.–23. 12. odraz na 47,1–48,5 tis. $ (krátce 49 tis.); v prosinci od 59,5 tis. $ do minima 40,9 tis. (5. 12.). Fear & Greed 12 (Tokenomist, týden 14.–20. 12.).",
    "sources": [
     {
-     "title": "FXStreet – Crypto Today: Bitcoin, Ethereum and XRP lose ground",
-     "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-and-xrp-lose-ground-amid-extended-range-trading-202612220948"
+     "title": "CoinLive via Longbridge – November PCE lands Wednesday",
+     "url": "https://longbridge.com/news/309325426"
+    },
+    {
+     "title": "Crypto Briefing – 41 % of Bitcoin options OI expires Dec 25",
+     "url": "https://cryptobriefing.com/coinbase-bitcoin-options-december-25-expiry/"
+    },
+    {
+     "title": "CoinStats – Christmas options expiry holds $9.84B and $64,000 max pain (titulek)",
+     "url": "https://coinstats.app/news/5bb30f7b5ebf91f4d1c1bbc21cead1e1ded51e5e6bfd6bdf57c28a6c4f42ba64_Bitcoins-Christmas-Options-Expiry-Holds-984-Billion-and-a-64000-Max-Pain/"
     },
     {
      "title": "FX Leaders – Bitcoin slips below $45,000 as ETF outflows and geopolitical risks weigh",
      "url": "https://www.fxleaders.com/news/2026/12/22/bitcoin-slips-below-45000-as-etf-outflows-and-geopolitical-risks-weigh-on-year-end-sentiment/"
-    },
-    {
-     "title": "KuCoin – Crypto Daily Market Report Dec 22, 2026",
-     "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-22-2026"
     }
    ],
-   "confidence": "ověřeno (tři zdroje)"
+   "confidence": "ověřeno (konsenzus PCE a max pain z jednoho zdroje každý)"
   },
   {
    "kind": "upgrade",
@@ -452,7 +537,7 @@
    "name": "Pieverse",
    "date": "2027-01-14",
    "title": "Velký měsíční unlock 36,19 mil. PIEVERSE (≈ 146 M$, 8,96 % uvolněné supply, ≈ 13 % oběžné) pro nadaci, investory, tým a komunitu",
-   "detail": "Třetí měsíční tranše po konci ročního zámku týmu a investorů (14. 11.); stejná tranše každý měsíc do srpna 2027 (Tokenomist). Prosincová tranše 14. 12. měla ≈ 165 M$; investoři a tým ≈ 46 % tranše. Oběh podle Tokenomist 274,75 mil. (uvolněno 403,8 mil. z 1 mld.).",
+   "detail": "Třetí měsíční tranše po konci ročního zámku týmu a investorů (14. 11.); stejná tranše každý měsíc do srpna 2027 (Tokenomist). Prosincová tranše 14. 12. měla ≈ 165 M$; investoři a tým ≈ 46 % tranše. Oběh podle Tokenomist 274,75 mil. (uvolněno 403,8 mil. z 1 mld.). ROZPOR: MrNasDog (22. 12.) uvádí jen 16,7 mil. PIEVERSE (6,07 %, ≈ 63 M$) pro tým a investory – zřejmě jen část tranše; Tokenomist 36,19 mil. Velikost podle obou ≥ 50 M$ → velký.",
    "size_pct": 8.96,
    "size_usd": 145840000,
    "impact": "bear",
@@ -469,9 +554,13 @@
     {
      "title": "TechFlow – This week Pieverse, CRO, ZRO unlocks",
      "url": "https://www.techflowpost.com/en-US/newsletter/149634/this-week-pieverse-cro-zro-token-unlocks-269m"
+    },
+    {
+     "title": "MrNasDog – Token unlocks January 2027",
+     "url": "https://mrnasdog.com/token-unlocks/january-2027"
     }
    ],
-   "confidence": "ověřeno"
+   "confidence": "ověřeno (datum); velikost se mezi kalendáři liší"
   },
   {
    "kind": "unlock",
@@ -479,7 +568,7 @@
    "name": "Starknet",
    "date": "2027-01-15",
    "title": "Měsíční unlock 127 mil. STRK (1,27 % celkové supply; prosincová tranše = 3,15 % oběžné, ≈ 4,9 M$)",
-   "detail": "Pevná měsíční tranše 15. dne (CoinGabbar 2027, Tokenomist přes TechFlow pro 15. 12.). Unlock ≥ 2 % oběžné → velký.",
+   "detail": "Pevná měsíční tranše 15. dne (CoinGabbar 2027, Tokenomist přes TechFlow pro 15. 12.). Unlock ≥ 2 % oběžné → velký. MrNasDog: 127 mil. = 1,61 % supply, ≈ 6,1 M$ (přispěvatelé a investoři).",
    "size_pct": 3.15,
    "size_usd": 4920000,
    "impact": "bear",
@@ -492,6 +581,10 @@
     {
      "title": "TechFlow – unlocks 14.–21. 12. (Tokenomist)",
      "url": "https://www.techflowpost.com/en-US/newsletter/149634/this-week-pieverse-cro-zro-token-unlocks-269m"
+    },
+    {
+     "title": "MrNasDog – Token unlocks January 2027",
+     "url": "https://mrnasdog.com/token-unlocks/january-2027"
     }
    ],
    "confidence": "ověřeno"
@@ -1048,41 +1141,6 @@
    "confidence": "ověřeno"
   },
   {
-   "kind": "buzz",
-   "coin": "BTC",
-   "name": "Kvantová hrozba – hlavní téma týdne",
-   "date": null,
-   "title": "Kvantové vyprávění dál hýbe trhem: 83 firem (Coinbase, Ripple, a16z…) se 9. 12. zavázalo k postkvantovým plánům",
-   "detail": "Společný dopis vedený Blockchain Association. Tokenomist spojuje výprodej s varováním NSA/CISA/Bílého domu z 2. 12. (AI odhalila slabiny části používané kryptografie); CMC Fear & Greed na rekordním minimu 2. Navazující témata 10.–11. 12.: Upbit přesouvá BTC do nových cold walletů, varování na starší Ledgery s Taproot klíči, probuzená velryba z roku 2011 (28 M$). Mince s kvantovým příběhem (ZEC, STRK, ALGO) dříve rostly proti trhu. Nově: Galaxy Research – stará Bitcoin aplikace Ledgeru (opraveno ve 2.6.0) umožnila rekonstruovat Taproot klíče; 22 vykradených adres (1,1 BTC, 1.–10. 12.), 1 211 BTC potenciálně ohroženo; Ledger nepotvrdil (The Crypto Desk). Coinbase přesouvá úschovu na jednorázové klíče (viz položka Coinbase). KuCoin 11. 12.: QRL a ALGO +4–5 % na kvantovém příběhu.",
-   "size_pct": null,
-   "size_usd": null,
-   "impact": "unclear",
-   "priced_in": "BTC 9 týdnů v řadě dolů, 7 dní −10 % (scout.py); zmínky BTC 0,6× průměru – téma už není nové.",
-   "sources": [
-    {
-     "title": "The Block – Coinbase, Ripple and 81 crypto firms commit to post-quantum security",
-     "url": "https://theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800"
-    },
-    {
-     "title": "Decrypt – 83 crypto firms pledging post-quantum roadmaps",
-     "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps?amp=1"
-    },
-    {
-     "title": "Tokenomist – Weekly unlock digest 7.–13. 12. 2026",
-     "url": "https://tokenomist.ai/research/weekly-unlock-digest-dec-7-13-2026-bitcoin-breaks-below-45k-2"
-    },
-    {
-     "title": "The Crypto Desk – Friday, 11 December 2026",
-     "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-friday-11-december"
-    },
-    {
-     "title": "KuCoin – Crypto daily market report 11. 12. 2026",
-     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026"
-    }
-   ],
-   "confidence": "ověřeno"
-  },
-  {
    "kind": "unlock",
    "coin": "SAHARA",
    "name": "Sahara AI",
@@ -1254,29 +1312,6 @@
     }
    ],
    "confidence": "jeden zdroj"
-  },
-  {
-   "kind": "risk",
-   "coin": null,
-   "name": "Hylo (Solana) – exploit hyUSD",
-   "date": null,
-   "title": "Exploit Hylo 11. 12.: spáleno 9,86 mil. hyUSD z Earn Poolu, útočník ≈ 5,19 M$; nabídnuta 10% bounty",
-   "detail": "Solana DeFi protokol. Metodu útoku ani depeg hyUSD zdroj neuvádí.",
-   "size_pct": null,
-   "size_usd": 5190000,
-   "impact": "bear",
-   "priced_in": "nevím",
-   "sources": [
-    {
-     "title": "Coinspectator – Hylo offers 10 % bounty after exploit",
-     "url": "https://coinspectator.com/cryptonews/2026/12/12/hylo-offers-10-bounty-after-exploit-burns-9-86m-hyusd/"
-    },
-    {
-     "title": "KuCoin – Hylo offers 10 % bounty after 9.86M hyUSD exploit",
-     "url": "https://www.kucoin.com/news/flash/hylo-offers-10-bounty-after-9-86m-hyusd-exploit"
-    }
-   ],
-   "confidence": "ověřeno"
   },
   {
    "kind": "unlock",
@@ -1518,25 +1553,6 @@
    "confidence": "ověřeno"
   },
   {
-   "kind": "upgrade",
-   "coin": "XRP",
-   "name": "XRP Ledger – kvantově odolné podpisy",
-   "date": null,
-   "title": "Test na AlphaNetu: 6 validátorů vyměnilo klíče za provozu; živá síť beze změny",
-   "detail": "Návrh (rippled PR #8825) je neschválený koncept a metoda podpisu není vybraná; Ripple má kvantovou obranu jako prioritu 2027. Změřeno scout.py: XRP 5 zmínek, 3,2× nad průměrem.",
-   "size_pct": null,
-   "size_usd": null,
-   "impact": "neutral",
-   "priced_in": "XRP +8,0 % za 24 h, méně než BTC (+10,4 %).",
-   "sources": [
-    {
-     "title": "CoinDesk – XRP Ledger tests quantum-safe security",
-     "url": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network"
-    }
-   ],
-   "confidence": "jeden zdroj"
-  },
-  {
    "kind": "unlock",
    "coin": "XPL",
    "name": "Plasma",
@@ -1572,10 +1588,10 @@
    "coin": "LIT",
    "name": "Lighter",
    "date": "2026-12-27",
-   "title": "Konec ročního zámku týmu a investorů (500 mil. LIT = 50 % supply); ne naráz, lineárně 3 roky",
-   "detail": "Podle Tokenomist (červenec 2026) ≈ 3,2 mil. LIT týdně. Jiné kalendáře uvádějí 13,5–17,4 mil. v prosinci. V oběhu 25 % (scout.py).",
-   "size_pct": null,
-   "size_usd": null,
+   "title": "Konec ročního zámku týmu a investorů 27. 12. (500 mil. LIT = 50 % supply), postupně; MrNasDog: 30. 12. tranše 13,9 mil. LIT (5,56 %, ≈ 31 M$)",
+   "detail": "Tokenomist (červenec 2026): lineárně 3 roky, ≈ 3,2 mil. LIT týdně. MrNasDog (22. 12.): 30. 12. 13,9 mil. (5,56 %, ≈ 31,4 M$) a 30. 1. 2027 stejně – tým a investoři. Jiné kalendáře 13,5–17,4 mil. v prosinci. V oběhu 25 % (scout.py). Unlock ≥ 2 % → velký.",
+   "size_pct": 5.56,
+   "size_usd": 31400000,
    "impact": "bear",
    "priced_in": "LIT CoinGecko trending #6, +8,7 % za 24 h na 2,15 $ (scout.py, 16. 12.); 11. 12. pod 2 $ (−22 % za týden) i přes zpětné odkupy 20,65 mil. LIT od TGE (BitcoinWorld).",
    "sources": [
@@ -1590,9 +1606,13 @@
     {
      "title": "BitcoinWorld – Lighter LIT buyback, token below $2",
      "url": "https://bitcoinworld.co.in/lighter-lit-buyback-token-below-2/"
+    },
+    {
+     "title": "MrNasDog – Token unlocks, next 90 days",
+     "url": "https://mrnasdog.com/token-unlocks"
     }
    ],
-   "confidence": "ověřeno (datum)"
+   "confidence": "ověřeno (datum konce zámku); velikost tranše se liší"
   },
   {
    "kind": "risk",
@@ -1676,8 +1696,8 @@
    "coin": null,
    "name": "Variational (VAR)",
    "date": null,
-   "title": "TGE plánováno na Q4 2026, genesis airdrop 32 % supply plně odemčený při startu",
-   "detail": "Perp DEX. Registrace běží 1. 12.–27. 2. 2027 (00:00 UTC); kdo podepíše před prvním termínem (zatím neurčen), dostane tokeny při TGE. Datum TGE není. 50 % tým a investoři se zámkem 12 měsíců. Pozor na falešné registrační stránky. Tokenomist (digest 7.–13. 12.): datum TGE Variational (VAR) stále není, registrace do 27. 2. 2027; tým a investoři (50 %) zamčeni 12 měsíců, pak vesting ≥ 3 roky.",
+   "title": "Variational (VAR): datum TGE stále neoznámeno; genesis airdrop 32 % supply plně odemčený při startu, registrace do 27. 2. 2027",
+   "detail": "Perp DEX (Series B 110 M$ při valuaci 1,5 mld. $, Bain Capital Crypto). Kdo podepíše podmínky před prvním termínem (zatím neurčen), dostane tokeny při TGE. 18 % ekosystém, 50 % tým a investoři se zámkem 12 měsíců, pak vesting ≥ 3 roky. Pozor na falešné registrační stránky.",
    "size_pct": null,
    "size_usd": null,
    "impact": "unclear",
@@ -1727,7 +1747,7 @@
    "name": "Sui",
    "date": "2027-01-01",
    "title": "Unlock ≈ 13,65 mil. SUI (≈ 0,33 % oběhu) – rané přispěvatele a stake subsidies",
-   "detail": "7,15 mil. rané přispěvatele + 6,50 mil. stake subsidies; % je můj výpočet z oběhu 4,16 mld. SUI. Při ≈ 0,567 $ ≈ 7,7 M$. Malý, rutinní.",
+   "detail": "7,15 mil. rané přispěvatele + 6,50 mil. stake subsidies; % je můj výpočet z oběhu 4,16 mld. SUI. Při ≈ 0,567 $ ≈ 7,7 M$. Malý, rutinní. MrNasDog: 12,8 mil. SUI (0,31 %, ≈ 7 M$) – rané přispěvatele, Community Reserve, Mysten Labs.",
    "size_pct": 0.33,
    "size_usd": null,
    "impact": "neutral",
@@ -1736,9 +1756,13 @@
     {
      "title": "Coinranking – SUI December vesting unlock",
      "url": "https://coinranking.com/news/suis-december-vesting-unlock-releases-about-14-million-sui"
+    },
+    {
+     "title": "MrNasDog – Token unlocks January 2027",
+     "url": "https://mrnasdog.com/token-unlocks/january-2027"
     }
    ],
-   "confidence": "jeden zdroj"
+   "confidence": "dva zdroje (částka se mírně liší)"
   }
  ],
  "watch": [
@@ -1758,7 +1782,7 @@
    "cg_id": "ondo-finance",
    "kind": "unlock",
    "thesis": "short-watch",
-   "why": "roční cliff 1,71–1,94 mld. ONDO (35–36 %, ≈ 270–390 M$) 18. 1. 2027 (Tokenomist, CoinMarketCal, MrNasDog); navíc 18. 12. soud v Delaware o vedení firmy a možný prodej kvůli dani z dědictví (> 500 M$, únor 2027) – ONDO 21. 12. −23 %",
+   "why": "roční cliff 1,71–1,94 mld. ONDO (35–36 %, ≈ 270–390 M$) 18. 1. 2027 (Tokenomist, CoinMarketCal, MrNasDog); navíc 18. 12. soud v Delaware: matka zakladatele platně CEO, a možný prodej kvůli dani z dědictví (> 500 M$, únor 2027) – ONDO 21. 12. −23 %",
    "confirm": "ONDO slabší než BTC do 25. 1. 2027",
    "invalidate": "cliff odložen/přeplánován nebo ONDO roste proti BTC do 25. 1.",
    "until": "2027-01-25",
@@ -1811,7 +1835,7 @@
    "cg_id": "lighter",
    "kind": "unlock",
    "thesis": "short-watch",
-   "why": "konec ročního zámku týmu a investorů 27. 12. (500 mil. LIT), pak lineárně ≈ 3,2 mil. LIT týdně (Tokenomist); 16. 12. trending +8,7 %",
+   "why": "konec ročního zámku týmu a investorů 27. 12. (500 mil. LIT); MrNasDog: tranše 13,9 mil. LIT (5,56 %, ≈ 31 M$) 30. 12., Tokenomist lineárně ≈ 3,2 mil./týden",
    "confirm": "LIT slabší než BTC v týdnu po 27. 12.",
    "invalidate": "vesting odložen nebo LIT roste proti BTC do 3. 1. 2027",
    "until": "2027-01-03",
@@ -1822,7 +1846,7 @@
    "cg_id": "pieverse",
    "kind": "unlock",
    "thesis": "short-watch",
-   "why": "měsíční tranše 36,19 mil. PIEVERSE (≈ 146 M$, ≈ 13 % oběžné) 14. 1. 2027 po růstu ≈ 4× od začátku prosince (Tokenomist)",
+   "why": "měsíční tranše 14. 1. 2027: Tokenomist 36,19 mil. (≈ 146 M$, ≈ 13 % oběžné), MrNasDog 16,7 mil. (≈ 63 M$, tým a investoři) – v obou případech ≥ 50 M$; po růstu ≈ 4× od začátku prosince",
    "confirm": "PIEVERSE slabší než BTC v týdnu kolem 14. 1.",
    "invalidate": "tranše odložena nebo PIEVERSE roste proti BTC do 21. 1. 2027",
    "until": "2027-01-21",
@@ -1953,11 +1977,47 @@
  ],
  "premarket": [
   {
+   "asset": "DeepSeek",
+   "type": "ipo",
+   "venue": "LBank DEEPSEEKUSDT (+ Polymarket Perps, MEXC; Bybit DEEPSEEKUSDT od 22. 12.)",
+   "url": "https://defillama.com/pre-ipo/deepseek",
+   "quote": 289.29,
+   "unit": "USD za kontrakt = implikovaná valuace v mld. USD (cena × 1 mld. odhadovaných akcií / 1 mld.)",
+   "spec_checked": true,
+   "settlement": "Bybit: kontrakt ≈ 1/1 000 000 000 odhadované tržní kapitalizace; po S-1 může proběhnout rebase na 1 kontrakt = 1 akcie, po IPO převod na standardní TradFi perp; při zrušení IPO delisting nebo vypořádání za cenu určenou Bybitem. Funding pevně 0,005 %/8 h, páka max. 10×.",
+   "reference": {
+    "kind": "last_round",
+    "value": 90.0,
+    "unit": "mld. USD valuace (soukromé kolo, říjen 2026)",
+    "date": "2026-10-01",
+    "source": "https://www.vtmarkets.com/live-updates/deepseek-ipo-talk-fuels-pre-listing-price-discovery-as-crypto-derivatives-imply-250bn-valuation/"
+   },
+   "premium_pct": 221.4,
+   "status": "před listingem",
+   "event_date": null,
+   "outcome": null,
+   "risks": "Reference sporná: DefiLlama uvádí poslední kolo 16. 6. 2026 (7,4 mld. $ při 50 mld. $), VT Markets říjnové kolo > 90 mld. $ (přesné datum neznám, v referenci 1. 10. jen pro měsíc). Proti cílové valuaci IPO ≈ 250 mld. $ (Reuters přes VT Markets) je prémie ≈ +16 %. Přihláška na STAR Market do 6. 2. 2027, listing kolem poloviny 2027 – dlouhá doba držení s fundingem. Ceny DefiLlama 23. 12. 07:56 UTC: LBank 289,29, Polymarket 289,25, MEXC 295,03; objem 24 h LBank 5,5 M$, Polymarket ≈ 0,11 M$. Počet akcií 1 mld. je odhad burzy. Bybit uvádí, že není spojen s DeepSeek.",
+   "sources": [
+    {
+     "title": "DefiLlama – DeepSeek pre-IPO",
+     "url": "https://defillama.com/pre-ipo/deepseek"
+    },
+    {
+     "title": "Bybit – Listing of DEEPSEEKUSDT pre-IPO TradFi perpetual (22. 12. 2026)",
+     "url": "https://announcements.bybit.com/en/article/new-listing-listing-of-deepseekusdt-on-bybit-pre-ipo-tradfi-perpetual-on-dec-22-2026-11-00am-utc--art1d55ef2b95b0/"
+    },
+    {
+     "title": "VT Markets – DeepSeek IPO talk, crypto derivatives imply $250bn",
+     "url": "https://www.vtmarkets.com/live-updates/deepseek-ipo-talk-fuels-pre-listing-price-discovery-as-crypto-derivatives-imply-250bn-valuation/"
+    }
+   ]
+  },
+  {
    "asset": "Anduril",
    "type": "ipo",
    "venue": "Polymarket Perps (pre-IPO perp)",
    "url": "https://defillama.com/pre-ipo/anduril",
-   "quote": 130.28,
+   "quote": 129.96,
    "unit": "mld. USD plně zředěné valuace (1 $ = 1 mld. $), ne cena akcie",
    "spec_checked": true,
    "settlement": "V hotovosti, bez expirace a bez akcií; páka až 3× (Crypto Briefing, 9. 12.)",
@@ -1968,11 +2028,11 @@
     "date": "2026-05-13",
     "source": "https://defillama.com/pre-ipo/anduril"
    },
-   "premium_pct": 113.6,
+   "premium_pct": 113.0,
    "status": "před listingem",
    "event_date": null,
    "outcome": null,
-   "risks": "Kolo je 7 měsíců staré. Business Insider (17. 12., přes 24/7 Wall St.): nové kolo v Q1 2027 při valuaci 105–120 mld. $ (neuzavřeno, firma: „spekulace“) – proti 105 mld. jen ≈ +24 %. Ceny mezi trhy se liší (DefiLlama 21. 12.): Gate 106,26, PreStocks SPV ≈ 109,33 mld. $. Nízká likvidita (dříve objem 24 h ≈ 61 tis. $). U reference nevím pre/post-money. Termín IPO nevím.",
+   "risks": "DefiLlama 22. 12. 14:56 UTC: Polymarket 129,96, Gate 108,88, PreStocks SPV ≈ 110,97 mld. $; objem 24 h na Polymarketu jen ≈ 17,6 tis. $, OI ≈ 46 tis. $, funding +5,5 % p. a. Kolo je 7 měsíců staré; nové kolo v Q1 2027 při 105–120 mld. $ (neuzavřeno) – proti 105 mld. ≈ +24 %. Pre/post-money nevím. Termín IPO nevím.",
    "sources": [
     {
      "title": "DefiLlama – Anduril pre-IPO",
@@ -2209,7 +2269,7 @@
     "note": "Perps večer před IPO 162–180 $ za akcii (≈ +20 až +33 % nad IPO 135 $, Yahoo Finance/Barchart); akcie 1. den +19 % (Morningstar). Závěr 4. 12.: 132,01 $ – pod IPO i pod kotací perpů. Poslední 180denní lock-up skončil po závěru 8. 12.: až 797,6 mil. akcií (≈ 105 mld. $) volných od 9. 12. Po konci lock-upu: xyz:SPCX (trade.xyz, převedený na listovanou akcii) mark 144,05 $ k 14. 12. (Castle Labs) – ≈ +6,7 % nad IPO, pod kotací pre-IPO perpů.",
     "source": "https://www.blockscholes.com/institutional-research/how-on-chain-markets-have-priced-recent-ipos"
    },
-   "risks": "Rozpory zdrojů v kotacích, neověřená jednotka, tenká likvidita; konec lock-upu 8. 12. (až 797,6 mil. akcií, alternativa prospektu 328,4 mil.).",
+   "risks": "Rozpory zdrojů v kotacích, neověřená jednotka, tenká likvidita; konec lock-upu 8. 12. (až 797,6 mil. akcií, alternativa prospektu 328,4 mil.). Binance 23. 12. (17:50 pekingského času) spouští USDC perp SPCXUSDC (TechFlow podle oznámení Binance) – další místo pro obchod listované akcie.",
    "sources": [
     {
      "title": "KuCoin – SpaceX $135 IPO price sparks 30 % premium on Hyperliquid futures",
@@ -2238,6 +2298,10 @@
     {
      "title": "Castle Labs – Pre-IPO perps onchain (14. 12.)",
      "url": "https://castlelabs.io/research/pre-ipo-markets"
+    },
+    {
+     "title": "TechFlow – Binance lists INTC, MU, NVDA, SKHY, SPCX, KORU USDC perps",
+     "url": "https://techflowpost.com/en-US/newsletter/150676/binance-intcusdc-muusdc-nvdausdc-skhyusdc-spcxusdc-koruusdc"
     }
    ]
   },
@@ -2246,7 +2310,7 @@
    "type": "ipo",
    "venue": "Hyperliquid – Entropy io:OAI (HIP-3)",
    "url": "https://castlelabs.io/research/pre-ipo-markets",
-   "quote": 1452.2,
+   "quote": 1500.8,
    "unit": "mld. USD plně zředěné valuace (1 175 = 1,175 bil. $), ne cena akcie",
    "spec_checked": true,
    "settlement": "V hotovosti, bez akcií. Po IPO dál ve valuaci (cena akcie × pevný počet akcií / 1 mld.); bez IPO do 2. 9. 2028 vypořádání na průměr mark ceny (6 měsíců, právní text uvádí 30 dní).",
@@ -2257,11 +2321,11 @@
     "date": "2026-11-06",
     "source": "https://pulse2.com/openai-reportedly-raises-11-billion-at-1-25-trillion-valuation-as-funding-round-targets-20-billion"
    },
-   "premium_pct": 16.2,
+   "premium_pct": 20.1,
    "status": "před listingem",
    "event_date": null,
    "outcome": null,
-   "risks": "Castle Labs 21. 12.: mark 1 452,2 (≈ 1,45 bil. $), objem 24 h ≈ 0,99 M$, OI ≈ 4,7 M$, funding ≈ +19 % p. a. (drahé držet long), −0,1 % za 24 h; 14. 12. byl mark 1 355,5. IPO cílí na 1. pololetí 2027 (Business Insider 11. 12. přes StockAnalysis), registrační dokumenty nejdřív koncem února. U reference není pre/post-money, prémie orientační. Perp nedává nárok na akcie; Ventuals končí a stáhl trhy.",
+   "risks": "Castle Labs 22. 12.: mark 1 500,8 (≈ 1,50 bil. $), objem 24 h ≈ 3,2 M$, OI ≈ 5,2 M$, funding ≈ +38 % p. a. (drahé držet long; 21. 12. ≈ +19 %); 21. 12. 1 452,2, 14. 12. 1 355,5. IPO cílí na 1. pololetí 2027, registrační dokumenty nejdřív koncem února. U reference není pre/post-money, prémie orientační. Perp nedává nárok na akcie.",
    "sources": [
     {
      "title": "Perpys – OpenAI (OAI) pre-IPO perp, 8. 12.",
@@ -2402,7 +2466,7 @@
    "status": "před listingem",
    "event_date": null,
    "outcome": null,
-   "risks": "nesrovnatelné – jiná jednotka (cena za token vs. valuace firmy); spot a perpy se liší o ≈ 50 %, tokenizovaná tržní kapitalizace jen ≈ 40 M$, syntetické bez akcionářských práv Aktualizace 18. 12.: The Information (přes Stocktwits 16. 12.) – veřejné registrační dokumenty nejdřív koncem února 2027, debut na jaře; kolo 20 mld. $ při valuaci 1,25 bil. $ (Series D); Business Insider: IPO v 1. pololetí 2027. Termín se může posunout.",
+   "risks": "nesrovnatelné – jiná jednotka (cena za token vs. valuace firmy); spot a perpy se liší o ≈ 50 %, tokenizovaná tržní kapitalizace jen ≈ 40 M$, syntetické bez akcionářských práv Aktualizace 18. 12.: The Information (přes Stocktwits 16. 12.) – veřejné registrační dokumenty nejdřív koncem února 2027, debut na jaře; kolo 20 mld. $ při valuaci 1,25 bil. $ (Series D); Business Insider: IPO v 1. pololetí 2027. Termín se může posunout. Castle Labs 22. 12.: Republic PREOPAI 883,04 $ (mcap 25,7 M$), PreStocks OPENAI 1 834 $ (mcap 2,4 M$) – rozdíl ≈ 2× mezi tokeny téže firmy. PreStocks tokeny Anthropic/OpenAI spadly v květnu ≈ 40 % po prohlášení Anthropic o neplatnosti neschválených převodů.",
    "sources": [
     {
      "title": "CoinGecko – OpenAI pre-IPO",
@@ -2415,6 +2479,10 @@
     {
      "title": "StockAnalysis – OpenAI targets 1H 2027 listing",
      "url": "https://stockanalysis.com/news/openai-aims-ipo-first-half-2027"
+    },
+    {
+     "title": "Castle Labs – Pre-IPO markets onchain, December 2026",
+     "url": "https://castlelabs.io/research/pre-ipo-markets"
     }
    ]
   },
@@ -2460,5 +2528,5 @@
    ]
   }
  ],
- "notes": "Běh 22. 12. Smazáno (prošlé): Canton (19. 12.), Bittensor (18. 12.), hlasování Lido (21. 12.), BoJ/ECB (21. 12.), unlock ZRO 20. 12. (nahrazen lednovou tranší) a stažení GLMR/GNS/HEI/MOVR z Binance (22. 12. 03:00 UTC – už proběhlo). Nové: spor o vedení Ondo a pád ONDO −23 % (trending #1), STRK +23 % a zpět −11 %, exploit mostu Gala, GEN po airdropu, makro před PCE (FedWatch 85 % na lednové zvýšení), postkvantové upgrady Aptos/Sei/Hyperliquid, unlocky SOSO, SENT, BLESS, ZRO (20. 1.), KITE (3. 1.), Binance konec sítí 25. 12. Pre-market: OpenAI io:OAI 1 452 (+16 % nad kolem 1,25 bil. $), Anduril Polymarket 130,3 mld. $ (+114 % nad kolem, ≈ +24 % nad chystaným kolem 105 mld.). Watch beze změny (u ONDO doplněn soud). Neověřeno: výsledek hlasování Lido GOOSE-4 (nenašel jsem); rozhodnutí Upbitu o 0G (21.–24. 12.) – zatím nic; LDO unlock 1. 1. 2027 48,9 mil. (5,95 %) podle MrNasDog, ale DefiLlama žádný budoucí unlock neuvádí – nezapsáno; lednový unlock HYPE – DefiLlama nic neplánuje; proč NERVOS (CKB) −18 % a KCS −12 % – zdroj nenalezen; SURPLUS v trending +37 000 % (pravděpodobně nelikvidní, neověřeno); datum GRAM (23. 12. vs. 5. 1.) stále nejasné. Nepodařilo se otevřít (povolení nepřišlo): Cointelegraph – Casa data breach a BitMine 5 % supply ETH. Reddit a X přímo nečteny (scout.py: Reddit HTTPError)."
+ "notes": "Běh 23. 12. Nové: ZEC +18–28 % po poznámkách Anthropic o postkvantové kryptografii Zcash (OI +35–49 %), odraz BTC na 47–48,5 tis. $ (likvidace shortů, bez růstu OI), upgrade Cronos 12. 1. (konec emise, pálení 50 mld. CRO), Solana × Stage Five, pre-IPO DeepSeek (Bybit od 22. 12., LBank 289 = 289 mld. $). Aktualizace: ONDO oprava (Kathleen Allman je matka, ne vdova), makro dnes PCE + expirace opcí 25. 12., LIT tranše 30. 12. (MrNasDog), rozpor velikosti PIEVERSE 14. 1., OpenAI io:OAI 1 500,8 (funding +38 % p. a.), Anduril 129,96. Smazáno: prosincová tranše SENT (proběhla), Hylo exploit (uzavřený incident), test XRP AlphaNet a starší položka „83 firem“ (nahrazena novým kvantovým vyprávěním), GEN (jednorázový pohyb bez novinek). Watch beze změny kandidátů (doplněny LIT a PIEVERSE). Neověřeno: Upbit k 0G (termín 24. 12.) – výsledek zatím nenalezen; COAI a SOSO unlock tento týden – Tokenomist je uvádí mezi top 4, ale bez čísel; LDO 1. 1. 2027 (48,9 mil., 5,95 %) jen MrNasDog, DefiLlama nic – nezapsáno; titulek CoinGabbar „905 M$ HYPE next“ – lednový unlock HYPE jsem nenašel (jen staré články o 6. 1. 2026); proč ALGO +14 %, MON, ATOM – důvod nenalezen; Circle 100 M$ do Variational a Bitmax prodej BTC – jen titulky CoinCodex, nepotvrzeno; exploity Panoptic (≈ 0,4 M$) a EVAA (≈ 1,2 M$, 18.–19. 12.) malé, nezapsány. Neotevřeno: CryptoSlate „319M liquidation cliff“ (povolení nepřišlo), Coindaro ONDO (chyba serveru). Reddit a X přímo nečteny."
 }
