@@ -1,48 +1,48 @@
 {
- "updated": "2026-12-22T13:00:12+00:00",
+ "updated": "2026-12-23T06:44:15+00:00",
  "district": "🔮 Věštírna – Price Prediction Agent",
  "coins": [
   {
    "coin": "ADA",
-   "created": "2026-12-22T06:45:02+00:00",
-   "price": 0.132434,
+   "created": "2026-12-23T06:43:24+00:00",
+   "price": 0.12608901,
    "horizons": {
     "7d": {
      "final": {
-      "up": 0.283,
-      "side": 0.368,
-      "down": 0.349
+      "up": 0.29,
+      "side": 0.37,
+      "down": 0.34
      },
-     "thr_pct": 4.4,
+     "thr_pct": 4.51,
      "layers": {
       "technika": {
-       "up": 0.24,
-       "side": 0.35,
-       "down": 0.41,
+       "up": 0.27,
+       "side": 0.37,
+       "down": 0.36,
        "conf": "střední"
       },
       "traderi": {
-       "up": 0.31,
-       "side": 0.37,
-       "down": 0.32,
+       "up": 0.34,
+       "side": 0.36,
+       "down": 0.3,
        "conf": "nízká"
       },
       "sentiment": {
-       "up": 0.31,
+       "up": 0.3,
        "side": 0.37,
-       "down": 0.32,
+       "down": 0.33,
        "conf": "nízká"
       },
       "makro": {
        "up": 0.28,
-       "side": 0.37,
-       "down": 0.35,
+       "side": 0.38,
+       "down": 0.34,
        "conf": "nízká"
       },
       "geopolitika": {
-       "up": 0.27,
+       "up": 0.28,
        "side": 0.37,
-       "down": 0.36,
+       "down": 0.35,
        "conf": "nízká"
       },
       "onchain": {
@@ -60,35 +60,35 @@
     },
     "30d": {
      "final": {
-      "up": 0.277,
-      "side": 0.324,
-      "down": 0.399
+      "up": 0.28,
+      "side": 0.32,
+      "down": 0.4
      },
-     "thr_pct": 9.33,
+     "thr_pct": 9.55,
      "layers": {
       "technika": {
-       "up": 0.25,
-       "side": 0.32,
-       "down": 0.43,
-       "conf": "střední"
-      },
-      "traderi": {
-       "up": 0.3,
-       "side": 0.33,
-       "down": 0.37,
-       "conf": "nízká"
-      },
-      "sentiment": {
-       "up": 0.3,
-       "side": 0.32,
-       "down": 0.38,
-       "conf": "nízká"
-      },
-      "makro": {
        "up": 0.26,
        "side": 0.32,
        "down": 0.42,
        "conf": "střední"
+      },
+      "traderi": {
+       "up": 0.31,
+       "side": 0.32,
+       "down": 0.37,
+       "conf": "nízká"
+      },
+      "sentiment": {
+       "up": 0.29,
+       "side": 0.32,
+       "down": 0.39,
+       "conf": "nízká"
+      },
+      "makro": {
+       "up": 0.27,
+       "side": 0.33,
+       "down": 0.4,
+       "conf": "nízká"
       },
       "geopolitika": {
        "up": 0.27,
@@ -105,75 +105,75 @@
       "historie": {
        "up": 0.284,
        "side": 0.325,
-       "down": 0.39
+       "down": 0.391
       }
      }
     }
    },
    "scenarios": [
     {
-     "name": "Býčí odraz / short squeeze",
+     "name": "Býčí průraz (short squeeze)",
      "horizon": "30d",
-     "p": 0.27,
-     "low": 0.1448,
-     "high": 0.19,
-     "trigger": "Denní close nad $0,1448 (nad VAH $0,1361 a odporem $0,143); spouštěč měkčí Core PCE 23. 12. nebo uzavírání shortů při záporném fundingu",
-     "invalidation": "Denní close zpět pod $0,130 (POC 7 dní)"
+     "p": 0.28,
+     "low": 0.1381,
+     "high": 0.181,
+     "trigger": "pokračování squeeze z 22. 12. (záporný funding), denní close nad VAH 7d $0.1352 a high minulého týdne $0.1361; mírné Core PCE 23. 12.",
+     "invalidation": "denní close pod $0.1230 (VAL 7d)"
     },
     {
      "name": "Pokračování v pásmu",
      "horizon": "30d",
-     "p": 0.33,
-     "low": 0.1211,
-     "high": 0.1448,
-     "trigger": "Sváteční nízká likvidita, cena osciluje kolem POC $0,130 mezi VAL $0,1214 a VAH $0,1361; čtvrtletní expirace opcí 25. 12. bez směru",
-     "invalidation": "Denní close pod $0,1211 nebo nad $0,1448"
+     "p": 0.32,
+     "low": 0.1151,
+     "high": 0.1381,
+     "trigger": "funding se vrací k nule, svátky s nízkou likviditou, hlasování o treasury (do 9. 1. 2027) bez překvapení",
+     "invalidation": "denní close nad $0.1381 nebo pod $0.1151"
     },
     {
      "name": "Medvědí pokračování",
      "horizon": "30d",
-     "p": 0.33,
-     "low": 0.1,
-     "high": 0.1211,
-     "trigger": "Ztráta VAL $0,1214 a 52týdenního minima $0,1137; jestřábí data (PCE 23. 12.) a FOMC 27. 1. 2027 s naceněným zvýšením sazeb, další odtoky z BTC ETF",
-     "invalidation": "Návrat nad $0,130 a udržení"
+     "p": 0.3,
+     "low": 0.097,
+     "high": 0.1151,
+     "trigger": "ztráta minima minulého týdne $0.1165 a 52t low $0.1137; BTC zpět pod $45k; zamítnutí rozpočtu treasury 9. 1. 2027",
+     "invalidation": "denní close zpět nad $0.1260"
     },
     {
-     "name": "Šok dolů",
+     "name": "Šok",
      "horizon": "30d",
-     "p": 0.07,
-     "low": 0.08,
-     "high": 0.1,
-     "trigger": "Prolomení $0,10 (10. percentil 4týdenního pásma $0,1019) při výprodeji BTC; křehký trh dotahuje špatné zprávy (K +0,49)",
-     "invalidation": "Rychlý návrat nad $0,1137"
+     "p": 0.1,
+     "low": 0.075,
+     "high": 0.097,
+     "trigger": "makro/geopolitický šok (Írán, cla) na křehkém trhu (K +0,61), kaskáda likvidací pod 10. percentilem $0.0966",
+     "invalidation": "rychlý návrat nad $0.1050"
     }
    ],
-   "summary": "ADA v denním i týdenním sestupném trendu, přestřelený strach a záporný funding nevyvažují jestřábí Fed a křehký trh; mírný sklon k poklesu, nejpravděpodobnější je pohyb do strany v pásmu $0,127–0,138.",
-   "consensus": "Mírně medvědí: CoinGlass long/short 0,98 a záporný funding (FXStreet 14. 12. 2026), Hyperliquid funding −10,3 % p.a. (datový list 21. 12.); predikční trh na public.com: dotek $0,14 do 31. 12. ≈ 34–35 %, $0,15 ≈ 17 %, $0,17 ≈ 8 % (bez časového razítka, staženo 22. 12. 2026)."
+   "summary": "ADA je ve všech timeframech v sestupném trendu u 52týdenního minima (3,8 % pásma), proti tomu stojí přeplněné shorty (funding Hyperliquid −26,5 % p.a.) a extrémní strach; celek je blízko historickému základu s mírným převisem poklesu na 30 dní.",
+   "consensus": "Deriváty se přiklánějí k poklesu: funding ADA na Hyperliquid −26,5 % p.a. (24h průměr −24,5 %), datový list 22. 12.; Fear & Greed 12 (alternative.me). Polymarket/Kalshi ani CoinGlass L/S pro ADA nebyly ověřeny."
   },
   {
    "coin": "AVAX",
-   "created": "2026-12-22T06:45:01+00:00",
-   "price": 5.9760251,
+   "created": "2026-12-23T06:43:34+00:00",
+   "price": 5.73031998,
    "horizons": {
     "7d": {
      "final": {
-      "up": 0.28,
-      "side": 0.37,
-      "down": 0.35
+      "up": 0.282,
+      "side": 0.373,
+      "down": 0.345
      },
-     "thr_pct": 4.07,
+     "thr_pct": 4.14,
      "layers": {
       "technika": {
-       "up": 0.23,
-       "side": 0.35,
-       "down": 0.42,
+       "up": 0.25,
+       "side": 0.37,
+       "down": 0.38,
        "conf": "střední"
       },
       "traderi": {
-       "up": 0.3,
+       "up": 0.32,
        "side": 0.37,
-       "down": 0.33,
+       "down": 0.31,
        "conf": "nízká"
       },
       "sentiment": {
@@ -183,15 +183,15 @@
        "conf": "nízká"
       },
       "makro": {
-       "up": 0.29,
+       "up": 0.28,
        "side": 0.37,
-       "down": 0.34,
+       "down": 0.35,
        "conf": "nízká"
       },
       "geopolitika": {
        "up": 0.27,
-       "side": 0.36,
-       "down": 0.37,
+       "side": 0.37,
+       "down": 0.36,
        "conf": "nízká"
       },
       "onchain": {
@@ -201,42 +201,42 @@
        "conf": "nízká"
       },
       "historie": {
-       "up": 0.288,
-       "side": 0.374,
+       "up": 0.287,
+       "side": 0.375,
        "down": 0.338
       }
      }
     },
     "30d": {
      "final": {
-      "up": 0.29,
-      "side": 0.34,
-      "down": 0.37
+      "up": 0.286,
+      "side": 0.333,
+      "down": 0.381
      },
-     "thr_pct": 8.6,
+     "thr_pct": 8.76,
      "layers": {
       "technika": {
        "up": 0.26,
-       "side": 0.34,
-       "down": 0.4,
-       "conf": "nízká"
+       "side": 0.33,
+       "down": 0.41,
+       "conf": "střední"
       },
       "traderi": {
-       "up": 0.3,
-       "side": 0.34,
+       "up": 0.31,
+       "side": 0.33,
        "down": 0.36,
        "conf": "nízká"
       },
       "sentiment": {
        "up": 0.31,
-       "side": 0.34,
-       "down": 0.35,
+       "side": 0.33,
+       "down": 0.36,
        "conf": "nízká"
       },
       "makro": {
-       "up": 0.28,
-       "side": 0.34,
-       "down": 0.38,
+       "up": 0.27,
+       "side": 0.33,
+       "down": 0.4,
        "conf": "nízká"
       },
       "geopolitika": {
@@ -246,15 +246,15 @@
        "conf": "nízká"
       },
       "onchain": {
-       "up": 0.28,
+       "up": 0.27,
        "side": 0.33,
-       "down": 0.39,
+       "down": 0.4,
        "conf": "nízká"
       },
       "historie": {
        "up": 0.293,
        "side": 0.337,
-       "down": 0.37
+       "down": 0.371
       }
      }
     }
@@ -263,90 +263,90 @@
     {
      "name": "Býčí průraz",
      "horizon": "30d",
-     "p": 0.28,
-     "low": 6.49,
-     "high": 8.41,
-     "trigger": "denní close nad $6,21 (maximum minulého týdne) a pak nad $6,49; podpořit by ho mohl mírný PCE 23. 12. nebo oznámení data obchodování REX-Osprey AVAX + Staking ETF (registrace účinná od 18. 12. 2026)",
-     "invalidation": "denní close pod $5,74"
+     "p": 0.27,
+     "low": 6.23,
+     "high": 8.08,
+     "trigger": "denní close nad $6,21 (max. minulého týdne) a $6,23; pokračování short squeeze (funding záporný), mírný Core PCE 23. 12., start obchodování AVAX ETF",
+     "invalidation": "denní close zpět pod $5,73"
     },
     {
      "name": "Pokračování v pásmu",
      "horizon": "30d",
      "p": 0.34,
-     "low": 5.5,
-     "high": 6.49,
-     "trigger": "sváteční tenká likvidita, cena osciluje kolem POC 7d $5,63 a kulatého $6,00",
-     "invalidation": "close nad $6,49 nebo pod $5,50"
+     "low": 5.27,
+     "high": 6.23,
+     "trigger": "sváteční tenká likvidita, kolísání kolem POC 7d $5,61 a $6,00",
+     "invalidation": "close nad $6,23 nebo pod $5,27"
     },
     {
      "name": "Medvědí pokračování",
      "horizon": "30d",
-     "p": 0.29,
-     "low": 4.65,
-     "high": 5.5,
-     "trigger": "ztráta minima minulého týdne $5,44 a VAL $5,46, další odlivy z BTC ETF, horký PCE nebo jestřábí Fed",
-     "invalidation": "denní close zpět nad $5,98"
+     "p": 0.3,
+     "low": 4.45,
+     "high": 5.27,
+     "trigger": "ztráta VAL $5,45 a minima týdne $5,44, horký PCE, odlivy z BTC ETF, růst výnosů nad 5 %",
+     "invalidation": "denní close nad $5,98"
     },
     {
      "name": "Šok",
      "horizon": "30d",
      "p": 0.09,
-     "low": 3.88,
-     "high": 4.65,
-     "trigger": "prolomení 52týdenního minima $5,04 a kapitulace BTC nebo geopolitický šok (Írán, ropa)",
+     "low": 3.72,
+     "high": 4.45,
+     "trigger": "prolomení 52týdenního minima $5,04, kapitulace BTC nebo eskalace Írán/Hormuz",
      "invalidation": "týdenní close nad $5,04"
     }
    ],
-   "summary": "AVAX je v denním i týdenním sestupném trendu a 21. 12. už obchodoval kolem $5,80 (o 2,9 % pod referenční cenou), proto se 7denní odhad mírně přiklání k poklesu. Na 30 dní zůstává blízko historického základu s lehkým sklonem dolů.",
-   "consensus": "Na cenu AVAX jsem nenašel trh na Polymarketu ani Kalshi a ani veřejné cílové ceny. Na Hyperliquidu jsou tradeři mírně v shortu: funding -7,3 % p.a., 24h průměr -10,7 % p.a. (datový list, 21. 12.). Fear & Greed je 14 (Extreme Fear, alternative.me). Na lednovém FOMC trh čeká zvýšení o 25 b. b. za 84 ¢ (Robinhood, bez časového razítka, staženo 22. 12. 2026)."
+   "summary": "AVAX v sestupném trendu na všech TF a 7 % nad 52týdenním minimem; záporný funding a extrémní strach vyvažují slabou strukturu, jestřábí Fed a křehký trh – mírný sklon dolů vůči základu.",
+   "consensus": "Polymarket/Kalshi trh na cenu AVAX ani cílové ceny analytiků neověřeny; Hyperliquid funding −8,1 % p.a. (24h −12,4 %) = převaha shortů (datový list 22. 12.); Polymarket 82,5 % na zvýšení sazeb Fedu 27. 1. 2027 (financefeeds.com, 18. 12. 2026); denní konsenzus blockchain.news 'Strong Bearish' (1 býk / 6 medvědů)."
   },
   {
    "coin": "BTC",
-   "created": "2026-12-22T06:44:59+00:00",
-   "price": 46406.328125,
+   "created": "2026-12-23T06:41:05+00:00",
+   "price": 44984.3203125,
    "horizons": {
     "7d": {
      "final": {
-      "up": 0.32,
-      "side": 0.385,
-      "down": 0.295
+      "up": 0.35,
+      "side": 0.39,
+      "down": 0.26
      },
-     "thr_pct": 5.22,
+     "thr_pct": 5.2,
      "layers": {
       "technika": {
-       "up": 0.3,
-       "side": 0.37,
-       "down": 0.33,
+       "up": 0.47,
+       "side": 0.33,
+       "down": 0.2,
        "conf": "střední"
       },
       "traderi": {
-       "up": 0.27,
-       "side": 0.37,
-       "down": 0.36,
-       "conf": "střední"
+       "up": 0.4,
+       "side": 0.38,
+       "down": 0.22,
+       "conf": "nízká"
       },
       "sentiment": {
-       "up": 0.35,
+       "up": 0.36,
        "side": 0.38,
-       "down": 0.27,
+       "down": 0.26,
        "conf": "nízká"
       },
       "makro": {
        "up": 0.31,
-       "side": 0.39,
-       "down": 0.3,
+       "side": 0.4,
+       "down": 0.29,
        "conf": "střední"
       },
       "geopolitika": {
        "up": 0.31,
-       "side": 0.38,
-       "down": 0.31,
+       "side": 0.41,
+       "down": 0.28,
        "conf": "nízká"
       },
       "onchain": {
-       "up": 0.31,
-       "side": 0.39,
-       "down": 0.3,
+       "up": 0.32,
+       "side": 0.4,
+       "down": 0.28,
        "conf": "nízká"
       },
       "historie": {
@@ -358,27 +358,27 @@
     },
     "30d": {
      "final": {
-      "up": 0.366,
-      "side": 0.332,
-      "down": 0.302
+      "up": 0.38,
+      "side": 0.34,
+      "down": 0.28
      },
-     "thr_pct": 11.12,
+     "thr_pct": 11.07,
      "layers": {
       "technika": {
-       "up": 0.33,
+       "up": 0.42,
        "side": 0.33,
-       "down": 0.34,
+       "down": 0.25,
        "conf": "střední"
       },
       "traderi": {
-       "up": 0.33,
-       "side": 0.31,
-       "down": 0.36,
+       "up": 0.4,
+       "side": 0.34,
+       "down": 0.26,
        "conf": "nízká"
       },
       "sentiment": {
-       "up": 0.41,
-       "side": 0.32,
+       "up": 0.4,
+       "side": 0.33,
        "down": 0.27,
        "conf": "nízká"
       },
@@ -390,8 +390,8 @@
       },
       "geopolitika": {
        "up": 0.35,
-       "side": 0.32,
-       "down": 0.33,
+       "side": 0.34,
+       "down": 0.31,
        "conf": "nízká"
       },
       "onchain": {
@@ -413,93 +413,93 @@
      "name": "Býčí průraz",
      "horizon": "30d",
      "p": 0.35,
-     "low": 51566,
-     "high": 62000,
-     "trigger": "PCE 23. 12. pod odhadem 0,2 % m/m + návrat nad 48 150 $ (likvidní pool nad cenou) a 50 000 $; obrat toků do spot ETF; vymazání shortů jako 19. 12.",
-     "invalidation": "denní close pod 44 000 $ (bid zeď 44 011 $, VAL 43 879 $)"
+     "low": 50000,
+     "high": 66000,
+     "trigger": "denní close nad EMA20 1D (~$48 700) a průraz pásma $50–52k (high týdne kolem 9. 12. ~$51 100); vlažné PCE 23. 12.",
+     "invalidation": "denní close pod $45 000 (POC 7d $44 930)"
     },
     {
      "name": "Pokračování v pásmu",
      "horizon": "30d",
-     "p": 0.33,
-     "low": 41763,
-     "high": 51566,
-     "trigger": "nízká sváteční likvidita, čtvrtletní expirace 25. 12. bez výrazného pohybu, Fed v lednu nacenen (hike ~84 %)",
-     "invalidation": "denní close nad 51 566 $ nebo pod 41 763 $"
+     "p": 0.36,
+     "low": 40500,
+     "high": 50000,
+     "trigger": "rekordní strach bez nových prodejů, expirace 25. 12. stáhne cenu k max pain ($45–46k), čeká se na lednový FOMC",
+     "invalidation": "denní close nad $50 000 nebo pod $40 500"
     },
     {
      "name": "Medvědí pokračování",
      "horizon": "30d",
-     "p": 0.25,
-     "low": 36000,
-     "high": 41763,
-     "trigger": "prolomení 52týdenního minima 40 864 $; další týdenní odliv z ETF; jestřábí zápis z Fedu / horký PCE, DXY nad 106, 10Y nad 5 %",
-     "invalidation": "návrat nad 47 400 $ (high předchozího dne) a týdenní close nad 48 000 $"
+     "p": 0.22,
+     "low": 34000,
+     "high": 40500,
+     "trigger": "ztráta minima 52 týdnů ($40 864) a putového klastru $40k; potvrzení lednového zvýšení sazeb, další odliv z ETF",
+     "invalidation": "návrat nad $45 000"
     },
     {
-     "name": "Šok / kapitulace",
+     "name": "Šok",
      "horizon": "30d",
      "p": 0.07,
-     "low": 30000,
-     "high": 36000,
-     "trigger": "nucený prodej velkého držitele (treasury firma, MSTR pod tlakem), hack burzy nebo geopolitický šok (Írán – útoky na tankery) při křehkém trhu K +0,49",
-     "invalidation": "udržení nad 40 000 $ do poloviny ledna"
+     "low": 28000,
+     "high": 34000,
+     "trigger": "nucený prodej velkého držitele nebo treasury firmy, makro či geopolitický šok, kaskáda likvidací (putový klastr $35k)",
+     "invalidation": "udržení nad $40 000"
     }
    ],
-   "summary": "BTC je ve všech timeframech v sestupném trendu (−63 % od maxima, týdenní RSI 27) při extrémním strachu, Fed před dalším zvýšením sazeb a odlivu z ETF; na 7 dní mírný odklon od základu k poklesu a pásmu, na 30 dní téměř u historického základu.",
-   "consensus": "Většina se přiklání k nižším cenám: Kalshi „BTC na konci 2026“ – 40–45k 34,8 %, 45–50k 30,2 %, 35–40k 12,7 % (kalshi.com/markets/kxbtcy, kopie 22. 12.); Fed v lednu: hike 25 bp 84 ¢ (Robinhood prediction market, 22. 12.); Fear & Greed 14 Extreme Fear (alternative.me, datový list 21. 12.); funding Hyperliquid +7,3 % p.a. 7d průměr = jen mírná převaha longů."
+   "summary": "BTC je v denním a týdenním sestupném trendu (−64 % od maxima, Fear & Greed 12). Večer 22. 12. ale vyskočil na zhruba $47 500, tedy nad 7denní práh růstu ($47 325). Celek se proto mírně přiklání k růstu, zároveň ho brzdí historický základ, jestřábí Fed a křehký trh.",
+   "consensus": "Kalshi (BTC na konci roku 2026, snímek kolem 23. 12.): $40–45k 22,1 %, $45–50k 39,7 %, $50–55k 21,3 % (kalshi.com/markets/kxbtcy). Většina sází na pásmo $45–50k. Deribit put/call 0,72, ale skew 25d +9,1 (puty dražší)."
   },
   {
    "coin": "DOGE",
-   "created": "2026-12-22T06:45:01+00:00",
-   "price": 0.048793,
+   "created": "2026-12-23T06:43:05+00:00",
+   "price": 0.047733,
    "horizons": {
     "7d": {
      "final": {
-      "up": 0.26,
-      "side": 0.4,
-      "down": 0.34
+      "up": 0.284,
+      "side": 0.406,
+      "down": 0.31
      },
-     "thr_pct": 5.48,
+     "thr_pct": 5.47,
      "layers": {
       "technika": {
-       "up": 0.25,
-       "side": 0.38,
-       "down": 0.37,
+       "up": 0.42,
+       "side": 0.33,
+       "down": 0.25,
        "conf": "střední"
       },
       "traderi": {
-       "up": 0.26,
-       "side": 0.39,
-       "down": 0.35,
+       "up": 0.27,
+       "side": 0.42,
+       "down": 0.31,
        "conf": "nízká"
       },
       "sentiment": {
-       "up": 0.28,
-       "side": 0.39,
-       "down": 0.33,
+       "up": 0.29,
+       "side": 0.41,
+       "down": 0.3,
        "conf": "nízká"
       },
       "makro": {
-       "up": 0.26,
-       "side": 0.38,
-       "down": 0.36,
-       "conf": "střední"
+       "up": 0.28,
+       "side": 0.42,
+       "down": 0.3,
+       "conf": "nízká"
       },
       "geopolitika": {
-       "up": 0.26,
-       "side": 0.38,
-       "down": 0.36,
+       "up": 0.24,
+       "side": 0.42,
+       "down": 0.34,
        "conf": "nízká"
       },
       "onchain": {
-       "up": 0.26,
-       "side": 0.38,
-       "down": 0.36,
+       "up": 0.25,
+       "side": 0.42,
+       "down": 0.33,
        "conf": "nízká"
       },
       "historie": {
-       "up": 0.259,
+       "up": 0.258,
        "side": 0.419,
        "down": 0.323
       }
@@ -507,35 +507,35 @@
     },
     "30d": {
      "final": {
-      "up": 0.285,
-      "side": 0.335,
-      "down": 0.38
+      "up": 0.297,
+      "side": 0.336,
+      "down": 0.367
      },
-     "thr_pct": 11.67,
+     "thr_pct": 11.66,
      "layers": {
       "technika": {
-       "up": 0.27,
-       "side": 0.33,
-       "down": 0.4,
-       "conf": "střední"
-      },
-      "traderi": {
-       "up": 0.28,
-       "side": 0.34,
-       "down": 0.38,
+       "up": 0.34,
+       "side": 0.32,
+       "down": 0.34,
        "conf": "nízká"
       },
-      "sentiment": {
+      "traderi": {
        "up": 0.3,
        "side": 0.34,
        "down": 0.36,
        "conf": "nízká"
       },
-      "makro": {
-       "up": 0.27,
+      "sentiment": {
+       "up": 0.31,
        "side": 0.33,
-       "down": 0.4,
-       "conf": "střední"
+       "down": 0.36,
+       "conf": "nízká"
+      },
+      "makro": {
+       "up": 0.3,
+       "side": 0.34,
+       "down": 0.36,
+       "conf": "nízká"
       },
       "geopolitika": {
        "up": 0.28,
@@ -545,8 +545,8 @@
       },
       "onchain": {
        "up": 0.28,
-       "side": 0.33,
-       "down": 0.39,
+       "side": 0.34,
+       "down": 0.38,
        "conf": "nízká"
       },
       "historie": {
@@ -562,89 +562,89 @@
      "name": "Býčí průraz",
      "horizon": "30d",
      "p": 0.28,
-     "low": 0.0545,
-     "high": 0.0746,
-     "trigger": "Denní close nad prahem $0.0545, tedy nad high minulého týdne $0.05103 a VAH $0.0504. Musí přijít zmírnění po PCE 23. 12. a BTC se musí odrazit (Hayes je býčí na 3 měsíce, radar 22. 12.). Pomohlo by i vytlačení shortů z extrémního strachu.",
-     "invalidation": "Denní close pod $0.0444 (zásoba likvidity pod cenou)."
+     "low": 0.0533,
+     "high": 0.072,
+     "trigger": "denní close nad $0,0533 (práh růstu) a nad VAH 7d $0,0508 / EMA20 1D $0,0493 při pokračujícím squeezu shortů a BTC nad $49k",
+     "invalidation": "návrat pod POC $0,0478 a denní close pod $0,0453 (VAL)"
     },
     {
      "name": "Pokračování v pásmu",
      "horizon": "30d",
      "p": 0.34,
-     "low": 0.0437,
-     "high": 0.0545,
-     "trigger": "Sváteční nízká likvidita, funding u nuly a cena kolem POC $0.0478. Expirace 25. 12. bez většího pohybu.",
-     "invalidation": "Close nad $0.0545 nebo pod $0.0437."
+     "low": 0.0427,
+     "high": 0.0533,
+     "trigger": "squeeze vyprchá (dobré zprávy se v křehkém trhu smazávají, K +0,61), cena osciluje kolem POC $0,0478 v pásmu týdne $0,0427–0,0510",
+     "invalidation": "denní close nad $0,0533 nebo pod $0,0427"
     },
     {
      "name": "Medvědí pokračování",
      "horizon": "30d",
-     "p": 0.3,
-     "low": 0.0357,
-     "high": 0.0437,
-     "trigger": "Ztráta low minulého týdne $0.0427 a 52týdenního minima $0.04182. K tomu další odtoky z BTC ETF a ocenění zvýšení sazeb Fedem 27. 1.",
-     "invalidation": "Týdenní close nad $0.0510."
+     "p": 0.28,
+     "low": 0.035,
+     "high": 0.0427,
+     "trigger": "ztráta lowu minulého týdne $0,0427 a 52t lowu $0,0418 při novém minimu BTC; odliv stablecoinů pokračuje",
+     "invalidation": "denní close zpět nad $0,0478 (POC)"
     },
     {
-     "name": "Šok",
+     "name": "Šok / kapitulace",
      "horizon": "30d",
-     "p": 0.08,
-     "low": 0.025,
-     "high": 0.0357,
-     "trigger": "Pád pod 10. percentil 4týdenního pásma ($0.0357): kapitulace BTC, hack nebo regulační či geopolitický šok (eskalace kolem Íránu).",
-     "invalidation": "Rychlý návrat nad $0.040."
+     "p": 0.1,
+     "low": 0.026,
+     "high": 0.035,
+     "trigger": "makro nebo bezpečnostní šok (např. další útoky na mosty, výprodej akcií po datech) a průraz pod 10. percentil 4týdenního pásma $0,0353",
+     "invalidation": "rychlý návrat nad $0,0418"
     }
    ],
-   "summary": "DOGE je na 6 % 52týdenního rozpětí v denním i týdenním sestupném trendu. Extrémní strach polevuje, ale Fed zvedá sazby, kapitál odtéká a trh je křehký, takže převažuje mírně medvědí sklon u 30 dní a pohyb do strany u 7 dní.",
-   "consensus": "Převládá strach: Fear & Greed 14 (Extreme Fear, před týdnem 6; alternative.me, datový list 21. 12.), 🌡️ nálada 21 = medvědí (mood_log 21. 12.). Na derivátech se ale dav přiklání k longům: Binance Futures long/short 1,91 (65,6 % long), top tradeři 2,40 (blockchain.news, 13. 12.). Funding na Hyperliquid je u nuly (−2,1 % p.a., 7 dní +5,4 %). Kalshi dává ~80–82 % na další zvýšení sazeb Fedem 27. 1. 2027 (coinpaper 18. 12., kalshi.com 15. 12.)."
+   "summary": "DOGE je v denním i týdenním medvědím trendu (−93,5 % od maxima 2021), ale po short squeezu 22. 12. stojí podle research/scout.json (23. 12. 00:35 UTC) na $0,0504, tedy těsně nad 7denním prahem růstu; celek proto zůstává blízko historického základu s mírným posunem k růstu na 7 dní.",
+   "consensus": "Bez jasné většiny: funding na Hyperliquid +0,6 % p.a. (24h průměr −1,0 % p.a., datový list 22. 12.) = žádné přeplněné longy ani shorty; Polymarket 'Dogecoin dip to $0.02 by Dec 31, 2026' Yes 2,4 % (cryptorank.io, kopie 22. 12. 06:42 UTC); Fear & Greed 12 (Extreme Fear, alternative.me). Long/short ratio napříč burzami a cílové ceny analytiků nebyly ověřeny."
   },
   {
    "coin": "ETH",
-   "created": "2026-12-22T06:44:59+00:00",
-   "price": 1540.1574707,
+   "created": "2026-12-23T06:40:46+00:00",
+   "price": 1485.6739502,
    "horizons": {
     "7d": {
      "final": {
-      "up": 0.3,
-      "side": 0.382,
-      "down": 0.318
+      "up": 0.324,
+      "side": 0.384,
+      "down": 0.292
      },
-     "thr_pct": 4.64,
+     "thr_pct": 4.61,
      "layers": {
       "technika": {
-       "up": 0.25,
-       "side": 0.37,
-       "down": 0.38,
+       "up": 0.4,
+       "side": 0.35,
+       "down": 0.25,
        "conf": "střední"
       },
       "traderi": {
-       "up": 0.29,
-       "side": 0.36,
-       "down": 0.35,
+       "up": 0.3,
+       "side": 0.4,
+       "down": 0.3,
        "conf": "nízká"
       },
       "sentiment": {
-       "up": 0.33,
+       "up": 0.34,
        "side": 0.38,
-       "down": 0.29,
+       "down": 0.28,
        "conf": "nízká"
       },
       "makro": {
-       "up": 0.29,
-       "side": 0.38,
-       "down": 0.33,
+       "up": 0.3,
+       "side": 0.39,
+       "down": 0.31,
        "conf": "střední"
       },
       "geopolitika": {
-       "up": 0.29,
-       "side": 0.38,
-       "down": 0.33,
+       "up": 0.3,
+       "side": 0.39,
+       "down": 0.31,
        "conf": "nízká"
       },
       "onchain": {
-       "up": 0.29,
-       "side": 0.38,
-       "down": 0.33,
+       "up": 0.32,
+       "side": 0.39,
+       "down": 0.29,
        "conf": "nízká"
       },
       "historie": {
@@ -656,22 +656,22 @@
     },
     "30d": {
      "final": {
-      "up": 0.336,
-      "side": 0.321,
-      "down": 0.343
+      "up": 0.346,
+      "side": 0.322,
+      "down": 0.332
      },
-     "thr_pct": 9.84,
+     "thr_pct": 9.77,
      "layers": {
       "technika": {
-       "up": 0.31,
+       "up": 0.37,
        "side": 0.32,
-       "down": 0.37,
+       "down": 0.31,
        "conf": "nízká"
       },
       "traderi": {
-       "up": 0.32,
-       "side": 0.34,
-       "down": 0.34,
+       "up": 0.33,
+       "side": 0.35,
+       "down": 0.32,
        "conf": "nízká"
       },
       "sentiment": {
@@ -681,9 +681,9 @@
        "conf": "nízká"
       },
       "makro": {
-       "up": 0.3,
+       "up": 0.32,
        "side": 0.32,
-       "down": 0.38,
+       "down": 0.36,
        "conf": "střední"
       },
       "geopolitika": {
@@ -693,9 +693,9 @@
        "conf": "nízká"
       },
       "onchain": {
-       "up": 0.32,
+       "up": 0.35,
        "side": 0.32,
-       "down": 0.36,
+       "down": 0.33,
        "conf": "nízká"
       },
       "historie": {
@@ -711,54 +711,54 @@
      "name": "Býčí průraz",
      "horizon": "30d",
      "p": 0.33,
-     "low": 1692,
-     "high": 2250,
-     "trigger": "denní close nad $1 692 (práh růstu) a návrat nad EMA50 1D ~$1 717; mírnější Core PCE (st 23. 12., odhad 0,2 % m/m) a pokračování růstu akcií",
-     "invalidation": "denní close zpět pod $1 500 / pod EMA20 1D ~$1 513"
+     "low": 1631,
+     "high": 2165,
+     "trigger": "denní close nad $1 631 a nad VAH 7 d $1 568, mírné Core PCE 23. 12., pokračující přítoky do ETH ETF a růst akcií",
+     "invalidation": "denní close zpět pod POC 7 d ~$1 493 / max pain $1 500"
     },
     {
      "name": "Pokračování v pásmu",
      "horizon": "30d",
      "p": 0.32,
-     "low": 1402,
-     "high": 1692,
-     "trigger": "sváteční nízká likvidita, čtvrtletní expirace Deribit (pá 25. 12.) přitahuje cenu k max pain ~$1 480, funding zůstává neutrální",
-     "invalidation": "denní close nad $1 692 nebo pod $1 402"
+     "low": 1353,
+     "high": 1631,
+     "trigger": "sváteční nízká likvidita, čtvrtletní expirace 25. 12., neutrální funding",
+     "invalidation": "denní close mimo $1 353 – $1 631"
     },
     {
      "name": "Medvědí pokračování",
      "horizon": "30d",
      "p": 0.26,
-     "low": 1166,
-     "high": 1402,
-     "trigger": "ztráta minulotýdenního minima $1 305 a POC 7 d ~$1 401; další odliv z ETF a stablecoinů, jestřábí signály před FOMC 27. 1. 2027 (trh čeká zvýšení)",
-     "invalidation": "návrat nad $1 540 s denním close"
+     "low": 1127,
+     "high": 1353,
+     "trigger": "ztráta VAL 7 d $1 412 a likvidity ~$1 352, odliv z ETF a stablecoinů, jestřábí signály před FOMC 27. 1. 2027",
+     "invalidation": "návrat nad $1 500 denním close"
     },
     {
      "name": "Šok",
      "horizon": "30d",
      "p": 0.09,
      "low": 900,
-     "high": 1166,
-     "trigger": "pod 10. percentil 4týdenního pásma ($1 166): eskalace (útoky na tankery u Íránu), kaskáda likvidací, výprodej BTC pod $40 000 – trh je podle 🧊 křehký (špatné zprávy se dotahují)",
-     "invalidation": "rychlé odkoupení nad $1 305 (minulotýdenní minimum)"
+     "high": 1127,
+     "trigger": "eskalace kolem Íránu / cel na čipy, kaskáda likvidací, prodeje věřitelů velkých držitelů ETH; trh je křehký (K +0,61)",
+     "invalidation": "rychlé odkoupení nad minulotýdenní minimum $1 305"
     }
    ],
-   "summary": "ETH po odrazu z $1 305 zpět u $1 500 v medvědím týdenním/měsíčním trendu; jestřábí Fed a odliv kapitálu proti extrémnímu strachu – celek blízko historického základu s mírným náklonem dolů (7 d) a vyrovnaně (30 d).",
-   "consensus": "Polymarket „What price will Ethereum hit in 2026?“ (snímek 18. 12. 2026): ↓ $1 250 do konce roku 35 %, ↑ $1 750 13 %, ↑ $2 000 4 % – trh sázek se přiklání k dalšímu poklesu; Deribit skew 25d +4,2 (puty dražší), ale put/call OI 0,55; funding Hyperliquid +7,7 % p.a. (neutrální, longy nepřeplněné)."
+   "summary": "ETH po večerním short squeezu 22. 12. (až $1 570) stojí ~3 % nad referencí $1 486 v medvědím týdenním/měsíčním trendu; extrémní strach a návrat přítoků do ETF proti jestřábímu Fedu, drahým putům a křehkému trhu – celek u historického základu s mírným náklonem nahoru za 7 dní.",
+   "consensus": "Polymarket „What price will Ethereum hit before 2027?“ (uložená kopie 18. 12. 2026): dotek $1 250 do 31. 12. 35 %, $1 750 13 %, $2 000 4 % – sázky se kloní dolů; Deribit skew 25d +6,0 (puty dražší), put/call OI 0,54; funding Hyperliquid +2,7 % p.a. (longy nepřeplněné)."
   },
   {
    "coin": "LINK",
-   "created": "2026-12-22T06:45:01+00:00",
-   "price": 7.85708618,
+   "created": "2026-12-23T06:44:01+00:00",
+   "price": 7.69044924,
    "horizons": {
     "7d": {
      "final": {
-      "up": 0.335,
-      "side": 0.354,
-      "down": 0.311
+      "up": 0.334,
+      "side": 0.353,
+      "down": 0.313
      },
-     "thr_pct": 4.4,
+     "thr_pct": 4.41,
      "layers": {
       "technika": {
        "up": 0.32,
@@ -767,21 +767,21 @@
        "conf": "střední"
       },
       "traderi": {
-       "up": 0.34,
-       "side": 0.351,
-       "down": 0.309,
+       "up": 0.33,
+       "side": 0.36,
+       "down": 0.31,
        "conf": "nízká"
       },
       "sentiment": {
-       "up": 0.36,
+       "up": 0.34,
        "side": 0.35,
-       "down": 0.29,
+       "down": 0.31,
        "conf": "nízká"
       },
       "makro": {
-       "up": 0.34,
-       "side": 0.351,
-       "down": 0.309,
+       "up": 0.33,
+       "side": 0.35,
+       "down": 0.32,
        "conf": "nízká"
       },
       "geopolitika": {
@@ -791,9 +791,9 @@
        "conf": "nízká"
       },
       "onchain": {
-       "up": 0.31,
-       "side": 0.36,
-       "down": 0.33,
+       "up": 0.33,
+       "side": 0.35,
+       "down": 0.32,
        "conf": "nízká"
       },
       "historie": {
@@ -805,34 +805,34 @@
     },
     "30d": {
      "final": {
-      "up": 0.336,
+      "up": 0.338,
       "side": 0.35,
-      "down": 0.314
+      "down": 0.312
      },
-     "thr_pct": 9.32,
+     "thr_pct": 9.34,
      "layers": {
       "technika": {
-       "up": 0.31,
+       "up": 0.32,
        "side": 0.35,
-       "down": 0.34,
+       "down": 0.33,
        "conf": "střední"
       },
       "traderi": {
-       "up": 0.344,
-       "side": 0.351,
-       "down": 0.305,
+       "up": 0.34,
+       "side": 0.35,
+       "down": 0.31,
        "conf": "nízká"
       },
       "sentiment": {
-       "up": 0.37,
+       "up": 0.36,
        "side": 0.34,
-       "down": 0.29,
+       "down": 0.3,
        "conf": "nízká"
       },
       "makro": {
-       "up": 0.344,
-       "side": 0.351,
-       "down": 0.305,
+       "up": 0.33,
+       "side": 0.35,
+       "down": 0.32,
        "conf": "nízká"
       },
       "geopolitika": {
@@ -842,9 +842,9 @@
        "conf": "nízká"
       },
       "onchain": {
-       "up": 0.3,
+       "up": 0.33,
        "side": 0.35,
-       "down": 0.35,
+       "down": 0.32,
        "conf": "nízká"
       },
       "historie": {
@@ -859,66 +859,66 @@
     {
      "name": "Býčí průraz",
      "horizon": "30d",
-     "p": 0.32,
-     "low": 8.59,
-     "high": 11.3,
-     "trigger": "denní close nad 8,59 $ (nad VAH 8,09 $ a týdenním maximem 8,09 $), pokračující rally akcií po PCE 23. 12.",
-     "invalidation": "denní close pod 7,56 $ (POC 7d)"
+     "p": 0.33,
+     "low": 8.41,
+     "high": 11.0,
+     "trigger": "denní close nad $8,41 (nad odmítnutou zónou $8,0–8,09 = max. minulého týdne a VAH $8,05), pokračování rally BTC nad ~$49 tis. ze 22. 12., Core PCE 23. 12. pod odhadem 0,2 %",
+     "invalidation": "návrat pod $7,56 (POC 7 dní) a pak pod $7,40 (VAL)"
     },
     {
      "name": "Pokračování v pásmu",
      "horizon": "30d",
      "p": 0.35,
-     "low": 7.19,
-     "high": 8.59,
-     "trigger": "svátková likvidita, odraz vyprchá pod EMA50 1D 8,77 $, expirace opcí BTC/ETH 25. 12.",
-     "invalidation": "denní close mimo 7,19–8,59 $"
+     "low": 7.03,
+     "high": 8.41,
+     "trigger": "sváteční likvidita, opakované odmítnutí $8 a obrana bidů $7,54–7,58; oscilace kolem POC $7,56",
+     "invalidation": "denní close nad $8,41 nebo pod $7,03"
     },
     {
      "name": "Medvědí pokračování",
      "horizon": "30d",
-     "p": 0.26,
-     "low": 6.02,
-     "high": 7.19,
-     "trigger": "ztráta poolů likvidity 7,18 / 7,11 $ a test 52t minima 6,71 $; prodej LINK přesunutých na Coinbase",
-     "invalidation": "denní close nad 8,09 $"
+     "p": 0.25,
+     "low": 5.93,
+     "high": 7.03,
+     "trigger": "ztráta likvidity $7,18/$7,11 a minima minulého týdne $6,71, jestřábí makro (výnosy 10Y nad 5 %, Fed v lednu), odliv stablecoinů",
+     "invalidation": "denní close zpět nad $7,56"
     },
     {
-     "name": "Šok",
+     "name": "Šok dolů",
      "horizon": "30d",
      "p": 0.07,
      "low": 4.9,
-     "high": 6.02,
-     "trigger": "prudký výprodej BTC v křehkém trhu (K +0,49), eskalace útoků na tankery / cla",
-     "invalidation": "rychlý návrat nad 7,19 $"
+     "high": 5.93,
+     "trigger": "prolomení 10. percentilu 4týdenního pásma $5,93 při výprodeji BTC v křehkém trhu (K +0,61)",
+     "invalidation": "rychlý návrat nad $6,71"
     }
    ],
-   "summary": "LINK v denním sestupném trendu u EMA20 1D; extrémní strach a kladné titulky proti křehkému trhu, odlivu stablecoinů a přesunu 31 mil. $ LINK z týmové peněženky na Coinbase – celek prakticky u historického základu (u 30 dní o necelý 1 p. b. víc k poklesu).",
-   "consensus": "Ověřitelný konsenzus k LINK chybí (Polymarket/Kalshi ani aktuální cílové ceny analytiků se zdrojem jsem nenašel); funding na Hyperliquid +11 % p.a. (7d Ø 9,8 %) = mírná převaha longů bez přeplnění; Fear & Greed 14 Extreme Fear (alternative.me, datový list 21. 12.)."
+   "summary": "LINK zůstává v denním sestupném trendu (LH+LL, 85 % pod maximem) a večerní short squeeze 22. 12. ho jen krátce vynesl k $8,01 – po třetím odmítnutí $8 se do rána 23. 12. vrátil k ~$7,66–7,68, tedy k referenční ceně; extrémní strach proti křehkému trhu a jestřábímu Fedu se ruší, celek zůstává u historického základu.",
+   "consensus": "Ověřitelný konsenzus slabý: Polymarket 'Chainlink dip to $6 before 2027' 7,6 % (cryptorank.io, bez časové značky, objem jen $6,8 tis., viděno 23. 12.); funding LINK na Hyperliquid +11 % p.a. (7d Ø 10,8 %) = mírná převaha longů bez přeplnění; Fear & Greed 12 Extreme Fear (alternative.me, datový list 22. 12.); Kalshi Fed 27. 1. 2027 zvýšení o 25 b. b. 78 % (uložená kopie stránky z 15. 12.)."
   },
   {
    "coin": "SOL",
-   "created": "2026-12-22T06:45:00+00:00",
-   "price": 59.44287872,
+   "created": "2026-12-23T06:40:53+00:00",
+   "price": 58.00668716,
    "horizons": {
     "7d": {
      "final": {
-      "up": 0.325,
-      "side": 0.354,
-      "down": 0.321
+      "up": 0.337,
+      "side": 0.349,
+      "down": 0.314
      },
-     "thr_pct": 5.14,
+     "thr_pct": 5.12,
      "layers": {
       "technika": {
-       "up": 0.3,
-       "side": 0.36,
-       "down": 0.34,
-       "conf": "střední"
+       "up": 0.38,
+       "side": 0.34,
+       "down": 0.28,
+       "conf": "nízká"
       },
       "traderi": {
-       "up": 0.32,
-       "side": 0.37,
-       "down": 0.31,
+       "up": 0.337,
+       "side": 0.352,
+       "down": 0.311,
        "conf": "nízká"
       },
       "sentiment": {
@@ -928,10 +928,10 @@
        "conf": "nízká"
       },
       "makro": {
-       "up": 0.3,
+       "up": 0.31,
        "side": 0.35,
-       "down": 0.35,
-       "conf": "střední"
+       "down": 0.34,
+       "conf": "nízká"
       },
       "geopolitika": {
        "up": 0.32,
@@ -941,35 +941,35 @@
       },
       "onchain": {
        "up": 0.31,
-       "side": 0.36,
-       "down": 0.33,
+       "side": 0.35,
+       "down": 0.34,
        "conf": "nízká"
       },
       "historie": {
        "up": 0.337,
-       "side": 0.352,
+       "side": 0.353,
        "down": 0.311
       }
      }
     },
     "30d": {
      "final": {
-      "up": 0.361,
-      "side": 0.304,
-      "down": 0.335
+      "up": 0.369,
+      "side": 0.302,
+      "down": 0.329
      },
-     "thr_pct": 10.93,
+     "thr_pct": 10.89,
      "layers": {
       "technika": {
-       "up": 0.33,
+       "up": 0.36,
        "side": 0.3,
-       "down": 0.37,
-       "conf": "střední"
+       "down": 0.34,
+       "conf": "nízká"
       },
       "traderi": {
-       "up": 0.36,
-       "side": 0.32,
-       "down": 0.32,
+       "up": 0.377,
+       "side": 0.305,
+       "down": 0.318,
        "conf": "nízká"
       },
       "sentiment": {
@@ -979,15 +979,15 @@
        "conf": "nízká"
       },
       "makro": {
-       "up": 0.32,
+       "up": 0.34,
        "side": 0.3,
-       "down": 0.38,
+       "down": 0.36,
        "conf": "střední"
       },
       "geopolitika": {
-       "up": 0.35,
+       "up": 0.36,
        "side": 0.3,
-       "down": 0.35,
+       "down": 0.34,
        "conf": "nízká"
       },
       "onchain": {
@@ -998,8 +998,8 @@
       },
       "historie": {
        "up": 0.377,
-       "side": 0.306,
-       "down": 0.317
+       "side": 0.305,
+       "down": 0.318
       }
      }
     }
@@ -1008,91 +1008,91 @@
     {
      "name": "Býčí průraz",
      "horizon": "30d",
-     "p": 0.36,
-     "low": 65.94,
-     "high": 88.15,
-     "trigger": "uzavření dne nad $65,94 (nad ema20 1D $60,7 a high minulého týdne $61,56), měkčí Core PCE 23. 12. a odraz z extrémního strachu",
-     "invalidation": "denní close pod $56,54 / nový low pod $53,0"
+     "p": 0.35,
+     "low": 64.33,
+     "high": 85.17,
+     "trigger": "denní close nad $64,3 (nad high minulého týdne $61,56 a likviditou $60,58) a měkčí Core PCE 23. 12. / CPI 13. 1. 2027",
+     "invalidation": "denní close zpět pod $57,8 (POC 7 dní)"
     },
     {
      "name": "Pokračování v pásmu",
      "horizon": "30d",
      "p": 0.31,
-     "low": 53.59,
-     "high": 65.94,
-     "trigger": "sváteční nízká likvidita, cena mezi POC 7 dní $55,67 a high týdne $61,56; data PCE/GDP 23. 12. bez překvapení",
-     "invalidation": "denní close nad $65,94 nebo pod $53,59"
+     "low": 52.31,
+     "high": 64.33,
+     "trigger": "sváteční nízká likvidita, funding kolem 5–15 % p.a., bez překvapení v NFP 8. 1. 2027",
+     "invalidation": "denní close nad $64,3 nebo pod $52,3"
     },
     {
-     "name": "Medvědí pokles",
+     "name": "Medvědí pokračování",
      "horizon": "30d",
-     "p": 0.27,
-     "low": 44.52,
-     "high": 53.59,
-     "trigger": "ztráta 52týdenního dna $53,0, další odtoky z ETF BTC a jestřábí Fed před FOMC 27. 1. 2027",
-     "invalidation": "návrat nad $60,7 (ema20 1D)"
+     "p": 0.26,
+     "low": 43.76,
+     "high": 52.31,
+     "trigger": "ztráta 52týdenního dna $53,0 a $52,3; tvrdší CPI 13. 1. 2027 posilující zvýšení sazeb 27. 1.; další prodeje SOL treasury firem",
+     "invalidation": "návrat nad $57,8 (POC) po průrazu"
     },
     {
      "name": "Šok",
      "horizon": "30d",
-     "p": 0.06,
-     "low": 36.17,
-     "high": 44.52,
-     "trigger": "kaskáda likvidací po výprodeji BTC pod $44k nebo bezpečnostní incident v ekosystému Solany; trh je křehký (K +0,49)",
-     "invalidation": "udržení $53,0 do expirace 25. 12."
+     "p": 0.08,
+     "low": 38.0,
+     "high": 43.76,
+     "trigger": "pod 10. percentil 4týdenního pásma ($43,8): kaskáda likvidací, eskalace Írán/Hormuz nebo pád akcií (QQQ)",
+     "invalidation": "rychlý návrat nad $50 (kulaté číslo)"
     }
    ],
-   "summary": "SOL v sestupném trendu u 52týdenního dna ($53,0) s jestřábím Fedem a extrémním strachem; vrstvy se mírně kloní k poklesu, celek zůstává blízko historického základu.",
-   "consensus": "Většina se kloní medvědím směrem: Fear & Greed 14 (Extreme Fear, alternative.me, 21. 12. 2026), funding SOL na Hyperliquid jen +3,6 % p.a. (bez přeplněných longů), Kalshi 78 % na zvýšení sazeb Fedu 27. 1. 2027 (uložená kopie 15. 12. 2026); predikční trh na cenu SOL s aktuálním kurzem jsem nenašel."
+   "summary": "SOL po pádu o 80 % od maxima stojí u 52týdenního dna ($53,0) v denním i týdenním sestupném trendu s jestřábím Fedem; krátkodobý odraz (4H HH+HL, po datovém listu ~$59,7–62) mírně zvedá růst za 7 dní, za 30 dní zůstává celek blízko historického základu.",
+   "consensus": "Většina je ve strachu: Fear & Greed 12 (Extreme Fear, alternative.me, datový list 22. 12.), index nálady desku 22 (medvědí, mood_log 22. 12.); deriváty bez přeplnění – funding SOL na Hyperliquid +11 % p.a., 7denní průměr +7,8 % p.a. (datový list 22. 12.); Kalshi ~82 % na zvýšení sazeb Fedu 27. 1. 2027 (coinpaper.com, 18. 12. 2026). Kurz predikčního trhu na cenu SOL ani long/short z CoinGlass jsem neověřil."
   },
   {
    "coin": "XRP",
-   "created": "2026-12-22T06:45:00+00:00",
-   "price": 0.777574,
+   "created": "2026-12-23T06:41:21+00:00",
+   "price": 0.75378102,
    "horizons": {
     "7d": {
      "final": {
-      "up": 0.255,
+      "up": 0.259,
       "side": 0.419,
-      "down": 0.326
+      "down": 0.322
      },
-     "thr_pct": 4.4,
+     "thr_pct": 4.39,
      "layers": {
       "technika": {
-       "up": 0.24,
+       "up": 0.26,
        "side": 0.41,
-       "down": 0.35,
+       "down": 0.33,
        "conf": "střední"
       },
       "traderi": {
-       "up": 0.26,
-       "side": 0.422,
-       "down": 0.318,
+       "up": 0.27,
+       "side": 0.42,
+       "down": 0.31,
        "conf": "nízká"
       },
       "sentiment": {
        "up": 0.28,
-       "side": 0.42,
-       "down": 0.3,
+       "side": 0.41,
+       "down": 0.31,
        "conf": "nízká"
       },
       "makro": {
        "up": 0.25,
        "side": 0.42,
        "down": 0.33,
-       "conf": "nízká"
+       "conf": "střední"
       },
       "geopolitika": {
        "up": 0.25,
-       "side": 0.41,
-       "down": 0.34,
+       "side": 0.42,
+       "down": 0.33,
        "conf": "nízká"
       },
       "onchain": {
-       "up": 0.24,
+       "up": 0.25,
        "side": 0.42,
-       "down": 0.34,
-       "conf": "střední"
+       "down": 0.33,
+       "conf": "nízká"
       },
       "historie": {
        "up": 0.26,
@@ -1103,11 +1103,11 @@
     },
     "30d": {
      "final": {
-      "up": 0.253,
+      "up": 0.252,
       "side": 0.382,
-      "down": 0.365
+      "down": 0.366
      },
-     "thr_pct": 9.33,
+     "thr_pct": 9.3,
      "layers": {
       "technika": {
        "up": 0.24,
@@ -1116,22 +1116,22 @@
        "conf": "střední"
       },
       "traderi": {
-       "up": 0.259,
-       "side": 0.385,
-       "down": 0.356,
+       "up": 0.26,
+       "side": 0.39,
+       "down": 0.35,
        "conf": "nízká"
       },
       "sentiment": {
-       "up": 0.29,
+       "up": 0.27,
        "side": 0.38,
-       "down": 0.33,
+       "down": 0.35,
        "conf": "nízká"
       },
       "makro": {
        "up": 0.24,
        "side": 0.38,
        "down": 0.38,
-       "conf": "nízká"
+       "conf": "střední"
       },
       "geopolitika": {
        "up": 0.24,
@@ -1143,7 +1143,7 @@
        "up": 0.23,
        "side": 0.38,
        "down": 0.39,
-       "conf": "střední"
+       "conf": "nízká"
       },
       "historie": {
        "up": 0.259,
@@ -1155,44 +1155,44 @@
    },
    "scenarios": [
     {
-     "name": "Býčí průraz",
-     "horizon": "30d",
-     "p": 0.23,
-     "low": 0.85,
-     "high": 1.1,
-     "trigger": "denní close nad $0,85 (nad maximem 9. 12. $0,83 a prev week high $0,803), návrat přítoků do spotových ETF, hladký upgrade XRPL 31. 12.",
-     "invalidation": "denní close zpět pod $0,77 (POC 7 dní) a pod $0,744"
-    },
-    {
      "name": "Pokračování v pásmu",
      "horizon": "30d",
-     "p": 0.39,
-     "low": 0.711,
-     "high": 0.85,
-     "trigger": "Core PCE 23. 12. v souladu s odhadem 0,2 %, nízká sváteční likvidita, ETF toky kolem nuly",
-     "invalidation": "denní close nad $0,85 nebo pod $0,711"
+     "p": 0.38,
+     "low": 0.6896,
+     "high": 0.8239,
+     "trigger": "sváteční likvidita, Core PCE 23. 12. bez překvapení, toky ETF kolem nuly; oscilace kolem POC $0,754 mezi VAL $0,736 a VAH $0,777",
+     "invalidation": "denní close pod $0,6896 nebo nad $0,8239"
     },
     {
      "name": "Medvědí pokračování",
      "horizon": "30d",
-     "p": 0.29,
-     "low": 0.62,
-     "high": 0.711,
-     "trigger": "ztráta likviditní zóny $0,716 (prev week low), další odlivy z ETF, BTC pod nedávnými minimy; cíl minimum 4. 12. $0,64",
-     "invalidation": "návrat a denní close nad $0,77"
+     "p": 0.27,
+     "low": 0.6,
+     "high": 0.6896,
+     "trigger": "ztráta minima minulého týdne $0,716 a 52t minima $0,684, jestřábí PCE / FOMC 27. 1. 2027 (Kalshi 78 % zvýšení), další odtoky z XRP ETF",
+     "invalidation": "denní close zpět nad $0,754 (POC)"
     },
     {
-     "name": "Šok",
+     "name": "Býčí odraz",
      "horizon": "30d",
-     "p": 0.09,
-     "low": 0.5,
-     "high": 0.62,
-     "trigger": "makro šok (jestřábí Fed po zvýšení v prosinci, výnosy 10Y nad 5 %) nebo krypto-specifická událost; trh je křehký (K +0,49), špatné zprávy se dotahují",
-     "invalidation": "rychlý návrat nad $0,64 (minimum 4. 12.)"
+     "p": 0.24,
+     "low": 0.8239,
+     "high": 1.06,
+     "trigger": "denní close nad $0,824 (nad odpory $0,784/$0,80), pokračování rally BTC nad $49 tis. z 22. 12., návrat přítoků do ETF",
+     "invalidation": "návrat pod $0,77 a pak pod $0,736 (VAL)"
+    },
+    {
+     "name": "Šok dolů",
+     "horizon": "30d",
+     "p": 0.11,
+     "low": 0.48,
+     "high": 0.6,
+     "trigger": "prolomení $0,60 (10. percentil 4týdenního pásma $0,588) při výprodeji BTC v křehkém trhu (K +0,61)",
+     "invalidation": "rychlý návrat nad $0,684"
     }
    ],
-   "summary": "XRP je v sestupném trendu na všech timeframech (5 % 52týdenního rozpětí), proti tomu stojí extrémní strach a přeprodaný týden; odhad je jen mírně pod historickým základem: nejpravděpodobnější je pohyb do strany, pokles o něco častěji než růst.",
-   "consensus": "Kalshi 19. 12. 2026: 9 % na XRP nad $1 do konce prosince, ~5 % nad $1,10 (gncrypto.news 19. 12. 2026); spotová XRP ETF v USA mají za prosinec čistý odliv ~$36,1 mil. (rekordní měsíc, beincrypto.com 19. 12. 2026); funding Hyperliquid 7d +4,3 % p.a. = longy nejsou přeplněné (datový list 21. 12.)"
+   "summary": "XRP je ve vícestupňovém sestupném trendu u 52týdenního minima; extrémní strach a večerní rally BTC 22. 12. vyvažují jestřábí Fed, odtoky z ETF a křehký trh – nejpravděpodobnější je pohyb do strany s mírným sklonem k poklesu na 30 dní.",
+   "consensus": "Mírně medvědí až neutrální: Kalshi 'XRP pod $0,60 do 31. 12.' 12 % (stránka bez časového razítka, vidět 23. 12.); Polymarket dotek $0,60 v prosinci 14,5 % (CryptoSlate, sync 22. 12. 12:07 UTC); Hyperliquid funding +0,2 % p.a. (24h Ø 4,1 %) = bez přeplnění (datový list 22. 12.)."
   }
  ],
  "track_record": {

@@ -1,40 +1,36 @@
-# 🔮 SOL – predikce ceny (22. 12. 2026, $59,44)
+# 🔮 SOL – predikce ceny (23. 12. 2026, $58,01)
+Celkově 7 dní: ↑ 33,7 % · → 34,9 % · ↓ 31,4 %   (růst = nad $60,98, pokles = pod $55,18)
+Celkově 30 dní: ↑ 36,9 % · → 30,2 % · ↓ 32,9 %   (růst = nad $64,33, pokles = pod $52,31)
+Kam se přiklání většina: strach. Fear & Greed 12 (Extreme Fear, alternative.me), index nálady desku 22 (medvědí, mood_log 22. 12.). Deriváty nejsou přeplněné: funding SOL na Hyperliquid +11 % p.a., 7denní průměr +7,8 % p.a. Kalshi dává ~82 % na zvýšení sazeb Fedu 27. 1. 2027 ([coinpaper.com](https://coinpaper.com/40723/will-the-fed-raise-interest-rates-again-in-january-2027), 18. 12. 2026). Kurz predikčního trhu na cenu SOL ani long/short z CoinGlass jsem neověřil.
 
-Celkově 7 dní: ↑ 33 % · → 35 % · ↓ 32 %   (růst = nad $62,50, pokles = pod $56,54)
-Celkově 30 dní: ↑ 36 % · → 30 % · ↓ 34 %   (růst = nad $65,94, pokles = pod $53,59)
-Kam se přiklání většina: spíš medvědím směrem. Fear & Greed je 14 (Extreme Fear, alternative.me, 21. 12.). Funding SOL na Hyperliquid je jen +3,6 % p.a. (7 dní Ø 6,6 %), takže longy nejsou přeplněné. Kalshi dával 78 % na zvýšení sazeb Fedu 27. 1. 2027 ([Kalshi](https://kalshi.com/markets/KXFEDDECISION/KXFEDDECISION-27JAN), uložená kopie z 15. 12.). Predikční trh na cenu SOL s aktuálním kurzem jsem nenašel.
-
-> Cena a prahy jsou z denních svíček s posledním close 20. 12. 2026. **Datový list je ze včerejška** (záloha z GitHub Actions, 21. 12. 2026 13:33 UTC): živý datový list v sandboxu selhal, protože síť do většiny zdrojů je blokovaná. Mezitím byl 21. 12. SOL kolem $57,5–57,6 (structure 1h, scout).
+> Cena a prahy vycházejí z denního close 21. 12. 2026 (záloha svíček research/predict_input). Datový list je z ranního běhu **22. 12. 2026 (12:59 UTC)**. Pozdější údaje: research/scout.json uvádí SOL $59,69 (+2,7 % za 24 h) a Telegram @WatcherGuru 22. 12. ve 22:29 UTC hlásil „SOL rises to $62“ (narrative_log). Jestli je to pravda, cena už je u 7denního prahu růstu nebo nad ním.
 
 ## Podle vrstev (30 dní)
-- 📈 Indikátory: ↑ 33 % · → 30 % · ↓ 37 %. Trend je dolů na 1D i na týdnu: cena je pod ema20 1D $60,7, pod ema50 $70,6 a pod ema200 $87,0, RSI týden je 33,4 a cena leží jen 6,8 % nad 52týdenním dnem $53,0. Pozice v 52týdenním rozpětí je 6,8 % a propad od maxima −79,8 %. Proti tomu mluví 4H swingy HH+HL (datový list: structure, scenarios.state).
-- 👥 Tradeři a deriváty: ↑ 36 % · → 32 % · ↓ 32 %, blízko základu. Funding +3,6 % p.a. je neutrální, premium −0,045 % a OI $266 mil. je jen snímek bez historie (derivatives, Hyperliquid). Opce na SOL nejsou a long/short ratio ani cílové ceny s aktuálním datem jsem neověřil, proto nízká jistota.
-- 💬 Sentiment a o čem se mluví: ↑ 40 % · → 29 % · ↓ 31 %. Extrémní strach (F&G 14, 30denní Ø 9,5) beru jako kontrariánský kontext. 🌡️ nálada se zvedá ze 17 na 21 („medvědí“, mood_log 19.–21. 12.). 📡 radar je smíšený: Analytici (Google News, n30 = 251, úspěšnost 52 %) píšou medvědí titulky, Telegram @wublockchainenglish (66 %) býčí. Zmínky o SOL jsou 1,31× nad průměrem, ale „hot“ nejsou (scout.json).
-- 🏦 Makro a ekonomická politika: ↑ 32 % · → 30 % · ↓ 38 %. Fed 9. 12. 2026 **zvýšil** sazby o 25 b. b. na 4,00–4,25 % a dot plot ukazuje 4,6 % na konec 2027, tedy další dvě zvýšení ([Advisor Perspectives](https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026?topic=inflation)). Další data z datového listu (macro): US10Y 4,98 %, DXY 106,2 nad MA50, QQQ pod MA50 (5 dní +5,8 %), VIX 17,4. Korelace SOL s QQQ za 30 dní je 0,6.
-- 🌍 Geopolitika a události: ↑ 35 % · → 30 % · ↓ 35 %. Do horizontu spadá Core PCE a GDP 23. 12., Ueda (BOJ) 24. 12., čtvrtletní expirace na Deribitu 25. 12. a sváteční likvidita. 🧊 Trh je křehký: K +0,49 (před týdnem +0,26), špatné zprávy se dotahují (+0,94) a dobré mažou (−0,84). Titulky o clech a útocích Íránu na tankery mám jen z jednoho zdroje, proto váha nízká.
-- ⛓️ On-chain: ↑ 35 % · → 30 % · ↓ 35 %. TVL Solany je $3,97 mld. (30 dní −13,7 %) a stablecoiny $279,1 mld. (30 dní −0,9 %) podle DefiLlama. Z ETF BTC odteklo $900 mil. za týden (titulek z events, 21. 12.). Toky do spotových ETF na SOL za 9.–11. 12. byly malé a smíšené (−$9,4 mil. / +$6,8 mil. / $0; [CoinStats/SoSoValue](https://coinstats.app/news/e0d2601f3fbdc2a4f63c1ad4e76f48d5b234866415443049c9d467b3e3413dbf_Are-Solana-ETF-inflows-pausing-as-SOLs-price-sits-at-5793/)). Novější toky jsem neověřil.
-- 📜 Historie (základ): ↑ 37,7 % · → 30,6 % · ↓ 31,7 % (n = 2386; za 7 dní 33,7 / 35,2 / 31,1 %, n = 2409).
+- 📈 Indikátory: ↑ 36 % · → 30 % · ↓ 34 %. 1D i týden v sestupném trendu: 1D LH+LL, RSI 39,9, cena −33 % pod EMA200. Týden pod EMA21 (sklon −10,5 % za 4 týdny), cena 5 % nad 52týdenním dnem. Proti tomu stojí 4H HH+HL a odraz na ~$59,7–62 po datovém listu. Jistota nízká.
+- 👥 Tradeři a deriváty: = základ. Funding +11 % p.a. (24h průměr 7,2 %), prémie −0,02 %, OI $275 mil., u OI jen snímek bez historie (Hyperliquid). Opce pro SOL nejsou. Long/short ani kurz predikčního trhu na cenu jsem neověřil. Jistota nízká.
+- 💬 Sentiment a o čem se mluví: ↑ 40 % · → 29 % · ↓ 31 %. F&G 12, 30denní průměr 9,5 (extrémní strach je kontrariánský kontext). Zmínky SOL v médiích jsou 2,33× nad normálem, hlavně partnerství: Stage Five (Jižní Korea) a Sovico (Vietnam, nezávazné) podle scout.json a titulků v datovém listu. Proti tomu stojí titulek bloomingbit 22. 12.: SOL Strategies prodala za 5 dní 139 000 SOL. Jistota nízká.
+- 🏦 Makro a ekonomická politika: ↑ 34 % · → 30 % · ↓ 36 %. Fed zvedl 9. 12. sazby na 4,00–4,25 % a Kalshi dává ~82 % na další zvýšení 27. 1. 2027 (coinpaper). US10Y je na 5,01 % a DXY na 106,2, oba nad MA50 (datový list). Jádrová inflace byla v listopadu 2,9 % ([equiti.com](https://www.equiti.com/uae-en/news/market-insights/fed-rate-outlook-2027-inflation-january-decision/)). Pozitivní je, že QQQ za 5 dní +7,3 % a VIX 17,7. Jistota střední.
+- 🌍 Geopolitika a události: ↑ 36 % · → 30 % · ↓ 34 %. Dnes Core PCE m/m (odhad 0,2 %) a GDP, ve čtvrtek projev Uedy (BOJ), v pátek čtvrtletní expirace opcí BTC/ETH. V titulcích jsou jednání o příměří USA–Írán (EnergyNow 21. 12.) a cla na rok 2027 (Morgan Stanley, FPJ 22. 12.). 🧊 Křehkost K +0,61 (křehký, týden předtím +0,35): špatné zprávy se dotahují, dobré se smažou. Jistota nízká.
+- ⛓️ On-chain: ↑ 35 % · → 30 % · ↓ 35 %. TVL Solany $3,94 mld., za 30 dní −15,2 % (DefiLlama). Stablecoiny za 30 dní −0,97 %. Spotová ETF na SOL měla 9.–11. 12. toky −$9,39 mil., +$6,80 mil. a $0 (SoSoValue přes [coinstats](https://coinstats.app/news/e0d2601f3fbdc2a4f63c1ad4e76f48d5b234866415443049c9d467b3e3413dbf_Are-Solana-ETF-inflows-pausing-as-SOLs-price-sits-at-5793/)). Jistota nízká.
+- 📜 Historie (základ): ↑ 37,7 % · → 30,5 % · ↓ 31,8 % (n = 2387). Za 7 dní ↑ 33,7 % · → 35,3 % · ↓ 31,1 % (n = 2410).
 
-Vyřazené vrstvy: žádné (layer_track_record je zatím prázdný).
-Výpočet celku: 0,5 × historie + 0,5 × vážený průměr vrstev (váha 2 pro střední jistotu, 1 pro nízkou). Žádná hodnota nepřekračuje strop 0,65.
+7 dní po vrstvách: technika ↑38/→34/↓28 (odraz po datovém listu), tradeři = základ, sentiment 36/34/30, makro 31/35/34, geopolitika 32/35/33, on-chain 31/35/34. Všechny vrstvy mají nízkou jistotu.
 
 ## Scénáře 30 dní
-1. Býčí průraz (36 %): $65,94 – $88,15. Spouštěč: close dne nad $65,94 po překonání ema20 1D ($60,7) a high týdne ($61,56), měkčí Core PCE 23. 12. a odraz z extrémního strachu. Zneplatní ho close pod $56,54 nebo nový low pod $53,0.
-2. Pokračování v pásmu (31 %): $53,59 – $65,94. Spouštěč: sváteční nízká likvidita, cena drží mezi POC 7 dní ($55,67) a high týdne ($61,56) a PCE a GDP vyjdou bez překvapení. Zneplatní ho close mimo pásmo.
-3. Medvědí pokles (27 %): $44,52 – $53,59. Spouštěč: ztráta 52týdenního dna $53,0, další odtoky z ETF a jestřábí Fed před FOMC 27. 1. 2027. Zneplatní ho návrat nad $60,7.
-4. Šok (6 %): $36,17 – $44,52. Spouštěč: kaskáda likvidací při výprodeji BTC pod $44k nebo bezpečnostní incident v ekosystému Solany. Zneplatní ho udržení $53,0 přes expiraci 25. 12.
-
-Pásma se opírají o 10.–90. percentil ze `scenarios` (4 týdny: $44,52 – $88,15) a o prahy z podkladu.
+1. Býčí průraz (35 %): $64,3 – $85,2. Spouštěč: denní close nad $64,3, tedy nad high minulého týdne $61,56, a měkčí PCE 23. 12. nebo CPI 13. 1. 2027. Zneplatní ho denní close pod $57,8 (POC 7 dní).
+2. Pokračování v pásmu (31 %): $52,3 – $64,3. Spouštěč: sváteční likvidita, funding 5–15 % p.a. a NFP 8. 1. 2027 bez překvapení. Zneplatní ho close mimo pásmo.
+3. Medvědí pokračování (26 %): $43,8 – $52,3. Spouštěč: ztráta 52týdenního dna $53,0, tvrdší CPI 13. 1. a další prodeje SOL treasury firem. Zneplatní ho návrat nad $57,8.
+4. Šok (8 %): $38 – $43,8. Pásmo leží pod 10. percentilem 4týdenního rozpětí. Spouštěč: kaskáda likvidací, eskalace Írán/Hormuz nebo pád akcií. Zneplatní ho rychlý návrat nad $50.
 
 ## Klíčová data a události v horizontu
-- út 22. 12. 16:00: CB Consumer Confidence (prognóza 101,6)
-- st 23. 12. 14:30: Core PCE m/m (prognóza 0,2 %, předchozí 0,3 %) a Final GDP q/q (4,3 %)
-- čt 24. 12. 02:05: projev guvernéra BOJ Uedy, pá 25. 12. 00:30: Tokyo Core CPI (3,2 %)
-- pá 25. 12. 09:00: čtvrtletní expirace opcí BTC/ETH na Deribitu
-- 27. 1. 2027: FOMC (Kalshi 78 % na zvýšení, kopie z 15. 12.), mimo 30denní horizont, ale trh ho bude naceňovat dopředu
+- 23. 12. 14:30: Core PCE m/m (odhad 0,2 %, předtím 0,3 %) a Final GDP q/q (4,3 %), podle ForexFactory.
+- 24. 12. 02:05: projev guvernéra BOJ Uedy. 25. 12. 00:30: Tokyo Core CPI.
+- 25. 12. 09:00: čtvrtletní expirace opcí BTC/ETH na Deribitu.
+- 8. 1. 2027: NFP. 13. 1. 2027: CPI. 27. 1. 2027: FOMC (Kalshi ~82 % na zvýšení, mimo 30denní horizont), podle coinpaper.
+- Kalendář na příští týden se nenačetl (ff_calendar_nextweek HTTPError).
 
 ## Spolehlivost
-Úspěšnost dosavadních predikcí: zatím málo dat (layer_track_record je prázdný), takže celek drží váhu historie 0,5.
-FAKTA (se zdrojem): ceny, EMA, RSI, funding, TVL, F&G, křehkost a kalendář jsou z datového listu z 21. 12. Rozhodnutí Fedu je z Advisor Perspectives, kurz Kalshi z kopie z 15. 12. a toky do ETF na SOL z CoinStats (12. 12.).
-ODHAD: pravděpodobnosti po vrstvách a scénáře. Všechny vrstvy se od základu odchylují nanejvýš o ±6 p. b., protože fakta jsou smíšená: trend a makro mluví pro pokles, extrémní strach je kontrariánský kontext. Chybí aktuální long/short ratio, likvidační mapy a cenové predikční trhy na SOL.
+layer_track_record je zatím prázdný, takže je málo dat a žádná vrstva není vyřazená. Celek je proto 0,5 × historie + 0,5 × vážený průměr vrstev a strop 0,65 platí.
+FAKTA (se zdrojem): ceny, prahy, indikátory, funding, F&G, TVL, makro a kalendář z datového listu 22. 12. Fed a Kalshi z coinpaper (18. 12.), toky ETF z coinstats/SoSoValue (9.–11. 12.).
+ODHAD: všechny pravděpodobnosti vrstev a scénářů. Odchylky od základu jsou ±2–6 p. b., protože fakta jdou proti sobě: krátkodobý odraz a extrémní strach proti sestupnému trendu, jestřábímu Fedu a slabému on-chainu.
 Nejde o finanční poradenství.
