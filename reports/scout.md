@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-23T10:31:06+00:00 · zdroje 12/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-23T11:40:14+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -9,9 +9,9 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 9 | 6 | 16,7 % | -3,26 % | 0 | – % | – |
-| 🔥 CoinGecko trending | 46 | 27 | 22,2 % | -19,92 % | 0 | – % | – |
+| 🔥 CoinGecko trending | 47 | 29 | 24,1 % | -18,60 % | 0 | – % | – |
 | 🤖 kandidáti AI lovce | 38 | 29 | 58,6 % | +1,31 % | 0 | – % | – |
-| 🐒 náhodná kontrola | 21 | 13 | 61,5 % | -4,98 % | 0 | – % | – |
+| 🐒 náhodná kontrola | 21 | 14 | 57,1 % | -5,05 % | 0 | – % | – |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
 
@@ -19,19 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| BTC (Bitcoin) | 25 | 43,6 | 0,6 | 12 | unlock, etf, listing, hack, upgrade | – |
-| HYPE (Hyperliquid) | 2 | 0,6 | 3,5 | 2 | unlock | – |
-| ETH (Ethereum) | 6 | 13,4 | 0,5 | 5 | – | – |
-| CC (Canton) | 1 | 0,4 | 2,0 | 1 | upgrade | – |
-| FLR (Flare) | 1 | 0,3 | 2,0 | 1 | – | – |
-| SOL (Solana) | 2 | 3,1 | 0,6 | 2 | – | – |
-| ADA (Cardano) | 1 | 0,9 | 1,2 | 1 | – | – |
-| XRP (XRP) | 2 | 5,1 | 0,4 | 2 | – | – |
-| ZEC (Zcash) | 1 | 1,6 | 0,6 | 1 | – | – |
-| KCS (KuCoin) | 1 | 1,6 | 0,6 | 1 | – | – |
-| ONDO (Ondo) | 1 | 1,7 | 0,6 | 1 | unlock | – |
-| BNB (BNB) | 1 | 1,7 | 0,6 | 1 | – | – |
-| CASH (CASH) | 1 | 2,3 | 0,4 | 1 | – | – |
+| 📣 ZEC (Zcash) | 8 | 1,6 | 5,1 | 7 | – | +15,2 % |
+| BTC (Bitcoin) | 53 | 43,3 | 1,2 | 25 | listing, etf, unlock, hack, upgrade | +3,6 % |
+| DGAI (DGrid AI) | 2 | 0,0 | 4,0 | 2 | airdrop, listing | +0,8 % |
+| ETH (Ethereum) | 10 | 13,1 | 0,8 | 5 | etf | +2,7 % |
+| SOL (Solana) | 4 | 3,1 | 1,3 | 3 | – | +2,3 % |
+| BNB (BNB) | 2 | 1,1 | 1,8 | 2 | – | +1,2 % |
+| KCS (KuCoin) | 2 | 1,6 | 1,3 | 2 | listing | +0,7 % |
+| CC (Canton) | 1 | 0,4 | 2,0 | 1 | upgrade | -4,5 % |
+| PUMP (Pump.fun) | 1 | 0,1 | 2,0 | 1 | – | +0,2 % |
+| FLR (Flare) | 1 | 0,3 | 2,0 | 1 | – | -0,2 % |
+| ALGO (Algorand) | 1 | 0,3 | 2,0 | 1 | – | +3,8 % |
+| MON (Monad) | 1 | 0,4 | 2,0 | 1 | unlock | +12,8 % |
+| XRP (XRP) | 3 | 5,1 | 0,6 | 3 | – | +2,5 % |
+| HYPE (Hyperliquid) | 1 | 0,7 | 1,4 | 1 | unlock | +0,6 % |
+| ADA (Cardano) | 1 | 0,9 | 1,2 | 1 | – | +1,3 % |
 
 ## Průzkum AI lovce (2026-12-23)
 
@@ -77,24 +79,24 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 ## Titulky o airdropech a unlockech (7 dní, měřeno)
 
+- airdrop · DGAI · [Binance Alpha Lists DGrid AI Token With 43-Token Airdrop - TOKENPOST](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPMnNCOUtuMFhScDJUakxGX1hBWHhzZWhsMzZqQzZiQTBGX1lOLTgtMkJuOXZyMzZ3OGJocDNNcFVBdkJoVTdLMl9HdFdZcElmTk5EYTBKcUs?oc=5) (TOKENPOST)
+- unlock · MON · [How Big Is Monad's 24 December Unlock? It Depends Who Counts - Altcoin Buzz](https://news.google.com/rss/articles/CBMickFVX3lxTFBqOTRsNUVOZl9kN043a2VsVzMtbUNIRUlCcjNjVkJ5WGx1cTQ2WTZCU0ZSeFd4TVVKNDRBYkdoT2tYNVZLVHM5VGpUTnJZeG1td2tPcUxlOXo5aTdFdlV2c2hQWjM3ckdpS3Z0YVg4Q1gwdw?oc=5) (Altcoin Buzz)
 - unlock · ONDO · [ONDO Price Crash Continues: January Token Unlock Adds to Uncertainty Along With Succession Dispute - Coinpedia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUpNT1NnSmEzaVJIamFGWVlBLW1xc2Q3eXEwcmVEV3h5M0FnM3JhUkpNSXg2Q0txb3BqWTVINXlJdmFfS3JpVzBKRmxhajFDUzRZVmlDelduZWlKYWJwejJPMWNobmxWVUVxOFBHVUpVUnl4dklIandZRmY4RE9rNzVCTnozWlJOckszUXVTV0h4MHNWNC14MjRYNDBvQ1hla1R3WGhQd216M0o1RE9HU2FEaVRrSExpM0dhMktwZmFaOUdoQjllOXN1ZnFKN1Qx0gHWAUFVX3lxTFBQSDZLTjdTWDBsczVsZkJyVk5IcDE3Y0dVTHNKU1lXZWhGRGJKWnlkcnhSTzBpa0JfeVJIMlNtWWZrVmtmVUpONG5GY0EyYm9SRGo0Ty01RFlwYnBJT01nckRBVEVLUmZjVUFRZFd4RVZKeG1yU2RiOFRHTkpWOWhBMGRVRW1tMFppZ25BMHBBUUgyRDlKUWdIVkFicG9YU2RRUDA2VGQ2VzdHWHhUOFJpMzJfUjJBSnE3VnFZSHBFOXpiNGk0TVg1X1JZT0ZaZnVwVFdKWlE?oc=5) (Coinpedia)
 - unlock · BTC · [Bitcoin’s lending market faces a $319 million liquidation cliff](https://cryptoslate.com/bitcoins-lending-market-faces-a-319-million-liquidation-cliff/) (CryptoSlate)
 - unlock · HYPE · [Ozak AI Token Unlock: $47M This Week, $905M HYPE Next - CoinGabbar](https://news.google.com/rss/articles/CBMiggFBVV95cUxNR3FrbXFHZE9KckF1SFFYU0MwajM0VXpVZHdFVGpKdnc5Q2c3QzBJcjdXeHc1VkNobmdJaDFkbkFPdkJvbnJlYVQ2dHJybEdqVFFraEVGX1FVQ2lqejd3RktFWFNTcnRKRGZWOUJFQmhFVW9RN3UxVnM0Nlc3bVdJT0VR?oc=5) (CoinGabbar)
 - airdrop · JUP · [Crypto airdrops week 52/2026: StandX, Extended, Grass, JUP - CryptoTicker.io](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOF83WDhKb2VKZmVVZk5sM05DakxnWnY3TDRJY3dOWk1idDdiWnZidGMxVmw5NzNjSi1yVGRHOXhSVEdwWGlHS1FjbUlfS0xYR3JjUmpmSjFEVzVJSFl5OTZPOGs2Y0NUcGFWb0NBWnZDSndjX2hFMy1EOXV5dU1fQ0tmelA1VXFVNFE?oc=5) (CryptoTicker.io)
+- airdrop · nový projekt · [Crypto airdrops week 52: StandX and Extended close on New Year's Eve - CryptoTicker.io](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOF83WDhKb2VKZmVVZk5sM05DakxnWnY3TDRJY3dOWk1idDdiWnZidGMxVmw5NzNjSi1yVGRHOXhSVEdwWGlHS1FjbUlfS0xYR3JjUmpmSjFEVzVJSFl5OTZPOGs2Y0NUcGFWb0NBWnZDSndjX2hFMy1EOXV5dU1fQ0tmelA1VXFVNFE?oc=5) (CryptoTicker.io)
 - airdrop · GT · [Gate Will Airdrop Refunds for $50,000 Lost to Old Wallet Approvals - Altcoin Buzz](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUllwZGo5ekdyYTNYR1FaWWlRU25qTlFnMGlGanE0ckI3MUpkZGpMNmtUak9ma0lYdm9Bd3FBNGJIR3FlaGpqMjVMTWdiWXhDaHc0WEF4TVhsbmVwNnFENkZoR1lPQkpFTnIxSlJmVGJzTTdJZUlrVG1BN2dzYndPTkItZkU4bnRiR2QwcFE2RVd5RjI0RTA0?oc=5) (Altcoin Buzz)
 - unlock · nový projekt · [What is a 'Token Unlock' and why can small coins fall when more tokens become available? This week's holid - The Economic Times](https://news.google.com/rss/articles/CBMimwJBVV95cUxOTndtQnFOTm5EYVRMS2l1ZnEzWjNJaUdJUU5QQXFOcEk5NlJUaEpRRkpaNHhoUkNaTzZyVHE4WlBKRGJCeXFyYmNMangwX09FRjMyRUVFSS1LU0l3QTBoaU9EM1ZjZHJlZFBQbTlrMEJtSlBFdktCODhGNmloR1pLT0pwUTY3OUV2aTBWUFd5MGpBbjJRVDhuRUk1WnB5czZDazJ6OWxkWHVRdVZBam0zU1BZek5zaEJKUXdGNlJpWFZjUmpzZzZFSjlzOXhtcWdVVGdET0FMUWs5UDV0UnNsbjZHaTA2WnY5aDJrTmR1QlAxb3pKaGphZFNCSVo0bWdfUC1yNWl3TzBQSXJ0MFYxblBHTkhCekVrSkNJ0gGgAkFVX3lxTE4wWXpJUFRmTTB1MDVkNjZuVDNuWGt1bHJNYlVYTXRVYWxHSmswUkI5TW95cklwMzcyUk1GWWc4WUhISW9GSExoTVdKTW90bVVmMnFRMHhXVE1teXU2VUdlUnJnRTVpTk5ubHExODMxUllfc2k4MHFoVzZwTVY1UkpFakw4TjF1NEdYMU1NVGRlRWJ1ekhtN05NV3dxS1NDMkhJbVJwRTcxU3RsU2tKeEMzS1VNdWpLNEQycFRkelFXTW5NYjJYLUlnVjNicWtjWXNBbEhKRlVxbmgwNDFhc20tYzZkMV9LUFhfVUdwWDMtTzBENmgtOW9sYXlYNFEwRFE0Y2VpcVg5Rk53X3I2ZTNGOVJNT3J4cWtCNERRVTVUVA?oc=5) (The Economic Times)
 - unlock · nový projekt · [3 Token Unlocks to Watch in the Fourth Week of December 2026 - BeInCrypto](https://news.google.com/rss/articles/CBMidEFVX3lxTE0xXzdUOWZEaW5ubVVsUVBSLW1iSW1lU3ZNbEpURkJQTTVuWVlUT2NkTjI4NWRPUmd1NVBGb245b1NtS3ZleHlZV0NubVptdDg3VTBQcTQ1bHlQSjFYcTh5cWN6RGxNM3BsLUZoVDRNRXozRVRz?oc=5) (BeInCrypto)
 - unlock · MON · [Crypto Investors Brace for $20M Token Unlock Wave as Monad, Plasma, SoSoValue Lead Christmas Week Supply - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9NTEdFT09CaHk0cGtJckZxbFRvUjFJNzNYTkNRVzI5OVhIVWlQQ2JoWk14SndaU205WUZlYU1KOC03VFZ6azdyeXRxR0U1Wlo5a1o3a2ZUM1NPQllkUS1RMU43VnV1MFk5Nl9lSWE3aGh3dGpDZXc?oc=5) (BigGo Finance)
 - airdrop · ASTER · [Aster Token Slips 4% as Buyback Pause and 96 Million-Token Airdrop Loom - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9zd0VnWTVoVlpDdlBOSlBRV2I0YjRrUmQtY1dLUnlYVHRVcnlLeU5pODQ0am1vX2ptQjV5QlV4RGFNT2dLc3Q3eHBxclRCdlJwVmRXWGc4VXRoOVNPZk16Y0FRNGNpNTdVMUJjNUhtN0luYTRlcXc?oc=5) (BigGo Finance)
-- unlock · nový projekt · [Attention: Token Unlocks in 12 Altcoins This Week! Here’s the List, Day by Day, Hour by Hour - Cryptonews.net](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UTXByaUZSRmJZY3NEeHlfNnBlaE9UME5IZXg2N09VbnBsaWxnOEpBVkFidzBLVzBDYXBUN2JaUVR6dko5YmI1bzlqZldNNWdWOVNHMHYxZmRhdw?oc=5) (Cryptonews.net)
-- unlock · nový projekt · [Upcoming Token Unlocks: Why Market Cap Matters - CryptoRank](https://news.google.com/rss/articles/CBMif0FVX3lxTE5zSktfSkV6NkNvdjlxZG5oRFctY2ZFZXd5b2FHdnczQzl0ZTdaczF3TFNQTTB4M3hoLWpiYjh4bDNTY0FfTlYwYmE1aExhbkpCT1R1dW04d1VsUlpld0RzcGRGaF9jVVhRZWs4X2xBUENnYU1KRUQ2WFY0d1RFMXc?oc=5) (CryptoRank)
-- unlock · nový projekt · [LiquidV Removes Vesting Contract Revocation Rights and Plans to Adjust Token Unlock Schedule - TradingView](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRlE0OVZkSGhWMWQ4Ukg5MHgtanI0TTEwZnlZZTdLWTVWblhleHNIX3ZkcloxRWNwWVMzRzFJcjREenp6aEM1QjdSR0htN2w2emQwZWh2dFRmYXdIV0oycXlhZ2RRSjlHVjRxVUJySTVWWVNsb1BWZ3dmNzNhTkpTcUJDRlNxbktwYmJLNmU4UEJXVFhzcl9mSWFzRU82aWpFbVVZZzB4OGRidmwzNjVHd2RtMU13Y2RBYzBURTNFbXFnUjZZVWpnMlBPN1dISEFHUVlBei15T3FLV1VIVjZORXFRRVV1bmdVRnNJ?oc=5) (TradingView)
 
 ## Supply (150 největších mincí)
 
-Plně v oběhu (≥ 99 % max. supply): QNT, OKB, PEPE, SKY, NEXO, 币安人生, APEPE, VET, ETHFI, BEAM, BONK, KOGE, NFT
+Plně v oběhu (≥ 99 % max. supply): QNT, OKB, PEPE, SKY, 币安人生, NEXO, APEPE, VET, ETHFI, BEAM, BONK, KOGE, NFT
 
-Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, PI 12 %, CAP 16 %, STABLE 18 %, PEARL 20 %, SENT 21 %, M 23 %, HYPE 24 %, BP 25 %, WLFI 27 %, LIT 27 %, PIEVERSE 28 %, WBT 30 %, ASTER 32 %
+Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, PI 12 %, CAP 16 %, STABLE 18 %, PEARL 20 %, SENT 21 %, M 23 %, HYPE 24 %, BP 25 %, LIT 25 %, WLFI 27 %, PIEVERSE 28 %, WBT 30 %, KITE 30 %
 
 ## Zdroje
 
@@ -103,13 +105,13 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, 
 - CoinDesk: chyba: HTTPError
 - Cointelegraph: ok (30)
 - The Block: ok (19)
-- Decrypt: ok (35)
+- Decrypt: ok (36)
 - CryptoSlate: ok (10)
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
-- Google News: altcoiny: chyba: HTTPError
-- Google News: airdropy: ok (30)
-- Google News: unlocky: ok (9)
+- Google News: altcoiny: ok (40)
+- Google News: airdropy: ok (32)
+- Google News: unlocky: ok (10)
 - Google News: partnerství: ok (40)
 - Google News: listingy: ok (40)
 - Reddit r/CryptoCurrency: chyba: HTTPError
