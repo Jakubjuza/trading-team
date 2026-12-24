@@ -1,38 +1,42 @@
-# 🔮 XRP – predikce ceny (23. 12. 2026, $0,7538)
+# 🔮 XRP – predikce ceny (24. 12. 2026, cena $0.7794)
 
-Celkově 7 dní: ↑ 25,9 % · → 41,9 % · ↓ 32,2 %   (růst = nad $0,7869, pokles = pod $0,7221; práh ±4,39 %)
-Celkově 30 dní: ↑ 25,2 % · → 38,2 % · ↓ 36,6 %   (růst = nad $0,8239, pokles = pod $0,6896; práh ±9,3 %)
-Kam se přiklání většina: mírně k poklesu, spíš neutrálně. Kalshi dává 12 % na to, že XRP do 31. 12. klesne pod $0,60 ([kalshi.com](https://kalshi.com/markets/kxxrpminmon/kxxrpminmon-xrp-26dec31), stránka viděná 23. 12., kurzy bez časového razítka). Polymarket dává 14,5 % na dotek $0,60 v prosinci ([CryptoSlate](https://cryptoslate.com/predictions/market/what-price-will-xrp-hit-in-december-2026/), synchronizace 22. 12. 12:07 UTC). Funding na Hyperliquidu je +0,2 % p.a. (průměr za 24 h 4,1 %), takže žádná strana není přeplněná (datový list).
+Celkově 7 dní: ↑ 25,5 % · → 42,2 % · ↓ 32,3 %   (růst = nad $0.8143, pokles = pod $0.7460; práh ±4,47 %)
+Celkově 30 dní: ↑ 25 % · → 38 % · ↓ 37 %   (růst = nad $0.8534, pokles = pod $0.7119; práh ±9,49 %)
+Kam se přiklání většina: spíš dolů. Polymarket dával 54 % na dotek $0.70 před 2027 a 17 % na návrat k $1 před lednem ([cryptodaily, 13. 12. 2026](https://cryptodaily.co.uk/2026/12/xrps-odds-of-reaching-2-in-2027-fall-to-13-on-polymarket-from-as-high-as-80)). Kalshi dával 9 % na XRP nad $1 koncem prosince ([gncrypto, 19. 12. 2026](https://www.gncrypto.news/news/xrp-nears-0-80-as-etfs-post-zero-flows-on-nine-december-days/)). Funding na Hyperliquid je +11 % p.a., 7denní průměr +6,8 % p.a., takže longy nejsou přeplněné (datový list).
 
-> **Stáří dat:** datový list je z 22. 12. 2026 (záloha z ranního běhu GitHub Actions, vygenerovaná ve 12:59 UTC). Živá data v sandboxu nejdou. Referenční cena $0,7538 je denní close z 21. 12. (záloha research/predict_input). Po vygenerování datového listu přišla večer 22. 12. rally: BTC šel z ~$45,4 tis. na $49 tis. a za 30 minut se zlikvidovaly shorty za $100 mil. (📡 radar, Telegram @WatcherGuru 22. 12. 20:49 a 22:29 UTC). XRP stálo podle scout.json 23. 12. v 00:35 UTC $0,7715 (+2,3 % za 24 h). Stránka Kalshi uvádí $0,76 ve 04:00 UTC 23. 12. Cena je tedy asi o 1–2 % nad referencí a pořád pod prahem růstu $0,7869.
+> Upozornění k datům: cena a svíčky v podkladu pocházejí ze zálohy (poslední close 22. 12. 2026). Živý datový list v sandboxu selhal, protože síť blokuje burzy a zprávy. Použil jsem datový list z 23. 12. 2026 ~12:41 UTC, tedy z doby před zveřejněním Core PCE a HDP (23. 12. 14:30 SEČ). Jejich výsledek v datech není. Kurzy Polymarketu a Kalshi jsou staré 5–11 dní.
 
 ## Podle vrstev (30 dní)
-- 📈 Indikátory: ↑ 24 % · → 37 % · ↓ 39 % (střední). Trend je dolů na 1H, 4H i 1D. Na 1D je cena 36,4 % pod EMA200, týden i měsíc jsou ↓ (sklon týdenní EMA21 za 4 týdny −11,1 %) a cena leží ve 4 % 52týdenního rozpětí. Proti tomu stojí přeprodaný týden (RSI 31,1), delta za 24 h +11,9 % objemu a převaha bidů v order booku (+0,19 v pásmu 1 %). Zdroj: datový list, sekce structure, scenarios.state, orderflow a orderbook. Pro 7 dní: ↑ 26 · → 41 · ↓ 33.
-- 👥 Tradeři a deriváty: ↑ 26 % · → 39 % · ↓ 35 % (nízká). Funding je +0,2 % p.a. (průměr za 7 dní 5,8 %), premium −0,05 % a OI na Hyperliquidu $55,6 mil. (jen snímek). Přeplnění tedy nevidím a squeeze shortů už proběhl 22. 12. večer. Kurzy predikčních trhů na propad pod $0,60 (12 až 14,5 %) zhruba odpovídají historickému rozpětí. Opce na XRP na Deribitu nejsou. Titulek CCN (22. 12.) píše, že 99,6 % call opcí za $47 mil. před Vánoci je mimo peníze. Long/short napříč burzami a cílové ceny analytiků se mi ověřit nepodařilo.
-- 💬 Sentiment a o čem se mluví: ↑ 27 % · → 38 % · ↓ 35 % (nízká). Fear & Greed je 12 (Extreme Fear, před týdnem 5, průměr za 30 dní 9,5) a 🌡️ nálada 22 (medvědí, 22. 12.). Extrémní strach beru jako mírně kontrariánský kontext. O XRP se v médiích mluví málo, 0,39× obvyklého počtu zmínek (scout.json). 📡 Radar se po 20:49 UTC 22. 12. otočil k býčím titulkům, ale zdroj s nejlepší úspěšností (@WatcherGuru, 30denní 32/36) byl na 22:29 UTC zapsán jako medvědí. BeInCrypto (22. 12.) píše o rekordním počtu peněženek XRP.
-- 🏦 Makro a ekonomická politika: ↑ 24 % · → 38 % · ↓ 38 % (střední). Kalshi dával na FOMC 27. 1. 2027 pravděpodobnost zvýšení o 25 b. b. 78 % ([kalshi.com](https://kalshi.com/markets/KXFEDDECISION/KXFEDDECISION-27JAN), uložená kopie z 15. 12.). Oxford Economics (16. 12.) čeká zvýšení v lednu i v březnu, protože jádrová inflace PCE neklesá ([oxfordeconomics.com](https://www.oxfordeconomics.com/resource/us-pce-nowcast-broad-inflation-pressures-strengthen-case-for-january-rate-hike/)). US10Y je 5,01 % a DXY 106,17, obojí nad MA50. Na druhé straně QQQ za 5 dní +7,3 % a VIX 17,7 (−30 % za 5 dní). Korelace XRP s QQQ za 30 dní je 0,44 (datový list, sekce macro). Výsledek Core PCE z 23. 12. ve 14:30 jsem neměl k dispozici.
-- 🌍 Geopolitika a události: ↑ 24 % · → 38 % · ↓ 38 % (nízká). 🧊 Křehkost je K +0,61 („křehký“, před týdnem +0,35): špatné zprávy se dotahují (+0,95), dobré mizí (−1,13). V horizontu jsou Core PCE a GDP (23. 12.), projev Uedy (24. 12.), čtvrtletní expirace opcí BTC/ETH (25. 12.) a sváteční likvidita. Kongres schválil zákaz sázek na válku a smrt na predikčních trzích (BBC, TechSpot, Seeking Alpha, 21.–22. 12.). Přímý dopad na XRP v tom nevidím. Titulek o možném příměří USA a Íránu (EnergyNow) má jen jeden zdroj, a tak ho nevážím.
-- ⛓️ On-chain: ↑ 23 % · → 38 % · ↓ 39 % (nízká). Spotová XRP ETF mají nejhorší měsíc v historii: do 10. 12. odteklo $31,12 mil. a aktiva klesla na $872 mil. ([BeInCrypto](https://beincrypto.com/xrp-etfs-worst-month-record-outflows/), SoSoValue). Za 7.–14. 12. to bylo $36,69 mil. a aktiva $820,85 mil. ([crypto.news](https://crypto.news/xrp-near-0-74-puts-spot-etf-holdings-and-redemptions-in-focus/), 15. 12.). Podle titulku 24/7 Wall St. (22. 12.) se odtoky zpomalují. Stablecoiny za 30 dní −0,97 % ($278,9 mld.) a TVL XRPL za 30 dní −18,3 % (DefiLlama, datový list).
-- 📜 Historie (základ): ↑ 25,9 % · → 38,5 % · ↓ 35,6 % (n = 3 270 období se stejnou volatilitou). Pro 7 dní: ↑ 26,0 · → 42,2 · ↓ 31,8 (n = 3 293).
+- 📈 Indikátory: ↑ 23 · → 37 · ↓ 40 (nízká jistota). Trend je dolů na 1D i 4H. Cena je 34 % pod EMA200 1D a pod EMA21 na týdnu (sklon −11 % za 4 týdny), v 52týdenním pásmu sedí na 5,5 % a RSI 1D je 41,7 (datový list `structure`, `scenarios.state`). Proti tomu: týdenní RSI 31 je blízko přeprodanosti a cena je uprostřed 20denního pásma. Datový list sám upozorňuje, že směr podle režimu se v testu nepotvrdil.
+- 👥 Tradeři a deriváty: ↑ 24 · → 37 · ↓ 39 (nízká). Predikční trhy se kloní k poklesu (Polymarket 54 % na dotek $0.70, viz výše). Funding je mírně kladný a premium −0,04 % (Hyperliquid, OI $62 mil., jen snímek). V order booku převažují bidy v pásmu ±2 % (imbalance +0,25), ale jde o jednu burzu. Opční data pro XRP v datovém listu nejsou.
+- 💬 Sentiment a o čem se mluví: ↑ 27 · → 38 · ↓ 35 (nízká). Fear & Greed je 10 (Extreme Fear, 30denní průměr 9,5). Index 🌡️ nálady je 23, pásmo medvědí (mood_log 23. 12.). Extrémní strach beru jako kontrariánský kontext, proto lehce nad základem. Mince se v médiích zmiňuje 0,66× proti obvyklému průměru, takže žádný hype (scout.json). Radar vyprávění pro XRP nic konkrétního nemá.
+- 🏦 Makro a ekonomická politika: ↑ 23 · → 38 · ↓ 39 (nízká). Fed 9. 12. 2026 zvýšil sazby o 25 b. b. na 4,00–4,25 % a Kalshi dával 82 % na další zvýšení 26.–27. 1. 2027 ([coinpaper, 18. 12. 2026](https://coinpaper.com/40723/will-the-fed-raise-interest-rates-again-in-january-2027)). US10Y je 5,01 % a DXY 106,35, oba nad MA50 (datový list `macro`). Proti tomu: QQQ za 5 dní +7,3 % a VIX 17,2 (−32 % za 5 dní). Korelace XRP s QQQ je 0,44.
+- 🌍 Geopolitika a události: ↑ 24 · → 37 · ↓ 39 (nízká). 🧊 Křehkost K = +0,61, stav „křehký“ (před týdnem +0,35): špatné zprávy se dotahují (+0,94), dobré se smažou (−1,13). Dál tenká sváteční likvidita a čtvrtletní expirace opcí na Deribitu 25. 12. Konkrétní geopolitickou událost s přímým dopadem na XRP, ověřenou ze dvou zdrojů, jsem nenašel.
+- ⛓️ On-chain a toky: ↑ 24 · → 37 · ↓ 39 (nízká). Spotové XRP ETF měly v prosinci (1.–18. 12.) čistý odliv asi $36,1 mil. a 9 ze 13 dnů nulové toky. Aktiva klesla z $1,07 mld. na $844,9 mil. ([gncrypto](https://www.gncrypto.news/news/xrp-nears-0-80-as-etfs-post-zero-flows-on-nine-december-days/)). Stablecoiny jsou za 30 dní −1,19 % a TVL XRPL −16 % (DefiLlama v datovém listu).
+- 📜 Historie (základ): 30 d ↑ 25,9 · → 38,5 · ↓ 35,6; 7 d ↑ 26 · → 42,2 · ↓ 31,8 (n = 3271 / 3294, podklad `base_rates`).
 
-Vyřazené vrstvy: žádné, protože layer_track_record je prázdný. Celek = 0,5 × historie + 0,5 × vážený průměr šesti AI vrstev (váhy: střední 2, nízká 1).
+Všechny vrstvy mají nízkou jistotu, proto váhu 1. Žádná vrstva nebyla vyřazena, protože `layer_track_record` je zatím prázdný. Celek počítám jako 0,5 × historie + 0,5 × průměr vrstev. Žádný výsledek nepřekračuje 0,65.
 
 ## Scénáře 30 dní
-1. Pokračování v pásmu (38 %): $0,690 – $0,824. Spouštěč: sváteční likvidita, Core PCE bez překvapení a toky ETF kolem nuly. Cena osciluje kolem POC $0,754 mezi VAL $0,736 a VAH $0,777. Zneplatní ho denní close mimo pásmo.
-2. Medvědí pokračování (27 %): $0,60 – $0,690. Spouštěč: ztráta minima minulého týdne $0,716 a 52týdenního minima $0,684, jestřábí FOMC 27. 1. a další odtoky z ETF. Zneplatní ho denní close zpět nad $0,754.
-3. Býčí odraz (24 %): $0,824 – $1,06. Spouštěč: denní close nad $0,824 (nad odpory $0,784 a $0,80), BTC nad $49 tis. a návrat přítoků do ETF. Zneplatní ho návrat pod $0,77 a pak pod $0,736.
-4. Šok dolů (11 %): $0,48 – $0,60. Spouštěč: prolomení $0,60 při výprodeji BTC v křehkém trhu. Kalshi dává 12 % na propad pod $0,60 už do 31. 12. Zneplatní ho rychlý návrat nad $0,684.
-(Rozpětí 4 týdnů z datového listu: 10. percentil $0,588, 90. percentil $1,057.)
+1. Pokračování v pásmu (38 %): $0.712 – $0.853. Spouštěč: sváteční tenká likvidita a ploché toky do ETF, cena drží 7denní hodnotovou oblast $0.744–0.788. Zneplatní ho denní close nad $0.853 nebo pod $0.712.
+2. Medvědí pokračování (30 %): $0.61 – $0.712. Spouštěč: ztráta týdenního low $0.716, další odliv z ETF a jestřábí data před FOMC 26.–27. 1. 2027. Zneplatní ho návrat nad $0.80.
+3. Býčí průraz (24 %): $0.853 – $1.10. Spouštěč: denní close nad likviditou $0.80 (týdenní high $0.8027), pak nad $0.853. Podpořit by ho mohl upgrade XRPL 31. 12. (30 z 35 hlasů validátorů, gncrypto) a úleva po extrémním strachu. Zneplatní ho close pod $0.745.
+4. Šok / kapitulace (8 %): $0.50 – $0.61. Spouštěč: prolomení prosincového dna $0.64 (4. 12.) a 10. percentilu 4týdenního pásma $0.607 při výprodeji BTC. Zneplatní ho rychlý návrat nad $0.64.
 
 ## Klíčová data a události v horizontu
-- st 23. 12. 14:30: Core PCE m/m (odhad 0,2 %, minule 0,3 %) a Final GDP q/q (odhad 4,3 %)
-- čt 24. 12. 02:05: projev Uedy (BOJ). pá 25. 12.: Tokyo Core CPI a čtvrtletní expirace opcí BTC/ETH (Deribit, 09:00)
-- 31. 12.: vypořádání prosincových trhů Kalshi a Polymarketu na XRP
-- 27. 1. 2027: FOMC, Kalshi naceňuje zvýšení o 25 b. b. (78 % k 15. 12.)
-- Úrovně: odpor $0,760 / $0,784 / $0,794 / $0,80, podpora $0,736 / $0,716 / $0,684 (52týdenní minimum)
+- pá 25. 12. 09:00 SEČ: čtvrtletní expirace opcí BTC/ETH na Deribitu (datový list `events`). Titulek CryptoSlate uvádí u XRP „$52 milionů v opcích na Vánoce“ (scout.json, viděl jsem jen titulek).
+- pá 25. 12. 00:30 SEČ: Tokyo Core CPI (odhad 3,2 %, minule 2,9 %).
+- 31. 12. 2026: upgrade XRP Ledger ([gncrypto](https://www.gncrypto.news/news/xrp-nears-0-80-as-etfs-post-zero-flows-on-nine-december-days/)).
+- 8. 1. 2027: NFP (research/lessons.md).
+- 18. 1. 2027: termín OCC k žádostem podle GENIUS Act (titulek Elliptic v datovém listu).
+- 26.–27. 1. 2027: FOMC, Kalshi 82 % na zvýšení o 25 b. b. (stav k 18. 12.).
+- Kalendář na příští týden v datovém listu chybí (chyba ForexFactory nextweek).
 
 ## Spolehlivost
-Úspěšnost dosavadních predikcí: zatím málo dat (layer_track_record je prázdný). Historie proto má váhu 0,5 a žádný výsledek nepřekračuje 0,65.
-FAKTA: technika, deriváty, makro, kalendář, F&G a stablecoiny jsou z datového listu z 22. 12. Nálada, radar a zmínky jsou z logů desku. Kurzy predikčních trhů, Fed a toky do ETF jsou z odkazovaných URL. Kurzy Kalshi nemají časové razítko a Fed kurz je z uložené kopie z 15. 12. Tabulka Polymarketu na CryptoSlate je vnitřně nekonzistentní (text stránky uvádí jiná čísla), proto z ní beru jen strike $0,60.
-ODHAD: všechny pravděpodobnosti vrstev a scénářů. Od základu se liší nejvýš o 3–4 p. b., protože fakta jdou proti sobě: extrémní strach, přeprodaný týden a rally BTC 22. 12. proti trendu, jestřábímu Fedu, odtokům z ETF a křehkosti trhu.
+`layer_track_record` je prázdný, takže zatím málo dat. Úspěšnost vrstev pro tuto minci ani celkově ještě není ověřená.
+
+FAKTA (se zdrojem): ceny, úrovně, funding, makro, F&G, křehkost (datový list z 23. 12.), toky do ETF, sazby Fedu a kurzy Polymarketu a Kalshi (URL výše, data 11.–19. 12. 2026).
+
+ODHAD: pravděpodobnosti po vrstvách, pravděpodobnosti scénářů a jejich spouštěče. Odchylky od základu jsou malé (±2–5 p. b.), protože fakta směřující dolů vyvažuje extrémní strach a přeprodanost na týdnu.
+
 Nejde o finanční poradenství.

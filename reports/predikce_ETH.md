@@ -1,37 +1,47 @@
-# 🔮 ETH – predikce ceny (23. 12. 2026, referenční cena $1 485,67)
+# 🔮 ETH – predikce ceny (24. 12. 2026, $1 545)
 
-Celkově 7 dní: ↑ 32 % · → 38 % · ↓ 29 %   (růst = nad $1 554,10, pokles = pod $1 420,26; práh ±4,61 %)
-Celkově 30 dní: ↑ 35 % · → 32 % · ↓ 33 %   (růst = nad $1 630,83, pokles = pod $1 353,44; práh ±9,77 %)
-Kam se přiklání většina: dolů. Na Polymarketu („What price will Ethereum hit before 2027?“, rozhodnutí 31. 12., objem $24,4 mil.) má dotek $1 250 šanci 35 %, $1 750 13 % a $2 000 4 % ([polymarket.com](https://polymarket.com/event/what-price-will-ethereum-hit-before-2027), uložená kopie z 18. 12. 2026, novější snímek se nepodařilo získat). Opce ukazují totéž: skew 25d +6,0, puty jsou tedy dražší, a put/call OI je 0,54 (Deribit, `options`).
+Celkově 7 dní: ↑ 31 % · → 39 % · ↓ 30 %   (růst = nad $1 617, pokles = pod $1 476; práh ±4,66 %)
+Celkově 30 dní: ↑ 34 % · → 32 % · ↓ 34 %   (růst = nad $1 698, pokles = pod $1 406; práh ±9,9 %)
+Kam se přiklání většina: trh čeká spíš pásmo, rizika jsou zhruba symetrická.
+- Polymarket „What price will Ethereum hit in 2026?“ (uložená kopie z 18. 12., ETH tehdy $1 415): dotek $1 750 do 31. 12. 13 %, dotek $1 250 35 %.
+- Zrcadlo Polymarketu (polymarkets.co.il, kolem 23. 12., 8 dní do konce): dotek $1 700 v prosinci 27 %, $1 400 29 %.
+- Kalshi (kopie z 15. 12.): kolem 80 % na další zvýšení sazeb Fedu 28. 1. 2027.
 
-> **Referenční cena a stáří dat.** Podklad bere poslední denní close ze zálohy svíček (21. 12. 2026, $1 485,67) a proti této ceně se predikce vyhodnotí. **Datový list je z 22. 12. 2026** (záloha z ranního běhu GitHub Actions, 12:59 UTC), protože živá data v sandboxu nejdou. Tehdy byl ETH na $1 468 (1H close). Večer 22. 12. přišel short squeeze: „$100,000,000 worth of shorts liquidated … in the past 30 minutes“ (Telegram @WatcherGuru, 20:49 UTC) a „$ETH rises to $1,570“ (@WatcherGuru, 22:29 UTC, `narrative_log.jsonl`). 23. 12. v 00:34 UTC byl ETH na $1 529,13, za 24 h +2,8 % a za 7 dní +10,3 % (CoinGecko přes `scout.json`). Cena tak stojí asi 2,9 % nad referencí. K růstovému prahu za 7 dní chybí jen asi 1,6 %, k poklesovému asi 7,1 %. Z toho vychází hlavně náklon 7denní techniky nahoru.
+> Datový list není živý. Živý datový list v sandboxu selhal (síť blokuje burzy a zprávy), proto je použitý snímek `research/predict_input/fs_ETH.json` z 23. 12. 2026 kolem 12:41 UTC. Podklad (prahy a základ) počítá ze svíček ze zálohy, poslední close je z 22. 12. 2026. Data o derivátech, opcích a order booku jsou tedy asi 18 h stará.
 
 ## Podle vrstev (30 dní)
-- 📈 Indikátory: ↑ 37 % · → 32 % · ↓ 31 % (7 d: 40/35/25, jistota střední). Nadřazený trend je medvědí. Na 1D je trend down, cena −28 % pod EMA200 a pod EMA50 $1 708. Týden je pod EMA21 se sklonem −9,9 %/4 t a týdenním RSI 33,8. Měsíc je pod SMA10 a od maxima je pokles −70 %, režim „týden ↓ · měsíc ↓“ (`structure`, `scenarios.state`). Směr podle režimu se ale v testu nepotvrdil (poznámka v `scenarios`). Proti trendu teď stojí cena: je ~$1 529, tedy nad POC 7 d $1 493 a blízko VAH $1 568 (`levels`). S denní σ 3,96 % (podklad) to mechanicky posouvá rozdělení za 7 dní nahoru. Za 30 dní je posun menší a jistota nízká.
-- 👥 Tradeři a deriváty: ↑ 33 % · → 35 % · ↓ 32 % (7 d: 30/40/30, nízká). Funding klesl na +2,7 % p.a. (průměr za 24 h 7,2 %, za 7 dní 9,0 %), premium je −0,04 % a OI $1,02 mld. (Hyperliquid, `derivatives`). Longy tedy nejsou přeplněné. Skew 25d stoupl na +6,0 (před dnem +4,2), ATM IV 30d je 67,2 %, DVOL 72,4 a implikovaný pohyb za 7 dní ±9,3 % (Deribit). Podle IV je šance zůstat do 30 dní uvnitř prahu ±9,77 % asi 39 %, víc než historický základ 32 %, proto má vrstva vyšší „→“. Polymarket se kloní dolů, ale snímek je z 18. 12. Čtvrtletní expirace je 25. 12., max pain nejbližší expirace $1 500.
-- 💬 Sentiment a o čem se mluví: ↑ 38 % · → 31 % · ↓ 31 % (7 d: 34/38/28, nízká). Fear & Greed je 12 (Extreme Fear; před týdnem 5, průměr za 30 dní 9,5), což je kontrariánský kontext (`onchain`). 🌡️ Nálada je 22 („medvědí“, den předtím 21) (`mood_log.jsonl`). 📡 Spolehlivější zdroje (n ≥ 10, úspěšnost > 55 %) se dělí. Býčí: @wublockchainenglish (24/36) „Arthur Hayes Turns Bullish for the Next Three Months“ (22. 12.). Medvědí: @glassnode (11/16) „Bitcoin is moving sideways into the holidays“ (22. 12.) a @wublockchainenglish „U.S. Spot Bitcoin ETF Outflows Total $14B Since October 2025“ (22. 12.) (`narrative_log.jsonl`, `narrative_sources.json`). ETH má v médiích 0,85× obvyklých zmínek z 10 zdrojů, „hot“ není (`scout.json`).
-- 🏦 Makro a ekonomická politika: ↑ 32 % · → 32 % · ↓ 36 % (7 d: 30/39/31, střední). Kalshi dává zvýšení sazeb o 25 b. b. na FOMC 27. 1. 2027 79 %, ponechání 20 % ([kalshi.com](https://kalshi.com/markets/kxfeddecision/fed-decision-in-jan-2027/kxfeddecision-27jan), uložená kopie 15. 12. 2026). US10Y je 5,01 % (+3,1 % za 5 dní) a DXY 106,17, obojí nad MA50. Proti tomu QQQ +7,3 % za 5 dní nad MA50 a VIX 17,68 (−30 % za 5 dní); korelace ETH–QQQ za 30 dní je 0,55 (`macro`). Dnes 23. 12. ve 14:30 vyjde Core PCE m/m (odhad 0,2 %, minule 0,3 %) a finální HDP q/q (odhad 4,3 %) (`events`).
-- 🌍 Geopolitika a události: ↑ 33 % · → 32 % · ↓ 35 % (7 d: 30/39/31, nízká). 🧊 Křehkost je K +0,61 („křehký“, před týdnem +0,35): špatné zprávy se dotahují (+0,95), dobré se mažou (−1,13) (`fragility`). Americký zákon o čipech a omezení vůči Číně tlačí na asijské akcie (Cointelegraph 22. 12. „Asian stocks slide on US chip bill“; Livemint 22. 12. „Nasdaq futures fall 1% as chip stocks slide on China curbs“). Ropa klesá kvůli čekání na možné příměří USA–Írán (EnergyNow 21. 12., jen jeden zdroj, proto bez váhy). Svátky znamenají nízkou likviditu. Kalendář na příští týden se nestáhl (HTTPError).
-- ⛓️ On-chain: ↑ 35 % · → 32 % · ↓ 33 % (7 d: 32/39/29, nízká). Stablecoiny mají $278,9 mld., za 7 dní −0,64 % a za 30 dní −0,97 %, kapitál tedy mírně odtéká. TVL Etherea je $31,81 mld., za 7 dní +3,2 % a za 30 dní −10,8 % (DefiLlama, `onchain`). Spotová ETH ETF se obrátila k přítokům: za týden do 18. 12. +$47,8 mil. (SoSoValue přes [CoinStats](https://coinstats.app/news/1154b335c4387eeffeeca4e883b5c135194246081bc56a77733fea5bc2d5d019_Ethereum-ETF-Inflow-Snaps-a-Long-Streak-as-ETH-Jumps-Is-It-Linked/)) a „Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume“ (Cointelegraph 22. 12., `events`). Riziko nabídky: BitMine drží 5 % supply ETH a titulky řeší, co když přestane nakupovat (24/7 Wall St. 22. 12.).
-- 📜 Historie (základ): ↑ 35,0 % · → 32,1 % · ↓ 32,9 % (n = 3 270). Za 7 dní ↑ 31,5 % · → 38,9 % · ↓ 29,6 % (n = 3 293).
+- 📈 Indikátory (↑ 32 % · → 33 % · ↓ 35 %, jistota střední). Denní trend je dolů a cena je 25 % pod 1D EMA200 ($2 065). Týdenní close je pod EMA21 ($1 990), týdenní RSI 33,8, pokles z maxima −68,8 %. Krátkodobě se ale cena odrazila: 1D close $1 546 je nad 1D EMA20 ($1 514) a 1H trend je nahoru. Práh růstu $1 698 sedí skoro přesně na 1D EMA50 ($1 701), tedy na odporu. Zdroj: datový list, sekce structure a scenarios.
+- 👥 Tradeři a deriváty (↑ 33 % · → 32 % · ↓ 35 %, jistota nízká). Funding na Hyperliquidu je +11 % p.a. (7denní průměr 8,3 %), longy tedy nejsou přeplněné. 25Δ skew je +5,6, puty jsou dražší. Put/call OI je 0,57. Implikovaný 7denní pohyb ±9,3 % (IV 30 dní 67 %) je pod realizovanou volatilitou 76,7 %. Titulek „Ether holds above $1,500 as short sellers take $411M liquidation hit“ (PrimeXBT, 23. 12.) ukazuje, že vyčištění shortů už proběhlo. Polymarket je zhruba symetrický. Cílové ceny analytiků na rok 2027 jsem v ověřitelném zdroji nenašel (článek FXStreet z 22. 12. žádné neuvádí). Zdroj: datový list (derivatives, options, events), Polymarket.
+- 💬 Sentiment a o čem se mluví (↑ 36 % · → 31 % · ↓ 33 %, jistota nízká). Fear & Greed je 10 (Extreme Fear) a 30denní průměr 9,5, což je kontrariánský kontext, ne signál. 🌡️ Nálada je 23 (pásmo medvědí, 23. 12.). 📡 Radar vyprávění od 21. 12. zaznamenal 30 bull a 22 bear titulků, takže zdroje se neshodují. O ETH se mluví méně než obvykle: 10 zmínek za 24 h proti průměru 12,7 (ratio 0,79, scout.json).
+- 🏦 Makro a ekonomická politika (↑ 31 % · → 32 % · ↓ 37 %, jistota nízká). Fed 9. 12. zvýšil sazby na 4,00–4,25 % a pro rok 2027 signalizuje další zvyšování (CryptoBriefing, 12. 12.). Kalshi dává kolem 80 % na zvýšení 28. 1. Core PCE za listopad vyšel 3,4 % proti prognóze 3,4 % (forexfundamentals). CryptoSlate ale 23. 12. popsal reakci BTC na inflační data jako „twice as severe as usual“. US10Y je 5,01 % a nad MA50, DXY je 106,4 a nad MA50. Proti tomu QQQ za 5 dní +7,3 % a VIX 17,2 (−32 % za 5 dní). Korelace ETH s QQQ je 0,55. Zdroj: datový list (macro) a uvedené URL.
+- 🌍 Geopolitika a události (↑ 33 % · → 32 % · ↓ 35 %, jistota nízká). 🧊 Křehkost je K +0,61 (křehký, před týdnem +0,35): špatné zprávy se dotahují (+0,94), dobré se smažou (−1,13). V pátek 25. 12. v 09:00 SEČ je čtvrtletní expirace opcí na Deribitu (max pain $1 500) a likvidita je sváteční, tenká. Konkrétní geopolitickou událost ≤ 72 h s přímou vazbou na krypto, potvrzenou dvěma zdroji, jsem nenašel. Zákon o zákazu sázek na válku na predikčních trzích je regulace predikčních trhů, ne ETH. Kalendář na příští týden v datovém listu chybí (HTTPError).
+- ⛓️ On-chain (↑ 32 % · → 32 % · ↓ 36 %, jistota nízká).
+  - Stablecoiny za 7 dní −0,7 % (−1,97 mld. USD), za 30 dní −1,19 % (DefiLlama).
+  - TVL Etherea za 7 dní +6,6 %, za 30 dní −10,9 %.
+  - Toky do spotových ETH ETF jsou od začátku roku do 8. 12. zhruba −1,82 mld. USD (FXStreet podle SoSoValue). 23. 12. byly titulky smíšené: „$47.8M Spot ETF Inflows“ (Altcoin Buzz) a „Crypto ETFs Record $105.2 Million in Outflows“ (FinanceFeeds, BTC a ETH dohromady).
+  - Fronta na výstup ze stakingu byla 15. 12. kolem 1,45 mil. ETH proti 336 825 ETH na vstupu (FXStreet).
+- 📜 Historie (základ): ↑ 35 % · → 32,1 % · ↓ 33 % (n = 3 271, beze změny z podkladu).
 
-Vyřazené vrstvy: žádné, `layer_track_record` je zatím prázdný. Celek = 0,5 × historie + 0,5 × průměr vrstev vážený jistotou. Strop 0,65 se neuplatnil.
+7 dní: všechny vrstvy jsou do ±2 p. b. od základu (↑ 31,5 / → 38,9 / ↓ 29,6) a žádná jasná asymetrie tam není.
 
 ## Scénáře 30 dní
-1. Býčí průraz (33 %): $1 631 – $2 165 (horní hranice = 90. percentil 4týdenního pásma). Spouštěč: denní close nad $1 631 a udržení nad VAH $1 568, mírné Core PCE (23. 12.), pokračující přítoky do ETH ETF. Zneplatní: denní close zpět pod POC ~$1 493 / $1 500.
-2. Pokračování v pásmu (32 %): $1 353 – $1 631. Spouštěč: sváteční nízká likvidita, expirace 25. 12. (max pain $1 500), neutrální funding. Zneplatní: denní close mimo pásmo.
-3. Medvědí pokračování (26 %): $1 127 – $1 353 (spodní hranice = 10. percentil 4týdenního pásma). Spouštěč: ztráta VAL $1 412 a likvidity ~$1 352, odliv z ETF a stablecoinů, jestřábí signály před FOMC 27. 1. 2027. Zneplatní: návrat nad $1 500 denním close.
-4. Šok (9 %): $900 – $1 127. Spouštěč: eskalace kolem Íránu nebo cel na čipy, kaskáda likvidací, prodeje velkých držitelů ETH. Trh je křehký (K +0,61). Zneplatní: rychlé odkoupení nad minulotýdenní minimum $1 305.
+1. Pokračování v pásmu (38 %): $1 406 – $1 698. Spouštěč: cena se drží kolem POC $1 479 a VAH $1 568, svátky a expirace 25. 12. ji přitahují k $1 500. Zneplatní denní close nad $1 698 nebo pod $1 406.
+2. Býčí průraz (27 %): $1 698 – $2 250. Spouštěč: denní close nad $1 701 (1D EMA50) a nad likviditou $1 584–1 589, k tomu obrat ETF na přítoky a NFP 8. 1. 2027 bez jestřábího překvapení. Zneplatní close zpět pod $1 500.
+3. Medvědí pokračování (27 %): $1 171 – $1 406. Spouštěč: ztráta poolů $1 457–1 462 a close pod $1 406, k tomu jestřábí data a další odliv z ETF a stablecoinů. Zneplatní návrat nad $1 589.
+4. Šok pod cyklické dno (8 %): $900 – $1 171. Spouštěč: průraz dna $1 243 z 5. 12. na šokové zprávě (kvantová hrozba, Fed, likvidace longů). Hranice $1 171 je 10. percentil 4týdenního pásma. Zneplatní udržení nad $1 243.
+
+Upozornění: pravděpodobnosti scénářů jsou samostatný odhad a s celkovou 30denní predikcí nejsou úplně sladěné. Pásmo $1 406–1 698 je přesně výsledek „do strany“, ten má v celku 32 %, ve scénáři 38 %. Do logu to už zapsané je, proto to opravuji jen tady v textu.
 
 ## Klíčová data a události v horizontu
-- st 23. 12. 14:30: Core PCE m/m (odhad 0,2 %), finální HDP q/q (odhad 4,3 %)
-- čt 24. 12. 02:05: projev guvernéra BOJ Uedy; pá 25. 12. 00:30: Tokyo Core CPI (odhad 3,2 %)
-- pá 25. 12. 09:00: čtvrtletní expirace opcí BTC/ETH na Deribitu
-- 31. 12.: rozhodnutí trhu Polymarket o ceně ETH v roce 2026
-- 27. 1. 2027 (mimo 30denní horizont od reference, těsně za ním): FOMC; Kalshi dává zvýšení 79 % (kopie 15. 12.)
+- 25. 12. 09:00 SEČ: čtvrtletní expirace opcí BTC/ETH na Deribitu (datový list).
+- 25. 12. 00:30: Tokyo Core CPI (prognóza 3,2 %, datový list).
+- 8. 1. 2027: NFP (podle research/lessons.md; v kalendáři datového listu chybí).
+- 28. 1. 2027: FOMC, je už mimo 30denní horizont (do 23. 1.). Trh ho ale bude naceňovat dopředu (Kalshi kolem 80 % na zvýšení).
+- Q1 2027: upgrade Hegotá s postkvantovými podpisy, mainnet Glamsterdam v roce 2027 (FXStreet, 22. 12.). Přesné datum není.
 
 ## Spolehlivost
-`layer_track_record` je prázdný, takže je zatím málo dat a žádná vrstva nemá ověřenou přidanou hodnotu. Proto má celek váhu historie 0,5 a drží se blízko základu.
-FAKTA (se zdrojem): ceny, prahy, indikátory, deriváty, opce, makro a on-chain z datového listu (22. 12.), cena 23. 12. z CoinGecko (`scout.json`), titulky z `events` a `narrative_log.jsonl`, kurzy Polymarketu a Kalshi (uložené kopie 18. 12. a 15. 12.), toky ETF (SoSoValue přes CoinStats).
-ODHAD: všechny pravděpodobnosti ve vrstvách a scénářích. Nejistota je vysoká: datový list je den starý, cena se od něj pohnula o +4 % a Core PCE vyjde až po vytvoření predikce.
+- Úspěšnost dosavadních predikcí: zatím málo dat (`layer_track_record` je prázdný). Všechny vrstvy jsou proto v celku a historie má váhu 0,5.
+- FAKTA (se zdrojem): čísla z datového listu z 23. 12. a podkladu z 22. 12., Polymarket (kopie 18. 12. a zrcadlo kolem 23. 12.), Kalshi (kopie 15. 12.), Fed (CryptoBriefing 12. 12.), Core PCE (forexfundamentals), ETF a staking (FXStreet 22. 12.).
+- ODHAD: všechny pravděpodobnosti vrstev a scénářů. Odchylky od základu jsou malé (≤ 4 p. b.), protože fakta jdou proti sobě: jestřábí Fed, odliv kapitálu a křehkost proti extrémnímu strachu, odrazu ode dna a risk-on akciím.
+
 Nejde o finanční poradenství.
