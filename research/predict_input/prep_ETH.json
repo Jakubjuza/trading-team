@@ -1,29 +1,29 @@
 {
  "coin": "ETH",
- "as_of": "2026-12-23T12:41:46+00:00",
- "price": 1545.01025390625,
- "last_close_date": "2026-12-22",
+ "as_of": "2026-12-24T12:48:11+00:00",
+ "price": 1524.1121826171875,
+ "last_close_date": "2026-12-23",
  "sigma_daily_pct": 4.01,
  "horizons": {
   "7d": {
    "days": 7,
-   "thr_pct": 4.66,
-   "up_above": 1617.076233,
-   "down_below": 1476.155939,
+   "thr_pct": 4.67,
+   "up_above": 1595.27094,
+   "down_below": 1456.127538,
    "base_rates": {
-    "n": 3294,
-    "up": 0.315,
+    "n": 3295,
+    "up": 0.316,
     "down": 0.296,
-    "side": 0.389
+    "side": 0.388
    }
   },
   "30d": {
    "days": 30,
-   "thr_pct": 9.9,
-   "up_above": 1697.928723,
-   "down_below": 1405.863893,
+   "thr_pct": 9.91,
+   "up_above": 1675.109097,
+   "down_below": 1386.726362,
    "base_rates": {
-    "n": 3271,
+    "n": 3272,
     "up": 0.35,
     "down": 0.33,
     "side": 0.321

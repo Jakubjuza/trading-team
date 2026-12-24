@@ -1,29 +1,29 @@
 {
  "coin": "ADA",
- "as_of": "2026-12-23T12:41:46+00:00",
- "price": 0.1302119940519333,
- "last_close_date": "2026-12-22",
- "sigma_daily_pct": 3.93,
+ "as_of": "2026-12-24T12:48:11+00:00",
+ "price": 0.12732499837875366,
+ "last_close_date": "2026-12-23",
+ "sigma_daily_pct": 3.91,
  "horizons": {
   "7d": {
    "days": 7,
-   "thr_pct": 4.57,
-   "up_above": 0.136167,
-   "down_below": 0.124517,
+   "thr_pct": 4.54,
+   "up_above": 0.133112,
+   "down_below": 0.12179,
    "base_rates": {
-    "n": 3294,
-    "up": 0.291,
+    "n": 3295,
+    "up": 0.292,
     "down": 0.337,
     "side": 0.372
    }
   },
   "30d": {
    "days": 30,
-   "thr_pct": 9.7,
-   "up_above": 0.142842,
-   "down_below": 0.118699,
+   "thr_pct": 9.64,
+   "up_above": 0.139597,
+   "down_below": 0.116132,
    "base_rates": {
-    "n": 3271,
+    "n": 3272,
     "up": 0.284,
     "down": 0.391,
     "side": 0.325
