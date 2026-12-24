@@ -1271,7 +1271,7 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 
 **Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, `#vestirna`, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu (jen zablokované externí zdroje v sandboxu, stejně jako původní verze), bez vodorovného posunu; 8 bloků, 56 řádků, přepnutí na 30 dní přepočte větu i osu. Opraveno při kontrole: dvojitá tečka za „b.“ ve větě, popisky osy a dlouhé názvy vrstev se na mobilu lámaly na 2–3 řádky. Publikováno jako „Design 24. 12.“ (verze 76).
 
-**Zjištěno (mimo design)**: predikce z 24. 12. – u 7 dní posouvá celkový odhad AI proti základu u všech zobrazených mincí mírně k poklesu (−1 až −2 b.), nejsilnější tah vrstvy je technika −11 b. u jedné mince. Místní klon se opět rozcházel s `origin/main` (50 × 50 commitů automatů); práce na čisté kopii `origin/main`.
+**Zjištěno (mimo design)**: predikce z 24. 12. – celkový odhad AI je proti základu u 7 z 8 mincí za 7 dní mírně posunutý k poklesu (−1 až −3 b., DOGE 0 b.), za 30 dní u všech 8 (−1 až −2 b.); vrstva sentiment táhne k růstu skoro všude, nejsilnější tah k poklesu je technika u LINK (−13 b.) a AVAX (−11 b.) za 7 dní. Místní klon se opět rozcházel s `origin/main` (50 × 50 commitů automatů); práce na čisté kopii `origin/main`.
 
 **Odloženo**
 - „Co kdyby“ posuvníky (bod 1) – celek neskládá vzorec, ale agent; simulace by předstírala výpočet, který neexistuje.
