@@ -1,5 +1,5 @@
 {
- "next": 56,
+ "next": 57,
  "runs": [
   {
    "time": "2026-10-28T07:08:46+00:00",
@@ -280,6 +280,11 @@
    "time": "2026-12-23T08:32:43+00:00",
    "batch": "atlas:15m",
    "log": "atlas:15m hotovo za 68 min"
+  },
+  {
+   "time": "2026-12-24T07:45:17+00:00",
+   "batch": "atlas:4h",
+   "log": "atlas:4h hotovo za 13 min"
   }
  ]
 }
