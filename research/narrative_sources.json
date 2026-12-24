@@ -2,9 +2,9 @@
  "scores": {
   "Analytici (Google News)": {
    "hit30": 142,
-   "hit7": 255,
-   "n30": 281,
-   "n7": 534
+   "hit7": 256,
+   "n30": 282,
+   "n7": 535
   },
   "Bitcoin Magazine": {
    "hit30": 16,
@@ -25,9 +25,9 @@
    "n7": 75
   },
   "CryptoSlate": {
-   "hit30": 28,
+   "hit30": 29,
    "hit7": 54,
-   "n30": 57,
+   "n30": 58,
    "n7": 113
   },
   "Decrypt": {
