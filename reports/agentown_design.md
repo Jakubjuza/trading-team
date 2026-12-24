@@ -1254,6 +1254,33 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Ohlédnutí i pro Degentown a Draft City – samostatná města s vlastními daty; podle ohlasu.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–22. 12.).
 
+## 2026-12-24 (denní běh designéra)
+
+**Nalezené prvky**
+1. Vysvětlitelná AI v rozhraní: věta „because“ s jedním hlavním důvodem, „push-and-pull“ pruhy (co rozhodnutí táhlo nahoru / dolů, barevně), interaktivní „co kdyby“, zvýraznění zdroje a postupné odkrývání – [Smashing Magazine / Victor Yocco: Beyond The Black Box: Practical XAI For UX Practitioners (5. 12. 2025)](https://smashingmagazine.com/2025/12/beyond-black-box-practical-xai-ux-practitioners/).
+2. UI trendy prosince 2026: personalizace, střídmý pohyb, přístupnost napřed, adaptivní motivy, 3D prvky a prostorová hloubka – [Mean CEO blog: UI Design Trends December 2026 (10. 12. 2026)](https://blog.mean.ceo/ui-design-trends-december-2026/).
+3. Žebříček s filtrovacími čipy kategorií, hledáním, přepínačem „Include community“, známkou A+–B u skóre a „Show more“ – [SaaSFrame: Ora Agent Readiness Leaderboard (zachyceno 7. 12. 2026)](https://www.saasframe.io/examples/ora-agent-readiness-leaderboard).
+4. Animační tokeny – sjednocené `@keyframes` jako design tokeny napříč projektem – [Smashing Magazine: Keyframes Tokens: Standardizing Animation Across Projects (11/2025)](https://smashingmagazine.com/2025/11/keyframes-tokens-standardizing-animation-across-projects).
+5. Katalog Modern Web Guidance (index publ. 12. 12. 2026, ~200 návodů v 17 kategoriích, bez dat u jednotlivých návodů) – [Chrome for Developers: Modern Web Guidance guides](https://developer.chrome.com/docs/modern-web-guidance/guides.md.txt).
+
+**Zapojeno – ⚖️ Kam táhnou vrstvy ve Věštírně** (bod 1; navazuje na Rozbor po vrstvách z 19. 12.)
+- V kartě každé mince pod „Po vrstvách“ nový blok: věta „Proti základu nejvíc táhne k růstu X (+n b.), k poklesu Y (−n b.); celkový odhad AI: ±n b.“ (varianty, když všechny vrstvy táhnou jedním směrem nebo jsou do ±1 b.).
+- Pod ní divergentní pruhy od středové čáry (doprava mint = k růstu, doleva růžová = k poklesu), vrstvy seřazené od nejvíc k růstu po nejvíc k poklesu, poslední řádek „Celkem · odhad AI“. Osa je společná pro všechny mince daného horizontu (zaokrouhleno na 5 b.), aby se karty daly porovnat; nízká jistota = šrafování jako ve stávajících pruzích.
+- Sklon = (P růst − P pokles) vrstvy minus totéž u vrstvy `historie`, v procentních bodech. Poznámka pod blokem výslovně: celkový odhad skládá agent, není to součet vrstev (nejde o skutečné SHAP příspěvky, jen o rozdíl proti základu). Jen pole `horizons.*.layers` a `horizons.*.final` z kolekce `predictions`; přepínač 7 / 30 dní platí.
+- Na mobilu krátké názvy vrstev (Technika, Tradeři…) a kratší osa; v Kompaktním zobrazení bez poznámky. Popis pro čtečky u každého řádku. Snímek `PRED_SNAPSHOT` obnoven na dokument `predictions/state` z 24. 12. Záznam 24. 12. v ✨ Co je nového, doplněný `claude:search`. Kolekce, pole, čtení databáze, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, `#vestirna`, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý): bez chyb skriptu (jen zablokované externí zdroje v sandboxu, stejně jako původní verze), bez vodorovného posunu; 8 bloků, 56 řádků, přepnutí na 30 dní přepočte větu i osu. Opraveno při kontrole: dvojitá tečka za „b.“ ve větě, popisky osy a dlouhé názvy vrstev se na mobilu lámaly na 2–3 řádky. Publikováno jako „Design 24. 12.“ (verze 76).
+
+**Zjištěno (mimo design)**: predikce z 24. 12. – u 7 dní posouvá celkový odhad AI proti základu u všech zobrazených mincí mírně k poklesu (−1 až −2 b.), nejsilnější tah vrstvy je technika −11 b. u jedné mince. Místní klon se opět rozcházel s `origin/main` (50 × 50 commitů automatů); práce na čisté kopii `origin/main`.
+
+**Odloženo**
+- „Co kdyby“ posuvníky (bod 1) – celek neskládá vzorec, ale agent; simulace by předstírala výpočet, který neexistuje.
+- 3D prvky / budova Věštírny ve městě (bod 2) – stále čeká na první vyhodnocení (26. 12.), viz 19. 12.
+- Známky A+–B a „Show more“ (bod 3) – známka by byla vymyšlená metodika (viz 17. 12.); žebříček má filtry, hledání i Kompaktní zobrazení.
+- Animační tokeny (bod 4) – stránka už má sjednocené pružinové a klouzavé přechody (6.–7. 12.); přínos jen v kódu, ne pro čtenáře.
+- Modern Web Guidance (bod 5) – bez nových dat u jednotlivých návodů; zvážené 13. 12. a 23. 12.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–23. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
