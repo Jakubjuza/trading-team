@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-24T11:43:57+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-24T18:58:34+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -8,7 +8,7 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 📣 o čem se mluví | 9 | 6 | 16,7 % | -3,26 % | 0 | – % | – |
+| 📣 o čem se mluví | 9 | 7 | 28,6 % | -1,99 % | 0 | – % | – |
 | 🔥 CoinGecko trending | 50 | 31 | 25,8 % | -19,05 % | 0 | – % | – |
 | 🤖 kandidáti AI lovce | 40 | 31 | 61,3 % | +0,87 % | 0 | – % | – |
 | 🐒 náhodná kontrola | 22 | 15 | 53,3 % | -5,23 % | 0 | – % | – |
@@ -19,21 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| VVV (Venice Token) | 3 | 0,3 | 6,0 | 2 | – | +13,5 % |
-| BTC (Bitcoin) | 39 | 44,7 | 0,9 | 16 | etf, upgrade, lawsuit, hack | +2,5 % |
-| XRP (XRP) | 8 | 4,6 | 1,8 | 6 | – | +3,1 % |
-| PUMP (Pump.fun) | 2 | 0,3 | 4,0 | 2 | – | +15,5 % |
-| ALGO (Algorand) | 2 | 0,4 | 4,0 | 2 | – | +1,9 % |
-| DGAI (DGrid AI) | 2 | 0,3 | 4,0 | 2 | airdrop | -6,2 % |
-| POL (POL (ex-MATIC)) | 2 | 0,0 | 4,0 | 2 | – | +0,9 % |
-| SOL (Solana) | 5 | 3,6 | 1,4 | 5 | listing | +2,3 % |
-| ADA (Cardano) | 2 | 1,0 | 2,0 | 2 | – | +3,0 % |
-| ZEC (Zcash) | 3 | 2,3 | 1,3 | 3 | – | +5,5 % |
-| ETH (Ethereum) | 7 | 13,1 | 0,5 | 6 | upgrade, etf | +3,0 % |
-| ONDO (Ondo) | 2 | 1,7 | 1,2 | 2 | etf, partnership | +4,9 % |
-| AVAX (Avalanche) | 1 | 0,1 | 2,0 | 1 | – | +4,7 % |
-| PONS (Pons) | 1 | 0,1 | 2,0 | 1 | – | +8,8 % |
-| UNI (Uniswap) | 1 | 0,4 | 2,0 | 1 | – | +5,9 % |
+| XRP (XRP) | 11 | 4,6 | 2,4 | 8 | etf | +3,7 % |
+| SOL (Solana) | 7 | 3,6 | 2,0 | 7 | listing, etf | +0,8 % |
+| BTC (Bitcoin) | 28 | 45,9 | 0,6 | 15 | etf, upgrade | +3,6 % |
+| ALGO (Algorand) | 2 | 0,4 | 4,0 | 2 | – | +3,9 % |
+| VVV (Venice Token) | 2 | 0,6 | 3,5 | 2 | – | +7,6 % |
+| ETH (Ethereum) | 7 | 12,7 | 0,6 | 4 | etf, upgrade | +2,1 % |
+| ONDO (Ondo) | 2 | 1,7 | 1,2 | 2 | etf, partnership | +0,7 % |
+| SHIB (Shiba Inu) | 1 | 0,3 | 2,0 | 1 | listing | +0,6 % |
+| QNT (Quant) | 1 | 0,3 | 2,0 | 1 | – | -1,4 % |
+| PUMP (Pump.fun) | 1 | 0,4 | 2,0 | 1 | – | +12,1 % |
+| ASTER (Aster) | 1 | 0,1 | 2,0 | 1 | upgrade | -0,6 % |
+| BCH (Bitcoin Cash) | 1 | 0,0 | 2,0 | 1 | – | +0,6 % |
+| DGAI (DGrid AI) | 1 | 0,4 | 2,0 | 1 | – | -7,4 % |
+| POL (POL (ex-MATIC)) | 1 | 0,1 | 2,0 | 1 | – | -0,5 % |
+| NIGHT (Midnight) | 1 | 0,1 | 2,0 | 1 | – | -2,2 % |
 
 ## Průzkum AI lovce (2026-12-24)
 
@@ -79,6 +79,9 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 ## Titulky o airdropech a unlockech (7 dní, měřeno)
 
+- unlock · MON · [MON Token Unlock: Will the December Release Put Pressure on Monad Price? - Cryptonews.net](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KbnFUSDlWRlNHbjVKSEhYb19fM3BtYjZhZVEtMXRMTnV0XzZ3VGpLQWdWeWsydUpvTFJXOXlhb1daZGNJWG43MjV0eXQ0SWRiN3lCdlZzZHZ1VG8?oc=5) (Cryptonews.net)
+- unlock · nový projekt · [VERITY Token Unlocks, Vesting Schedule & Tokenomics - CryptoRank](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RNGJ5clJoUk5uTG5Fa01KYTU4VUgxM1BqbnkxaDZ3Rzdpdk1oaUpHSGdzMmM0VFdUVDNsVTAtNV9RR0JfaVpsQjhxZmt4djMzNVdRcGRlZw?oc=5) (CryptoRank)
+- airdrop · nový projekt · [Token Generation Event: How Crypto Token Launches Work - CoinGabbar](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT3dWSHpqdUc2VnhFdUFSZG5mdXVseDVkOEd0SDJHTWdDVVRLUU5uSldFNjB4V3h3bVMxYTNwZ1NBblpvaERsWW40em5RX18zeW8tQm14cGtIUklsWS04MU1TLS1LcWdQcFcwa1NlZ2JXZ21MVzVMNjMxMEhPa0lkV05WQmJBU2dEUWRqNQ?oc=5) (CoinGabbar)
 - airdrop · nový projekt · [Jumper TGE Delay: Why Has the JUMP Token Launch Moved to 2027? - CoinGabbar](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdnpwYm16Y0wxWVlGaHA0cXhseEhfYjFwNlUzcXNNVHJ4Z3JWMGZNcE8zZ1NuWFNfRldGQVhCMXVjVzhVRHY2WjZuakNqZmx0VE5mYU9jRDBlbkJIM2pQYkdGdy1pdVIyZ3BTbG5rbkdRSHpLU1o0MlNod0V3VnAxSHJoOU0wenFn?oc=5) (CoinGabbar)
 - unlock · KCS · [Understanding Token Unlocks: KuCoin Emphasizes Their Market - Cryptonews.net](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oUmJVMEU4aFJEWEhQQXFpZ1d6YXBuV0R1QmJNWDVwQkFPWWdHZVYwV0prMnZkaXVUZ3MtaVFJQjRvNkE4LUhxRlA5TC1oeks2UHpwRk1WTQ?oc=5) (Cryptonews.net)
 - unlock · GRAM · [Critical Day for the TON Ecosystem: 36.58 Million GRAM Tokens Set to Unlock - Kriptofoni](https://news.google.com/rss/articles/CBMicEFVX3lxTFA3N3ZNVUFIREhyUEJvTG5ieXVWTEw5dWdlLUxnS29ZLWFvOFJUVTk1MmVFekhMZk1lUGsxQy02R1Y2dVRnc25HWFV0MF8zcVpYUEZaWDRteFJsNW9TVW1fdjNwVC1aRXNpSmZfMzBlRTI?oc=5) (Kriptofoni)
@@ -88,9 +91,6 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 - airdrop · nový projekt · [KALOS Airdrop Checker Goes Live as Two-Day Claim Window Nears - CoinGabbar](https://news.google.com/rss/articles/CBMijgFBVV95cUxPY1U5by1iWkRHUkxVbDZSYVlsNkt3aHhyZkt4MU03SmhoSkRuX2lUemx1NlFiNGw2S2RjbmMtRGk3dVBHXzZfRUlsMElXOElPXzdWMmFiYTN5WDkwNnREN0t4eHA5RjVuSzNtQVNJU0JWVGNCRFlkSkRfQkFuUzRCUG5tbmlNUVdGc1dKQW9B?oc=5) (CoinGabbar)
 - airdrop · DGAI · [Binance Alpha Lists DGrid AI Token With 43-Token Airdrop - TOKENPOST](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPMnNCOUtuMFhScDJUakxGX1hBWHhzZWhsMzZqQzZiQTBGX1lOLTgtMkJuOXZyMzZ3OGJocDNNcFVBdkJoVTdLMl9HdFdZcElmTk5EYTBKcUs?oc=5) (TOKENPOST)
 - unlock · MON · [How Big Is Monad's 24 December Unlock? It Depends Who Counts - Altcoin Buzz](https://news.google.com/rss/articles/CBMickFVX3lxTFBqOTRsNUVOZl9kN043a2VsVzMtbUNIRUlCcjNjVkJ5WGx1cTQ2WTZCU0ZSeFd4TVVKNDRBYkdoT2tYNVZLVHM5VGpUTnJZeG1td2tPcUxlOXo5aTdFdlV2c2hQWjM3ckdpS3Z0YVg4Q1gwdw?oc=5) (Altcoin Buzz)
-- unlock · ONDO · [ONDO Price Crash Continues: January Token Unlock Adds to Uncertainty Along With Succession Dispute - Coinpedia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUpNT1NnSmEzaVJIamFGWVlBLW1xc2Q3eXEwcmVEV3h5M0FnM3JhUkpNSXg2Q0txb3BqWTVINXlJdmFfS3JpVzBKRmxhajFDUzRZVmlDelduZWlKYWJwejJPMWNobmxWVUVxOFBHVUpVUnl4dklIandZRmY4RE9rNzVCTnozWlJOckszUXVTV0h4MHNWNC14MjRYNDBvQ1hla1R3WGhQd216M0o1RE9HU2FEaVRrSExpM0dhMktwZmFaOUdoQjllOXN1ZnFKN1Qx0gHWAUFVX3lxTFBQSDZLTjdTWDBsczVsZkJyVk5IcDE3Y0dVTHNKU1lXZWhGRGJKWnlkcnhSTzBpa0JfeVJIMlNtWWZrVmtmVUpONG5GY0EyYm9SRGo0Ty01RFlwYnBJT01nckRBVEVLUmZjVUFRZFd4RVZKeG1yU2RiOFRHTkpWOWhBMGRVRW1tMFppZ25BMHBBUUgyRDlKUWdIVkFicG9YU2RRUDA2VGQ2VzdHWHhUOFJpMzJfUjJBSnE3VnFZSHBFOXpiNGk0TVg1X1JZT0ZaZnVwVFdKWlE?oc=5) (Coinpedia)
-- unlock · BTC · [Bitcoin’s lending market faces a $319 million liquidation cliff](https://cryptoslate.com/bitcoins-lending-market-faces-a-319-million-liquidation-cliff/) (CryptoSlate)
-- unlock · HYPE · [Ozak AI Token Unlock: $47M This Week, $905M HYPE Next - CoinGabbar](https://news.google.com/rss/articles/CBMiggFBVV95cUxNR3FrbXFHZE9KckF1SFFYU0MwajM0VXpVZHdFVGpKdnc5Q2c3QzBJcjdXeHc1VkNobmdJaDFkbkFPdkJvbnJlYVQ2dHJybEdqVFFraEVGX1FVQ2lqejd3RktFWFNTcnRKRGZWOUJFQmhFVW9RN3UxVnM0Nlc3bVdJT0VR?oc=5) (CoinGabbar)
 
 ## Supply (150 největších mincí)
 
@@ -104,14 +104,14 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, 
 - CoinGecko trending: ok (15)
 - CoinDesk: chyba: HTTPError
 - Cointelegraph: ok (30)
-- The Block: ok (19)
+- The Block: ok (20)
 - Decrypt: ok (37)
 - CryptoSlate: ok (10)
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
 - Google News: altcoiny: ok (40)
 - Google News: airdropy: ok (40)
-- Google News: unlocky: ok (7)
+- Google News: unlocky: ok (8)
 - Google News: partnerství: ok (40)
 - Google News: listingy: ok (40)
 - Reddit r/CryptoCurrency: chyba: HTTPError
