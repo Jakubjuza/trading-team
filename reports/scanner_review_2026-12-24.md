@@ -79,7 +79,7 @@ Skripty: `research/experiments/h3_weekends.py`, `h14_shorts_after_drop.py`, `h11
 | pullback_1d | dnes | +0,389 (431) | +0,164 ± 0,199 (222) | +0,060 | +0,181 / +0,136 |
 | pullback_1d | skip_weekends | +0,366 (389) | +0,231 ± 0,198 (199) | +0,055 | +0,224 / +0,220 |
 
-Rozdíly jsou menší než nejistota. H3 testovalo i všech 17 předchozích kontrol na téměř stejných datech, výsledek nikdy nebyl sloučen do main, a proto se test pořád opakuje.
+Rozdíly jsou menší než nejistota. H3 testovalo i všech 16 předchozích kontrol s dochovanou větví na téměř stejných datech, výsledek nikdy nebyl sloučen do main, a proto se test pořád opakuje.
 Hypotéza navíc vznikla pohledem na stejný OOS úsek, takže OOS tu není nezávislý důkaz.
 
 **H14 shorty po propadu BTC ≥ 15 % / 20 dní – neprošla**
