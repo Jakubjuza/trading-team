@@ -55,3 +55,17 @@ def test_scanner_imports_equity():
     """Regrese: snímek účtu ve skeneru padal na NameError, když import vypadl při slučování."""
     import scanner.scan
     assert scanner.scan.equity is equity
+
+
+def test_core_open_after_t1_counts_only_remainder(tmp_path):
+    """Regrese (audit 25. 12. 2026): po T1 je polovina pozice vybraná na T1 – přecenit jen zbytek (jako positions_export)."""
+    st = State(tmp_path / "s.json")
+    st.data["open"] = [{"symbol": "BTC/USDT", "t1_notified": True,
+                        "setup": {"direction": "long", "entry": 100.0, "stop": 96.0, "targets": [108.0, 116.0]}}]
+    cfg = {**CFG, "exit": {"split": 0.5}}
+    eq, parts = equity.paper_equity(cfg, st, {"BTC/USDT": (112.0, "")})
+    # T1 = +2 R na polovině, zbytek +3 R → 0,5 × 2 + 0,5 × 3 = 2,5 R × 50 USD (dřív 3 R × 50 = 150)
+    assert parts["core"] == 125.0
+    from scanner import positions_export as pe
+    row = pe.core(cfg, st, {"BTC/USDT": (112.0, "")}, 50.0)[0]
+    assert row["usd_now"] == parts["core"]                     # stejné číslo jako přehled pozic v Agentownu
