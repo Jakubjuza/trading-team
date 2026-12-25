@@ -129,6 +129,8 @@ def fetch(coin, tf, cache):
         nxt = batch[-1][0] + step
         since = nxt if nxt > since else since + 100 * step
     new = pd.DataFrame(rows, columns=["t", "Open", "High", "Low", "Close", "Volume"]).drop_duplicates("t")
+    # jen uzavřené svíčky: rozběhnutá svíčka by v cache zůstala navždy (další běh stahuje až od další svíčky)
+    new = new[new["t"] + step <= end]
     new.index = pd.to_datetime(new.pop("t"), unit="ms", utc=True)
     df = pd.concat([old, new]) if old is not None else new
     df = df[~df.index.duplicated(keep="last")].sort_index()
@@ -378,9 +380,12 @@ def summarize(acc, curve, pos, idx):
         return {"n_trades": 0, "equity": START_CASH, "deposited": START_CASH, "net": 0.0}
     cv = pd.DataFrame(curve, columns=["t", "val", "dep"]).set_index("t")
     # propad v rámci jednoho života účtu (vklad = nový začátek)
-    life = (cv["dep"].diff().fillna(0) > 0).cumsum()
+    ddep = cv["dep"].diff().fillna(0)
+    life = (ddep > 0).cumsum()
     peak = cv.groupby(life)["val"].cummax()
-    dd = float((cv["val"] / peak - 1).min())
+    # svíčka s vkladem: hodnota těsně před vkladem (val − vklad) ještě patří konci starého života
+    end_of_life = np.where(ddep > 0, (cv["val"] - ddep) / peak.shift(1) - 1, 0.0)
+    dd = float(min((cv["val"] / peak - 1).min(), np.nanmin(end_of_life)))
     trades = [x for x in acc.trades if x.get("kind") not in ("vklad",)]
     pnl = np.array([x["pnl"] for x in trades]) if trades else np.array([])
     daily = cv.resample("1D").last().dropna()

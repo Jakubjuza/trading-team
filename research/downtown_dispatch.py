@@ -158,8 +158,8 @@ def dispatch_run(frames_all, trades, plan, ph, start, now):
             base = E
         elif E < base / 2:
             base = max(D.START_CASH, E)
-        vals.append((t, E + vault, dep))
-    cv = pd.DataFrame(vals, columns=["t", "val", "dep"]).set_index("t")
+        vals.append((t, E + vault, dep, E))
+    cv = pd.DataFrame(vals, columns=["t", "val", "dep", "trading"]).set_index("t")
     # obchody přepočtené na účet Dispečera (podíl výnosu podúčtu × hodnota Dispečera při vstupu)
     out_tr = []
     for x in sorted(sub_trades, key=lambda z: z["t"]):
@@ -168,7 +168,8 @@ def dispatch_run(frames_all, trades, plan, ph, start, now):
         if sv is None or t0 < hours[0]:
             continue
         k = max(0, hours.searchsorted(t0.floor("1h")) - 1)
-        base_sub, base_disp = float(sv.iloc[min(k, len(sv) - 1)]), float(cv["val"].iloc[k] - 0)
+        # obchoduje se jen obchodní účet, trezor ne → přepočet na hodnotu obchodního účtu (bez trezoru)
+        base_sub, base_disp = float(sv.iloc[min(k, len(sv) - 1)]), float(cv["trading"].iloc[k])
         pnl = x["pnl"] / base_sub * (base_disp - 0) if base_sub > 0 else 0.0
         out_tr.append({**x, "pnl": round(pnl, 2), "name": D.STRATS[x["strat"]]["name"]})
     return cv, out_tr, opens, wipes, vault

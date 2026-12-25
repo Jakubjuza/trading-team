@@ -33,8 +33,9 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: /tmp/dt_cache
-          key: downtown-data-${{ github.run_id }}
-          restore-keys: downtown-data-
+          # v2: cache z 6. 11. – 12/2026 obsahuje rozběhnuté (neúplné) svíčky → jednou stáhnout celou historii znovu
+          key: downtown-data-v2-${{ github.run_id }}
+          restore-keys: downtown-data-v2-
       - name: Testy Downtownu
         run: python3 -m pytest tests/test_downtown.py -q
       - name: Kronos – předpovědi nových 2H svíček (pro strategii Kronos ×10)

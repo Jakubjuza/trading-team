@@ -102,3 +102,71 @@ def test_dispatch_plan_learns_only_from_closed_trades():
     plan = X.make_plan({"rot5": tr}, pd.DatetimeIndex([t0 + pd.Timedelta(days=10), t0 + pd.Timedelta(days=40)]))
     assert plan[t0 + pd.Timedelta(days=10)] == {}                       # zatím jen 9 ukončených obchodů
     assert plan[t0 + pd.Timedelta(days=40)] == {"býk · trend · klid": ["rot5"]}
+
+
+# ---------------------------------------------------------------- audit 25. 12. 2026 – regresní testy
+def test_fetch_never_caches_unclosed_candle(tmp_path, monkeypatch):
+    """Rozběhnutá svíčka se nesmí uložit do cache – další běh by stahoval až od další svíčky a neúplná by zůstala."""
+    import sys
+    import types
+    step = 3_600_000
+    now_ms = int(pd.Timestamp("2026-11-07 06:00:30", tz="UTC").timestamp() * 1000)
+    t_last_closed = int(pd.Timestamp("2026-11-07 05:00", tz="UTC").timestamp() * 1000)
+
+    class FakeOKX:
+        def __init__(self, *_a, **_k):
+            pass
+
+        def fetch_ohlcv(self, sym, tf, since=None, limit=100):
+            out = []
+            t = since
+            while t <= now_ms and len(out) < limit:      # burza vrací i právě běžící svíčku
+                out.append([t, 100.0, 101.0, 99.0, 100.5, 1.0 if t + step > now_ms else 50.0])
+                t += step
+            return out
+
+    monkeypatch.setitem(sys.modules, "ccxt", types.SimpleNamespace(okx=FakeOKX))
+
+    class FakeDT:
+        @staticmethod
+        def now(tz=None):
+            return pd.Timestamp(now_ms, unit="ms", tz="UTC").to_pydatetime()
+
+    monkeypatch.setattr(D, "datetime", FakeDT)
+    old = pd.DataFrame({"Open": [1.0], "High": [1.0], "Low": [1.0], "Close": [1.0], "Volume": [1.0]},
+                       index=pd.DatetimeIndex([pd.Timestamp(t_last_closed - 3 * step, unit="ms", tz="UTC")]))
+    old.to_csv(tmp_path / "dt_okx_BTC_1h.csv")
+    df = D.fetch("BTC", "1h", tmp_path)
+    assert df.index[-1] == pd.Timestamp(t_last_closed, unit="ms", tz="UTC")     # 06:00 (běžící) chybí
+    assert (df["Volume"].iloc[1:] == 50.0).all()
+
+
+def test_max_drawdown_includes_the_wipe_itself():
+    """Bankrot (účet pod 100 USDT) je propad ≥ 90 %; dřív spadl do „nového života“ a v max. propadu chyběl."""
+    t = pd.date_range("2023-01-01", periods=4, freq="1h", tz="UTC")
+    curve = [(t[0], 1000.0, 1000.0), (t[1], 1000.0, 1000.0), (t[2], 1000.0 + 50.0, 2000.0), (t[3], 1050.0, 2000.0)]
+    acc = D.Account()
+    s = D.summarize(acc, curve, None, t)
+    assert s["max_dd_pct"] <= -94.9          # 1000 → 50 před vkladem
+
+
+def test_dispatch_trade_pnl_excludes_vault():
+    """Obchod Dispečera se přepočítává na obchodní účet, ne na hodnotu včetně trezoru (trezor se neobchoduje)."""
+    from research import downtown_dispatch as X
+    idx = pd.date_range("2023-06-01", "2023-10-15", freq="1h", tz="UTC", inclusive="left")
+    c = np.linspace(100, 400, len(idx))
+    btc = pd.DataFrame({"Open": c, "High": c * 1.001, "Low": c * 0.999, "Close": c, "Volume": 1.0}, index=idx)
+    fr = {"BTC": D.resample(btc, "4h")}
+    ph = pd.DataFrame({"faze": "býk · trend · klid", "trend": "býk", "pohyb": "trend", "vola": "klid"},
+                      index=pd.date_range("2023-06-01", "2023-10-16", freq="1D", tz="UTC"))
+    on = {"býk · trend · klid": ["hodl3"]}
+    plan = {pd.Timestamp("2023-07-01", tz="UTC"): on, pd.Timestamp("2023-08-01", tz="UTC"): {},
+            pd.Timestamp("2023-09-01", tz="UTC"): on, pd.Timestamp("2023-10-01", tz="UTC"): {}}
+    cv, trades, *_rest, vault = X.dispatch_run({"hodl3": fr}, {"hodl3": None}, plan, ph, "2023-07-01", idx[-1].to_pydatetime())
+    assert vault > 0 and len(trades) == 2
+    tr2 = trades[1]                                   # vstup 1. 9., kdy už je v trezoru zisk z července
+    k = cv.index.searchsorted(pd.Timestamp(tr2["opened"]).floor("1h")) - 1
+    trading_k = cv["val"].iloc[k] - vault        # v září se nevybírá (účet se nezdvojnásobí) → trezor = konečný
+    assert trading_k > 0
+    # zisk obchodu nesmí přesáhnout pohyb ceny × páka × obchodní účet při vstupu (trezor se neobchoduje)
+    assert tr2["pnl"] <= trading_k * 3 * (tr2["exit"] / tr2["entry"] - 1) * 1.001
