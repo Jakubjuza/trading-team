@@ -49,6 +49,7 @@ ANALYZE_PER_CYCLE = 3
 FILTER_MIN = 85
 FILTER_MAX_AGE = 15 * 60
 LABEL_TP, LABEL_SL, LABEL_MIN = 2.0, 0.6, 120
+CALIB_V = 2               # v1 = skóre přepočítané po rozboru (únik budoucnosti), v2 = skóre zmrazené při rozboru
 RUNNER_X = 5.0
 MAX_ALERTS_HOUR = 8
 
@@ -205,6 +206,12 @@ def rescore(st, tok, now):
     return s
 
 
+def freeze_score(tok):
+    """Skóre, úplnost a veto z okamžiku rozboru – kalibrace je smí použít jen takhle (bez pozdějších dat)."""
+    tok["score0"], tok["complete0"], tok["veto0"] = tok.get("score"), tok.get("complete"), bool(tok.get("vetoes"))
+    tok["ch0"] = dict(tok.get("ch") or {})
+
+
 def push_stack(st, tok, verdict, reason, now):
     st["stack"] = (st["stack"] + [{
         "t": int(now), "mint": tok["mint"], "symbol": tok.get("symbol") or "?", "score": tok.get("score"),
@@ -244,6 +251,7 @@ def analyze_step(st, rpc, now, deadline=None):
         done += 1
         hb["analyzed"] += 1
         rescore(st, t, now)
+        freeze_score(t)
         if t["vetoes"]:
             hb["vetoed"] += 1
             push_stack(st, t, "VETO", t["vetoes"][0], now)
@@ -380,8 +388,12 @@ def label_step(st, now):
         if not lab:
             continue
         t["label"] = lab
-        st["labels"] = (st["labels"] + [{"t": int(now), "score": t.get("score"), "complete": t.get("complete"),
-                                          "veto": bool(t.get("vetoes")), "ch": t.get("ch"), "label": lab}])[-5000:]
+        if "score0" not in t:          # rozebráno starým kódem – skóre z rozboru neznáme, do v2 nepatří
+            continue
+        st["labels"] = (st["labels"] + [{"t": int(now), "score": t["score0"], "complete": t["complete0"],
+                                          "veto": t["veto0"], "ch": t["ch0"], "label": lab, "v": CALIB_V,
+                                          "mint": t["mint"], "analyzed": int(t["analyzed"]),
+                                          "score_mcap": round(t["score_mcap"])}])[-5000:]
 
 
 def crash_step(st, now):
@@ -540,7 +552,9 @@ def daily_summary(st, now, dry):
 
 def calibration(st):
     buckets = [("0–49", 0, 50), ("50–69", 50, 70), ("70–84", 70, 85), ("85+", 85, 101)]
-    labs = [x for x in st["labels"] if x.get("score") is not None]
+    every = [x for x in st["labels"] if x.get("score") is not None]
+    labs = [x for x in every if x.get("v") == CALIB_V]
+    legacy = [x for x in every if x.get("v") != CALIB_V]
     out = []
     for name, lo, hi in buckets:
         xs = [x for x in labs if lo <= x["score"] < hi and not x.get("veto")]
@@ -556,7 +570,15 @@ def calibration(st):
         chans.append({"key": k, "name": n, "weight": w, "n_hi": len(hi), "n_lo": len(lo),
                       "tp_hi": rate(hi), "tp_lo": rate(lo),
                       "lift": (rate(hi) - rate(lo)) if hi and lo else None})
-    return {"buckets": out, "channels": chans, "n": len(labs),
+    old = []
+    for name, lo, hi in buckets:
+        xs = [x for x in legacy if lo <= x["score"] < hi and not x.get("veto")]
+        old.append({"range": name, "n": len(xs), **{k: sum(x["label"] == k for x in xs) for k in ("TP", "SL", "TIME")}})
+    vet = [x for x in legacy if x.get("veto")]
+    old.append({"range": "veto", "n": len(vet), **{k: sum(x["label"] == k for x in vet) for k in ("TP", "SL", "TIME")}})
+    return {"buckets": out, "channels": chans, "n": len(labs), "version": CALIB_V,
+            "legacy_v1": {"buckets": old, "n": len(legacy),
+                          "why": "v1: skóre přepočítané až po rozboru (i v okamžiku zásahu cíle) – zkreslené, jen pro srovnání"},
             "rule": f"TP = +{(LABEL_TP - 1) * 100:.0f} % dřív než {(LABEL_SL - 1) * 100:.0f} %, TIME = ani jedno za {LABEL_MIN} min"}
 
 
