@@ -222,7 +222,7 @@ Schváleno a provedeno:
 - živý papír squeeze10 a rot_w3 od 8. 11. 2026 (DT-14, `live_start` v `research/downtown.py`, test v `tests/test_downtown.py`). Původní hodnoty zůstávají v historii gitu (`research/downtown.json` před tímto commitem).
 
 Otevřené:
-1. **Likvidita** (1.4) – uživatel chtěl zdroj order flow a likvidity z Binance; zdroj je k postavení (viz 1.4).
+1. **Likvidita** (1.4) – uživatel chtěl Binance; Binance blokuje americké adresy runnerů GitHub Actions, proto se souhlasem uživatele zdroj z veřejného API OKX: `research/liquidity.py` + `.github/workflows/liquidity.yml` (každou hodinu) → `research/liquidity.json`, přenos do kolekce `liquidity` v úloze „Agentown – otevřené pozice“. Odhad likvidací je model (popsaný v hlavičce skriptu), skutečné likvidace za hodinu jsou z OKX.
 2. **Pravidlo vyřazení v registru (F14)** – zatím beze změny; uživatel nechce vyřazovat bez dostatečného vzorku.
 3. **Metodické doplňky** (doporučené pořadí podle přínosu a ceny, detail v F-sekci „Doporučení“):
    1. Papír po datu přidání brát jako jediný nedotčený test: živé i stínové obchody, chyba po dnech, pevný horizont.
