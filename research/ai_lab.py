@@ -388,7 +388,9 @@ def run_round(frames, F, base_winner=None, send=None, tt=None):
     known = {key(x["genome"]) for x in R["registry"]} | ({key(base_winner)} if base_winner else set())
     cands = [x for x in evo["top"] if round_pass(x["splits"]) and key(x["genome"]) not in known]
     sane = evo["top_oos_ok"] > evo["random_oos_ok"]
-    tt_fail, tt_res = 0, None
+    tt_fail, tt_res, tt_off = 0, None, False
+    if tt is None and n >= TT_FROM_ROUND and cands:               # Test v čase je od kola 18 povinný: bez něj se nepřidává
+        cands, tt_off = [], True
     if tt is not None and n >= TT_FROM_ROUND and sane:            # Test v čase (od kola 18): první kandidát podle síly, který projde
         ok = []
         for x in sorted(cands, key=lambda x: -strength(x["splits"])):
@@ -403,7 +405,8 @@ def run_round(frames, F, base_winner=None, send=None, tt=None):
     if not sane:
         reason = f"kolo neporazilo náhodnou kontrolu ({evo['top_oos_ok']} × {evo['random_oos_ok']} z {TOP_K})"
     elif best is None:
-        reason = (f"žádné pravidlo neprošlo Testem v čase ({tt_fail} zkoušeno)" if tt_fail else "žádné pravidlo neprošlo přísným testem")
+        reason = ("Test v čase není k dispozici (pozastaven) – kandidát se nepřidává" if tt_off else
+                  f"žádné pravidlo neprošlo Testem v čase ({tt_fail} zkoušeno)" if tt_fail else "žádné pravidlo neprošlo přísným testem")
     else:
         entry = {"id": f"ai{n}", "name": f"AI #{n} · {focus}", "round": n, "focus": focus, "added": today,
                  "genome": best["genome"], "splits_at_add": best["splits"], **({"time_test": tt_res} if tt_res else {})}
