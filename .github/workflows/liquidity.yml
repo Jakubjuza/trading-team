@@ -28,7 +28,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q requests pytest
+      - run: pip install -q requests numpy pandas pyyaml pytest
       - name: Testy
         run: python3 -m pytest tests/test_liquidity.py -q
       - name: Měření
