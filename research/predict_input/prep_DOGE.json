@@ -1,17 +1,17 @@
 {
  "coin": "DOGE",
- "as_of": "2026-12-24T12:48:11+00:00",
- "price": 0.04973899945616722,
- "last_close_date": "2026-12-23",
- "sigma_daily_pct": 4.88,
+ "as_of": "2026-12-25T12:38:03+00:00",
+ "price": 0.050230998545885086,
+ "last_close_date": "2026-12-24",
+ "sigma_daily_pct": 4.87,
  "horizons": {
   "7d": {
    "days": 7,
    "thr_pct": 5.7,
-   "up_above": 0.052576,
-   "down_below": 0.047055,
+   "up_above": 0.053095,
+   "down_below": 0.047521,
    "base_rates": {
-    "n": 3295,
+    "n": 3296,
     "up": 0.259,
     "down": 0.322,
     "side": 0.419
@@ -19,13 +19,13 @@
   },
   "30d": {
    "days": 30,
-   "thr_pct": 12.17,
-   "up_above": 0.055792,
-   "down_below": 0.044343,
+   "thr_pct": 12.16,
+   "up_above": 0.056342,
+   "down_below": 0.044783,
    "base_rates": {
-    "n": 3272,
+    "n": 3273,
     "up": 0.292,
-    "down": 0.369,
+    "down": 0.37,
     "side": 0.338
    }
   }
