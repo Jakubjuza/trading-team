@@ -244,13 +244,18 @@ def resolve(pred, name, close):
     if after.empty:
         return None
     end_price = float(after.iloc[0])
-    r = math.log(end_price / float(pred["price"]))
+    # Základ = poslední denní close známý v okamžiku predikce (svíčka uzavřená o půlnoci dne vzniku).
+    # pred["price"] bývá z podkladu starého 2–3 dny (snapshot v Actions dobíhá až po úloze) – výnos od něj
+    # by do horizontu započítal dny, které agent už viděl (audit 25. 12. 2026). Bez té svíčky zůstává pred["price"].
+    prev = close[close.index == start.normalize() - timedelta(days=1)]
+    base = float(prev.iloc[0]) if not prev.empty else float(pred["price"])
+    r = math.log(end_price / base)
     t = math.log(1 + float(h["thr_pct"]) / 100)
     sc_hit = None
     for s in pred.get("scenarios") or []:
         if s.get("horizon", name) == name and s.get("low") is not None and float(s["low"]) <= end_price <= float(s["high"]):
             sc_hit = s.get("name")
-    return {"outcome": outcome(r, t), "end_price": end_price, "ret_pct": round((math.exp(r) - 1) * 100, 2),
+    return {"outcome": outcome(r, t), "end_price": end_price, "start_price": base, "ret_pct": round((math.exp(r) - 1) * 100, 2),
             "scenario_hit": sc_hit}
 
 

@@ -83,9 +83,10 @@ STRATS = {
              "tag": "vždy v nejsilnější minci", "rules": "drží long mince s nejlepším výnosem za 24 h (když je kladný) · přepíná po 4 h"},
     "kronos10": {"name": "Kronos ×10", "tf": "2h", "coins": ["BTC", "ETH", "SOL"], "lev": 10, "bt_start": "2025-09-01",
                  "tag": "AI model předpovídá další svíčku", "rules": "Kronos-small předpoví close další 2H svíčky; když čeká pohyb nad 0,3 %, vstoupí jeho směrem a po 1 svíčce zavře · zpětný test až od 1. 9. 2025 (starší data mohl model vidět při tréninku)"},
-    "rot_w3": {"name": "Týdenní hybnost ×3", "tf": "1d", "coins": COINS, "lev": 3,
+    # rot_w3 a squeeze10 vznikly 7. 11. 2026 v 19:35 UTC → živý papír až od 8. 11. (audit DT-14)
+    "rot_w3": {"name": "Týdenní hybnost ×3", "tf": "1d", "coins": COINS, "lev": 3, "live_start": "2026-11-08",
                "tag": "nejsilnější mince za 3 týdny", "rules": "drží long mince s nejlepším výnosem za 21 dní (když je kladný) · přepíná denně"},
-    "squeeze10": {"name": "Squeeze průraz ×10", "tf": "1h", "coins": COINS, "lev": 10,
+    "squeeze10": {"name": "Squeeze průraz ×10", "tf": "1h", "coins": COINS, "lev": 10, "live_start": "2026-11-08",
                   "tag": "výbuch po dlouhém klidu", "rules": "Bollinger pásmo nejužší za 120 h, pak close mimo pásmo → jeho směrem · stop 1,5 ATR, trailing 3 ATR, max 72 h"},
     "hodl3": {"name": "BTC ×3, jen drž", "tf": "4h", "coins": ["BTC"], "lev": 3,
               "tag": "srovnání bez obchodování", "rules": "stále long BTC s pákou 3× · po likvidaci nový účet a znovu long"},
@@ -129,6 +130,8 @@ def fetch(coin, tf, cache):
         nxt = batch[-1][0] + step
         since = nxt if nxt > since else since + 100 * step
     new = pd.DataFrame(rows, columns=["t", "Open", "High", "Low", "Close", "Volume"]).drop_duplicates("t")
+    # jen uzavřené svíčky: rozběhnutá svíčka by v cache zůstala navždy (další běh stahuje až od další svíčky)
+    new = new[new["t"] + step <= end]
     new.index = pd.to_datetime(new.pop("t"), unit="ms", utc=True)
     df = pd.concat([old, new]) if old is not None else new
     df = df[~df.index.duplicated(keep="last")].sort_index()
@@ -378,9 +381,12 @@ def summarize(acc, curve, pos, idx):
         return {"n_trades": 0, "equity": START_CASH, "deposited": START_CASH, "net": 0.0}
     cv = pd.DataFrame(curve, columns=["t", "val", "dep"]).set_index("t")
     # propad v rámci jednoho života účtu (vklad = nový začátek)
-    life = (cv["dep"].diff().fillna(0) > 0).cumsum()
+    ddep = cv["dep"].diff().fillna(0)
+    life = (ddep > 0).cumsum()
     peak = cv.groupby(life)["val"].cummax()
-    dd = float((cv["val"] / peak - 1).min())
+    # svíčka s vkladem: hodnota těsně před vkladem (val − vklad) ještě patří konci starého života
+    end_of_life = np.where(ddep > 0, (cv["val"] - ddep) / peak.shift(1) - 1, 0.0)
+    dd = float(min((cv["val"] / peak - 1).min(), np.nanmin(end_of_life)))
     trades = [x for x in acc.trades if x.get("kind") not in ("vklad",)]
     pnl = np.array([x["pnl"] for x in trades]) if trades else np.array([])
     daily = cv.resample("1D").last().dropna()
@@ -465,6 +471,11 @@ def load_kronos():
             KRONOS[c] = (g.set_index("t")["pred_close"] / g.set_index("t")["close"] - 1).sort_index()
 
 
+def live_start(sid):
+    """Začátek živého papíru strategie: nikdy dřív, než strategie vznikla (audit DT-14)."""
+    return STRATS[sid].get("live_start", LIVE_START)
+
+
 def main(cache="/tmp/dt_cache"):
     now = datetime.now(timezone.utc)
     load_kronos()
@@ -482,13 +493,14 @@ def main(cache="/tmp/dt_cache"):
         frames = {c: resample(raw[(c, base)], cfg["tf"]) for c in cfg["coins"]}
         acc, cv, pos, idx = run(sid, frames, cfg.get("bt_start", BT_START))
         bt = summarize(acc, cv, pos, idx)
-        live = {"start": LIVE_START, "n_trades": 0, "equity": START_CASH, "deposited": START_CASH, "net": 0.0,
+        ls = live_start(sid)
+        live = {"start": ls, "n_trades": 0, "equity": START_CASH, "deposited": START_CASH, "net": 0.0,
                 "liquidations": 0, "wipes": 0, "curve": [], "last_trades": [], "open": None}
-        if now >= pd.Timestamp(LIVE_START, tz="UTC"):
-            acc2, cv2, pos2, idx2 = run(sid, frames, LIVE_START)
+        if now >= pd.Timestamp(ls, tz="UTC"):
+            acc2, cv2, pos2, idx2 = run(sid, frames, ls)
             if cv2:
                 live = summarize(acc2, cv2, pos2, idx2)
-                live["start"] = LIVE_START
+                live["start"] = ls
         res.append({"id": sid, "name": cfg["name"], "bt_start": cfg.get("bt_start", BT_START), "tag": cfg["tag"], "rules": cfg["rules"], "lev": cfg["lev"],
                     "tf": cfg["tf"], "coins": cfg["coins"], "backtest": bt, "live": live, "updated": now.isoformat(timespec="minutes")})
         print(f"{sid}: čistě {bt['net']} USDT, likvidací {bt['liquidations']}, bankrotů {bt['wipes']}, obchodů {bt['n_trades']}", flush=True)

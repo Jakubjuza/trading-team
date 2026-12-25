@@ -56,3 +56,44 @@ def test_weekly_report_lists_all_parts(tmp_path):
     assert "Ensemble (papír): týden +4,0 % · celkem +4,0 %" in msg and "Demo OKX: týden 1 obch. +12,50 USDC" in msg
     assert "Zdraví strategií: OK" in msg and "týden <b>+277 USD</b>" in msg
     assert weekly.maybe_send(CFG, state, now, send=sent.append) is None              # jednou za týden
+
+
+def test_demo_rebalance_books_quantity_net_of_fee_in_bought_coin(tmp_path, monkeypatch):
+    """Audit 25. 12. 2026 (8.7): OKX spot strhává poplatek z koupené mince → evidované množství bylo vyšší
+    než skutečné a prodej celé pozice padal na InsufficientFunds (SOL 11. 11., LINK 15. 11.)."""
+    import json
+    import scanner.demo as demo_mod
+    from scanner import ensemble
+    monkeypatch.setattr(demo_mod, "LOG", tmp_path / "demo.jsonl")
+
+    class Ex:
+        def __init__(self):
+            self.bal, self.markets = {"SOL": 0.0}, {"SOL/USDC": {}}
+        def load_markets(self):
+            pass
+        def amount_to_precision(self, sym, a):
+            return f"{a:.5f}"
+        def market(self, sym):
+            return {"limits": {"amount": {"min": 0.0001}}}
+        def create_order(self, sym, typ, side, amt, px, params):
+            amt = float(amt)
+            if side == "buy":
+                fee = amt * 0.001
+                self.bal["SOL"] += amt - fee
+                return {"filled": amt, "average": 100, "fee": {"cost": fee, "currency": "SOL"}}
+            if amt > self.bal["SOL"] + 1e-12:
+                raise Exception("InsufficientFunds 51008")
+            self.bal["SOL"] -= amt
+            return {"filled": amt, "average": 100, "fee": {"cost": 0.1, "currency": "USDC"}}
+
+    class B:
+        quote = "USDC"
+    b = B()
+    b.ex, b.settled = Ex(), (lambda o, sym: o)
+    st = {}
+    ensemble.demo_rebalance(b, st, [("SOL", 3.69931), ("ADA", 100)], {"SOL": 100, "ADA": 0.13})
+    assert abs(st["demo_qty"]["SOL"] - b.ex.bal["SOL"]) < 1e-9
+    ensemble.demo_rebalance(b, st, [("SOL", -10)], {"SOL": 100})          # prodá všechno, co skutečně má
+    log = [json.loads(x) for x in (tmp_path / "demo.jsonl").read_text().splitlines()]
+    assert [x["event"] for x in log] == ["ensemble", "ensemble_skip", "ensemble"]
+    assert b.ex.bal["SOL"] < 1e-5                                           # jen zbytek pod přesností burzy

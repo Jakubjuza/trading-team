@@ -1,6 +1,7 @@
 name: 🔮 Predikce – data a vyhodnocení
 
-# Každé ráno (před naplánovanou úlohou „Věštírna“ v 6:37 UTC) stáhne denní svíčky a datové listy 8 mincí desku
+# Každé ráno (před naplánovanou úlohou „Věštírna“ ve 14:07 UTC – plánovač Actions tenhle běh často zpozdí
+# o 5–8 h, proto je úloha až odpoledne; audit 25. 12. 2026) stáhne denní svíčky a datové listy 8 mincí desku
 # do research/predict_input/ – sandbox úlohy nemusí mít přístup k Yahoo/Krakenu, tak je přečte odsud.
 # Pak vyhodnotí predikce agenta price-predictor, kterým uplynul horizont (7 / 30 dní):
 # research/predictions_stats.json, reports/predictions.md a research/predict_city.json (Agentown, kolekce `predictions`).

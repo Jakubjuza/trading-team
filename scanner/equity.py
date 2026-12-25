@@ -26,7 +26,13 @@ def paper_equity(cfg, state, prices):
         s, now = p["setup"], px(p["symbol"])
         risk = abs(s["entry"] - s["stop"])
         if now and risk:
-            core_open += (1 if s["direction"] == "long" else -1) * (now - s["entry"]) / risk
+            sg = 1 if s["direction"] == "long" else -1
+            r_move = sg * (now - s["entry"]) / risk
+            tg = s.get("targets") or []
+            if p.get("t1_notified") and tg:                  # po T1 je část pozice už vybraná na T1 (jako scan.simulate)
+                split = float({**(cfg.get("exit") or {}), **(p.get("exit") or {})}.get("split", 0.5))
+                r_move = split * sg * (float(tg[0]) - s["entry"]) / risk + (1 - split) * r_move
+            core_open += r_move
     pyr = state.data.get("pyramid") or {}
     pyr_closed = sum(r.get("r", 0) for r in pyr.get("closed", []))
     pyr_open = sum(p.get("r_now", 0) for p in pyr.get("open", []))

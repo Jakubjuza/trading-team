@@ -209,12 +209,15 @@ def load_verdicts(path):
 
 def verdict_groups(sigs, results, verdicts):
     """Uzavřené výsledky signálů rozdělené podle stupně verdiktu."""
-    groups = {"schváleno (A/B)": [], "zamítnuto (C/NO_TRADE)": [], "bez verdiktu": []}
+    groups = {"schváleno (A/B)": [], "zamítnuto (C/NO_TRADE)": [], "neanalyzováno (SKIPPED)": [], "bez verdiktu": []}
     for sg, res in zip(sigs, results):
         if res["result"] == "open":
             continue
         v = verdicts.get(sg["id"])
-        key = "bez verdiktu" if not v else "schváleno (A/B)" if v.get("grade") in ("A", "B") else "zamítnuto (C/NO_TRADE)"
+        g = (v or {}).get("grade")
+        # SKIPPED = desk signál vůbec neanalyzoval (zastaralý) – to není zamítnutí, nesmí ředit srovnání A/B × C/NO_TRADE
+        key = ("bez verdiktu" if not v else "schváleno (A/B)" if g in ("A", "B")
+               else "neanalyzováno (SKIPPED)" if g == "SKIPPED" else "zamítnuto (C/NO_TRADE)")
         groups[key].append(res)
     return groups
 

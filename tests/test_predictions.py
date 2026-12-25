@@ -71,6 +71,15 @@ def test_resolve_waits_for_horizon_and_classifies():
     assert pr.resolve(p, "7d", close.iloc[:5]) is None          # horizont ještě neuplynul
 
 
+def test_resolve_measures_from_close_known_at_creation_not_stale_input():
+    """Audit 25. 12. 2026: predikce z 19. 12. stála na close ze 16. 12.; horizont se měří od close známého při vzniku."""
+    idx = pd.date_range("2026-01-01", periods=15, freq="1D", tz="UTC")
+    close = pd.Series([100, 100, 100, 110, 110, 110, 110, 110, 110, 110, 110, 110, 111, 111, 111], index=idx, dtype=float)
+    p = make_pred(100, "2026-01-05T06:40:00+00:00", thr=5.0)   # podklad 100 z 1.–3. 1., ale 4. 1. už bylo 110
+    res = pr.resolve(p, "7d", close)
+    assert res["start_price"] == 110 and res["outcome"] == "side"   # +0,9 %, ne +11 % z dnů, které agent viděl
+
+
 def test_score_rewards_confident_correct_and_skips_null_layers():
     idx = pd.date_range("2026-01-01", periods=20, freq="1D", tz="UTC")
     close = pd.Series(np.linspace(100, 130, 20), index=idx)
