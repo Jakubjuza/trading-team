@@ -1,6 +1,6 @@
 # Downtown – divoké strategie (jen papír)
 
-Aktualizováno 2026-12-25 18:28 UTC skriptem `research/downtown.py` (pravidla stanovená předem v hlavičce).
+Aktualizováno 2026-12-25 21:19 UTC skriptem `research/downtown.py` (pravidla stanovená předem v hlavičce).
 Oddělené od desku: na skener, registr, riziko ani peníze nesahá. Každá strategie má papírový účet 1 000 USDT,
 páku, reinvestici a skutečnou likvidaci; po bankrotu se vloží nových 1 000 USDT. Nejde o finanční poradenství.
 
@@ -13,11 +13,11 @@ páku, reinvestici a skutečnou likvidaci; po bankrotu se vloží nových 1 000 
 | Knock-out ×50 | 50× | 229 000 | 2 143 | 71 135 | -226 857 (-99.1 %) | -99.9 % | 0 | 228 | 2040 | 23.1 % | -8.1 % | -98.1 % |
 | Martingale ×10 | 10× | 1 000 | 219 | 1 013 | -781 (-78.1 %) | -80.0 % | 0 | 0 | 1837 | 46.0 % | 1.9 % | -23.8 % |
 | Lovec propadů ×15 | 15× | 12 000 | 218 | 3 249 | -11 782 (-98.2 %) | -100.0 % | 2 | 11 | 284 | 42.3 % | 73.1 % | -83.9 % |
-| Rotace hybnosti ×5 | 5× | 13 000 | 130 | 314 458 | -12 870 (-99.0 %) | -100.0 % | 1 | 12 | 2580 | 40.6 % | 3991.9 % | -99.7 % |
-| Kronos ×10 | 10× | 34 000 | 1 071 | 1 905 | -32 929 (-96.9 %) | -100.0 % | 3 | 33 | 4695 | 43.3 % | -69.9 % | -96.1 % |
+| Rotace hybnosti ×5 | 5× | 13 000 | 128 | 314 458 | -12 872 (-99.0 %) | -100.0 % | 1 | 12 | 2581 | 40.6 % | 3991.9 % | -99.7 % |
+| Kronos ×10 | 10× | 34 000 | 1 066 | 1 905 | -32 934 (-96.9 %) | -100.0 % | 3 | 33 | 4696 | 43.3 % | -69.9 % | -96.1 % |
 | Týdenní hybnost ×3 | 3× | 3 000 | 292 | 14 270 | -2 708 (-90.3 %) | -100.0 % | 1 | 2 | 224 | 45.5 % | 848.9 % | -94.6 % |
 | Squeeze průraz ×10 | 10× | 11 000 | 1 461 | 13 899 | -9 539 (-86.7 %) | -99.3 % | 0 | 10 | 888 | 27.8 % | 362.2 % | -84.6 % |
-| BTC ×3, jen drž | 3× | 1 000 | 5 655 | 19 821 | 4 655 (465.5 %) | -78.0 % | 0 | 0 | 0 | – | 116.3 % | -30.3 % |
+| BTC ×3, jen drž | 3× | 1 000 | 5 654 | 19 821 | 4 654 (465.4 %) | -78.0 % | 0 | 0 | 0 | – | 116.3 % | -30.3 % |
 
 Roky (čistá křivka, % za rok):
 
@@ -41,11 +41,11 @@ Roky (čistá křivka, % za rok):
 | Knock-out ×50 | 1 145 | -2 855 | 36 | 0 | – |
 | Martingale ×10 | 963 | -37 | 144 | 0 | – |
 | Lovec propadů ×15 | 214 | -786 | 10 | 0 | – |
-| Rotace hybnosti ×5 | 1 223 | -777 | 89 | 0 | XRP long od 2026-12-25T12:00 |
-| Kronos ×10 | 1 071 | -3 929 | 566 | 1 | – |
+| Rotace hybnosti ×5 | 1 210 | -790 | 90 | 0 | BTC long od 2026-12-25T16:00 |
+| Kronos ×10 | 1 066 | -3 934 | 567 | 1 | – |
 | Týdenní hybnost ×3 | 1 000 | 0 | 0 | 0 | – |
 | Squeeze průraz ×10 | 1 473 | -527 | 31 | 0 | – |
-| BTC ×3, jen drž | 692 | -1 308 | 1 | 1 | BTC long od 2026-12-03T16:00 |
+| BTC ×3, jen drž | 691 | -1 309 | 1 | 1 | BTC long od 2026-12-03T16:00 |
 
 ## Dispečer fází
 
