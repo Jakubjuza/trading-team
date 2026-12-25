@@ -2,7 +2,8 @@ name: Downtown – divoké strategie (papír)
 
 # Papírové účty divokých strategií s pákou (research/downtown.py). ODDĚLENÉ od desku – na skener, registr,
 # riziko ani peníze nesahá. Každé 4 hodiny přepočítá zpětný test a živý papír a uloží research/downtown.json
-# a reports/downtown.md; Agentown (čtvrť Downtown) si je denně načte do databáze stránky.
+# a reports/downtown.md; do Agentownu (kolekce `downtown`) je denně přenese naplánovaná úloha
+# „Agentown – aktualizace z laboratoře“ (od 25. 12. 2026; předtím jen jednorázový snímek z 6. 11.).
 on:
   schedule:
     - cron: "11 */4 * * *"

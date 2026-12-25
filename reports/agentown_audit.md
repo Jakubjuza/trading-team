@@ -204,24 +204,27 @@ Po sloučení do `main`:
 | **3 Backtesty** | Bez look-ahead; časové hranice jsou ve všech modulech stejné (F6, F19). HOLDOUT kontaminovaný opakovaným výběrem (F3), ~418 000 testů bez korekce, DSR prototypu H17 ≤ 0,10 (F4). Náhodná kontrola p95 z 10 opakování má hladinu ~12 % (F1); t nafouknuté korelací (F5). Mince vybrané podle dnešních přeživších (F7). Kontrola sousedních parametrů sousedy jen přidává jako kandidáty, nefiltruje (F8). Náklady bez skluzu a fundingu (F11). Pravidlo vyřazení se kvůli pojistce < 15 živých obchodů nikdy nespustí (F14). AI Lab přidával strategie bez Testu v čase (F15, opraveno). Rozpadlé ATR (F2, opraveno) | SLABINA F1, F3–F5, F7–F10, F13, F16–F18 · CHYBA F14 · OPRAVENO F2, F15 · OVĚŘENO F6, F12, F19, F20 |
 | **4 Pyramida** | Viz bod 5 nahoře. Signál na uzavřené svíčce, test i papír používají stejnou simulaci (P1, P4). Funding u shortů chybí (P12). Data testu z yfinance s posuvným oknem nejdou reprodukovat (P10). Papír zatím test nereplikuje, shoduje se 1 obchod (P11) | OVĚŘENO P1, P4, P7 · SLABINA P2, P3, P5, P6, P8, P12 · DATA P11 |
 | **5 Degentown** | Viz bod 2 nahoře. Rozbory běží jen 00–05 UTC (denní limit RPC, D5). Žádný účet nekupuje podle pásma skóre pod 85, takže „rozpor kalibrace × papír“ je zčásti mylný předpoklad. Náklady 10–25 % za obchod vlivem pevného poplatku na malých pozicích (D9, D10). Mrtvé coiny končí jako TIME místo SL (D7) | OPRAVENO D1 · CHYBA D3, D4 · SLABINA D5, D6b, D9, D10, D13 · DATA D2, D7, D8 · OVĚŘENO D6a, D11, D12 |
-| **6 Downtown** | Mechanika páky, izolované marže, likvidace na high/low, vkladů a čistého výnosu je správná (DT-06–08, DT-10). Funding je pevně 0,01 %/8 h a likvidace se počítá ze spotu, ne z mark price (DT-09). Benchmark BTC ×3 od 1. 7. 2023 (+3 359) v reportu Dispečera chybí (DT-11). squeeze10 a rot_w3 mají živé obchody z doby před svým vznikem (DT-14, neopraveno, mění živou historii) | OPRAVENO DT-01–03 · SLABINA DT-04, 05, 11, 15–17 · CHYBA DT-14, DT-18 · DATA DT-09 |
+| **6 Downtown** | Mechanika páky, izolované marže, likvidace na high/low, vkladů a čistého výnosu je správná (DT-06–08, DT-10). Funding je pevně 0,01 %/8 h a likvidace se počítá ze spotu, ne z mark price (DT-09). Benchmark BTC ×3 od 1. 7. 2023 (+3 359) v reportu Dispečera chybí (DT-11). squeeze10 a rot_w3 měly živé obchody z doby před svým vznikem (DT-14, opraveno se souhlasem uživatele: živý papír od 8. 11.) | OPRAVENO DT-01–03, DT-14 · SLABINA DT-04, 05, 11, 15–17 · CHYBA DT-18 (přenos doplněn do úlohy) · DATA DT-09 |
 | **7 Backtest × papír** | Papír a backtest používají stejný motor a náklady, dřívější audit papíru našel shodu 37/37. Ztráta na papíře (550 obchodů, Ø −0,37 R) je významná i po shlukování podle dne (z −3,6). Vysvětluje ji směr (longy −0,74 R, shorty +0,47 R) v poklesu všech mincí o 31–40 %, výběrové zkreslení a korelace (až 21 obchodů na jedné svíčce). Režimový filtr nezabral (F9, F13). Obchod po obchodu ověří až oprava `paper_audit.py` a běh v Actions | OVĚŘENO F12 · SLABINA F13 · DATA (úplnost signálů) |
-| **8 Riziko portfolia** | Viz bod 4 nahoře. `risk-manager.md` čte `scanner/state.json`, který je v gitignore a v repozitáři neexistuje (8.5). Zrcadlení ensemblu na demo OKX nepočítá s poplatkem v koupené minci, takže prodeje padají na InsufficientFunds (SOL, LINK; 8.7) | SLABINA 8.1–8.4 · CHYBA 8.5, 8.7 (neopraveno, demo a agent – ke schválení) · NÍZKÁ 8.6 |
+| **8 Riziko portfolia** | Viz bod 4 nahoře. `risk-manager.md` čte `scanner/state.json`, který je v gitignore a v repozitáři neexistuje (8.5). Zrcadlení ensemblu na demo OKX nepočítá s poplatkem v koupené minci, takže prodeje padaly na InsufficientFunds (SOL, LINK; 8.7, opraveno se souhlasem uživatele + log `ensemble_skip`) | SLABINA 8.1–8.4 · OPRAVENO 8.7 · CHYBA 8.5 (neopraveno) · NÍZKÁ 8.6 |
 | **9 Přidaná hodnota desku** | Skener mechanicky obchoduje každý signál bez ohledu na verdikt, takže skupina A už existuje (outcomes.jsonl). Skupina B je předem zapsaná jako H12, H19 a H23 v knowledge.md. Rozhodnutí uživatele (C) se nikde nezapisuje. Nezaznamenává se jistota oddělení ani kandidáti zamítnutí filtry skeneru. SKIPPED se počítalo jako zamítnutí (opraveno) | OVĚŘENO 9.2 · OPRAVENO 9.4 · SLABINA 9.1 · DATA 9.3, 9.5 |
 | **10 Architektura** | Několik simulátorů implementuje stejnou metodiku jinak: náklady, vstup na close × na další open, tři různá data HOLDOUT (10.2). Pravděpodobně nadbytečné AI běhy: verdikty desku 5× denně při ~1 signálu za 6 dní, hodinový přenos Draft City při změně dat ~každých 6 h, denní republikace designu (10.3, potřebuje logy) | SLABINA 10.2 · DATA 10.1, 10.3 · NÍZKÁ 10.4 |
 
 ---
 
-## Co čeká na rozhodnutí uživatele (nic z toho se neprovedlo)
+## Rozhodnutí uživatele (25. 12. 2026)
 
-1. **Sloučit tuto větev do `main`.** Obsahuje 7 oprav s testy.
-2. **Přenos Downtownu do Agentownu** – nový krok v úloze „Agentown – aktualizace z laboratoře“, až po sloučení DT-01 (1.2).
-3. **Posunout úlohu „Věštírna“** na ~14:00 UTC (1.5).
-4. **Likvidita** – postavit zdroj, nebo čtvrť označit „bez zdroje dat“ (1.4).
-5. **Pravidlo vyřazení v registru (F14)** – započítat stínové obchody nebo upravit pojistku. Mění pravidla registru, dnes by se vyřadilo 8 strategií.
-6. **Demo ensemblu (8.7)** – odečítat poplatek z koupeného množství. Sahá na demo obchody.
-7. **squeeze10 a rot_w3 (DT-14)** – vynechat živé obchody z doby před vznikem. Mění zaznamenanou živou historii.
-8. **Metodické doplňky** (doporučené pořadí podle přínosu a ceny, detail v F-sekci „Doporučení“):
+Schváleno a provedeno:
+- sloučení větve do `main` (pull request),
+- přenos Downtownu do Agentownu jako nový krok úlohy „Agentown – aktualizace z laboratoře“ (1.2),
+- posun úlohy „Věštírna“ na 15:07 Praha = 14:07 UTC (1.5),
+- oprava poplatku na demu ensemblu (8.7, `scanner/ensemble.py`, test v `tests/test_ensemble.py`),
+- živý papír squeeze10 a rot_w3 od 8. 11. 2026 (DT-14, `live_start` v `research/downtown.py`, test v `tests/test_downtown.py`). Původní hodnoty zůstávají v historii gitu (`research/downtown.json` před tímto commitem).
+
+Otevřené:
+1. **Likvidita** (1.4) – uživatel chtěl zdroj order flow a likvidity z Binance; zdroj je k postavení (viz 1.4).
+2. **Pravidlo vyřazení v registru (F14)** – zatím beze změny; uživatel nechce vyřazovat bez dostatečného vzorku.
+3. **Metodické doplňky** (doporučené pořadí podle přínosu a ceny, detail v F-sekci „Doporučení“):
    1. Papír po datu přidání brát jako jediný nedotčený test: živé i stínové obchody, chyba po dnech, pevný horizont.
    2. Shlukovaná chyba nebo blokový bootstrap v t-statistikách a ve fitness evoluce.
    3. Jeden log všech testovaných hypotéz napříč moduly.
@@ -229,10 +232,10 @@ Po sloučení do `main`:
    5. Náhodná kontrola s víc opakováními nebo blokovými posuny a správně uvedená hladina.
    - PBO, walk-forward a SPA mají vůči ceně malý přínos, protože přeučení už přímo ukazují F3 a Future B.
    - Všechno jako oddělený experiment, ne jako změna pravidel.
-9. **Riziko portfolia** – jen měřit, limity zatím ne:
+4. **Riziko portfolia** – jen měřit, limity zatím ne:
    - jeden řádek v `/pozice` a ve Stavu města s hrubou a čistou expozicí, ztrátou při −10 % BTC a podílem bez stopu,
    - rozlišit, které účty jsou společný kapitál desku (jádro + Pyramida + ensemble) a které samostatný experiment (Laboratoř, Downtown, Degentown).
-10. **A/B/C desku** – bez nové infrastruktury:
+5. **A/B/C desku** – bez nové infrastruktury:
     - B = A × `risk_multiplier` verdiktu,
     - C = append-only `research/user_decisions.jsonl` z existující ankety v Telegramu,
     - srovnání na Ø R ± CI (bootstrap po dnech signálu), ΣR a max. propadu.

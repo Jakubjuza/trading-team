@@ -110,6 +110,10 @@ def update(cfg, state, frames, cost_pct, dry_run=False, send=None, demo=None):
     return msg
 
 
+class _Skip(Exception):
+    """Mince se na demu nezrcadlí (záznam `ensemble_skip` už je připravený)."""
+
+
 def demo_rebalance(broker, st, trades, prices):
     """Zrcadlení na spotovém demu: nákup/prodej rozdílu množství (prodává jen to, co ensemble na demu koupil)."""
     from scanner.demo import LOG, spot_symbol
@@ -118,8 +122,10 @@ def demo_rebalance(broker, st, trades, prices):
         sym = spot_symbol(f"{coin}/USDT", getattr(broker, "quote", None))
         try:
             broker.ex.load_markets()
-            if sym not in broker.ex.markets:
-                continue
+            if sym not in broker.ex.markets:            # zalogovat, ať je vidět, proč mince na demu chybí
+                rec = {"event": "ensemble_skip", "symbol": sym, "reason": "trh na demu není",
+                       "time": datetime.now(timezone.utc).isoformat()}
+                raise _Skip
             if dq < 0:
                 dq = -min(-dq, held.get(coin, 0.0))
             amt = float(broker.ex.amount_to_precision(sym, abs(dq)))
@@ -130,9 +136,15 @@ def demo_rebalance(broker, st, trades, prices):
             o = broker.settled(broker.ex.create_order(sym, "market", side, amt, None,
                                                       {"tgtCcy": "base_ccy"} if side == "buy" else {}), sym)
             filled = float(o.get("filled") or amt)
-            held[coin] = max(0.0, held.get(coin, 0.0) + (filled if side == "buy" else -filled))
+            got = filled
+            fee = o.get("fee") or {}
+            if side == "buy" and fee.get("currency") == sym.split("/")[0]:
+                got = filled - abs(float(fee.get("cost") or 0))   # OKX spot strhává poplatek z koupené mince
+            held[coin] = max(0.0, held.get(coin, 0.0) + (got if side == "buy" else -filled))
             rec = {"event": "ensemble", "symbol": sym, "side": side, "amount": filled, "price": o.get("average"),
                    "paper_price": prices.get(coin), "time": datetime.now(timezone.utc).isoformat()}
+        except _Skip:
+            pass
         except Exception as exc:
             rec = {"event": "ensemble_error", "symbol": sym, "error": f"{exc.__class__.__name__}: {str(exc)[:160]}",
                    "time": datetime.now(timezone.utc).isoformat()}

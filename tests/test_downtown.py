@@ -170,3 +170,11 @@ def test_dispatch_trade_pnl_excludes_vault():
     assert trading_k > 0
     # zisk obchodu nesmí přesáhnout pohyb ceny × páka × obchodní účet při vstupu (trezor se neobchoduje)
     assert tr2["pnl"] <= trading_k * 3 * (tr2["exit"] / tr2["entry"] - 1) * 1.001
+
+
+def test_live_paper_never_starts_before_strategy_existed():
+    """Audit DT-14: rot_w3 a squeeze10 vznikly 7. 11. 2026 19:35 UTC, živý papír je měl až od 8. 11."""
+    from research import downtown as D
+    for sid in ("rot_w3", "squeeze10"):
+        assert pd.Timestamp(D.live_start(sid), tz="UTC") >= pd.Timestamp("2026-11-07T19:35", tz="UTC")
+    assert D.live_start("break25") == D.LIVE_START
