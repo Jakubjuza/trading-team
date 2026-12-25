@@ -1281,6 +1281,35 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Modern Web Guidance (bod 5) – bez nových dat u jednotlivých návodů; zvážené 13. 12. a 23. 12.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–23. 12.).
 
+## 2026-12-25 (denní běh designéra)
+
+**Nalezené prvky**
+1. Pareto pohled žebříčku agentů: bodový graf skóre × cena s přepínači Cena / Čas / Tokeny a Log / Lineární, vedle grafu vyzdvižené krajní a vyvážené body hranice („Frontier“, „Daily Driver“, „Efficient“) a pod ním seřazená tabulka „On the frontier“ – [Arena: Agent Arena Index – Pareto Frontier](https://arena.ai/leaderboard/agent/overall/pareto) (bez data stránky; metrika za posledních 60 dní).
+2. Dashboard „nejdřív to podstatné“: shrnující věta před grafem, výklad přímo u dat, střídmost a odkaz do detailu – [Mobbin: What good dashboard design looks like (25. 8. 2026)](https://mobbin.com/blog/what-good-dashboard-design-looks-like.md).
+3. Trendy 2027: agentní UX (cíle, schvalování, sledování postupu, vrácení kroku), důvěra a původ obsahu AI, „ručně dělaná“ nedokonalá estetika, lehké a úsporné stránky – [Lollypop: Design trends 2027 (akt. 4. 12. 2026)](https://lollypop.design/blog/2026/december/design-trends-2027/).
+4. Průzkum mezi 100 designéry o UX trendech 2027 (AI agenti 74 %, design přímo v kódu, generativní UI, přiznání AI 12 %, mikrointerakce 8 %) – [Lyssna: UX design trends (30. 11. 2026)](https://www.lyssna.com/blog/ux-design-trends/).
+5. CSS Wrapped 2026 – 33 novinek CSS v pěti skupinách (komponenty, deklarativní interakce, rozvržení a typografie…) – [Chrome for Developers: CSS Wrapped 2026 (8. 12. 2026)](https://developer.chrome.com/blog/css-wrapped-2026).
+6. Pět vzorů UI 2026 (agentní plochy, multimodální hledání, prostorová rozhraní, hlas, přístupnost napřed) – [DEV / Teriann Boisvert: Five UI/UX patterns quietly defining 2026 (5. 5. 2026)](https://dev.to/teriann_boisvert_5a7ad677/five-uiux-patterns-quietly-defining-2026-and-the-products-already-shipping-them-1mal).
+
+**Zapojeno – 🏔️ Na hranici v Laboratoři** (bod 1 + 2; navazuje na Mapu výnos × propad z 18. 11.)
+- Pod mapou výnos × propad nový blok „Na hranici“: úvodní věta „Na hranici je N z M účtů. Vede od X s nejmenším propadem (…) po Y s nejvyšším výnosem (…). Každý další účet na hranici má vyšší výnos jen za cenu hlubšího propadu.“ (při jediném účtu na hranici vlastní znění).
+- Seřazený seznam účtů na hranici (od nejmenšího propadu): pořadí v čárkovaném kroužku jako v grafu, název (◆ u jádra města), štítky „nejmenší propad“ a „nejvyšší výnos“ u krajních bodů, výnos, propad, počet obchodů (papír pod 30 obchody „orient.“), tlačítko „Karta ↓“.
+- Propojení s grafem oběma směry: klepnutí na název vybere bod v grafu (a ukáže řádek detailu), najetí myší bod zvýrazní, vybraný bod zvýrazní řádek seznamu. Přepínač Zpětný test / Papírově platí.
+- Vyvážený bod („Daily Driver“) vynechán – výběr by vyžadoval metriku (výnos / propad), která by u výnosů nepřepočtených na rok klamala. Seznam jen vybírá body z grafu, nic nepřepočítává; poznámka to říká. Výnosy nad 1 000 % s mezerami tisíců.
+- Na mobilu dvouřádkové řádky (název nahoře, čísla a tlačítko pod ním); v Kompaktním zobrazení bez poznámky. Záznam 25. 12. v ✨ Co je nového s „Vyzkoušet“, doplněný `claude:search`. Kolekce, pole, čtení databáze, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, `#laborator`, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý), se snímkem publikace: bez chyb skriptu (jen zablokované externí zdroje v sandboxu, stejně jako původní verze), bez vodorovného posunu; zpětný test 8 řádků z 35 účtů, papírově 1 z 14; klepnutí na řádek vybere správný bod, „Karta ↓“ zaostří kartu účtu, záznam v Co je nového. Opraveno při kontrole: chybějící zpětná uvozovka šablony (chyba skriptu), čísla „+582889,7 %“ bez mezer tisíců, zalomené „%“ na konci řádku, překrývající se čísla na 375 px (špatný selektor `nth-of-type`). Publikováno jako „Design 25. 12.“ (verze 77).
+
+**Zjištěno (mimo design)**: místní klon se opět rozcházel s `origin/main` (50 × 50 commitů automatů); práce na čisté kopii `origin/main`. Věštírna: `track_record.n` = 0, první vyhodnocení čekáno 26. 12.
+
+**Odloženo**
+- Přepínač Log / Lineární a další osy (bod 1) – osa výnosu je záměrně symetrická log (výnosy −89 % až +583 000 %); lineární by body smáčkla k nule. Osa „čas“ nebo „obchody“ místo propadu – zvážit, až bude výnos přepočtený na rok (CAGR v exportu, viz 18. 11.).
+- Agentní UX – schvalování a vrácení kroku (bod 3, 4, 6) – Agentown je jen pro čtení; agenti běží v automatech mimo stránku. Sledování postupu pokrývá Stav dat (1. 12.).
+- „Ručně dělaná“ estetika (bod 3) – v rozporu se záměrným chrom-neon vzhledem.
+- Lehčí stránka (bod 3) – stránka má ~2 MB (snímky dat a 3D); zmenšení by znamenalo přesun snímků, ne design.
+- CSS Wrapped 2026 (bod 5) – souhrn bez seznamu novinek v textové verzi; nové funkce (invokery, scroll-driven efekty) zvážené 9. 11., 8. 12. a 22. 12.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–24. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
