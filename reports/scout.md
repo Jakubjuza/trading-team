@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-25T00:23:42+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-25T10:31:56+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -10,7 +10,7 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 9 | 7 | 28,6 % | -1,99 % | 0 | – % | – |
 | 🔥 CoinGecko trending | 50 | 32 | 25,0 % | -18,52 % | 0 | – % | – |
-| 🤖 kandidáti AI lovce | 40 | 31 | 61,3 % | +0,87 % | 0 | – % | – |
+| 🤖 kandidáti AI lovce | 41 | 31 | 61,3 % | +0,87 % | 0 | – % | – |
 | 🐒 náhodná kontrola | 22 | 15 | 53,3 % | -5,23 % | 0 | – % | – |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
@@ -19,27 +19,33 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| XRP (XRP) | 12 | 4,9 | 2,5 | 8 | etf | +4,5 % |
-| SOL (Solana) | 7 | 3,7 | 1,9 | 7 | listing, etf | +3,4 % |
-| BTC (Bitcoin) | 28 | 45,7 | 0,6 | 16 | etf | +4,6 % |
-| ALGO (Algorand) | 2 | 0,4 | 4,0 | 2 | – | +3,1 % |
-| TRX (TRON) | 2 | 0,0 | 4,0 | 2 | listing | +0,4 % |
-| VVV (Venice Token) | 2 | 0,6 | 3,5 | 2 | – | +4,1 % |
-| ONDO (Ondo) | 3 | 1,7 | 1,8 | 3 | etf, partnership | +2,0 % |
-| ETH (Ethereum) | 6 | 12,9 | 0,5 | 3 | etf, upgrade | +1,9 % |
-| CASH (CASH) | 2 | 1,9 | 1,1 | 2 | etf | +0,0 % |
-| HTX (HTX DAO) | 1 | 0,0 | 2,0 | 1 | listing | -0,1 % |
-| QNT (Quant) | 1 | 0,3 | 2,0 | 1 | – | +1,3 % |
-| PUMP (Pump.fun) | 1 | 0,4 | 2,0 | 1 | – | +17,4 % |
-| ASTER (Aster) | 1 | 0,1 | 2,0 | 1 | upgrade | +0,4 % |
-| XLM (Stellar) | 1 | 0,3 | 2,0 | 1 | – | +4,2 % |
-| SHIB (Shiba Inu) | 1 | 0,3 | 2,0 | 1 | listing | +1,4 % |
+| TRX (TRON) | 2 | 0,0 | 4,0 | 2 | listing | – |
+| XRP (XRP) | 6 | 5,4 | 1,1 | 5 | etf | – |
+| BTC (Bitcoin) | 17 | 46,0 | 0,4 | 9 | etf | – |
+| HTX (HTX DAO) | 1 | 0,0 | 2,0 | 1 | listing | – |
+| XLM (Stellar) | 1 | 0,3 | 2,0 | 1 | – | – |
+| SHIB (Shiba Inu) | 1 | 0,3 | 2,0 | 1 | listing | – |
+| NIGHT (Midnight) | 1 | 0,1 | 2,0 | 1 | – | – |
+| ETH (Ethereum) | 5 | 12,9 | 0,4 | 3 | etf | – |
+| MON (Monad) | 1 | 0,6 | 1,8 | 1 | unlock | – |
+| DOGE (Dogecoin) | 1 | 0,7 | 1,4 | 1 | – | – |
+| HYPE (Hyperliquid) | 1 | 0,9 | 1,2 | 1 | etf | – |
+| SOL (Solana) | 2 | 4,3 | 0,5 | 2 | etf | – |
+| CASH (CASH) | 1 | 1,9 | 0,5 | 1 | etf | – |
+| ONDO (Ondo) | 1 | 2,0 | 0,5 | 1 | etf | – |
+| ZEC (Zcash) | 1 | 2,1 | 0,5 | 1 | etf | – |
 
-## Průzkum AI lovce (2026-12-24)
+## Průzkum AI lovce (2026-12-25)
 
+- **risk** Binance – Monitoring Tag : Binance 24. 12. přidal Monitoring Tag 8 mincím: BB, JOE, OM (MANTRA), RVN, SAGA, STRAX, TNSR, WAXP – [Binance Square – #MonitoringTag (24. 12.)](https://www.binance.com/en/square/hashtag/monitoringtag)
+- **upgrade** SCR 2027-01-06: Scroll mění L2 na permissioned síť pro AI: konec podpory DeFi, upgrade 6. 1. 2027; SCR se přesune na Ethereum (1:1) – [Crypto Briefing – Scroll plans to migrate SCR to Ethereum mainnet](https://cryptobriefing.com/scroll-migrates-scr-ethereum-mainnet/)
+- **risk** Butter Network – exploit schválení : Butter Network (24. 12.): útočník přes stará schválení Router V3 vybral ≈ 3,2 M$ z ≈ 179+ peněženek (ETH, BNB Chain, Arbitrum, Base, Tron) – [GNcrypto – Butter Network urges token revocations after $3.2M exploit](https://www.gncrypto.news/news/butter-network-token-revocations-3-2-million-exploit/)
+- **risk** Paribu – hack burzy : Turecká burza Paribu (22. 12.): z hot walletů za 12 minut ≈ 13,6 M$, z toho ≈ 2,08 M$ ve fan tokenech (GAL, AFC, BAR, PSG) prodaných na DEX Kayen (Chiliz) – [Blockonomi – Paribu hack drains $13.6 million in 12 minutes](https://blockonomi.com/paribu-hack-drains-13-6-million-from-turkish-exchange-in-12-minutes/)
+- **risk** BTC : 24. 12.: pět navazujících transakcí přesunulo za < 2 h 40 457 BTC (≈ 1,94 mld. $); cílová adresa 38 407 BTC, vlastník neznámý – [The Crypto Basic – What happened in crypto on December 24, 2026](https://thecryptobasic.com/2026/12/24/tcb-daily-edition-what-happened-in-crypto-on-december-24-2026/)
+- **partnership** AAVE : Aave App (23. 12.) spustila pro uživatele v USA virtuální bankovní účty (číslo účtu a routing, ACH, wire, FedNow) přes Bridge (Stripe) – [crypto.news – Aave App US direct deposit and virtual accounts](https://crypto.news/aave-app-us-direct-deposit-virtual-accounts/)
+- **listing** NOT : Bithumb 24. 12. otevřel trh NOT/KRW (Notcoin) – [ChainCatcher – Bithumb will launch Notcoin KRW market](https://www.chaincatcher.com/en/article/2315170)
 - **buzz** ZEC : ZEC: po skoku 22. 12. (588 → 845 $, Binance) 23. 12. vrácení ≈ 63 % růstu na 684–700 $; měřené zmínky 6,3× (scout.py) – [AirdropAlert – ZEC quantum retrace: Zcash gives back 63 % of the pump](https://airdropalert.com/blogs/zec-quantum-retrace/)
-- **buzz** BTC : BTC po odrazu 22.–23. 12. (krátce 49 tis. $) stojí u 46,2–47,9 tis. $; spotová ETF 23. 12. +19,8 M$ po odtoku 293,9 M$ za 21.–22. 12. – [The Coin Republic – Bitcoin price prediction ahead of $10B Christmas options expiry (24. 12.)](https://www.thecoinrepublic.com/2026/12/24/bitcoin-price-prediction-ahead-of-10b-christmas-options-expiry/)
-- **listing** DIA 2026-12-23: Upbit 23. 12. listoval DIA (KRW, BTC, USDT); DIA intradenně ≈ 0,10 → 0,356 $ (+200 %), pak ≈ 0,22 $ – [CryptoTimes – DIA token price jumps 200 % as Upbit adds KRW, BTC, USDT pairs](https://www.cryptotimes.io/2026/12/23/dia-token-price-jumps-200-as-upbit-adds-korean-won-bitcoin-usdt-pairs/)
+- **buzz** BTC : BTC 25. 12. poprvé od 9. 12. nad 50 tis. $ (OKX max 50 289,70 $ těsně před expirací opcí); ETF 24. 12. +281,7 M$ – [TokenPost – Bitcoin tops $50,000, more than two-week high (25. 12.)](https://www.tokenpost.com/news/investing/82221)
 - **partnership** ALGO : ALGO +12 % (24 h) po spuštění World Chess Passport na Algorandu (22. 12.) – [DailyCoin – Algorand up 12 % on World Chess Passport news](https://dailycoin.com/algorand-surges-12-on-world-chess-passport-news)
 - **buzz** ZIL : ZIL +20,6 % (24 h) po integraci ověřování identity firem (pilot v Japonsku, export použitých autodílů) – [KuCoin – Crypto Daily Market Report Dec 24, 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026)
 - **buzz** Regulace USA: CFTC perpy a GENIUS Act : CFTC (Selig, 22. 12.) nařídila připravit pravidla pro krypto perpetual kontrakty a tokenizovaný collateral; Treasury vydalo finální pravidla GENIUS Act – [TokenPost – CFTC seeks rules for crypto perpetual contracts under existing authority](https://www.tokenpost.com/news/regulation/80901)
@@ -51,12 +57,6 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 - **upgrade** CRO 2027-01-12: Upgrade sítě 12. 1. 2027: konec nové emise CRO a start pálení 50 mld. CRO ze strategické rezervy (1,25 mld./měsíc do března 2030) – [Coinpaper – Why is Cronos down despite its biggest tokenomics overhaul](https://coinpaper.com/40860/why-is-cronos-cro-down-today-despite-its-biggest-tokenomics-overhaul-in-years)
 - **partnership** SOL : Solana Foundation a Stage Five (Jižní Korea): blockchainové služby v mobilních tarifech a platby stablecoiny – [PrimeXBT – Solana and Stage Five plan blockchain services for South Korean mobile plans - PrimeXBT](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUjM3a3EyX1N5ZHlXQUpGalV2NXJjSmZpWHNkYUF1UEE0Y280YUpHdllCdnlIWkFWeWJwT0tGU1FxTGM0ZmlSRko4bkUxek90UHZWRFpoSGdQUF92WW5MSUQzM2dwanAxZG1YeXQ3TVlvUlNtTUdUcUE0RzM1cDNkWmhncFdTSkVKc0U1Rm1DNklGSWxnTnhmXzVzY2dDcWgzRmRHUW53?oc=5)
 - **risk** ONDO : ONDO 21.–22. 12. −16 až −23 % po rozhodnutí soudu v Delaware: Kathleen Allman (matka zesnulého zakladatele) se platně jmenovala CEO a sestavila board – [Cointelegraph – Ondo founder's mother wins battle for control](https://cointelegraph.com/news/ondo-founder-mother-win-battle-control)
-- **buzz** STRK : STRK 21. 12. +20–23 % (objem 273 M$ při mcap 439 M$), 22. 12. zpět −10,7 % – kvantové vyprávění a změny delegace – [SpazioCrypto – Starknet up 23% with $273M volume](https://en.spaziocrypto.com/altcoins/starknet-strk-surge-23-percent-273-million-volume/)
-- **risk** GALA : Exploit mostu Gala (18. 12.): neoprávněně vyraženo 3,5 mld. GALA, ztráty ≈ 5,8 M$ (PeckShield); GalaChain a most pozastaveny – [Coinpaper – Gala Games suffers $5.8 million bridge exploit](https://coinpaper.com/40833/gala-games-suffers-5-8-million-bridge-exploit-as-gala-price-plunges)
-- **unlock** SOSO 2026-12-24: Velký unlock 23,46 mil. SOSO (5,06 % uvolněné supply, ≈ 5,6 M$) pro přispěvatele, investory, ekosystém, nadaci a partnery – [Tokenomist – SoSoValue unlock events](https://tokenomist.ai/sosovalue/unlock-events)
-- **unlock** SENT 2027-01-22: Unlock 512,5 mil. SENT (≈ 7,1 % oběžné, ≈ 12,8 M$) 22. 1. 2027 – 20 % insideři, 17 % investoři – [Tokenomics.com – Sentient unlocks](https://app.tokenomics.com/tokenomics/sentient/unlocks)
-- **unlock** ZRO 2027-01-20: Měsíční unlock 23,3 mil. ZRO (3,55 %, ≈ 14,9 M$) pro rané podporovatele a tým – [MrNasDog – Token unlocks January 2027](https://mrnasdog.com/token-unlocks/january-2027)
-- **unlock** KITE 2027-01-03: Unlock 86,7 mil. KITE (3,62 %, ≈ 5 M$) pro komunitu a moduly – [MrNasDog – Token unlocks January 2027](https://mrnasdog.com/token-unlocks/january-2027)
 
 ## 🎟️ Pre-market a pre-IPO × skutečnost
 
@@ -64,7 +64,7 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 | aktivum | burza | kotace | reference | prémie | stav | po listingu |
 |---|---|---|---|---:|---|---|
-| DeepSeek (ipo) | Polymarket Perps DEEPSEEK (+ LBank, MEXC; Bybit DEEPSEEKUSDT od 22. 12.) | 305.73 mld. USD plně zředěné valuace (1 $ = 1 mld. $), ne cena akcie | 90.0 mld. USD valuace (soukromé kolo, říjen 2026) (last_round) | +240 % | před listingem | – |
+| DeepSeek (ipo) | Polymarket Perps DEEPSEEK (+ LBank, MEXC; Bybit DEEPSEEKUSDT od 22. 12.) | 334.86 mld. USD plně zředěné valuace (1 $ = 1 mld. $), ne cena akcie | 90.0 mld. USD valuace (soukromé kolo, říjen 2026) (last_round) | +272 % | před listingem | – |
 | Anduril (ipo) | Polymarket Perps (pre-IPO perp) | 129.96 mld. USD plně zředěné valuace (1 $ = 1 mld. $), ne cena akcie | 61.0 mld. USD valuace (Series H, 5 mld. $) (last_round) | +113 % | před listingem | – |
 | Predict.fun (PREDICT) (token) | Aspecta Pre-Market (V3) | 1.1 USD za token (≈ FDV 1,1 mld. $ při 1 mld. supply) | 0.692 USD za token (listing_price) | +59 % | listováno | Kotace 1,10 $ = konec listopadu (rg.org); pre-market start říjen při FDV 800 M$, vrchol ≈ 1,90 $ 28. 10. Debut 0,692 $ (−37 % pod pre-marketem), ≈ 15 h po startu 0,894 $ (scout.py/CoinGecko). Poslední kotaci pre-marketu těsně před TGE jsem neviděl. ≈ 1 den po debutu 0,82 $ (−25 % pod pre-marketem 1,10 $, +18 % nad debutem), 7 dní −19,6 %, oběh 160 mil. (16 %), MC ≈ 131 M$ (DropsTab, jeden zdroj). 13. 12. 12:14 UTC 0,858 $ (+9,1 % za 24 h), ATH 0,946 $, ATL 0,550 $, MC ≈ 137 M$ – stále ≈ 22 % pod pre-marketem 1,10 $, +24 % nad debutem (CoinGecko). |
 | Anthropic (ANT) (ipo) | MEXC ANTUSDT Pre-IPO Futures | 100.6 USD za akcii (po rebase 17. 11.) | 83.0 USD za akcii (ipo_price) | +21 % | listováno | Kotace 100,60 $ v 02:50 UTC 19. 11. (před prvním obchodem). Perp zavřel 1. den na 98,33 $ (+18 % nad IPO), ≈ 1 % od uzávěru akcie 97,17 $. Po 7 dnech cenu kontraktu nemám; akcie 24. 11. pod 83 $, 27. 11. uzávěr 91,88 $. |
