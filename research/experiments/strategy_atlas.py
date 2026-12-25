@@ -61,6 +61,7 @@ EXITS = {"opp": (0.0, 0.0, 0.0, True, 300), "trail": (2.0, 3.0, 0.0, False, 100)
          "target": (2.0, 0.0, 3.0, False, 50), "opp_stop": (1.5, 0.0, 0.0, True, 300)}
 DIRS = {"short": -1, "long": 1}
 N_RAND = 10
+MIN_RF = 0.001     # riziko (stop) aspoň 0,1 % ceny; jinak je ATR rozpadlé na svíčkách s nulovým rozpětím a R ~1e20+
 OHLCV = {"Open": "first", "High": "max", "Low": "min", "Close": "last", "Volume": "sum"}
 
 
@@ -385,6 +386,8 @@ def simulate(o, h, l, c, atr, entries, opp, d, stop_atr, trail_atr, tgt_atr, use
             continue
         px = o[e]
         risk = (stop_atr if stop_atr > 0 else 2.0) * a
+        if not (risk / px >= MIN_RF):                   # degenerované ATR (nulové svíčky) – obchod se nepočítá
+            continue
         stop = px - d * stop_atr * a if stop_atr > 0 else np.nan
         tgt = px + d * tgt_atr * a if tgt_atr > 0 else np.nan
         best = px
