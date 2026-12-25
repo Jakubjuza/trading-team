@@ -87,7 +87,7 @@ Mimo pět hlavních bodů:
 | `e2d09b88` | `research/ai_lab.py`: bez povinného Testu v čase (od kola 18) se kandidát nepřidá – dřív takto vstoupily ai18, ai24, ai35 (F15) | `tests/test_ai_lab_time_gate.py` |
 | `c5025004` | `research/experiments/strategy_atlas.py`: obchod s rizikem < 0,1 % ceny (rozpadlé ATR na nulových svíčkách, R až 10^26) se nepočítá (F2) | `tests/test_atlas_min_risk.py` |
 | `68e81f6e` | `scanner/evaluate.py`: SKIPPED (zastaralý signál bez analýzy) není „zamítnuto (C/NO_TRADE)“ (9.4) | `tests/test_factsheet.py` |
-| (tento commit) | `research/predictions.py`: výnos se měří od close známého při vzniku predikce, ne od starého `price` (1.5) | `tests/test_predictions.py` |
+| `08f024fe` | `research/predictions.py`: výnos se měří od close známého při vzniku predikce, ne od starého `price` (1.5) | `tests/test_predictions.py` |
 
 Celá sada: **255 passed** (`tests/` 237 + `degen/tests/` 18), před auditem 243 (226 + 17), tedy 12 nových regresních testů.
 
