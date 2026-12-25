@@ -131,6 +131,16 @@ def test_verdict_groups_compare_approved_vs_rejected():
     assert [x["r"] for x in g["bez verdiktu"]] == [-1.0]
 
 
+def test_verdict_groups_skipped_is_not_rejected():
+    """Audit 25. 12. 2026: SKIPPED (zastaralý signál bez analýzy) se počítal do „zamítnuto (C/NO_TRADE)“."""
+    from scanner.evaluate import verdict_groups
+    sigs = [{"id": "a"}, {"id": "b"}]
+    res = [{"result": "stop", "r": -1.0}, {"result": "T1", "r": 1.0}]
+    g = verdict_groups(sigs, res, {"a": {"grade": "SKIPPED"}, "b": {"grade": "C"}})
+    assert [x["r"] for x in g["neanalyzováno (SKIPPED)"]] == [-1.0]
+    assert [x["r"] for x in g["zamítnuto (C/NO_TRADE)"]] == [1.0]
+
+
 def test_format_verdict_for_telegram():
     from research.send_verdicts import format_verdict
     txt = format_verdict({"symbol": "BTC/USDT", "direction": "short", "grade": "B",
