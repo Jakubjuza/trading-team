@@ -1,70 +1,70 @@
 {
  "symbol": "XRP/USDT",
  "coin": "XRP",
- "generated": "2026-12-25T12:38:51+00:00",
+ "generated": "2026-12-26T11:57:26+00:00",
  "signal": null,
  "structure": {
   "source": "ccxt OHLCV",
-  "as_of": "2026-12-25T12:38:56+00:00",
+  "as_of": "2026-12-26T11:57:30+00:00",
   "1h": {
-   "close": 0.8293,
+   "close": 0.80635,
    "trend": "up",
-   "ema20": 0.8132,
-   "ema50": 0.797789,
-   "ema200": 0.778995,
-   "dist_ema200_pct": 6.46,
-   "rsi14": 72.9,
-   "atr_pct": 0.74,
-   "range20_pos_pct": 95.8,
-   "swings": "HH+HL (rostoucí)",
+   "ema20": 0.809172,
+   "ema50": 0.805464,
+   "ema200": 0.785716,
+   "dist_ema200_pct": 2.63,
+   "rsi14": 46.2,
+   "atr_pct": 0.69,
+   "range20_pos_pct": 30.4,
+   "swings": "LH+LL (klesající)",
    "bars": 719,
-   "last_bar": "2026-12-25T11:00:00+00:00"
+   "last_bar": "2026-12-26T10:00:00+00:00"
   },
   "4h": {
-   "close": 0.8293,
+   "close": 0.80599,
    "trend": "mixed",
-   "ema20": 0.791192,
-   "ema50": 0.780064,
-   "ema200": 0.845245,
-   "dist_ema200_pct": -1.89,
-   "rsi14": 66.5,
-   "atr_pct": 1.81,
-   "range20_pos_pct": 98.2,
+   "ema20": 0.798751,
+   "ema50": 0.785607,
+   "ema200": 0.843524,
+   "dist_ema200_pct": -4.45,
+   "rsi14": 54.9,
+   "atr_pct": 1.94,
+   "range20_pos_pct": 66.5,
    "swings": "HH+HL (rostoucí)",
    "bars": 719,
-   "last_bar": "2026-12-25T08:00:00+00:00"
+   "last_bar": "2026-12-26T04:00:00+00:00"
   },
   "1d": {
-   "close": 0.81209,
+   "close": 0.81902,
    "trend": "down",
-   "ema20": 0.797947,
-   "ema50": 0.906752,
-   "ema200": 1.174809,
-   "dist_ema200_pct": -30.87,
-   "rsi14": 48.4,
-   "atr_pct": 4.68,
-   "range20_pos_pct": 83.9,
+   "ema20": 0.799954,
+   "ema50": 0.903312,
+   "ema200": 1.171284,
+   "dist_ema200_pct": -30.08,
+   "rsi14": 49.7,
+   "atr_pct": 4.64,
+   "range20_pos_pct": 87.6,
    "swings": "smíšené",
    "bars": 719,
-   "last_bar": "2026-12-24T00:00:00+00:00"
+   "last_bar": "2026-12-25T00:00:00+00:00"
   }
  },
  "levels": {
   "source": "ccxt OHLCV 1h",
-  "as_of": "2026-12-25T12:38:56+00:00",
-  "price": 0.8293,
+  "as_of": "2026-12-26T11:57:31+00:00",
+  "price": 0.80635,
   "prev_day": {
-   "high": 0.82514,
-   "low": 0.77205
+   "high": 0.8323,
+   "low": 0.80704
   },
   "prev_week": {
    "high": 0.80268,
    "low": 0.71612
   },
   "volume_profile_7d": {
-   "poc": 0.770269,
-   "vah": 0.802426,
-   "val": 0.74764
+   "poc": 0.770737,
+   "vah": 0.825057,
+   "val": 0.762287
   },
   "liquidity_pools": {
    "above": [],
@@ -72,22 +72,22 @@
     {
      "price": 0.78431,
      "touches": 2,
-     "dist_pct": -5.43
-    },
-    {
-     "price": 0.780083,
-     "touches": 3,
-     "dist_pct": -5.93
+     "dist_pct": -2.73
     },
     {
      "price": 0.75896,
      "touches": 2,
-     "dist_pct": -8.48
+     "dist_pct": -5.88
     },
     {
      "price": 0.7489,
      "touches": 2,
-     "dist_pct": -9.69
+     "dist_pct": -7.12
+    },
+    {
+     "price": 0.735755,
+     "touches": 2,
+     "dist_pct": -8.75
     }
    ]
   },
@@ -100,59 +100,59 @@
  },
  "orderflow": {
   "source": "ccxt OHLCV 1h (delta je odhad ze svíček, ne tick data)",
-  "as_of": "2026-12-25T12:38:56+00:00",
-  "rel_volume_last_bar": 0.42,
-  "rel_volume_24h_vs_7d": 1.69,
-  "delta_24h_pct_of_volume": 31.8,
-  "delta_7d_pct_of_volume": 12.3
+  "as_of": "2026-12-26T11:57:31+00:00",
+  "rel_volume_last_bar": 3.48,
+  "rel_volume_24h_vs_7d": 1.03,
+  "delta_24h_pct_of_volume": 2.6,
+  "delta_7d_pct_of_volume": 10.6
  },
  "orderbook": {
   "source": "ccxt order book",
-  "as_of": "2026-12-25T12:38:57+00:00",
-  "mid": 0.83216,
-  "spread_bps": 2.2,
+  "as_of": "2026-12-26T11:57:32+00:00",
+  "mid": 0.804075,
+  "spread_bps": 2.4,
   "depth_0.5pct": {
-   "bid_usd": 470655.0,
-   "ask_usd": 467414.0,
-   "imbalance": 0.003
+   "bid_usd": 330104.0,
+   "ask_usd": 404590.0,
+   "imbalance": -0.101
   },
   "depth_1pct": {
-   "bid_usd": 795366.0,
-   "ask_usd": 821481.0,
-   "imbalance": -0.016
+   "bid_usd": 699249.0,
+   "ask_usd": 632010.0,
+   "imbalance": 0.051
   },
   "depth_2pct": {
-   "bid_usd": 893709.0,
-   "ask_usd": 956199.0,
-   "imbalance": -0.034
+   "bid_usd": 739803.0,
+   "ask_usd": 700787.0,
+   "imbalance": 0.027
   },
   "walls": {
    "bids": [
     {
-     "price": 0.82566,
-     "usd": 52032.0
+     "price": 0.79863,
+     "usd": 40806.0
     },
     {
-     "price": 0.82563,
-     "usd": 47572.0
+     "price": 0.79857,
+     "usd": 34179.0
     },
     {
-     "price": 0.82576,
-     "usd": 39796.0
+     "price": 0.79796,
+     "usd": 34135.0
     }
    ],
    "asks": [
     {
-     "price": 0.8383,
-     "usd": 73578.0
+     "price": 0.80944,
+     "usd": 40808.0
     },
     {
-     "price": 0.83833,
-     "usd": 47572.0
+     "price": 0.81451,
+     "usd": 36768.0
     },
     {
-     "price": 0.84174,
-     "usd": 40608.0
+     "price": 0.80975,
+     "usd": 34243.0
     }
    ]
   },
@@ -160,15 +160,15 @@
  },
  "derivatives": {
   "source": "Hyperliquid (perp DEX)",
-  "as_of": "2026-12-25T12:38:58+00:00",
-  "funding_hourly_pct": 0.00125,
-  "funding_annual_pct": 11.0,
-  "funding_24h_avg_annual_pct": 6.4,
-  "funding_7d_avg_annual_pct": 5.9,
-  "open_interest_usd": 73068822.0,
-  "premium_pct": -0.0238,
-  "day_volume_usd": 59293909.0,
-  "price_change_24h_pct": 5.6,
+  "as_of": "2026-12-26T11:57:32+00:00",
+  "funding_hourly_pct": 6e-05,
+  "funding_annual_pct": 0.5,
+  "funding_24h_avg_annual_pct": -0.6,
+  "funding_7d_avg_annual_pct": 4.4,
+  "open_interest_usd": 70716981.0,
+  "premium_pct": -0.0578,
+  "day_volume_usd": 31893065.0,
+  "price_change_24h_pct": -3.14,
   "note": "funding > ~30 % p.a. = přeplněné longy, záporný = přeplněné shorty; OI bez historie (jen snímek)"
  },
  "options": {
@@ -176,7 +176,7 @@
  },
  "macro": {
   "source": "yfinance (denní close)",
-  "as_of": "2026-12-25T12:38:58+00:00",
+  "as_of": "2026-12-26T11:57:32+00:00",
   "VIX": {
    "last": 14.82,
    "chg_1d_pct": -5.48,
@@ -213,10 +213,10 @@
  },
  "scenarios": {
   "source": "denní svíčky (yfinance / burza), percentily research/scenario_stats.json, výpočet research/scenarios.py",
-  "as_of": "2026-12-25T12:38:58+00:00",
+  "as_of": "2026-12-26T11:57:32+00:00",
   "state": {
-   "close": 0.812199,
-   "as_of": "2026-12-24",
+   "close": 0.818853,
+   "as_of": "2026-12-25",
    "week": {
     "close": 0.777574,
     "ema21": 1.11064,
@@ -226,7 +226,7 @@
     "high_52w": 2.410264,
     "low_52w": 0.684263,
     "last_week": "2026-12-20",
-    "pos_52w_pct": 7.4
+    "pos_52w_pct": 7.8
    },
    "month": {
     "close": 0.94211,
@@ -237,7 +237,7 @@
     "rsi14": 40.9,
     "last_month": "2026-11"
    },
-   "drawdown_from_high_pct": -78.9,
+   "drawdown_from_high_pct": -78.7,
    "history_high": {
     "price": 3.84194,
     "date": "2018-01-04",
@@ -247,53 +247,53 @@
   "regime": "týden ↓ · měsíc ↓",
   "scenarios": {
    "4 týdny": {
-    "medvědí (10 %)": 0.632544,
-    "základní (medián)": 0.812199,
-    "býčí (90 %)": 1.141854,
+    "medvědí (10 %)": 0.64265,
+    "základní (medián)": 0.818853,
+    "býčí (90 %)": 1.139205,
     "pásmo_pct": [
-     -22.1,
-     40.6
+     -21.5,
+     39.1
     ],
-    "vol_annual_pct": 69.2,
+    "vol_annual_pct": 67.1,
     "n_days_history": 24152
    },
    "13 týdnů": {
-    "medvědí (10 %)": 0.52855,
-    "základní (medián)": 0.812199,
-    "býčí (90 %)": 1.582438,
+    "medvědí (10 %)": 0.539971,
+    "základní (medián)": 0.818853,
+    "býčí (90 %)": 1.562994,
     "pásmo_pct": [
-     -34.9,
-     94.8
+     -34.1,
+     90.9
     ],
-    "vol_annual_pct": 69.2,
+    "vol_annual_pct": 67.1,
     "n_days_history": 23648
    },
    "26 týdnů": {
-    "medvědí (10 %)": 0.422485,
-    "základní (medián)": 0.812199,
-    "býčí (90 %)": 2.195918,
+    "medvědí (10 %)": 0.434599,
+    "základní (medián)": 0.818853,
+    "býčí (90 %)": 2.14718,
     "pásmo_pct": [
-     -48.0,
-     170.4
+     -46.9,
+     162.2
     ],
-    "vol_annual_pct": 69.2,
+    "vol_annual_pct": 67.1,
     "n_days_history": 22920
    }
   },
   "btc_cycle": {
    "last_halving": "2024-04-20",
-   "days_since": 978,
-   "months_since": 32.1,
+   "days_since": 979,
+   "months_since": 32.2,
    "same_phase_prev_cycles": [
     {
      "halving": "2016-07-09",
-     "ret_26w_pct": 165.3,
+     "ret_26w_pct": 161.6,
      "max_dd_26w_pct": 0.0
     },
     {
      "halving": "2020-05-11",
-     "ret_26w_pct": 44.4,
-     "max_dd_26w_pct": -3.8
+     "ret_26w_pct": 44.9,
+     "max_dd_26w_pct": -3.3
     }
    ],
    "cycle_peaks": [
@@ -319,33 +319,33 @@
  },
  "onchain": {
   "source": "alternative.me, DefiLlama, blockchain.com, mempool.space",
-  "as_of": "2026-12-25T12:38:58+00:00",
+  "as_of": "2026-12-26T11:57:32+00:00",
   "fear_greed": {
    "value": 15,
    "label": "Extreme Fear",
-   "week_ago": 10,
-   "avg_30d": 9.6,
+   "week_ago": 12,
+   "avg_30d": 9.8,
    "source": "alternative.me"
   },
   "stablecoins": {
-   "total_usd_bn": 278.8,
-   "chg_7d_pct": -0.48,
-   "chg_30d_pct": -1.0,
-   "chg_7d_usd_bn": -1.35,
+   "total_usd_bn": 278.9,
+   "chg_7d_pct": 0.05,
+   "chg_30d_pct": -0.86,
+   "chg_7d_usd_bn": 0.14,
    "source": "DefiLlama"
   },
   "chain_tvl": {
    "chain": "XRPL",
    "tvl_usd_bn": 0.03,
-   "chg_7d_pct": 6.21,
-   "chg_30d_pct": -10.56,
+   "chg_7d_pct": 2.81,
+   "chg_30d_pct": -13.86,
    "source": "DefiLlama"
   },
   "note": "Pomalý kontext (dny až týdny): růst stablecoinů = přítok kapitálu, extrémní strach/chamtivost = kontrariánský kontext, ne signál ke vstupu."
  },
  "events": {
   "source": "kalendář Fedu, ForexFactory, Deribit, RSS (CoinDesk, Cointelegraph, Google News)",
-  "as_of": "2026-12-25T12:38:59+00:00",
+  "as_of": "2026-12-26T11:57:34+00:00",
   "calendar": [],
   "calendar_errors": [
    "ff_calendar_nextweek.json: HTTPError"
@@ -361,26 +361,10 @@
      "tone": "pozitivní"
     },
     {
-     "title": "Ripple Joins BlackRock and Barclays on Ireland's New Digital Assets Advisory Group - TradingView",
-     "time": "čt 24.12. 22:10",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNWMxWURJeWY2SUo1eGp3b2sxMTJIaDdhY0c0Qk1oQWl3anY2eTFOLUdJaTRjaV9NUFUzd01lb2ptN0ktVEM3SEpVUm1qc3VzLWZDNDd3UXlNTFZTb2NXTUxlQkVRek5ubkVlSmROVExGcmZIVGY2MmdXMVpzZll6TWtZc3VKLW9wNDhXLXVUTE0zSFpqNFhKbGNmaG5DMTJXeWNoZVUxSE1RQzBobnZ5RU1XZ21vSVpMMEJPYUZfVW53TTRHN0NRMGN4WVdhM0JPRFJpMTFUUQ?oc=5",
-     "tags": [],
-     "tone": "neutrální"
-    },
-    {
-     "title": "XRP Ledger Moves Post-Quantum Target Up a Year to 2027 - CoinMarketCap",
-     "time": "čt 24.12. 21:30",
-     "source": "CoinMarketCap",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGpVaERjZ0VfbU80U004MnkyY2ZrSU5la2JPcUhMTTQ1OWg3Z0FLcmJxWHlFV1RmVGJRdG1MM1RBeHUxV2NNLU9qMXZROG9xRHI0VXBORVhWV0dYSUdyd0dBNkhULXdqS3RxNWs4UE1vc3hoeUN4NmhmRm54UXFuLXlFQ19WTlZK?oc=5",
-     "tags": [],
-     "tone": "neutrální"
-    },
-    {
-     "title": "How Significant Is Owning 10,000 XRP Compared With Its Total Supply? - Yahoo Finance",
+     "title": "How Significant Is Owning 10,000 XRP Compared With Its Total Supply? - 24/7 Wall St.",
      "time": "čt 24.12. 20:47",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHhEV1lES3ZsWVY3QWZqUHhEb0hVNU04U0RZVUZBbDRYV1lEQnJNZjVzbG53QjhQcURVVl9WN2RpOWxaTFcwWGN0SGZxUDFoTHVFZnBrT3llMlY5Mjlta2RQWnFoOEFHRVl0SUg2Ri0tamRvMXJiNHZ6RGFjVDJjY09aSFpIT1RoTi1fQjdXMHlPZWV1X3Z3ck93?oc=5",
+     "source": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNC16WWE0ME1RVFhvaEJzWVpaMG9nYm5UWllqMDV4M2c2aVJ6b2RBbmR5VjB3dDVtRk9xcFZaTVR1b1JnckRESjBZQW1oQ1RiWHRpaFBjaXpvMFgyVi1KekFKZEJERDVWcVZvajNQaWI2Z3h3OWx5ZTRtRHQ1OHozaFpUaVdDR2N6aTlwS1A5NTdaZHIxQlZuYUFzT3lBY3RDd2RWOWNSNkRsazFPV00zclpsUnJNYWVWUEhqUDdic0tjcFk?oc=5",
      "tags": [],
      "tone": "neutrální"
     },
@@ -427,14 +411,6 @@
      "tone": "pozitivní"
     },
     {
-     "title": "Ripple Built a Wall Street Stack While XRP Bled: Inside the Viral Milestone List - CryptoRank",
-     "time": "čt 24.12. 16:52",
-     "source": "CryptoRank",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSnVKUEhsbGZHZl9RVDRRRU16WTZrYlNUdDhEb0Q4S1dfQ2c5LU52b0pULXVsVk5pckRZaWVobWo1LUlidHpjeTVkWjd1Yjd2QWVZcGhRSkNYWm0zY005NWxDbWVVTDN3NXl2ZDRnS211eUdGa0I1eHRJemNOZ21RMnRrVkc4YzhtTmVBeUVZeHRHcDBPOVNaaTBwWmg5bXRQWkg4aVNPTV9ERm5uVEpWdXJfWnd2NUZy?oc=5",
-     "tags": [],
-     "tone": "neutrální"
-    },
-    {
      "title": "XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever - BeInCrypto",
      "time": "čt 24.12. 15:41",
      "source": "BeInCrypto",
@@ -443,25 +419,41 @@
      "tone": "pozitivní"
     },
     {
-     "title": "Ripple brings forward XRP’s quantum security plans by a year - CryptoSlate",
-     "time": "čt 24.12. 11:00",
-     "source": "CryptoSlate",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM3FUMG1rNWV2QW1OYkJMeUUzX2tXRjhVem01WmROX2lCOWlWTkVhX29mZUR1UXE5OGdEMTBJTW96T19uNVAtRGhleGotNGd6YnhBLWgyWWgyVTRRU1hhSkhsOEU4ZkJ4TVp1TnVYaFFSeTU2eXdaM3RnR1NhSlo5ZjFLSER6NjFxaExJSQ?oc=5",
+     "title": "XRP News: New Proposal Seeks to Burn Ripple’s $25 Billion XRP Escrow - CoinGape",
+     "time": "so 26.12. 12:43",
+     "source": "CoinGape",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdndIWVlkUy1zeEtfZXpTbDhkVHVJU2xaakEzaXc5Q2xaRVI4OVVTMEhLYWhLXzFZSGZSblpWWHZaOC03NkJNcXFFUmFxMUFlS1lIejZyWjRfN21Ga2hjSHBUZFJ3MTFEdmlKSUVVRk5DSm1CVzNKZnRaUWowX2kwTk92aTFDVW4tX1RHVmx2OWs?oc=5",
+     "tags": [],
+     "tone": "neutrální"
+    },
+    {
+     "title": "XRP Slides As Thin Trading Drags Broader Crypto Market Lower - MarketForces Africa",
+     "time": "so 26.12. 12:23",
+     "source": "MarketForces Africa",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVUFaVlREaV8wOUJwU1J0LXV6M3pJSTdlSnFZeWZzVzhHR0JBNVU0UkpuZ3RyZUJ6TjZmTk9rWlB0MjlScnd4VnpZcUwtSnpvUGVQNER6MlhOclZiTWxjanJ5RERhcjlGZFRjcG4xcUZFdU8wb2JSMkVfX0Nha3N4SmkxeU1IaXBPbWhkYmdlQzU?oc=5",
+     "tags": [],
+     "tone": "negativní"
+    },
+    {
+     "title": "XRP price at Dec 26, 2026 at 7am EST Crypto Prediction Market - Robinhood",
+     "time": "so 26.12. 12:03",
+     "source": "Robinhood",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVFBFdklJRHlzTW5vSU50aEJsQTBfSFAwYURFa0tFTk1fLTEyNENTU09YR3JVSmk4S2JiUWRXNklYQVJfQUp1dnRGTkJMUElrQnNveUFXUWY1TU4zZURhaFozUTcxTEJrcUxEaFIwdTQwZHYxcWpXNEpEbGdqME9BSmx4U1U5Q1lzS1hQejJDSHJFSS05eXRzWlYxcUFVc01YRmt5Mk1BU3ZmR0JQOHc?oc=5",
+     "tags": [
+      "burzy"
+     ],
+     "tone": "neutrální"
+    },
+    {
+     "title": "XRP Supply: How Much XRP Is Actually Available to Buy? - Coinpaper",
+     "time": "so 26.12. 10:48",
+     "source": "Coinpaper",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TVGJaZURHT1NtOGtCaDM2VmtaVkR5VldWTFRCTE5sZHlmWUhmVWVJTjlUV3VaUmdYUzdEQ1JWb1VfSmNNQ1pwaVFWMFd5VGJxSDdIY0VjVWFlcVhTSERLZ2JGd0FGdE1KSFRoUjlXcnkxOTFQa1YtaQ?oc=5",
      "tags": [],
      "tone": "neutrální"
     }
    ],
    "geopolitika": [
-    {
-     "title": "How Iran war will affect Mumbai’s real estate - Mumbai Mirror",
-     "time": "čt 24.12. 23:41",
-     "source": "Mumbai Mirror",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnlIZWtfR3MwdUxuUTd3dUhzOGlza1hUZTNMZDdvVGkwT05MOE5Hc2otdENZOWh5S0ZZT2t6Ml92ck1aR3BOTlFXLXk5YXlXdUgtdTBhUjVwQzU1TlBralBCaGpBOTUySWNLa3BRS2ZVZFdxUW83UzlXTFRWdDNiNEItX21sM1VvcnFyTGZWbzd1LWc?oc=5",
-     "tags": [
-      "geopolitika"
-     ],
-     "tone": "neutrální"
-    },
     {
      "title": "TEMPORARY DEAL - US Eases Russia Oil Sanctions to Tame Price Surge, Riling European Allies - EnergyNow",
      "time": "čt 24.12. 21:52",
@@ -473,6 +465,36 @@
      "tone": "pozitivní"
     },
     {
+     "title": "Oil Falls Over 1% as Markets Await Outcome of Iran-US Talks, US Stocks Data - EnergyNow",
+     "time": "čt 24.12. 21:44",
+     "source": "EnergyNow",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONEJBLW9EdENnQWM0aGU4cjJ2YWM5bUM0Z3ExT0Nrdm9oRE5fUHloTHd1MEhTdGhPV2hzd3FzY04xNHptOEd4ZXJsU0RHeXpqY0RiNHlSS1MyOS13MlhYSmRPOGZPZTlFM0xzM1c2MldkYVN6QWVzdldDaHFOOGJ6M0FhN0MtM0xwMzdicWVXRExhVXM0eU5LbVlEQ2VTWjFLaUtYS0ZR?oc=5",
+     "tags": [
+      "geopolitika"
+     ],
+     "tone": "negativní"
+    },
+    {
+     "title": "Investor Reactions to Trump’s Speech on Iran War - EnergyNow",
+     "time": "čt 24.12. 21:43",
+     "source": "EnergyNow",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQnQzMk01emZyVExWYllUYldndnB1ajM3RzRVbEdWZWRZS2x2dW5GTjhuR3JySmNRZXFzYjBWcmhQeEx6TVBSUHpuMWpxUGtkd1EzdkNFN1VSYVdUUUcxcjRfTGhublI3UUJTYnRfSGt2a3h4RF90SnF5M2dyaElNdTJ6OA?oc=5",
+     "tags": [
+      "geopolitika"
+     ],
+     "tone": "neutrální"
+    },
+    {
+     "title": "Global LNG Hunt Intensifies as Middle East War Cuts Supply - EnergyNow",
+     "time": "čt 24.12. 21:19",
+     "source": "EnergyNow",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRDQ1R3BTa1p2N3M3MmIwUGo1RDItNDRHb2htVVFQUU5SeDFaUjN6TUhHdnNxY2g5VUxkdnBLWjFrX09JeXVYdnJWTmJMSUprbFFwdkJTS19YYm51U3lfc3Btejl2Q2ZDX0hqRlBYZVNNMGhMY21tLVBSWnFiRVlzZ0pScjlsaHRYV0hyRXNBV0FqUQ?oc=5",
+     "tags": [
+      "geopolitika"
+     ],
+     "tone": "neutrální"
+    },
+    {
      "title": "US Has More Natural Gas Than It Can Use as War Chokes Global Supply - EnergyNow.com",
      "time": "čt 24.12. 17:22",
      "source": "EnergyNow.com",
@@ -480,6 +502,45 @@
      "tags": [
       "geopolitika"
      ],
+     "tone": "neutrální"
+    },
+    {
+     "title": "Canada Weighs Options to Boost Oil Supply as Iran War Causes Market Turmoil - EnergyNow.com",
+     "time": "čt 24.12. 17:19",
+     "source": "EnergyNow.com",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmRxakxqS1planRDUTFaY09HTEYwMUlWcmFtYXY0Y2xEbG92d0Znb2Y1U0RDZFFIYzQxVk8tbWVfZ1pZZWRyQlJ4S3VmbTlzMXJCZU53YmU3R3RZU2tLYkcxX1dVeVFoUFdVMC1wOENMV1p0eHhTalM1elR1LTVGOUl0azBXT1lJaktwbW1Wa1ZIMHRYOGliQmk3LTBYV044MnlqV1V2dTZqQQ?oc=5",
+     "tags": [
+      "geopolitika"
+     ],
+     "tone": "neutrální"
+    },
+    {
+     "title": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com",
+     "time": "čt 24.12. 17:17",
+     "source": "EnergyNow.com",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPak5XcGxWUXBlNVhTbFd3RkFvM2dzMUdvcm84a3Nzc2hxLVJYMU1zOHBsYlY0eV90Z2NlY0xDajNSdUxweFJ6WVprRjNzOHVrT0cwbXM0LUZvRHRmdF9VMEN0NUZpZ1VjYjFNeEdiSHZ1SHpyZ2otTVhyLXVsb09yVm1NUUhQM2dMMUNkQjFCalh1a2Y3bjlqX1ZNOHFVRDM5Ylh2clBwd0JmTUFtcmZUeUUyRnhsRXNjeUE?oc=5",
+     "tags": [
+      "geopolitika"
+     ],
+     "tone": "neutrální"
+    },
+    {
+     "title": "Congress passes bill to bar war and death bets on prediction markets - Periskopi",
+     "time": "čt 24.12. 17:08",
+     "source": "Periskopi",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQVFvM3lNcWlPMFlwaFQzSjJMMjlGNUtmUlZSdGJkMW42UC1nUVVhcEFwVGNna21iRWlTdGZPRVlpZ0dqdFhuUHN2N3hIR2tLM1lyY1ZDRDVjNGZILVdxdW5aaEUwU3ZYWHlkbXItblRzSVl0Y2VMNDRMMlBHZWhNU1hUbUpvS2xNQURTUjlNdw?oc=5",
+     "tags": [
+      "regulace",
+      "geopolitika"
+     ],
+     "tone": "pozitivní"
+    },
+    {
+     "title": "What Commodity Markets Can Expect From the Trump-Xi Summit - EnergyNow.com",
+     "time": "čt 24.12. 17:04",
+     "source": "EnergyNow.com",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOW5xNmtTeHRnMHZVOGJoYndVUUJYd2tEbTFNSDdSRVNuZkJFUWp3RDFvb2dSblZvZGxTeFJZV3BLVENjQ3VqMWZtYzRnUDJnSlh5OFA3UkhqNktsN0FqNk5SQWJaSnNkaUwzUUxpZFdBUUdrUFVHQVFLTEp1MFhxaTNsNnlpX0h3UFFNWTZncHZwTVk?oc=5",
+     "tags": [],
      "tone": "neutrální"
     },
     {
@@ -504,71 +565,10 @@
      "tone": "pozitivní"
     },
     {
-     "title": "Congress Passes Bill Banning Death and War Bets on Prediction Markets - CNET",
-     "time": "čt 24.12. 16:45",
-     "source": "CNET",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeFZmUzRaM1RCYnNOeU5MNktwREZDN0ZFUGNVb1RVYzktSlpyRjZXTFN2WVFZLWZ0VWpwUC1OanBYUnlfell5UjBRa3V2eWN5NWF1T3lmaW9yVVQ4WjFHbGFFX1UwU0xKTXlMRTF0elVCSHVsYkZoUW9qWnZ4SDNqMjVJWThrRmRwRy1NcWt5eWRPR3JKS0dZcHRCbmttRkJodlpVdDA3elA?oc=5",
-     "tags": [
-      "regulace",
-      "geopolitika"
-     ],
-     "tone": "neutrální"
-    },
-    {
-     "title": "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War - EnergyNow.com",
-     "time": "čt 24.12. 16:43",
+     "title": "COMMENTARY: Is the Iran War Just an Energy Shock – or a Turning Point?: Russell - EnergyNow.com",
+     "time": "čt 24.12. 16:47",
      "source": "EnergyNow.com",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1ZOVFVuUnFFYUstVktuczhxdzBYN1lUbUlqbTIwZEVnX2lCclN2dDZyeVJxUnFPLXdLLWhHcTd1MUUyM0kxTFBUZWJZSVlfN2RCZkRlRXhqT3ZfdUJTQkFjSkR1dDFsQ2Rmc19VTERhc1hsV2Nka2RDVEFvZ0FUcFdJQ0dCR21lcm5mZU12UzJZZHlyOFh3WGEzVWpCVDlUeHc?oc=5",
-     "tags": [
-      "geopolitika"
-     ],
-     "tone": "neutrální"
-    },
-    {
-     "title": "3 US Stocks to Watch as Tariffs Push Demand Toward Domestic Manufacturing - Yahoo Finance",
-     "time": "čt 24.12. 16:11",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaEhNdFNxNmZHTlBNM0xDS0ZDdGpOdFZ3TWYzaWdKd0VYeHFlX0ZSZWRwOW1kNUc3UWdzVHZLQmdFb0pPUkpxZTBRSU9UX2VTcFV2WnpHS2Y3Y0J4MGZGYXlPdk5Td1AtZ2FaLUpaODQxaEVzdGl6MkZ6M0JmN1VqNGNjZ1MyRUM1V3RYaDFNN1JtTXNJ?oc=5",
-     "tags": [
-      "geopolitika"
-     ],
-     "tone": "neutrální"
-    },
-    {
-     "title": "As tariff hike looms over auto market, experts advise against rushing to buy new cars - CityNews Toronto",
-     "time": "čt 24.12. 16:00",
-     "source": "CityNews Toronto",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOWJtaXhKRk03dTVCQjNucHBmb0lEREZSbEJlZnVJbEU4U1pad3ItNG1LRGhzaG1FdGhJRk5ScTJyV0V4ajBUTnZRd1FneU5GRTJMMWhWNkhra2VyNUdGOS1ZTDRfUkdaamRuWjVrQXdSa28wMWlWUzJ4LXk5WlRCd2JIcTE1Zkg4UGhDLWY1LVpZaU9rQm1mWnhGRHJkaXdRT0sxQWg0ZUhqaE0wQ2RZWi1FRmdBLWFOcENHTEFkTFhRdw?oc=5",
-     "tags": [
-      "geopolitika"
-     ],
-     "tone": "neutrální"
-    },
-    {
-     "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market? - Al Jazeera",
-     "time": "čt 24.12. 15:47",
-     "source": "Al Jazeera",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOXJpWXo1TkNsWmtCZTlldlhqUk9udGxhLURJS3ZDeUY3ZGNWdjhHTnFGRk53NEs0eVFpSWp3ckc2NGZiOVNDSFRMSlRPanFoVExCbHVnREVxTklRNVU1b29Md0RLeElzYmRNa2tSYVZkUEQtQXFNNVY4ZExPNzZEWE5NSkMyVTBxdUZfbjFlcEJtd3dzbEhqVkotWDcwZHJyRkQ0UkdVWm4tc3FIUUdnalJn0gG3AUFVX3lxTE92NC13WV9sR1JKVXdILU5SZG9YZ2QwWjh0bnRhM1JOZlpJS0ZYVkRlQzJmVk0zY3I0UFBvRWkyRWNYOTNRcEdSb0FHLUZlWlY0SUxkY3JSdGc2OENNcHJacW5TQnczLUN3WGFST2JITi1pb05keWtGUF82cDJWcGVtNEpJb3dkSjQ3RVZDNXZpRnh5VWtwb0FwTnV6SGR3QjAzQmowb0R5S0RxWEJwVTdjaEpxVlBITQ?oc=5",
-     "tags": [
-      "geopolitika"
-     ],
-     "tone": "negativní"
-    },
-    {
-     "title": "PERSPECTIVE: Democratic Sweep Adds New Twist to Markets’ Iran War, AI, and Debt Worries - EnergyNow.com",
-     "time": "čt 24.12. 12:53",
-     "source": "EnergyNow.com",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGNweFB3clFxOWc0ZmpTaGVvVWNBb295a0Y2dVozWnZpdThfMmFlQmp6Mkp3ZmJhNDBjenM0MzRMSHFhZzBFd3NCT1dtbnNhMDFPamtLUGIyX2JndnFISTVVWkxIZ2N2ZHJHWl9ONEpxM2VHN0J6dVRIY2QxZlVfLUJ5U2g2UEhRUWFsc2U3cmh6S0NRUC1QWWZwU2N0MjJfSTU0TFM3Q1hzV0pQbHlTN0FHMmk?oc=5",
-     "tags": [
-      "geopolitika"
-     ],
-     "tone": "neutrální"
-    },
-    {
-     "title": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-     "time": "čt 24.12. 12:50",
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYmM3OWlwZGNFV181QVhibW84NF9BTEszaS1yMDVObmMyVENaazhDNzJuWXNmZzg0NUlxcTBpem9RanIzNGJrSzk2Y0Rrak82UldOajFGWG9XNjIzQjNMRHhEaFg0QTJUay1iSWplOHF3OW9WTGtrSnR2SEVWVkUzbVRJX0NERmwxNkJjNExYN0lGVG1tVThIS0VEdFVZM2hZVUNLMWZ1T2k?oc=5",
      "tags": [
       "geopolitika"
      ],
@@ -576,22 +576,6 @@
     }
    ],
    "regulace a hlasování": [
-    {
-     "title": "Utexo Puts USDT on Bitcoin Mainnet, but With Zero Supply - CoinMarketCap",
-     "time": "čt 24.12. 23:45",
-     "source": "CoinMarketCap",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNTNzaERodWhSRmM2YURTOWEzNVcxd29IODBUbU01MlVTVTQ4eW84M3FSTG9sZnRVX0YxZVUyWHBaSUZYR3l5OERCRnV6YXhQYW0zdEpVR3pFYTJGOENLbllPRjAzQVBHQ0U0LXpESTJ4YTJZcVlMTV84Tm9MSzBXQ1pyVGtJNUE?oc=5",
-     "tags": [],
-     "tone": "neutrální"
-    },
-    {
-     "title": "Bank of Korea: 71% of Banks, Brokers Eye Stablecoin Deals - CoinMarketCap",
-     "time": "čt 24.12. 23:15",
-     "source": "CoinMarketCap",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYkpybnRHbEdwT0FlOFEwRE5iTTJPdENzN1FoSEhzNHpmbFR3ZjlnMncybnJtYWdaSUF1TG51Z1BwcjNwdWM2cldGamZkYWlWcEt6VGNBdEppSGdSQXF2dkxaWmM0S0gteDdscmg2c0FGaXZ1ekpzLWJTR1pfaUN0ckJEYTNUNS1WUlNHeWZwS2xUaTFtMDM3UQ?oc=5",
-     "tags": [],
-     "tone": "negativní"
-    },
     {
      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says - CNBC",
      "time": "čt 24.12. 22:23",
@@ -601,26 +585,10 @@
      "tone": "negativní"
     },
     {
-     "title": "Can Stellar Succeed as a Payments Network While XLM’s Price Stays Low? - 24/7 Wall St.",
-     "time": "čt 24.12. 22:23",
-     "source": "24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOREdkNkRZM09mTV9mVjgySjZseTZydFZ1N1o5c2dLSU5BakVidC1XZFJSSEpySk1QTm5HM0xrN3VGRlJfQWQwcUZ3emZuTm80RVlEcmpaMGVwVWg3U0ZrY0NjSWQ3S0Z0RVdfWm9EdXQ3UE5qcWd6OGM3RDN6R0lkQ09DYTVzeVV4dl9mbnVZbDJyTmlvcW05S19wNEhwbUZ5dUtfcDhudWd5dHA4dERCeGhYWHpNdjNDUUo1UUlpMU1ieG1VZnc?oc=5",
-     "tags": [],
-     "tone": "neutrální"
-    },
-    {
      "title": "The year in data: 5 charts that show how crypto changed in 2026 - The Block",
      "time": "čt 24.12. 21:01",
      "source": "The Block",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTNiTjY0VDRQMXR3aEFiWW81eTNzZUZMdm83MFB4elBJSWVSYzNycWlhM2hjWkhlLVdoS29WRmJiQk1OLWZfREFJak1RTkFsZmlsd3N4M2xyaEg3MEVnMEt0dURYM0lDWUpXMlRCbjRyRXhXVG9rYkUxR0pNS2RkZzhaZS1VNjN1NWFWNkFRQmhvOVA5MWNJRGJ3LXFrVDFyZjljemxTRXZEYmpCWGR1TVFEMjk4Yjlw?oc=5",
-     "tags": [],
-     "tone": "neutrální"
-    },
-    {
-     "title": "Treasury Gives State Stablecoin Issuers 12-Month Safe Harbor - CoinMarketCap",
-     "time": "čt 24.12. 20:45",
-     "source": "CoinMarketCap",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2Z6R1dValM4SkFGeXVzNlRBQTgzaFk3cUtwRnowR3RrTGktSVoyOFczanpJTC1RR1ZqQkRnQXZzSEJ2T2ZSRzFTa1I0VzhZQTFlU0Nhbk5uVXpHNkZVamRDZVRrenJINi1zemptVm1mcnNhc2QyQ3JpSmpmdkl1aExhZ25kTWN5SkhINTBlaThWVVQ2?oc=5",
      "tags": [],
      "tone": "neutrální"
     },
@@ -633,24 +601,11 @@
      "tone": "neutrální"
     },
     {
-     "title": "The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026 - TradingView",
-     "time": "čt 24.12. 19:22",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdGJZZERKVzZYN0ZBYmxoVXZtZlMwdXF1YkFmS3RjVFltU0lkTElWMHhOZDNsV1lxd2JjVXhtZ0x5Y0VTczdvWGtCYVJTZThHZjNHbDJmZHV1S3VHeDd2OHpXdy1GcVR3ZFBJbktDLUpqNjJqVTRUeXdsWWNNSW4tNDFMMUNUcVBHWE9HUkFXQzdxZDJGNU1La1NlWmJSb29SaHJscE9pM0MtVzdWcjdFYjF2UUM3NTF3M0VJZmdsSjdUWXVUSEkzdUZLSkFZWHZlWm9OOVRVcWpvVTdT?oc=5",
-     "tags": [
-      "bezpečnost",
-      "burzy"
-     ],
-     "tone": "negativní"
-    },
-    {
-     "title": "US Regulator Rethinks $1.3 Billion Stablecoin Buffer Ahead of GENIUS Act - CryptoRank",
-     "time": "čt 24.12. 16:52",
-     "source": "CryptoRank",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tR0lIQnRQeWxIdjhnRXRVSWlBbEhmQUZGWF9YZl9MemlNSkd3TmdRZE9WQnoxWXRRX1pjdjdXSTBVRzZyU0xCNWxZaEY0WGFQYjJtekZxT0VzRUZmRjU1YjEzV2JjVjNYUEExNXpydXUyM2FsWXJXeTNJc3Vpdw?oc=5",
-     "tags": [
-      "regulace"
-     ],
+     "title": "UAE official ditches stake in Trump family crypto company: Report - The Hill",
+     "time": "čt 24.12. 16:30",
+     "source": "The Hill",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmY5UXk0MDFGYVdtVm9MMXl6MHhDTlF2YjV3QnZQSWNrV1BEUXpYeU9zNFJQbWljRERIOE1ER0lNbjhGbGVXQTZiYk5uaXk0enpOZldFZk1BNWNKbUNPbVRwZDB6Zm54WmJxNFNBQS1aNExtREpLanFXQnFHTnFaekhoQ2ROc2kwblZF0gGQAUFVX3lxTFBTRlZ1U1VZOFU1YUNBY1p0NXczWG9IN1NXUmt2M3RTYUlKdi15VFhqY0dYRmZIc0FIclk4eW5fYzRsMEtMaWU3bjZhUERDTGNoZzhmVTRyZDVIUUMyQUo1VGhLRmFGZV9abmw0V1BpYk5GUWV0UW4zNXJqcHN1ZnBOYVJZd244a2g5T0EzRTZOMQ?oc=5",
+     "tags": [],
      "tone": "neutrální"
     },
     {
@@ -680,14 +635,121 @@
       "regulace"
      ],
      "tone": "neutrální"
+    },
+    {
+     "title": "Why the crash is the worst time to give up on crypto: Fmr CFTC Chair - Yahoo Finance",
+     "time": "čt 24.12. 13:00",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Va2NXbV83V0I2QllnOTBWQUdVSGlYRXBCLXVOdzdPdHFMTmFOTTI3dU1LNFV2MmxFbUh5WUFTNkhjYkpJT2pydklrYTFya2pzcGdXRE8tUXBTLVBTLTZmSTZpaVRtWF9VOTFUX0xrTzZSdmZTbFRBSXl6OXptRnM?oc=5",
+     "tags": [
+      "regulace"
+     ],
+     "tone": "negativní"
+    },
+    {
+     "title": "Ghana to Introduce Licensing Regime for Digital-Asset Firms Next Year - bloomingbit",
+     "time": "so 26.12. 12:21",
+     "source": "bloomingbit",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IbU5VSFBqQm1xN2xLZEhMcFlvOXRLQXpuRnA2SG1DalRoTmUyaUpmTmViQ2NLT1JVT29fbUZHY2FzMHU0UlFNR3gyNFNWb2FTTVVWSA?oc=5",
+     "tags": [],
+     "tone": "neutrální"
+    },
+    {
+     "title": "Bitcoin ETFs in 2026: Record Outflows and the First Losing Year - Bitcoin News",
+     "time": "so 26.12. 12:07",
+     "source": "Bitcoin News",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSXdLYUhscVZ1dllkdUJZVWIwbFowT0hyR3d0ajhKYzZTZDBieURTd1djU3BEekRUUTdOOHMzWl9lT2o2MG9ZRGNyZUZnMG5tcTJqcXNRQ01IOWg1RElobDM1Ny1pUElmZzhHd0J2RmV3X0UyVjVKWm42TnI5QXMwdnVzaDliMTU0YWhTMDMtTDlSbkU?oc=5",
+     "tags": [
+      "etf"
+     ],
+     "tone": "neutrální"
+    },
+    {
+     "title": "SEC Rule 611 to end June 21, 2027: tokenized stocks - Cryptonews",
+     "time": "so 26.12. 10:47",
+     "source": "Cryptonews",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPajB1M0JuTktQdW14TE9TaS1Sa1R3MjM2TlpsZHo4dTR2Rmt0VTltb0xYbGlPb3d2N2dCOU1zR3RFc0VjOEhhcW5KNi1qd2ozc3F3Z1d0eWhET0phX3NrMmtWdmxGRTh3MzhlUmcyX1JvQnhPSUp0MnJVaVBqRnZQTjJ3?oc=5",
+     "tags": [
+      "regulace"
+     ],
+     "tone": "neutrální"
+    },
+    {
+     "title": "Thailand's central bank and SEC may soften stablecoin wallet transfer block after Tether and Circle talks - Crypto Briefing",
+     "time": "so 26.12. 09:34",
+     "source": "Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNWU5TDBsMUdvTEtxRW5ZLW4teGsyLVZlZ1VyYmVZMy1nUXlfUl9fdkl5QlVzbUJQSmpQZkxhZlpERzF5ck9uMW4wWHZSQlp5X0RBUWZ6TC03MnZhbzd5Qm1FdFRNSDhTQ1ExNUxzXzB1cExNdm91RlMzRFFvcFFWNkx6SQ?oc=5",
+     "tags": [
+      "regulace"
+     ],
+     "tone": "negativní"
     }
    ],
    "Fed a inflace": [
+    {
+     "title": "Japan's Tokyo CPI Expected at 3.1%; Services PPI at 3.7% in Focus for Bank of Japan's Inflation Assessment - BigGo Finance",
+     "time": "čt 24.12. 23:25",
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQRHRadGxOZjRDendQVHYyZkVUY3ZGSTdWRVNJUlByNE9rRkJYNHUzNDM3aFlLQmdzSkp1cVROaDRyU2hWdGhVR3QzRjgyb3RZM2h5U3MtMEtVdVMwdjdKcXBOSHRZWS1DVHlJbTJ0QXBMZTJuVUE?oc=5",
+     "tags": [
+      "fed/makro"
+     ],
+     "tone": "negativní"
+    },
+    {
+     "title": "Thin Holiday Trading: Tokyo CPI Fuels Yen-Weakening Pressure While Intervention Jitters Cap Dollar-Yen at 162 - BigGo Finance",
+     "time": "čt 24.12. 23:25",
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuSEFIbWhXS1VyYlhzVms1Zkl4b2RkVnBONGw4RUhlcm5SbHA4UWRvS0pzY2l0Umd6TDdaa21rb1FCZWdrWHhpelZUcTdBLXp0bF96WHhRMTdiRUhZV0ZoUUtMZFN6MGVsNElHak5aV3BKMWRqcVE?oc=5",
+     "tags": [
+      "fed/makro"
+     ],
+     "tone": "neutrální"
+    },
+    {
+     "title": "No precious metals market report on Friday, Dec 25 - Reuters",
+     "time": "čt 24.12. 21:36",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+     "tags": [],
+     "tone": "neutrální"
+    },
     {
      "title": "Core CPI MoM – December 2026 Odds & Prediction Market Analysis - CryptoSlate",
      "time": "čt 24.12. 21:18",
      "source": "CryptoSlate",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BbjVfajRzRkViU3lJZTFOc0JHVGZ2VXBrQVVXRmN0Y0pYV0dfR2Rkcm5COTZQTG9XZ2FUMVBHLVI5MFFWY1oxQnNpZ2hCSUlzVW9YOEJJQ012WUw4TU0ydHNQMHl2Wi1KQmRBdTYxNElrX2dZZjc3R3Zn?oc=5",
+     "tags": [
+      "fed/makro"
+     ],
+     "tone": "neutrální"
+    },
+    {
+     "title": "Gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for Fed rate hike - Moneycontrol.com",
+     "time": "čt 24.12. 20:25",
+     "source": "Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOEViVWthcFd4ZkhCSm1oNk52TldISFpOR2NPcU50QVlEdnpQMmQzZk93SnpSWEhtTmxjZVNIcUxyQ1dCSDJoTkdVQkZqZ051Nmdha0ltN1hKcVF3V1d2cERsTThvUVJzUTQtTW9kMHdOOUl4N1V1cEpjeUladEdsVkptRm9waTRyQUVPd2wwRzlnX0I2NGpXTlRCZjJiUXYwR3EyRktpS3ZiNzh5TEpUMEw5X001bmhNLUpGbVM4Y3JMRVgzVWFoaWZoMkNqWGppWS1ITDNOTDRGQ0ZUcDVXS2czRdIB6AFBVV95cUxQQTJjbVg4dUpQZjl2NWdRSEZUSTZLM2Jmc1hFZ3FPQk9CajBmY3cyQUxLbjd6UlQ3WFJQYWJzNXpXRUtTZjg0cmtwSGxha25BOThvYk5vdDZvODVkUUZUdVhnNlRvUnR3UF9wNUNjTmtKaG00Tno3UjlOWXZJU21qeXFHYnltR3hlbElRQ3pDMzdjYk40My14OFdvYTFUTUI5dTkzODRyd1huMHJaRTM4TmNpM3U0bXZxLVQ0M2lqU0VyM3dqN1YzbEZjbW05OHdpYnF4czRsaGxudHRZYVRYWlBsWHlVbkhw?oc=5",
+     "tags": [
+      "fed/makro"
+     ],
+     "tone": "pozitivní"
+    },
+    {
+     "title": "Headline PCE inflation in December - Coinbase",
+     "time": "čt 24.12. 20:00",
+     "source": "Coinbase",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11a21UTElQWVhRblktNEVib19ENklCZEdMYXRpYlFtS3JSZnMzY0JFVF9pUUc0MHpQWGdaZ25LbXZwQlRWejNmcGxsZzVIZ2oyT01fd1J6V0o3YjBjNGh0SlFWVW45eVctVnhnQQ?oc=5",
+     "tags": [
+      "fed/makro",
+      "burzy"
+     ],
+     "tone": "neutrální"
+    },
+    {
+     "title": "Atlanta Fed cuts Q4 GDPNow estimate below 1% - Crypto Briefing",
+     "time": "čt 24.12. 19:41",
+     "source": "Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0Ri1pZ2ZDZUZwTTNjaEgzZlljXzlqdk9DV3lJRW9VTER4X2xNMHRva3V3bjdlcWZaTlBHR1NNazgxdU5kVnN4SFNjcWdaM0ZlU3hTdlJZS2UyWTF1bkNyOFJma0s1d2xKampGQjdIbVVCSVN6TjFnekZBZw?oc=5",
      "tags": [
       "fed/makro"
      ],
@@ -725,78 +787,20 @@
      "tone": "pozitivní"
     },
     {
-     "title": "Treasuries Steady as PCE Inflation Surprises - Briefs Finance",
-     "time": "čt 24.12. 17:28",
-     "source": "Briefs Finance",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcFpXNDNVTlVtOEVjT09KWTdJbFRJNXFVN0FkRzViWE5HMG5fUEpGTTB6MjFnTmxlSXZfVFVSdDdwYjFKUzRTR3UydGUyMkJMLVhFZFo4RjhBMVBKUGNDTjBJcklGckhKZ29kSFR1bXhDeVZXanBQMzNOX2tQSk50X202RS1sWWl0V05aZjNwemI?oc=5",
-     "tags": [
-      "fed/makro"
-     ],
-     "tone": "neutrální"
-    },
-    {
-     "title": "Canadian Stock Market Today: TSX Futures Edge Higher On Softer US Inflation Signal - Yahoo Finance",
-     "time": "čt 24.12. 14:09",
+     "title": "Market Expert Greg Faranello- Policy Uncertainty in 2027 Amid Sticky Inflation - Yahoo Finance",
+     "time": "čt 24.12. 16:32",
      "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNG0zRXNqcmZnX1l6ZFhqWG1nOUpYd1J0VnZEN00ycWdOMkJuVzZPaW9zVlpteTRvX1RkY3U2dXhCQ044Z1JBeExvYmxMTjlmTW5UT3JrYWstejI4czktR09lYXIzZXZZczE5aFM2X0pJcnNLNE5RbFBMRzZMQ3ZkVndyWU1uNU5iU2ZSS2dpa2dLb1lVc3lOMmJnMzg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWVllZDNqYlE0dTZZeDhxWEVXRlBPcUlkU3I4aVJ4TTl0c1BMMlFhdnUyaUZrcloyazU3a1N2ZDVyVXV5dVZqbVh5UHVwMXQ0dnk3Vmx6d2dMQkZ6NWxHbFlLVkFIaWsyMkQ3OGVOV3lUVXljU0FrQUZJNlFXYWxFMlYxekN2TXpyY2c?oc=5",
      "tags": [
       "fed/makro"
      ],
      "tone": "neutrální"
     },
     {
-     "title": "Indian shares post worst week in 2 months on rate, oil woes - Reuters",
-     "time": "čt 24.12. 11:32",
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5",
-     "tags": [],
-     "tone": "neutrální"
-    },
-    {
-     "title": "Market has choppy Wednesday as inflation data spurs caution - Jefferson City News Tribune",
-     "time": "čt 24.12. 11:00",
-     "source": "Jefferson City News Tribune",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkUxVjZWelRFRTZrdEt4LUp1SkJZdUdlclA3UFRRTkk5eHA5YzZOQTJOV2J5Z053NUVUdUhJckRmbEtWMzU0T0V0aENtdzF1b2l3eF91T3FFR2RHQVd5WFU3TGNKc3lLMmtILVJScUNmZDJoRi1OZF9SVkdmSWNJV1FHY2xIU0dETFdSVEk5ZjVxYWw3OEE?oc=5",
-     "tags": [
-      "fed/makro"
-     ],
-     "tone": "neutrální"
-    },
-    {
-     "title": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets - Yahoo Finance",
-     "time": "čt 24.12. 10:32",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0JaLTZYSkdwU21ORU9mNXZNbDh5VVRiVFZIWTF5ekZXQjdTUXFZTEtwSjdhNkZBaVdNQVA4ZnFYYVZSVTJLOVE5bXFMTVJQZk9QQkdrRGI1Z0Y4TzczbWZSQTF6UGZtRGQ3cTJOdHI1R2JsNjZ3akFxcXl2dUlyNkx2N1JmYzZidnNGTVBiQkZILWJhZkhWYUFTdVYzeFFSUXNsMQ?oc=5",
-     "tags": [
-      "fed/makro"
-     ],
-     "tone": "neutrální"
-    },
-    {
-     "title": "UK Stock Market Today: FTSE 100 Futures Advance On Steady US PCE Inflation Data - Yahoo Finance",
-     "time": "čt 24.12. 08:14",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1JLVFlnLUJVY3FNa1BOVDVmQkRlLUNkQTgxeVlKei1ycVRvQngwbVlidnJBaVl5c2VreUFuMVd5Q3ZLaVZvRDBzMlFQVnpoNUkyQmlpbEtWcnFUOV8wSW5fTVM1dnQtU2FxcFpHazlqa0hpSGFzRE9BRG9EeTViNnlnbVg0d3NLaGM5Y3ZvQlozY2ZiTXc?oc=5",
-     "tags": [
-      "fed/makro"
-     ],
-     "tone": "neutrální"
-    },
-    {
-     "title": "Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead - Yahoo Finance",
-     "time": "čt 24.12. 06:26",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRW9GeDJBY2R5MXhDZjVrVS1vM2pYdTZaMFRoVkMwWjVwRTAtclRhenZpVmhBQm5KTWNwS1FnTUs2R24xLUdUQ0NseUJJNWhFWVNDWkU2QndIVEctbDNBcERBUWV1Q29WWlI2M3hndjBwYW1aVS1sTTkwQ21sSTV5LUtCRmMwaFZjUjZwVmJ5VE4tQjJMLU5Pc1YxYlJ1b0t1YW9hTTJCQjFBUQ?oc=5",
-     "tags": [
-      "fed/makro"
-     ],
-     "tone": "pozitivní"
-    },
-    {
-     "title": "Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026 - TradingView",
-     "time": "čt 24.12. 06:13",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMkF3S252dWxya3ZYV1A0SkU3LUJ4M3BGc3pOSWVHaXRUd1FJcEk0V2IybUZMMXFQMFFUYnJ4VWUwTURlcTNrdVlYTVYtZ3p5RUlia3BwcmtOeUs3QWVlUHM0WDVJY0I3YzVJMVVnN2NfMTl2YmtfRTRUaEtncW45RGtSa0FZR0E4YjVpdUNJWnhNWk1wSFlLUkJKSWY3LUNuTEkyeFpNbEZLc0NZTF9tSF82Wk5vQ1FpTzFySHczWEhvUkhVOVlDYl9Ib25lOFpOeWFQX1RZZjdqRG1VLXRIWWFR?oc=5",
+     "title": "Global Bond Markets Face a Difficult Year as Inflation and Rate Expectations Shift - kalkine.ca",
+     "time": "čt 24.12. 15:20",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVmZMYm1NZUw2NE43Wk1hSmFmQjZRYnJKNlphX3ZxaldUSG9nMmJGZmNYamhfV053STdERWNsYVliV1M2WWYwRkNELTMyaENTbDFlMkppWFpMVXdaQnRtUHZOWkVvNFdVbEVTR3pQS1lLY2FWS1IyVU1nSzVSMmdWYmx2Um9DSlRhV2lUTUtRQkFIRTgwRmxxRmFONkNLTk93SDZUT182Y3ZZOFBoR09FV1FnYmszZDItS2hB?oc=5",
      "tags": [
       "fed/makro"
      ],
@@ -841,76 +845,74 @@
      "tone": "negativní"
     },
     {
-     "title": "US Treasury finalizes rules for state oversight of stablecoins",
-     "time": "čt 24.12. 11:56",
+     "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+     "time": "pá 25.12. 22:50",
      "source": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "tags": [],
-     "tone": "neutrální"
-    },
-    {
-     "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-     "time": "čt 24.12. 10:08",
-     "source": "Cointelegraph",
-     "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "tags": [
-      "geopolitika"
-     ],
-     "tone": "neutrální"
-    },
-    {
-     "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-     "time": "čt 24.12. 05:27",
-     "source": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "tags": [],
-     "tone": "negativní"
-    },
-    {
-     "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-     "time": "čt 24.12. 03:53",
-     "source": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "tags": [
       "bezpečnost"
      ],
+     "tone": "pozitivní"
+    },
+    {
+     "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+     "time": "pá 25.12. 19:00",
+     "source": "Cointelegraph",
+     "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "tags": [],
      "tone": "neutrální"
     },
     {
-     "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-     "time": "čt 24.12. 02:28",
+     "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+     "time": "pá 25.12. 17:04",
      "source": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "tags": [],
+     "tone": "neutrální"
+    },
+    {
+     "title": "Here’s what happened in crypto today",
+     "time": "pá 25.12. 14:33",
+     "source": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "tags": [],
+     "tone": "neutrální"
+    },
+    {
+     "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+     "time": "pá 25.12. 14:31",
+     "source": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "tags": [
-      "bezpečnost"
+      "bezpečnost",
+      "burzy"
      ],
      "tone": "negativní"
     },
     {
-     "title": "5 unsettling ways AI could change privacy forever",
-     "time": "čt 24.12. 01:20",
+     "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+     "time": "pá 25.12. 10:42",
      "source": "Cointelegraph",
-     "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "tags": [],
-     "tone": "neutrální"
+     "tone": "pozitivní"
     },
     {
-     "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-     "time": "st 23.12. 20:00",
+     "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+     "time": "pá 25.12. 09:44",
      "source": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "tags": [],
-     "tone": "neutrální"
-    },
-    {
-     "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-     "time": "st 23.12. 19:08",
-     "source": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "tags": [
-      "regulace",
-      "geopolitika"
+      "etf"
      ],
+     "tone": "negativní"
+    },
+    {
+     "title": "6 of the biggest crypto security questions this year",
+     "time": "pá 25.12. 02:49",
+     "source": "Cointelegraph",
+     "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "tags": [],
      "tone": "neutrální"
     }
    ],
@@ -998,21 +1000,13 @@
  },
  "sessions": {
   "source": "kalendář burz (zoneinfo) + research/sessions_stats.json (2024-10-27 – 2026-10-25)",
-  "as_of": "2026-12-25T12:39:00+00:00",
-  "now_prague": "pá 25.12. 13:39",
+  "as_of": "2026-12-26T11:57:34+00:00",
+  "now_prague": "so 26.12. 12:57",
   "open_now": [
-   "Londýn (LSE)"
+   "žádná velká burza (jen krypto)"
   ],
-  "weekend_cme_closed": false,
-  "next_24h": [
-   {
-    "prague": "pá 15:30",
-    "in_hours": 1.8,
-    "open": "New York (NYSE)",
-    "hist_vol_4h_x": 1.4,
-    "hist_avg_ret_4h_pct": 0.071
-   }
-  ],
+  "weekend_cme_closed": true,
+  "next_24h": [],
   "cme_gap": {
    "friday_close": 0.77645,
    "sunday_open": 0.77142,
@@ -1070,7 +1064,7 @@
  },
  "history": {
   "source": "backtest strategie donchian_1d (donchian_breakout, 1d), 3650 dní, po nákladech",
-  "as_of": "2026-12-25T12:39:00+00:00",
+  "as_of": "2026-12-26T11:57:34+00:00",
   "all": {
    "n": 86,
    "win": 44.2,
