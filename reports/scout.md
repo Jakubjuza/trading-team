@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-26T00:17:05+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-26T06:17:23+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -9,9 +9,9 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 9 | 8 | 25,0 % | -1,75 % | 0 | – % | – |
-| 🔥 CoinGecko trending | 52 | 35 | 22,9 % | -18,65 % | 0 | – % | – |
-| 🤖 kandidáti AI lovce | 42 | 32 | 62,5 % | +0,57 % | 0 | – % | – |
-| 🐒 náhodná kontrola | 24 | 16 | 50,0 % | -5,65 % | 0 | – % | – |
+| 🔥 CoinGecko trending | 54 | 37 | 21,6 % | -17,75 % | 0 | – % | – |
+| 🤖 kandidáti AI lovce | 43 | 33 | 63,6 % | -1,87 % | 0 | – % | – |
+| 🐒 náhodná kontrola | 24 | 17 | 47,1 % | -5,40 % | 0 | – % | – |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
 
@@ -19,21 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| ADI (ADI) | 7 | 0,0 | 14,0 | 1 | unlock | -0,2 % |
-| BTC (Bitcoin) | 25 | 45,0 | 0,6 | 14 | etf, hack | +1,2 % |
-| DOGE (Dogecoin) | 3 | 1,0 | 3,0 | 2 | – | +0,0 % |
-| BNB (BNB) | 3 | 1,4 | 2,1 | 2 | upgrade | +0,9 % |
-| ONDO (Ondo) | 3 | 2,0 | 1,5 | 2 | etf, unlock, partnership | -3,4 % |
-| VVV (Venice Token) | 2 | 1,0 | 2,0 | 2 | – | -3,0 % |
-| ZEC (Zcash) | 3 | 2,4 | 1,2 | 3 | etf | -0,1 % |
-| ETH (Ethereum) | 6 | 12,4 | 0,5 | 6 | upgrade, hack | +1,7 % |
-| KCS (KuCoin) | 2 | 2,0 | 1,0 | 1 | – | +5,9 % |
-| XTZ (Tezos) | 1 | 0,0 | 2,0 | 1 | – | -1,3 % |
-| LDO (Lido DAO) | 1 | 0,0 | 2,0 | 1 | hack | +0,2 % |
-| XRP (XRP) | 3 | 6,0 | 0,5 | 3 | etf | +0,8 % |
-| SOL (Solana) | 2 | 4,0 | 0,5 | 2 | etf, upgrade | +0,1 % |
-| HYPE (Hyperliquid) | 1 | 1,0 | 1,0 | 1 | – | -0,9 % |
-| BGB (Bitget Token) | 1 | 1,1 | 0,9 | 1 | – | -0,4 % |
+| ADI (ADI) | 5 | 0,3 | 10,0 | 1 | unlock | -0,1 % |
+| BTC (Bitcoin) | 24 | 45,0 | 0,5 | 13 | etf, hack, listing | -1,6 % |
+| DOGE (Dogecoin) | 3 | 1,0 | 3,0 | 2 | – | -2,4 % |
+| ONDO (Ondo) | 3 | 2,0 | 1,5 | 2 | etf, unlock, partnership | -5,6 % |
+| XTZ (Tezos) | 1 | 0,0 | 2,0 | 1 | – | -2,6 % |
+| LDO (Lido DAO) | 1 | 0,0 | 2,0 | 1 | hack | -0,7 % |
+| ZEC (Zcash) | 2 | 2,6 | 0,8 | 2 | etf | -2,8 % |
+| SOL (Solana) | 2 | 4,0 | 0,5 | 2 | etf, upgrade | -3,0 % |
+| HYPE (Hyperliquid) | 1 | 1,0 | 1,0 | 1 | – | -2,7 % |
+| BGB (Bitget Token) | 1 | 1,1 | 0,9 | 1 | – | -0,9 % |
+| VVV (Venice Token) | 1 | 1,3 | 0,8 | 1 | – | -0,4 % |
+| ETH (Ethereum) | 3 | 12,0 | 0,2 | 3 | hack | -0,9 % |
+| BNB (BNB) | 1 | 1,4 | 0,7 | 1 | upgrade | -1,3 % |
+| XRP (XRP) | 2 | 6,0 | 0,3 | 2 | etf | -1,7 % |
+| CASH (CASH) | 1 | 1,7 | 0,6 | 1 | – | -0,0 % |
 
 ## Průzkum AI lovce (2026-12-25)
 
@@ -110,8 +110,8 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, 
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
 - Google News: altcoiny: ok (40)
-- Google News: airdropy: ok (35)
-- Google News: unlocky: ok (34)
+- Google News: airdropy: ok (31)
+- Google News: unlocky: ok (32)
 - Google News: partnerství: ok (40)
 - Google News: listingy: ok (40)
 - Reddit r/CryptoCurrency: chyba: HTTPError
