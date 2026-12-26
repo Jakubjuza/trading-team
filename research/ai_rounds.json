@@ -1619,6 +1619,38 @@
     "stop": 3.0
    },
    "time_tested": 0
+  },
+  {
+   "n": 47,
+   "date": "2026-12-26",
+   "focus": "jen short",
+   "seed": 20261155,
+   "tested": 4427,
+   "top_oos_ok": 1,
+   "random_oos_ok": 0,
+   "candidates": 0,
+   "best": null,
+   "best_splits": null,
+   "added": null,
+   "reason": "žádné pravidlo neprošlo přísným testem",
+   "repair_genome": {
+    "conds": [
+     [
+      "pos24",
+      "<",
+      0.2
+     ],
+     [
+      "comp",
+      "<",
+      0.2
+     ]
+    ],
+    "dir": -1,
+    "hold": 16,
+    "stop": 2.0
+   },
+   "time_tested": 0
   }
  ],
  "registry": [
