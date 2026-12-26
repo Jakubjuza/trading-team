@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-26T14:59:51+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-26T20:12:49+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -9,8 +9,8 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 9 | 8 | 25,0 % | -1,75 % | 0 | – % | – |
-| 🔥 CoinGecko trending | 56 | 37 | 21,6 % | -17,75 % | 0 | – % | – |
-| 🤖 kandidáti AI lovce | 43 | 33 | 63,6 % | -1,87 % | 0 | – % | – |
+| 🔥 CoinGecko trending | 57 | 37 | 21,6 % | -17,75 % | 0 | – % | – |
+| 🤖 kandidáti AI lovce | 45 | 35 | 62,9 % | -1,91 % | 0 | – % | – |
 | 🐒 náhodná kontrola | 24 | 17 | 47,1 % | -5,40 % | 0 | – % | – |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
@@ -19,19 +19,17 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| BTC (Bitcoin) | 20 | 43,9 | 0,5 | 13 | etf, hack, listing | -0,3 % |
-| ZEC (Zcash) | 3 | 2,6 | 1,2 | 3 | etf | +0,9 % |
-| DOGE (Dogecoin) | 2 | 1,1 | 1,8 | 1 | – | -1,8 % |
-| MET (Meteora) | 1 | 0,1 | 2,0 | 1 | – | -1,9 % |
-| XTZ (Tezos) | 1 | 0,0 | 2,0 | 1 | – | -4,2 % |
-| LDO (Lido DAO) | 1 | 0,0 | 2,0 | 1 | hack | -1,0 % |
-| SKYAI (SkyAI) | 1 | 0,0 | 2,0 | 1 | – | +21,2 % |
-| XRP (XRP) | 3 | 5,7 | 0,5 | 3 | etf, upgrade | -1,3 % |
-| ADI (ADI) | 1 | 0,9 | 1,2 | 1 | unlock | +0,5 % |
-| SOL (Solana) | 2 | 3,7 | 0,5 | 2 | etf, upgrade | -1,7 % |
-| BGB (Bitget Token) | 1 | 1,0 | 1,0 | 1 | – | -0,5 % |
-| VVV (Venice Token) | 1 | 1,3 | 0,8 | 1 | – | +3,0 % |
-| ETH (Ethereum) | 1 | 10,9 | 0,1 | 1 | hack | -0,0 % |
+| BTC (Bitcoin) | 20 | 43,1 | 0,5 | 13 | etf, listing | -0,0 % |
+| XRP (XRP) | 5 | 5,9 | 0,8 | 4 | upgrade | -1,1 % |
+| FF (Falcon Finance) | 1 | 0,1 | 2,0 | 1 | – | -4,8 % |
+| MET (Meteora) | 1 | 0,1 | 2,0 | 1 | – | -0,5 % |
+| LDO (Lido DAO) | 1 | 0,0 | 2,0 | 1 | hack | -0,5 % |
+| SKYAI (SkyAI) | 1 | 0,0 | 2,0 | 1 | – | +42,9 % |
+| FLUID (Fluid) | 1 | 0,0 | 2,0 | 1 | upgrade | -3,2 % |
+| SOL (Solana) | 2 | 3,9 | 0,5 | 2 | upgrade | -1,2 % |
+| BGB (Bitget Token) | 1 | 1,0 | 1,0 | 1 | – | -0,3 % |
+| ADA (Cardano) | 1 | 1,1 | 0,9 | 1 | – | -1,2 % |
+| ETH (Ethereum) | 1 | 10,9 | 0,1 | 1 | hack | +0,1 % |
 
 ## Průzkum AI lovce (2026-12-25)
 
@@ -92,7 +90,7 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 ## Supply (150 největších mincí)
 
-Plně v oběhu (≥ 99 % max. supply): QNT, OKB, PEPE, 币安人生, NEXO, VET, APEPE, ETHFI, BEAM, BONK, KOGE, NFT
+Plně v oběhu (≥ 99 % max. supply): OKB, QNT, PEPE, 币安人生, NEXO, VET, APEPE, ETHFI, BEAM, BONK, KOGE, NFT
 
 Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, PI 12 %, STABLE 18 %, PEARL 20 %, SENT 21 %, M 23 %, HYPE 24 %, BP 25 %, LIT 25 %, WLFI 27 %, PIEVERSE 28 %, WBT 30 %, KITE 30 %, ASTER 32 %
 
@@ -108,10 +106,10 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, 
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
 - Google News: altcoiny: ok (40)
-- Google News: airdropy: ok (23)
-- Google News: unlocky: ok (32)
+- Google News: airdropy: ok (21)
+- Google News: unlocky: ok (31)
 - Google News: partnerství: ok (40)
-- Google News: listingy: ok (38)
+- Google News: listingy: ok (36)
 - Reddit r/CryptoCurrency: chyba: HTTPError
 - Reddit r/CryptoMarkets: chyba: HTTPError
 - Reddit r/altcoin: chyba: HTTPError
