@@ -2,9 +2,9 @@
  "scores": {
   "Analytici (Google News)": {
    "hit30": 160,
-   "hit7": 287,
+   "hit7": 289,
    "n30": 319,
-   "n7": 577
+   "n7": 579
   },
   "Bitcoin Magazine": {
    "hit30": 18,
@@ -13,22 +13,22 @@
    "n7": 72
   },
   "CoinDesk": {
-   "hit30": 70,
+   "hit30": 71,
    "hit7": 75,
-   "n30": 106,
+   "n30": 110,
    "n7": 127
   },
   "Cointelegraph": {
-   "hit30": 30,
+   "hit30": 31,
    "hit7": 39,
-   "n30": 51,
+   "n30": 52,
    "n7": 78
   },
   "CryptoSlate": {
    "hit30": 33,
    "hit7": 56,
    "n30": 68,
-   "n7": 117
+   "n7": 118
   },
   "Decrypt": {
    "hit30": 16,
