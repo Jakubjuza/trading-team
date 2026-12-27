@@ -1,5 +1,59 @@
 {
- "n": 0,
- "horizons": {},
- "layers": {}
+ "n": 8,
+ "horizons": {
+  "7d": {
+   "n": 8,
+   "brier_final": 0.6232,
+   "brier_base": 0.6353,
+   "brier_uniform": 0.6667,
+   "skill_vs_base": 0.019,
+   "hit_rate": 0.375,
+   "scenario_coverage": 0.0,
+   "verdict": "🧪 málo dat (8/30)"
+  }
+ },
+ "layers": {
+  "technika": {
+   "n": 8,
+   "brier": 0.7261,
+   "skill_vs_base": -0.143,
+   "verdict": "🧪 málo dat (8/30)"
+  },
+  "traderi": {
+   "n": 8,
+   "brier": 0.6656,
+   "skill_vs_base": -0.048,
+   "verdict": "🧪 málo dat (8/30)"
+  },
+  "sentiment": {
+   "n": 8,
+   "brier": 0.594,
+   "skill_vs_base": 0.065,
+   "verdict": "🧪 málo dat (8/30)"
+  },
+  "makro": {
+   "n": 8,
+   "brier": 0.5908,
+   "skill_vs_base": 0.07,
+   "verdict": "🧪 málo dat (8/30)"
+  },
+  "geopolitika": {
+   "n": 8,
+   "brier": 0.5815,
+   "skill_vs_base": 0.085,
+   "verdict": "🧪 málo dat (8/30)"
+  },
+  "onchain": {
+   "n": 8,
+   "brier": 0.5821,
+   "skill_vs_base": 0.084,
+   "verdict": "🧪 málo dat (8/30)"
+  },
+  "historie": {
+   "n": 8,
+   "brier": 0.6353,
+   "skill_vs_base": 0.0,
+   "verdict": "🧪 málo dat (8/30)"
+  }
+ }
 }

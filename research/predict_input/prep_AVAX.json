@@ -1,17 +1,17 @@
 {
  "coin": "AVAX",
- "as_of": "2026-12-26T11:56:50+00:00",
- "price": 5.931935787200928,
- "last_close_date": "2026-12-25",
- "sigma_daily_pct": 3.54,
+ "as_of": "2026-12-27T12:06:35+00:00",
+ "price": 5.753522872924805,
+ "last_close_date": "2026-12-26",
+ "sigma_daily_pct": 3.58,
  "horizons": {
   "7d": {
    "days": 7,
-   "thr_pct": 4.11,
-   "up_above": 6.175892,
-   "down_below": 5.697616,
+   "thr_pct": 4.15,
+   "up_above": 5.99244,
+   "down_below": 5.524131,
    "base_rates": {
-    "n": 2251,
+    "n": 2252,
     "up": 0.287,
     "down": 0.337,
     "side": 0.375
@@ -19,14 +19,14 @@
   },
   "30d": {
    "days": 30,
-   "thr_pct": 8.7,
-   "up_above": 6.448098,
-   "down_below": 5.457092,
+   "thr_pct": 8.79,
+   "up_above": 6.25913,
+   "down_below": 5.288759,
    "base_rates": {
-    "n": 2228,
+    "n": 2229,
     "up": 0.292,
     "down": 0.371,
-    "side": 0.337
+    "side": 0.336
    }
   }
  },
