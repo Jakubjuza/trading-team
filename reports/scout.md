@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-26T23:48:21+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-27T06:03:28+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -9,9 +9,9 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 9 | 8 | 25,0 % | -1,75 % | 0 | – % | – |
-| 🔥 CoinGecko trending | 58 | 37 | 21,6 % | -17,75 % | 0 | – % | – |
+| 🔥 CoinGecko trending | 59 | 39 | 23,1 % | -15,81 % | 0 | – % | – |
 | 🤖 kandidáti AI lovce | 45 | 35 | 62,9 % | -1,91 % | 0 | – % | – |
-| 🐒 náhodná kontrola | 24 | 17 | 47,1 % | -5,40 % | 0 | – % | – |
+| 🐒 náhodná kontrola | 25 | 18 | 44,4 % | -5,34 % | 0 | – % | – |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
 
@@ -19,19 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| BTC (Bitcoin) | 23 | 42,6 | 0,5 | 16 | etf, listing | -1,4 % |
-| XRP (XRP) | 6 | 6,0 | 1,0 | 6 | upgrade | -2,0 % |
-| WLFI (World Liberty Financial) | 1 | 0,4 | 2,0 | 1 | – | -2,6 % |
-| FF (Falcon Finance) | 1 | 0,0 | 2,0 | 1 | – | -6,6 % |
-| LTC (Litecoin) | 1 | 0,0 | 2,0 | 1 | – | -0,2 % |
-| MET (Meteora) | 1 | 0,1 | 2,0 | 1 | – | -1,9 % |
-| LDO (Lido DAO) | 1 | 0,1 | 2,0 | 1 | hack | -0,9 % |
-| SKYAI (SkyAI) | 1 | 0,0 | 2,0 | 1 | – | +27,5 % |
-| FLUID (Fluid) | 1 | 0,0 | 2,0 | 1 | upgrade | -3,0 % |
-| BAT (Basic Attention) | 1 | 0,0 | 2,0 | 1 | – | -5,8 % |
-| SOL (Solana) | 2 | 4,0 | 0,5 | 2 | – | -2,4 % |
-| ADA (Cardano) | 1 | 1,1 | 0,9 | 1 | – | -2,7 % |
-| ETH (Ethereum) | 2 | 10,7 | 0,2 | 2 | hack | -0,8 % |
+| BTC (Bitcoin) | 22 | 42,4 | 0,5 | 16 | etf | +0,5 % |
+| XRP (XRP) | 5 | 6,0 | 0,8 | 5 | upgrade | -0,1 % |
+| WLFI (World Liberty Financial) | 1 | 0,4 | 2,0 | 1 | – | +0,1 % |
+| FF (Falcon Finance) | 1 | 0,0 | 2,0 | 1 | – | -5,8 % |
+| LTC (Litecoin) | 1 | 0,0 | 2,0 | 1 | – | +0,4 % |
+| MET (Meteora) | 1 | 0,1 | 2,0 | 1 | – | -1,8 % |
+| LDO (Lido DAO) | 1 | 0,1 | 2,0 | 1 | hack | -1,4 % |
+| SKYAI (SkyAI) | 1 | 0,0 | 2,0 | 1 | – | +24,1 % |
+| FLUID (Fluid) | 1 | 0,0 | 2,0 | 1 | upgrade | -1,9 % |
+| BAT (Basic Attention) | 1 | 0,0 | 2,0 | 1 | – | +0,5 % |
+| XMR (Monero) | 1 | 0,0 | 2,0 | 1 | – | -4,7 % |
+| SOL (Solana) | 2 | 4,0 | 0,5 | 2 | – | +0,1 % |
+| ADA (Cardano) | 1 | 1,1 | 0,9 | 1 | – | -1,1 % |
+| BNB (BNB) | 1 | 1,4 | 0,7 | 1 | – | +1,1 % |
+| ONDO (Ondo) | 1 | 2,4 | 0,4 | 1 | etf | -1,6 % |
 
 ## Průzkum AI lovce (2026-12-25)
 
@@ -107,11 +109,11 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, 
 - CryptoSlate: ok (10)
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
-- Google News: altcoiny: ok (37)
-- Google News: airdropy: ok (22)
-- Google News: unlocky: ok (25)
+- Google News: altcoiny: ok (36)
+- Google News: airdropy: ok (21)
+- Google News: unlocky: ok (23)
 - Google News: partnerství: ok (40)
-- Google News: listingy: ok (36)
+- Google News: listingy: ok (37)
 - Reddit r/CryptoCurrency: chyba: HTTPError
 - Reddit r/CryptoMarkets: chyba: HTTPError
 - Reddit r/altcoin: chyba: HTTPError
