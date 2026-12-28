@@ -1,70 +1,38 @@
-# 🔮 BTC – predikce ceny (25. 12. 2026, referenční cena $46 999 = close 23. 12.)
+# 🔮 BTC – predikce ceny (28. 12. 2026, $49 297,64)
 
-Celkově 7 dní: ↑ 35 % · → 40 % · ↓ 25 %   (růst = nad $49 546, pokles = pod $44 582)
-Celkově 30 dní: ↑ 38 % · → 34,5 % · ↓ 27,5 %   (růst = nad $52 425, pokles = pod $42 134)
-Kam se přiklání většina: Kalshi, cena BTC k 1. 1. 2027 (cryptorank.io, uložená kopie z 24. 12. 2026 10:13 UTC): $45–50k **46,4 %**, $50–55k 23,6 %, $40–45k 18,5 %, $55–60k 4,6 % ([cryptorank.io](https://cryptorank.io/prediction-markets/kxbtcy-27jan0100)). Po přepočtu na prahy (můj odhad) to dává asi ↑ 35 % · → 45 % · ↓ 20 %, tedy většina čeká pásmo. CME FedWatch ukazuje asi 85 % na zvýšení sazeb o 0,25 p. b. v lednu 2027 ([Reuters přes Virginia Business, 23. 12.](https://virginiabusiness.com/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/)).
+> Datový list je **záloha z ranního běhu GitHub Actions** (as_of 2026-12-27 12:06 UTC, poslední denní close 2026-12-26), protože živá data v sandboxu nejdou. Cena $49 297,64 je close z 26. 12. podle podkladu. Podle radaru vyprávění a Draft City (research/narrative_log.jsonl, research/scout.json) byl BTC dnes kolem 12:36 UTC na **~$48 300**. Skóre se počítá od close 27. 12. (research/predictions.py `resolve`), takže horizont začíná pod touto cenou.
 
-> **Zdroj dat:** podklad má svíčky jen do 23. 12. 2026 (záloha, živá data v sandboxu nejdou). **Datový list je ze 24. 12. 2026 12:48 UTC** (záloha z GitHub Actions). Deriváty, opce a order book jsou tedy asi 18 h staré. Proti referenční ceně $46 999 už cena vzrostla: mid order booku byl 24. 12. $48 478 (datový list) a radar desku 25. 12. 05:18 UTC zapsal $49 365 (research/narrative_log.jsonl). To je jen asi 0,4 % pod prahem růstu pro 7 dní, a proto je technika pro 7 dní posunutá k růstu.
+Celkově 7 dní: ↑ 32 % · → 39 % · ↓ 29 %   (růst = nad $52 026, pokles = pod $46 712)
+Celkově 30 dní: ↑ 37 % · → 34 % · ↓ 29 %   (růst = nad $55 114, pokles = pod $44 095)
+Kam se přiklání většina: krátkodobě opatrně a bez přeplnění. Polymarket (28. 12. 14:12 UTC, [polymarketscan](https://polymarketscan.org/event/what-price-will-bitcoin-hit-before-2027)): BTC nad $48 000 dnes 78,5 %, nad $50 000 4,2 %, propad na $42 500 v prosinci 6 %. Kalshi ([fed-rate-odds](https://kalshi.com/economics/fed-rate-odds?x=2), staženo 28. 12.): zvýšení sazeb 27. 1. 2027 o 25 b. b. 89 %. Funding na Hyperliquidu +6,3 % p.a. a Deribit put/call 0,79 se skew +5,7 (datový list 27. 12.). Banky jsou dlouhodobě výš: Standard Chartered $100 000 na konec 2027, Bernstein $150 000 do poloviny 2027 ([Crypto Briefing 9. 12.](https://cryptobriefing.com/wall-street-sp500-targets-2027/)), TD Cowen $104 038 na konec 2027 ([Business Today 19. 12.](https://www.businesstoday.com.my/2026/12/19/bitcoins-bad-year-could-get-worse-in-2027/)). To jsou roční cíle, pro horizont 30 dní nic neříkají.
 
 ## Podle vrstev (30 dní)
-- 📈 Indikátory: ↑ 38 % · → 38 % · ↓ 24 % (nízká; pro 7 dní střední jistota: ↑ 42 · → 42 · ↓ 16).
-  - Startovní bod: cena ~$49,4k je už 5 % nad referencí. Pokles pod $42 134 by znamenal −14,6 % od aktuální ceny, růst nad $52 425 jen +6,2 %.
-  - Proti růstu hraje trend: 1D je klesající (close $47 055 pod EMA20 $48 465, EMA50 $56 257 a EMA200 $68 595, RSI 41). Týden je pod EMA21 se sklonem −10,5 % za 4 týdny.
-  - Pro odraz: týdenní RSI 27 (přeprodané), 4H HH+HL, 1H RSI 71,7.
-  - Úrovně: odpor je zeď asků $49 591 (1,59 M$), přímo na prahu 7 dní. Podporu tvoří zeď bidů $47 285 (1,51 M$) a POC 7 dní $45 479 (datový list).
-  - Podle reports/scenarios.md se směr podle režimu v testu nepotvrdil, proto se u 30 dní od základu odchyluji jen málo.
-- 👥 Tradeři a deriváty: ↑ 36 % · → 38 % · ↓ 26 % (nízká; pro 7 dní střední: ↑ 36 · → 44 · ↓ 20).
-  - Kalshi k 1. 1. dává pásmu $45–50k 46,4 %.
-  - Funding na Hyperliquid je 11 % p.a. (průměr 7 dní 8,7 %), tedy bez přeplněných longů.
-  - Deribit: put/call OI 0,69, skew 25d +7,8 (puty dražší), ATM IV 30 dní 59,2 %, DVOL −10,4 % za 7 dní. Implikovaný pohyb 1σ za 7 dní je 8,19 % (datový list).
-  - Likvidační pásma CoinGlass: ~$48,15–48,2k nad cenou, ~$44,3–44,4k a $43,55–43,6k pod ní ([crypto.news, 23. 12.](https://crypto.news/bitcoin-weekly-price-50000-rally-christmas-expiry/)).
-  - Long/short ratio napříč burzami jsem neověřil.
-- 💬 Sentiment a o čem se mluví: ↑ 41 % · → 33 % · ↓ 26 % (nízká).
-  - Fear & Greed je 13 (Extreme Fear, před týdnem 8, průměr 30 dní 9,6). Extrémní strach beru jako kontrariánský kontext. 🌡️ nálada je 26 (medvědí pásmo, 24. 12.).
-  - 📡 Radar za 24.–25. 12. převážil k býčím titulkům. Ze zdrojů s n ≥ 10 a úspěšností > 55 % se ozval jen Wu Blockchain (30 dní 24/36 = 67 %): přítok do ETF +282 M$ 24. 12. Ostatní býčí titulky jsou z „Analytici (Google News)“ s úspěšností 51 %.
-  - Zmínky BTC v médiích jsou na 0,61× obvyklého průměru (research/scout.json), takže žádná euforie.
-- 🏦 Makro a ekonomická politika: ↑ 36 % · → 34 % · ↓ 30 % (nízká).
-  - Core PCE za listopad 3,4 % (nejvýš za 3 roky), PCE 3,8 %. FedWatch dává ~85 % na zvýšení v lednu a víc než 50 % na další v březnu ([Reuters, 23. 12.](https://virginiabusiness.com/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/)). FOMC 27. 1. je až za 30denním horizontem (vyhodnocení 24. 1.), NFP 8. 1. a CPI v polovině ledna do něj spadají.
-  - Proti BTC: US10Y 5,03 % a DXY 106,2, oba nad MA50.
-  - Pro BTC: QQQ +6 % za 5 dní, VIX 15,6 (−23,6 % za 5 dní). Korelace s QQQ je jen 0,35 (datový list).
-- 🌍 Geopolitika a události: ↑ 36 % · → 33 % · ↓ 31 % (nízká).
-  - USA–Írán: 22. 12. Brent +3,6 % nad $93 po útocích na tankery v Hormuzu a na saúdská zařízení. 23. 12. ropa klesla po Trumpově „žádné okamžité akci“ ([warhistory.org](https://warhistory.org/maps/iran/2026-12-22/brent-crude-jumps-3-6-to-close-above-93-a-barrel-its-highest-in-nearly-three-weeks-as-attacks-on-tankers-in-the-gulf-and-houthi-claims-of-strikes-on-saudi-energy-sites-threaten-supplies)). NDTV Profit 24. 12.: Brent drží nad $90 i přes signály deeskalace (titulek v datovém listu).
-  - 25. 12. 08:00 UTC byla čtvrtletní expirace na Deribitu, asi $10 mld. podle QCP ([crypto.news](https://crypto.news/bitcoin-weekly-price-50000-rally-christmas-expiry/)).
-  - 🧊 Trh je křehký: K +0,58, před týdnem +0,38. Špatné zprávy se dotahují (+0,94), dobré se mažou (−0,79). To mírně zvyšuje váhu poklesu.
-- ⛓️ On-chain: ↑ 37 % · → 34 % · ↓ 29 % (nízká).
-  - Stablecoiny $278,2 mld., −0,6 % za 7 dní a −1,47 % za 30 dní, kapitál tedy odtéká (DefiLlama).
-  - Hashrate 966 EH/s (+1 % za 30 dní), transakcí −4 % (datový list).
-  - ETF: po −293,9 M$ v pondělí a úterý (Farside přes [crypto.news](https://crypto.news/bitcoin-weekly-price-50000-rally-christmas-expiry/)) přišel 24. 12. přítok +282 M$ (Wu Blockchain, research/narrative_log.jsonl). Za prosinec do 21. 12. odteklo 1,71 mld. $ ([Crypto Briefing](https://cryptobriefing.com/bitcoin-christmas-rally-volatility/)). Data jsou smíšená.
-- 📜 Historie (základ): ↑ 38,4 % · → 33,9 % · ↓ 27,7 % (n = 3 589); pro 7 dní ↑ 33,6 · → 39,2 · ↓ 27,2 (n = 3 612).
+- 📈 Indikátory: ↑ 34 % · → 33 % · ↓ 33 % – 1D trend dolů: close pod EMA50 $55 493 i pod EMA200 $68 030 (−27,5 %). Týdenní RSI je 27,3, cena 14,8 % v 52t pásmu a měsíc pod SMA10. Na 1H/4H byl odraz (RSI 67/63), ale u ask zdi $51 198 (1,64 mil. USD) se zastavil. Dnes je cena ~$48 300, tedy pod základem skóre. Jistota střední, data ze sekcí structure, levels, orderbook a scenarios.
+- 👥 Tradeři a deriváty: ↑ 37 % · → 34 % · ↓ 29 % – nic není přeplněné. Funding +6,3 % p.a. (7d průměr 8,9 %), premium −0,04 %. Puty jsou dražší (skew +5,7), put/call 0,79. ATM IV na 30 dní je 59,3 % a DVOL 62,7 klesá (−3,8 za 7 dní). Polymarket čeká klid kolem $48–50k. Vrstva je téměř u základu.
+- 💬 Sentiment a o čem se mluví: ↑ 40 % · → 33 % · ↓ 27 % – Fear & Greed je 16 (Extreme Fear), před týdnem 13 a průměr 30 dní 9,9, tedy strach polevuje z extrému. 🌡️ Nálada klesá 29 → 27 → 25 (medvědí pásmo). 📡 Radar za 25.–28. 12.: zdroje s n ≥ 10 a úspěšností > 55 % se přiklánějí mírně k býkům (Cointelegraph 3:1, WatcherGuru 1:0, glassnode 1:0, Wu Blockchain 2:2, Decrypt 0:1, Telegram @cointelegraph 0:1). Analytici z Google News mají úspěšnost 50 % (17:15), takže je neváhuju. Zmínky BTC v médiích jsou 0,72× obvyklého průměru. Extrémní strach beru jako kontrariánský kontext, ne jako signál. Jistota nízká.
+- 🏦 Makro a ekonomická politika: ↑ 36 % · → 34 % · ↓ 30 % – Fed v prosinci zvýšil sazby na 4,00–4,25 % a další zvýšení 27. 1. je z 89 % naceněné (Kalshi). Proti BTC: US10Y 5,03 % a DXY 106,1 nad MA50. Pro BTC: VIX 14,8 a QQQ nad MA50. Korelace s QQQ je 0,35 (datový list, sekce macro). Režim je neutrální.
+- 🌍 Geopolitika a události: ↑ 36 % · → 34 % · ↓ 30 % – konkrétní geopolitickou událost z posledních 72 h ze dvou zdrojů jsem nenašel. V kalendáři jsou zápis FOMC 30. 12. ([Newsquawk 24. 12.](https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027)), NFP 8. 1. a CPI 13. 1. ([BLS](https://www.bls.gov/schedule/2027/01_sched_list.htm)) a FOMC 27. 1. 🧊 Trh je křehký: K +0,58 (před týdnem +0,39), špatné zprávy se dotahují (+0,95), dobré se smažou (−0,80). V titulcích jsou bezpečnostní incidenty: exploit u Coinbase o Vánocích a WSJ o průniku severokorejských hackerů k manažerům Binance (datový list, sekce events). Vrstva se mírně přiklání k poklesu.
+- ⛓️ On-chain: ↑ 37 % · → 34 % · ↓ 29 % – stablecoiny $279,1 mld. jsou za 7 dní na místě (+0,02 %) a za 30 dní −0,71 % (DefiLlama). ETF: 24. 12. přiteklo +$281,7 mil., ale prosinec do 25. 12. je asi −$1,7 mld. po rekordních −$6,2 mld. v listopadu ([Cointelegraph 25. 12.](https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses)). Za rok 2026 je to −$7,55 mld. ([Crypto Briefing 19. 12.](https://cryptobriefing.com/spot-bitcoin-etfs-net-outflows-2026/)). Data o síti BTC chybí (sekce btc_network: timeout). Jistota nízká.
+- 📜 Historie (základ): ↑ 38,3 % · → 33,9 % · ↓ 27,8 % (n = 3589; za 7 dní ↑ 33,6 % · → 39,3 % · ↓ 27,2 %, n = 3612).
 
-Vyřazené vrstvy: žádné (layer_track_record je zatím prázdný). Celek = 0,5 × historie + 0,5 × vážený průměr vrstev (střední 2, nízká 1). Strop 0,65 nebyl potřeba.
+Výpočet celku: žádná vrstva nemá ❌, nic se proto nevyřazuje. Technika má jistotu střední (váha 2), ostatní nízkou (váha 1). Final = 0,5 × historie + 0,5 × vážený průměr vrstev. Strop 0,65 nebyl potřeba.
 
 ## Scénáře 30 dní
-1. **Býčí průraz (36 %): $52 425 – $70 000.**
-   - Spouštěč: denní close nad $50k (Murrey $50k, týdenní max $49 588), pokračující přítoky do ETF a měkčí NFP 8. 1. Cíl relief rally $57,7–61,5k (Crypto Patel, [crypto.news](https://crypto.news/bitcoin-weekly-price-50000-rally-christmas-expiry/)), minulé měsíční minimum $55 150.
-   - Zneplatní ho denní close pod $45 000.
-2. **Pokračování v pásmu (34,5 %): $42 134 – $52 425.**
-   - Spouštěč: po expiraci trh během svátků s nízkou likviditou čeká na NFP a FOMC a zeď $49,6k drží.
-   - Zneplatní ho denní close mimo pásmo.
-3. **Medvědí pokračování (21 %): $36 000 – $42 134.**
-   - Spouštěč: silná lednová data posílí sázky na další zvýšení sazeb, vrátí se odlivy z ETF a padnou $44,3k a $42,5k (minimum 16. 12.).
-   - Zneplatní ho denní close nad $50 000.
-4. **Šok / kapitulace (8,5 %): $28 000 – $36 000.**
-   - Spouštěč: ztráta 52týdenního minima $40 864 nebo eskalace USA–Írán s Brentem nad $100. 10. percentil pro 4 týdny je $35 319 (datový list).
-   - Zneplatní ho udržení $40,9k na denním close.
+1. Býčí průraz (36 %): $55 114 – $71 500 (horní mez = 90. percentil pro 4 týdny) · spouštěč: denní close nad EMA50 (~$55 500) a nad ask zdí $51 200, pokračující přítoky do ETF, měkčí zápis FOMC 30. 12. nebo slabší NFP 8. 1. · zneplatní: denní close pod $46 000
+2. Pokračování v pásmu (34 %): $44 095 – $55 114 · spouštěč: tenká sváteční likvidita a čekání na NFP 8. 1., CPI 13. 1. a FOMC 27. 1. · zneplatní: denní close mimo pásmo
+3. Medvědí pokračování (21 %): $37 500 – $44 095 · spouštěč: ztráta $46 000 a minima minulého týdne $42 520, nové odtoky z ETF, jestřábí CPI 13. 1. · zneplatní: denní close nad $50 500 (VAH 7d)
+4. Šok (9 %): $25 000 – $37 500 · spouštěč: pád pod 52t minimum $40 864 s kaskádou likvidací (hack burzy, nucený prodej treasury firem, zvýšení sazeb o víc než 25 b. b.) · zneplatní: denní close nad $40 864
 
 ## Klíčová data a události v horizontu
-- 25. 12. 08:00 UTC: čtvrtletní expirace opcí BTC/ETH na Deribitu (~$10 mld., QCP).
-- 1. 1. 2027: vyhodnocení 7denní predikce (denní close). Ve stejný den se vyhodnocuje i trh Kalshi.
-- 8. 1. 2027: NFP (kalendář desku, research/lessons.md).
-- Polovina ledna: CPI za prosinec. Přesné datum jsem neověřil, protože kalendář pro příští týden v datovém listu selhal (HTTPError).
-- 24. 1. 2027: vyhodnocení 30denní predikce. FOMC 27. 1. (FedWatch ~85 % na zvýšení) je až po něm.
+- 30. 12. 2026 – zápis z FOMC (Newsquawk)
+- 31. 12. / 1. 1. – konec roku, svátky, tenká likvidita (Newsquawk)
+- 8. 1. 2027 14:30 SEČ – NFP za prosinec (BLS)
+- 13. 1. 2027 14:30 SEČ – CPI za prosinec (BLS)
+- 27. 1. 2027 – FOMC, zvýšení o 25 b. b. naceněno z 89 % (Kalshi), po horizontu 30 dní
+- Úrovně: ask zeď $51 198, bid zeď $48 580 (jedna burza), POC 7d $49 357, VAL $46 033, minima minulého týdne $42 520, 52t minimum $40 864
 
 ## Spolehlivost
-Zatím málo dat: layer_track_record je prázdný a žádná vrstva nemá ≥ 30 vyhodnocení.
-
-FAKTA (se zdrojem): ceny, prahy, indikátory, deriváty a opce z datového listu ze 24. 12. Dále kurzy Kalshi, FedWatch a PCE, ETF toky a Brent (URL výše).
-
-ODHAD: všechny pravděpodobnosti vrstev, přepočet Kalshi na prahy a pásma scénářů. Hlavní slabina je zastaralá reference: cena už leží těsně pod prahem růstu pro 7 dní, takže výsledek za 7 dní rozhodne pár procent pohybu kolem $49,5–50k.
-
+Úspěšnost dosavadních predikcí (layer_track_record): zatím málo dat, n = 8 z 30 u každé vrstvy, žádný verdikt ✅ ani ❌. Technika je zatím horší než základ (skill −0,143), tradeři také (−0,048). Sentiment, makro, geopolitika a on-chain jsou mírně lepší (+0,07 až +0,085), ale na 8 vyhodnoceních to je anekdota. Proto zůstávají všechny vrstvy blízko základu.
+FAKTA (se zdrojem): čísla z datového listu (záloha 27. 12.), logů desku a odkazů výše. Polymarket a Kalshi jsou kurzy z data stažení. Cílové ceny bank jsou roční.
+ODHAD: všechny pravděpodobnosti vrstev, celku a scénářů. Long/short ratio napříč burzami (CoinGlass) jsem neověřil, stránka nešla načíst.
 Nejde o finanční poradenství.
