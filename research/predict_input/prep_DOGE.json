@@ -1,17 +1,17 @@
 {
  "coin": "DOGE",
- "as_of": "2026-12-27T12:06:35+00:00",
- "price": 0.048840999603271484,
- "last_close_date": "2026-12-26",
- "sigma_daily_pct": 4.88,
+ "as_of": "2026-12-28T14:51:27+00:00",
+ "price": 0.048006001859903336,
+ "last_close_date": "2026-12-27",
+ "sigma_daily_pct": 4.86,
  "horizons": {
   "7d": {
    "days": 7,
-   "thr_pct": 5.71,
-   "up_above": 0.051631,
-   "down_below": 0.046202,
+   "thr_pct": 5.69,
+   "up_above": 0.050735,
+   "down_below": 0.045423,
    "base_rates": {
-    "n": 3298,
+    "n": 3299,
     "up": 0.259,
     "down": 0.322,
     "side": 0.419
@@ -19,17 +19,60 @@
   },
   "30d": {
    "days": 30,
-   "thr_pct": 12.19,
-   "up_above": 0.054794,
-   "down_below": 0.043535,
+   "thr_pct": 12.13,
+   "up_above": 0.053829,
+   "down_below": 0.042813,
    "base_rates": {
-    "n": 3275,
+    "n": 3276,
     "up": 0.292,
     "down": 0.37,
     "side": 0.338
    }
   }
  },
- "layer_track_record": {},
+ "layer_track_record": {
+  "technika": {
+   "n": 8,
+   "brier": 0.7261,
+   "skill_vs_base": -0.143,
+   "verdict": "🧪 málo dat (8/30)"
+  },
+  "traderi": {
+   "n": 8,
+   "brier": 0.6656,
+   "skill_vs_base": -0.048,
+   "verdict": "🧪 málo dat (8/30)"
+  },
+  "sentiment": {
+   "n": 8,
+   "brier": 0.594,
+   "skill_vs_base": 0.065,
+   "verdict": "🧪 málo dat (8/30)"
+  },
+  "makro": {
+   "n": 8,
+   "brier": 0.5908,
+   "skill_vs_base": 0.07,
+   "verdict": "🧪 málo dat (8/30)"
+  },
+  "geopolitika": {
+   "n": 8,
+   "brier": 0.5815,
+   "skill_vs_base": 0.085,
+   "verdict": "🧪 málo dat (8/30)"
+  },
+  "onchain": {
+   "n": 8,
+   "brier": 0.5821,
+   "skill_vs_base": 0.084,
+   "verdict": "🧪 málo dat (8/30)"
+  },
+  "historie": {
+   "n": 8,
+   "brier": 0.6353,
+   "skill_vs_base": 0.0,
+   "verdict": "🧪 málo dat (8/30)"
+  }
+ },
  "definition": "růst = close za h dní > up_above, pokles < down_below, jinak do strany (práh 0.43·σ30d·√h; při normálním rozdělení ~1/3 každý)"
 }

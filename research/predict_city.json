@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:16:47+00:00",
+ "updated": "2026-12-28T14:52:43+00:00",
  "district": "🔮 Věštírna – Price Prediction Agent",
  "coins": [
   {
@@ -1196,61 +1196,61 @@
   }
  ],
  "track_record": {
-  "n": 8,
+  "n": 16,
   "horizons": {
    "7d": {
-    "n": 8,
-    "brier_final": 0.6232,
-    "brier_base": 0.6353,
+    "n": 16,
+    "brier_final": 0.6128,
+    "brier_base": 0.6123,
     "brier_uniform": 0.6667,
-    "skill_vs_base": 0.019,
-    "hit_rate": 0.375,
+    "skill_vs_base": -0.001,
+    "hit_rate": 0.562,
     "scenario_coverage": 0.0,
-    "verdict": "🧪 málo dat (8/30)"
+    "verdict": "🧪 málo dat (16/30)"
    }
   },
   "layers": {
    "technika": {
-    "n": 8,
-    "brier": 0.7261,
-    "skill_vs_base": -0.143,
-    "verdict": "🧪 málo dat (8/30)"
+    "n": 16,
+    "brier": 0.6787,
+    "skill_vs_base": -0.108,
+    "verdict": "🧪 málo dat (16/30)"
    },
    "traderi": {
-    "n": 8,
-    "brier": 0.6656,
-    "skill_vs_base": -0.048,
-    "verdict": "🧪 málo dat (8/30)"
+    "n": 16,
+    "brier": 0.6407,
+    "skill_vs_base": -0.046,
+    "verdict": "🧪 málo dat (16/30)"
    },
    "sentiment": {
-    "n": 8,
-    "brier": 0.594,
-    "skill_vs_base": 0.065,
-    "verdict": "🧪 málo dat (8/30)"
+    "n": 16,
+    "brier": 0.6087,
+    "skill_vs_base": 0.006,
+    "verdict": "🧪 málo dat (16/30)"
    },
    "makro": {
-    "n": 8,
-    "brier": 0.5908,
-    "skill_vs_base": 0.07,
-    "verdict": "🧪 málo dat (8/30)"
+    "n": 16,
+    "brier": 0.6035,
+    "skill_vs_base": 0.014,
+    "verdict": "🧪 málo dat (16/30)"
    },
    "geopolitika": {
-    "n": 8,
-    "brier": 0.5815,
-    "skill_vs_base": 0.085,
-    "verdict": "🧪 málo dat (8/30)"
+    "n": 16,
+    "brier": 0.5914,
+    "skill_vs_base": 0.034,
+    "verdict": "🧪 málo dat (16/30)"
    },
    "onchain": {
-    "n": 8,
-    "brier": 0.5821,
-    "skill_vs_base": 0.084,
-    "verdict": "🧪 málo dat (8/30)"
+    "n": 16,
+    "brier": 0.5952,
+    "skill_vs_base": 0.028,
+    "verdict": "🧪 málo dat (16/30)"
    },
    "historie": {
-    "n": 8,
-    "brier": 0.6353,
+    "n": 16,
+    "brier": 0.6123,
     "skill_vs_base": 0.0,
-    "verdict": "🧪 málo dat (8/30)"
+    "verdict": "🧪 málo dat (16/30)"
    }
   }
  },
