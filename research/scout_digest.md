@@ -1,12 +1,12 @@
-🔭 Lovec talentů – 25. 12. 2026
-📣 O čem se mluví: BTC poprvé od 9. 12. nad 50 tis. $ (max 50 290 $ těsně před expirací opcí, likvidace shortů, příměří USA–Čína prodlouženo do 10. 7. 2027); ETF 24. 12. +281,7 M$. STRK +14 až +21 % (měsíc +95 %) – nezávazné hlasování o Bitcoin merged mining pro vlastní L1 končí 29. 12. (zatím 87,7 % pro). ZEC zpět ≈ 809 $ (+14 %).
-📅 Expirace 25. 12. proběhla: ≈ 11 mld. $ opcí BTC/ETH na Deribitu, BTC ≈ 50 tis. $, max pain 60 tis. nedosažen. Fear & Greed 15.
-🔓 Velké unlocky: SAHARA cliff týmu 26. 12. (≈ 9 % oběhu), LIT 27. 12. konec zámku, FF 29. 12. (≈ 5,4 % oběhu, 8,5 M$), HBAR 31. 12. (jen Tokenomist), EIGEN 31. 12. (3,4 %), XDC 1. 1., BTW 2. 1., PIEVERSE 14. 1., ONDO 18. 1. (1,94 mld. = ≈ 40 % oběhu, ≈ 300 M$ – největší).
-🎁 Airdrop: Variational (VAR) TGE 20. 1. na Arc, 32 % supply plně odemčeno; registrace do 7. 1. 00:00 UTC (pozor na falešné stránky).
-🚀 Katalyzátory: Aave App – virtuální účty v USA (Bridge/Stripe); Scroll přechází na síť pro AI (upgrade 6. 1., DeFi vybrat do 1. 1.); Cronos 12. 1. konec emise; Glamsterdam ETH předběžně 26. 1.
-⚠️ Rizika: Binance Monitoring Tag pro BB, JOE, OM, RVN, SAGA, STRAX, TNSR, WAXP; exploit Butter Network (≈ 3,2 M$, zrušte schválení Router V3); hack Paribu (13,6 M$); Coinbase 22. 1. končí BLUR, DOLO, PNUT, A8, HIGH.
-✅ Plně v oběhu: RUNE, UNI, OKB, NEXO, BONK, PEPE, ETHFI, QNT – bez tlaku nových tokenů.
-🏷️ Pre-IPO: DeepSeek na Polymarketu 334,9 mld. $ (+272 % nad kolem ≈ 90 mld., +34 % nad cílem IPO 250 mld.; CEX ≈ 291 mld., tenký trh). Anduril 130 mld. $ (+113 %), OpenAI 1,5 bil. $ (+20 %).
-👀 Sledujeme (short-watch): ONDO, SAHARA, LIT, BTW, XDC, PIEVERSE, DIA; nově STRK (vyprchá kvantové vyprávění?), BR vyřazen.
-📊 Úspěšnost po 7 dnech proti BTC: AI kandidáti 61,3 % (Ø +0,9 %, 31 měřených), náhodná mince 53,3 %, trending 25,0 % (Ø −18,5 %) – malý vzorek, náskok nad náhodou zatím neprokázán.
+🔭 Lovec talentů – 29. 12. 2026
+O čem se mluví: BTC ≈ 49 tis. $ potřetí neudržel 50 tis. $; 28. 12. spadl pod 48 tis. $ po amerických úderech na Kubu a po přesunu 34 358 BTC (≈ 1,66 mld. $) z Mt. Gox na nové adresy, které nepatří burzám. Fear & Greed je na 12, funding ≈ 0.
+Rizika: exploit Coinbase 25. 12. (≈ 86 M$ z firemních prostředků, podle firmy bez dopadu na klienty). Rusko trestá neregistrovanou těžbu od 8. 1.
+Trendy: VVV (trending #1, ATH 37,7 $, nákupy A. Hayese), MAGMA +99 až +130 % (jen roadmapa, 1. 1. unlock 12,6 % tržní hodnoty), FRAX (příprava žádosti o licenci stablecoinu u OCC), HOME +38 % (short squeeze). AAVE: až 63 M$ na dluh z exploitu Kelp.
+Velké unlocky: FF dnes (≈ 5,4 % oběhu, cena −11 % předem), HBAR 31. 12. (≈ 177 M$, 8,6–8,9 %), WLD 31. 12., XDC/TRUMP/LDO/M/GPS 1. 1., BTW 2. 1. (≈ 72 M$), ONDO 18. 1. (1,7–1,9 mld., 35–40 % oběhu), ZRO 20. 1., XPL 25. 1.
+Katalyzátory: VVV snížení emisí 5. 1., Scroll upgrade 6. 1., CRO konec emise 12. 1., VAR TGE s airdropem 32 % 20. 1., ETH Glamsterdam předběžně 26. 1., Lido hlasuje o postkvantové migraci v lednu.
+Plně v oběhu: OKB, QNT, PEPE, NEXO, VET, BONK, RUNE, UNI. U ETHFI pozor: KuCoin uvádí unlock 1. 1., údaj o oběhu může být nepřesný.
+Pre-market: Polymarket u VAR čeká medián FDV ≈ 0,9 mld. $, poslední kolo firmy ocenilo projekt na 1,5 mld. $, ale jde o jinou jednotku, takže to nejde srovnat. Kalshi pre-IPO perp ≈ 47 mld. $ proti 40 mld. $ z posledního kola, jednotku kontraktu se nepodařilo ověřit.
+Kandidáti (short-watch proti BTC): ONDO, BTW, XDC, LIT, PIEVERSE, STRK, nově HBAR a MAGMA.
+Úspěšnost za 7 dní: kandidáti AI 63,9 % (36 změřených, Ø −2,6 % proti BTC), náhodná kontrola 40 %, trending 25 %, „o čem se mluví“ 22 %. BTW −80 % proti BTC, ZRO −26 %. Vzorek je malý.
+Neověřeno: velká část lednových unlocků má jen jeden zdroj (KuCoin, MrNasDog). Plný článek Tokenomistu se nepodařilo otevřít.
 Nejde o finanční poradenství.
