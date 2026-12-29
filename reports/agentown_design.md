@@ -1310,6 +1310,35 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - CSS Wrapped 2026 (bod 5) – souhrn bez seznamu novinek v textové verzi; nové funkce (invokery, scroll-driven efekty) zvážené 9. 11., 8. 12. a 22. 12.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–24. 12.).
 
+## 2026-12-29 (denní běh designéra)
+
+**Nalezené prvky**
+1. Brierův index – přepočet Brierova skóre na stupnici 0–100 %, kde větší je lepší: (1 − √Brier) × 100 – [Forecasting Research Institute: Making Forecasting Scores Easier to Interpret: Introducing the Brier Index (4. 3. 2026)](https://forecastingresearch.substack.com/p/introducing-the-brier-index).
+2. Veřejná výsledková tabule AI predikcí: nahoře „Quick Answer“ s verdiktem, „honesty block“ (zaznamenáno / vyhodnoceno / čeká), minimální vzorky před zobrazením, „kdo vede“ slovy, chyby se nemažou – [OddsShopper: AI Prediction Market Scoreboard (akt. 23. 8. 2026)](https://www.oddsshopper.com/articles/prediction-markets/model-verdict-scoreboard).
+3. Stránka track recordu, kde se kalibrační křivka „ukáže až po prvních 10 vyhodnoceních“ a do té doby je prázdné místo s vysvětlením – [Calibration Ledger: Track record (27.–30. 4. 2026)](https://calibrationledger-com.pages.dev/track-record/).
+4. Scorecard přesnosti AI předpovědí: Brier proti podlaze „50 % na všechno“, „mladý deník, ne track record“ u malého vzorku, kalibrace jako tabulka košů – [World Monitor: AI forecast accuracy Brier scorecard (21. 7. 2026, akt. 7. 10. 2026)](https://www.worldmonitor.app/blog/posts/ai-forecast-accuracy-brier-scorecard-worldmonitor/).
+5. Vzory dashboardů: srovnání s benchmarkem přímo v grafu, značka prahu přímo v rozhraní (Oura), postup jako „baterie“ (monday.com), rozpad skóre na příspěvky – [DesignRush: Best Dashboard Designs in 2026 (11. 11. 2026)](https://www.designrush.com/agency/ui-ux-design/dashboard/trends/best-dashboard-design).
+6. 14 UI trendů 2026 (adaptivní dashboardy, viditelné kroky agentů, strategický minimalismus, liquid glass, retrofuturismus a neon) – [Lazarev.agency: UI trends 2026 (2. 2. 2026)](https://www.lazarev.agency/articles/ui-trends-2026).
+
+**Zapojeno – 📏 Měření dopředu ve Věštírně jako výsledková tabule** (bod 1 + 2 + 3 + 5; navazuje na Věštírnu 19.–24. 12.; kolekce `predictions` má od 28. 12. první vyhodnocení, `track_record.n` = 8)
+- Nahoře verdikt slovy pro každý horizont se štítkem „zatím nerozhodnuto“ / „přidává“ / „zatím nepřidává“ (podle `verdict` v research/predictions.py: od 30 vyhodnocení, skill > 0,02): „Za 7 dní je AI po 8 vyhodnoceních o 2 % lepší než historický základ (Brier 0,623 proti 0,635) … nejpravděpodobnější výsledek nastal v 38 % … chybí ještě 22, do té doby může jít o náhodu.“
+- Karta horizontu: ukazatel vzorku 10 dílků n/30, Brierův index ve třech pruzích na společné ose 0–100 – AI (fialová), historický základ (azurový obrys), rovnoměrný odhad ⅓ · ⅓ · ⅓ (šrafa) – s Brierovým skóre pod číslem. Malé rozdíly jsou na plné ose záměrně vidět jako malé.
+- Vrstvy proti základu: věta (kolik vrstev překonává základ o víc než laťku, nejlepší a nejhorší), divergentní pruhy od nulové čáry = základ, žlutá čárkovaná laťka +2 %, šrafa pod 30 vyhodnoceními, n u každé vrstvy; na mobilu krátké názvy.
+- Prázdné místo pro diagram spolehlivosti „ukáže se po 30 vyhodnoceních – teď 8“. Původní tabulky čísel zůstávají v rozbalovací části „Všechna čísla v tabulce“ s vysvětlením Brieru a indexu.
+- Jen pole `track_record.horizons.*` a `track_record.layers.*`; dopočítává se jen index z Brierova skóre. Prázdný stav (n = 0) beze změny. Snímek `PRED_SNAPSHOT` obnoven na dokument `predictions/state` z 28. 12. Záznam 29. 12. v ✨ Co je nového, doplněný `claude:search`. Kolekce, pole, čtení databáze, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, `#vestirna`, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý), se snímkem publikace: bez chyb skriptu, bez vodorovného posunu stránky ani čtvrti. Opraveno při kontrole: kolize s globální třídou `.bar` (laťka měla výšku 7 px), popisky os neseděly s pruhy (teď ve stejné mřížce jako řádky), neobratná věta verdiktu. Publikováno jako „Design 29. 12.“ (verze 78).
+
+**Zjištěno (mimo design)**: první vyhodnocení Věštírny (7 dní, n = 8): Brier AI 0,623, základ 0,635, rovnoměrně 0,667, trefa nejpravděpodobnějšího výsledku 38 %; vrstvy geopolitika, on-chain, makro a sentiment +7 až +9 % proti základu, tradeři −5 %, technika −14 % – vše „málo dat (8/30)“. Místní klon se opět rozcházel s `origin/main` (mělký klon, 50 × 50 commitů automatů); místní větev zálohována (`backup-local-main`) jen v tomto běhu, práce na `origin/main`.
+
+**Odloženo**
+- Diagram spolehlivosti (bod 3, 4) – až od 30 vyhodnocení; v dokumentu zatím chybí koše pravděpodobností, přenos by je musel přidat.
+- Seznam jednotlivých vyhodnocených predikcí včetně omylů (bod 2) – dokument `predictions/state` drží jen souhrn; jednotlivé řádky jsou jen v `research/predictions.jsonl`. Zapojit, až je přenos přidá.
+- „Honesty block“ zaznamenáno × vyhodnoceno × čeká (bod 2) – počet čekajících predikcí v databázi není; nedopočítávat odhadem.
+- Pokrytí scénářů (`scenario_coverage`) – význam pole v souhrnu není jednoznačný (podíl řádků, kde scénář existuje); nezobrazeno, dokud se neupřesní.
+- UI trendy (bod 6) – sklo, neon i 3D stránka má; adaptivní rozvržení zamítnuto dřív (viz 24. 12.).
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–25. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
