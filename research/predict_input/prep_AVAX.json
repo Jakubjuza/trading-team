@@ -1,17 +1,17 @@
 {
  "coin": "AVAX",
- "as_of": "2026-12-28T14:51:27+00:00",
- "price": 5.702457904815674,
- "last_close_date": "2026-12-27",
- "sigma_daily_pct": 3.57,
+ "as_of": "2026-12-29T13:58:25+00:00",
+ "price": 5.631444931030273,
+ "last_close_date": "2026-12-28",
+ "sigma_daily_pct": 3.56,
  "horizons": {
   "7d": {
    "days": 7,
-   "thr_pct": 4.15,
-   "up_above": 5.939115,
-   "down_below": 5.475231,
+   "thr_pct": 4.14,
+   "up_above": 5.86438,
+   "down_below": 5.407762,
    "base_rates": {
-    "n": 2253,
+    "n": 2254,
     "up": 0.287,
     "down": 0.338,
     "side": 0.375
@@ -19,11 +19,11 @@
   },
   "30d": {
    "days": 30,
-   "thr_pct": 8.78,
-   "up_above": 6.203275,
-   "down_below": 5.242074,
+   "thr_pct": 8.75,
+   "up_above": 6.12435,
+   "down_below": 5.17821,
    "base_rates": {
-    "n": 2230,
+    "n": 2231,
     "up": 0.292,
     "down": 0.372,
     "side": 0.336
@@ -32,46 +32,46 @@
  },
  "layer_track_record": {
   "technika": {
-   "n": 8,
-   "brier": 0.7261,
-   "skill_vs_base": -0.143,
-   "verdict": "🧪 málo dat (8/30)"
+   "n": 16,
+   "brier": 0.6787,
+   "skill_vs_base": -0.108,
+   "verdict": "🧪 málo dat (16/30)"
   },
   "traderi": {
-   "n": 8,
-   "brier": 0.6656,
-   "skill_vs_base": -0.048,
-   "verdict": "🧪 málo dat (8/30)"
+   "n": 16,
+   "brier": 0.6407,
+   "skill_vs_base": -0.046,
+   "verdict": "🧪 málo dat (16/30)"
   },
   "sentiment": {
-   "n": 8,
-   "brier": 0.594,
-   "skill_vs_base": 0.065,
-   "verdict": "🧪 málo dat (8/30)"
+   "n": 16,
+   "brier": 0.6087,
+   "skill_vs_base": 0.006,
+   "verdict": "🧪 málo dat (16/30)"
   },
   "makro": {
-   "n": 8,
-   "brier": 0.5908,
-   "skill_vs_base": 0.07,
-   "verdict": "🧪 málo dat (8/30)"
+   "n": 16,
+   "brier": 0.6035,
+   "skill_vs_base": 0.014,
+   "verdict": "🧪 málo dat (16/30)"
   },
   "geopolitika": {
-   "n": 8,
-   "brier": 0.5815,
-   "skill_vs_base": 0.085,
-   "verdict": "🧪 málo dat (8/30)"
+   "n": 16,
+   "brier": 0.5914,
+   "skill_vs_base": 0.034,
+   "verdict": "🧪 málo dat (16/30)"
   },
   "onchain": {
-   "n": 8,
-   "brier": 0.5821,
-   "skill_vs_base": 0.084,
-   "verdict": "🧪 málo dat (8/30)"
+   "n": 16,
+   "brier": 0.5952,
+   "skill_vs_base": 0.028,
+   "verdict": "🧪 málo dat (16/30)"
   },
   "historie": {
-   "n": 8,
-   "brier": 0.6353,
+   "n": 16,
+   "brier": 0.6123,
    "skill_vs_base": 0.0,
-   "verdict": "🧪 málo dat (8/30)"
+   "verdict": "🧪 málo dat (16/30)"
   }
  },
  "definition": "růst = close za h dní > up_above, pokles < down_below, jinak do strany (práh 0.43·σ30d·√h; při normálním rozdělení ~1/3 každý)"
