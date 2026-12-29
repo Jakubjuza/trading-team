@@ -1,12 +1,12 @@
 # 🤖 AI Lab – strategie vymyšlené AI
 
-Přepočet 2026-12-28T09:46+00:00. Pravidla stanovená předem jsou v hlavičce `research/ai_lab.py`. Jen papír, odděleno od desku; nejde o finanční poradenství.
+Přepočet 2026-12-29T09:30+00:00. Pravidla stanovená předem jsou v hlavičce `research/ai_lab.py`. Jen papír, odděleno od desku; nejde o finanční poradenství.
 
 | Strategie | Typ | IS | OOS | HOLDOUT | Výsledek | Účet od 2024 |
 |---|---|---|---|---|---|---|
 | Ozvěna BTC | vlastní nápad | -0,038 R (t -1,92, n 2487) | 0,127 R (t 2,61, n 644) | -0,129 R (t -2,57, n 323) | ❌ neprojde | 248,35 USDT |
 | Tichý průraz | vlastní nápad | 0,113 R (t 1,3, n 459) | 0,185 R (t 1,07, n 137) | -0,114 R (t -0,82, n 164) | ❌ neprojde | -49,81 USDT |
-| Hodiny trhu | vlastní nápad | Sharpe -1,06 | Sharpe -3,74 | Sharpe -6,31 | ❌ neprojde | -809,09 USDT |
+| Hodiny trhu | vlastní nápad | Sharpe -1,06 | Sharpe -3,74 | Sharpe -6,32 | ❌ neprojde | -809,66 USDT |
 | Rotace síly | vlastní nápad | Sharpe 1,05 | Sharpe -0,69 | Sharpe -2,27 | ❌ neprojde | -643,41 USDT |
 | Evoluce · vítěz | evoluce | 0,202 R (t 6,77, n 2499) | 0,117 R (t 2,62, n 844) | 0,043 R (t 0,77, n 732) | ✅ projde | 1009,6 USDT |
 | AI #3 · rychlé obchody 2–8 h | evoluce · kolo 3 | 0,078 R (t 6,05, n 2233) | 0,068 R (t 2,95, n 599) | 0,069 R (t 2,34, n 392) | ✅ projde | 866,0 USDT |
@@ -41,10 +41,11 @@ Vítěz: LONG když stažení ATR14/200 > 60. percentil (0.99) a od EMA200 (ATR)
 
 ## Průběžný výzkum (kola evoluce)
 
-Kol celkem 49, strategií z kol 10/10, další zaměření: jen long.
+Kol celkem 50, strategií z kol 10/10, další zaměření: vše.
 
 | Kolo | Datum | Zaměření | Vyzkoušeno | Prošlo ověřením (náhoda) | Výsledek |
 |---|---|---|---|---|---|
+| 50 | 2026-12-29 | jen long | 4271 | 18 (0) | žádné pravidlo neprošlo přísným testem |
 | 49 | 2026-12-28 | pomalé obchody 16–32 h | 4011 | 17 (0) | žádné pravidlo neprošlo přísným testem |
 | 48 | 2026-12-27 | rychlé obchody 2–8 h | 4435 | 15 (0) | žádné pravidlo neprošlo přísným testem |
 | 47 | 2026-12-26 | jen short | 4427 | 1 (0) | žádné pravidlo neprošlo přísným testem |
@@ -59,4 +60,3 @@ Kol celkem 49, strategií z kol 10/10, další zaměření: jen long.
 | 38 | 2026-12-17 | rychlé obchody 2–8 h | 4207 | 16 (0) | žádné pravidlo neprošlo přísným testem |
 | 37 | 2026-12-16 | jen short | 4570 | 9 (0) | žádné pravidlo neprošlo přísným testem |
 | 36 | 2026-12-15 | vše | 4585 | 12 (0) | žádné pravidlo neprošlo přísným testem |
-| 35 | 2026-12-14 | jen long | 4308 | 17 (0) | přidáno místo AI #5 · jen long |
