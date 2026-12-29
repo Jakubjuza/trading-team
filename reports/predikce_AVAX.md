@@ -1,90 +1,39 @@
-# 🔮 AVAX – predikce ceny (28. 12. 2026, $5,75)
-Celkově 7 dní: ↑ 29 % · → 37 % · ↓ 34 %   (růst = nad $5,99, pokles = pod $5,52; práh ±4,15 %)
-Celkově 30 dní: ↑ 29 % · → 33 % · ↓ 38 %   (růst = nad $6,26, pokles = pod $5,29; práh ±8,79 %)
+# 🔮 AVAX – predikce ceny (29. 12. 2026, $5,63)
 
-Referenční cena je $5,75, close z 26. 12. 2026. Svíčky jsou ze zálohy, protože živá data v sandboxu nejdou. **Datový list je z ranního běhu GitHub Actions (záloha, as_of 27. 12. 2026 12:07 UTC).** Tehdy se AVAX obchodoval za $5,80.
+Celkově 7 dní: ↑ 28 % · → 38 % · ↓ 34 %   (růst = nad $5,86, pokles = pod $5,41; práh ±4,14 %)
+Celkově 30 dní: ↑ 29 % · → 34 % · ↓ 38 %   (růst = nad $6,12, pokles = pod $5,18; práh ±8,75 %)
+Kam se přiklání většina: tradeři na Binance drží spíš long (účty 63,3 % long, top tradeři 67,2 % long, Blockchain.News 25. 12. 2026). Na Hyperliquid je funding mírně záporný (−2 % p.a., datový list). Trh s ~74 % čeká zvýšení sazeb Fedu 27. 1. 2027 (CME FedWatch po 9. 12., cituje regardsofwallstreet.com). Polymarket ani Kalshi na cenu AVAX jsem neověřil.
 
-Kam se přiklání většina:
-- Sazby: trh sází na zvýšení sazeb Fedu 27. 1. 2027. Kalshi dává 79 % na +25 b. b. a 20 % na beze změny ([Kalshi](https://kalshi.com/markets/kxfeddecision/fed-decision-in-jan-2027/kxfeddecision-27jan), stav stránky 15. 12. 2026).
-- Binance (25. 12.): účty jsou 63,3 % long. Top tradeři jsou 67,2 % long. Funding je neutrální (0,0100 %/8 h). OI je ~$42,9 mil., za 24 h −6,5 % ([Blockchain.News, 25. 12. 2026](https://blockchain.news/news/20261225-price-prediction-avax-596-tests-a-tight-pivot-while)).
-- Hyperliquid (27. 12., `derivatives`): funding −5 % p.a., mírně převažují shorty.
-- Fear & Greed je 16, tedy Extreme Fear (`onchain`).
-- Polymarket/Kalshi na cenu AVAX jsem neověřil.
+Cena a svíčky jsou z podkladu (poslední close 28. 12.). **Datový list je z ranního běhu GitHub Actions 29. 12. 2026 (13:59 UTC)**, takže intradenní čísla nemusí být aktuální.
 
 ## Podle vrstev (30 dní)
-- 📈 **Indikátory: ↑ 27 % · → 33 % · ↓ 40 % (střední).**
-  - Na 1D je trend dolů. Cena je pod EMA50 $6,54 a pod EMA200 $8,02 (−28,3 %).
-  - Týden je pod EMA21 $7,68 se sklonem −9,5 %/4 týdny, RSI 37 a pozicí 7 % v 52t rozpětí ($5,04–14,91). Měsíc je pod SMA10 $8,23.
-  - 1H a 4H mají LH+LL.
-  - Delta za 24 h je +66,8 % objemu, ale při objemu jen 0,28× průměru za 7 dní, takže krátkodobý nákup nemá váhu (`structure`, `orderflow`, `scenarios.state`).
-  - Vrstva má zatím skill −0,14 vůči základu (n = 8), proto je odchylka jen o ~3 p. b.
-- 👥 **Tradeři a deriváty: ↑ 29 % · → 34 % · ↓ 37 % (nízká).**
-  - Na Hyperliquidu je funding záporný (−5 % p.a.) a OI je jen $9,7 mil.
-  - Binance ukazuje 63 % účtů v longu a klesající OI (Blockchain.News 25. 12.). Signály jdou proti sobě.
-  - Opce na AVAX nejsou.
-  - Analytici v [CoinAlertNews (22. 12.)](https://coinalertnews.com/news/2026/12/22/avax-5-support-acp285-reset) mají cíle $7,87 / $9,16 / $10,50 (Andreou) a $21 (Gopal), bez data naplnění. Váhu jim nedávám.
-- 💬 **Sentiment a o čem se mluví: ↑ 30 % · → 34 % · ↓ 36 % (nízká).**
-  - Fear & Greed je 16 (před týdnem 13, průměr 30 dní 9,9), což je kontrariánský kontext.
-  - 🌡️ Nálada je 25, pásmo medvědí (27. 12., research/mood_log.jsonl).
-  - 📡 Radar vyprávění se 27.–28. 12. přiklání k medvědímu výkladu: „nejdelší medvědí trh v historii BTC“, „realizované ztráty $292 mld.“. Většina zpráv je ze zdroje „Analytici (Google News)“, který má úspěšnost 50 % (7 d, n = 589), takže ho neberu jako signál.
-  - Média AVAX nad obvyklou míru nezmiňují (research/scout.json). Titulek Coinpaper z 26. 12. zní „AVAX Is Already Down 96% From Its Peak“.
-- 🏦 **Makro a ekonomická politika: ↑ 27 % · → 33 % · ↓ 40 % (střední).**
-  - Fed zvyšuje sazby. Kalshi dává lednovému zvýšení 79 % (15. 12.). [Blockspace (11. 12.)](https://blockspace.media/short/will-the-federal-reserve-hike-rates-in-january/) píše, že FOMC zvýšil o 25 b. b.
-  - US10Y je 5,03 % a DXY 106,1, obojí nad MA50 (`macro`).
-  - Proti tomu stojí QQQ +2,0 % za 5 dní (korelace 30 d s AVAX 0,62) a VIX 14,8.
-  - V horizontu jsou NFP 8. 1. a CPI 13. 1. 2027 ([BLS](https://www.bls.gov/schedule/2027/01_sched_list.htm)). FOMC 27. 1. je na samém konci horizontu nebo těsně za ním.
-- 🌍 **Geopolitika a události: ↑ 27 % · → 33 % · ↓ 40 % (nízká).**
-  - 🧊 Křehkost K je +0,58, trh je „křehký“ (před týdnem +0,39). Špatné zprávy se dotahují (+0,95), dobré se smažou (−0,80).
-  - USA–Írán, 26. 12.: DD News píše „Sensex, Nifty fall nearly 2 percent amid US–Iran war“. Business Standard hlásí 2 mrtvé v Saúdské Arábii po troskách zachycené rakety (`events.news`).
-  - Bezpečnost: Coinbase potvrdil exploit o Vánocích (Cointelegraph 25. 12.). The Block 26. 12. cituje WSJ o průniku do počítačů manažerů Binance.
-  - Kalendář na příští týden se nenačetl (ForexFactory HTTPError).
-- ⛓️ **On-chain: ↑ 29 % · → 34 % · ↓ 37 % (nízká).**
-  - Stablecoiny mají $279,1 mld. (+0,02 % za 7 dní, −0,71 % za 30 dní), kapitál nepřitéká.
-  - TVL Avalanche je $0,42 mld. podle DefiLlama v datovém listu (+1,1 % za 7 dní, −1,8 % za 30 dní). CoinAlertNews uvádí ~$916 mil., zřejmě jinou metodikou.
-  - Do BTC ETF přiteklo 24. 12. $282 mil. (The Block, research/narrative_log.jsonl).
-- 📜 **Historie (základ): ↑ 29,2 % · → 33,6 % · ↓ 37,1 % (n = 2 229).** Pro 7 dní: ↑ 28,7 % · → 37,5 % · ↓ 33,7 % (n = 2 252).
+- 📈 Indikátory: ↑ 27 % · → 33 % · ↓ 40 % (střední jistota). Na 1H, 4H i 1D je trend dolů: 4H LH+LL, RSI 1D 39,7, cena 29 % pod EMA200 na 1D. Týden je pod EMA21 (sklon −9,6 % za 4 týdny), měsíc pod SMA10, cena leží na 6 % 52týdenního rozpětí. Směrem nahoru působí nevyplněný CME gap $5,742–5,912 (historicky se do 5 dní vyplní 83 %, n=95) a POC $5,59 přímo u ceny (datový list: structure, levels, sessions, scenarios).
+- 👥 Tradeři a deriváty: ↑ 29 % · → 34 % · ↓ 37 % (nízká). Funding na Hyperliquid je −2 % p.a., 7denní průměr +2,3 %, OI $9,6 mil. bez historie. Binance měl 25. 12. long/short 63/37 a OI $42,9 mil. (−6,5 % za 24 h, Blockchain.News). Přeplnění není vidět ani jedním směrem. Order book (jedna burza) má mírnou převahu bidů, imbalance +0,11 až +0,19. Opce na AVAX nejsou.
+- 💬 Sentiment a o čem se mluví: ↑ 30 % · → 34 % · ↓ 36 % (nízká). Fear & Greed je 12 (Extreme Fear), 30denní průměr 10, 🌡️ nálada 26 (medvědí pásmo, 29. 12.). 📡 Radar je smíšený: převládá „nejdelší medvědí trh v historii (425 dní)“ a „rekordní odliv kapitálu, realized cap −6,6 %“ (Cointelegraph, 60% úspěšnost na 30 d). Proti tomu stojí přítoky do BTC ETF $449 mil. za 3 dny (Cointelegraph 29. 12.). Extrémní strach beru jen jako kontrariánský kontext.
+- 🏦 Makro a ekonomická politika: ↑ 26 % · → 33 % · ↓ 41 % (střední). DXY je 106,4 a nad MA50 (titulky uvádějí 21měsíční maxima). US10Y je 5,06 % a za 5 dní přidal 1,1 %. Korelace AVAX s QQQ za 30 dní je 0,62 (datový list macro). V horizontu jsou zápis FOMC 30. 12. (14:00 ET), NFP 8. 1., CPI 13. 1. a FOMC 27. 1. 2027, u kterého FedWatch dává zvýšení ~74 % (regardsofwallstreet.com). VIX 15,8 je klidný.
+- 🌍 Geopolitika a události: ↑ 27 % · → 33 % · ↓ 40 % (nízká). Útok USA na Kubu 28. 12. uvádějí dva zdroje: Decrypt („Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000“, 28. 12.) a Bloomberg („Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears“, 29. 12.). Válka s Íránem dál tlačí na ropu (IEA přes EnergyNow, 28.–29. 12.). 🧊 Křehkost K +0,57 (křehký): špatné zprávy se dotahují (+1,07), dobré se smažou (−0,79). ETF AVAX od Volatility Shares mají 29. 12. reverse split 1:10, což je technická změna bez dopadu na cenu (CoinGape, PrimeXBT).
+- ⛓️ On-chain: ↑ 30 % · → 34 % · ↓ 36 % (nízká). TVL Avalanche je $0,41 mld., +3,1 % za 7 dní a −2,8 % za 30 dní (DefiLlama). Stablecoiny na Avalanche jsou ~$847,5 mil., +16,5 % za 30 dní (Coinpaper 26. 12.). Stablecoiny celkově −0,7 % za 30 dní (DefiLlama). Unlock s datem v horizontu jsem neověřil.
+- 📜 Historie (základ): ↑ 29,2 % · → 33,6 % · ↓ 37,2 % (n = 2231 období se stejnou volatilitou).
 
-Pro 7 dní jsou všechny vrstvy do 2 p. b. od základu a mají nízkou jistotu.
-
-Vyřazené vrstvy: žádné. Všechny mají v `layer_track_record` verdikt 🧪 (málo dat, 8/30), žádná ❌.
-
-Výpočet celku: 0,5 × historie + 0,5 × průměr vrstev vážený jistotou (střední 2, nízká 1). Strop 0,65 se neuplatnil.
+7 dní po vrstvách: technika 27/37/36 · tradeři 29/38/33 · sentiment 29/38/33 · makro 28/37/35 · geopolitika 27/37/36 · on-chain 29/38/33 · historie 28,7/37,5/33,8 (všechny vrstvy s nízkou jistotou, odchylky ≤ 3 p. b.).
 
 ## Scénáře 30 dní
-1. **Pokračování v pásmu (34 %): $5,29 – $6,26.**
-   - Spouštěč: sváteční nízké objemy a oscilace kolem POC 7 dní $5,80 / VAH $5,93.
-   - Zneplatní: denní close nad $6,26 nebo pod $5,29.
-2. **Medvědí pokračování (29 %): $4,59 – $5,29.**
-   - Spouštěč: ztráta $5,70 a minima minulého týdne $5,44, potom retest 52t minima $5,04. Silná NFP 8. 1. nebo CPI 13. 1. by navíc posílily sázky na zvýšení sazeb.
-   - Zneplatní: denní close zpět nad $5,93.
-3. **Býčí průraz (27 %): $6,26 – $7,82.**
-   - Spouštěč: denní close nad $6,21 (maximum minulého týdne) a nad EMA50 1D $6,54, start obchodování REX-Osprey AVAX + Staking ETF a ústup extrémního strachu.
-   - Zneplatní: denní close pod $5,44.
-4. **Šok / kapitulace (10 %): $3,90 – $4,59.**
-   - Spouštěč: průraz $5,04 s likvidační kaskádou v křehkém trhu, eskalace USA–Írán nebo další hack burzy.
-   - Zneplatní: rychlý návrat nad $5,04.
+1. Býčí průraz (28 %): $6,12–7,52. Spouštěč: vyplnění CME gapu $5,74–5,91 a denní close nad $6,12 (odpor $6,10–6,24), holubičí zápis FOMC 30. 12. nebo slabší CPI 13. 1. Zneplatní ho denní close pod $5,52 (VAL).
+2. Pokračování v pásmu (34 %): $5,18–6,12. Spouštěč: NFP 8. 1. a CPI 13. 1. bez překvapení, cena se točí kolem POC $5,59. Zneplatní ho close mimo pásmo.
+3. Medvědí pokračování (27 %): $4,56–5,18. Spouštěč: ztráta prosincového minima $5,04–5,05, zvýšení sazeb 27. 1., další odliv z BTC. Zneplatní ho návrat nad $5,86 (VAH).
+4. Šok (11 %): $3,91–4,56. Spouštěč: eskalace kolem Kuby nebo Íránu, případně hack s propadem BTC, cena pod 10. percentilem 4týdenního pásma ($4,56). Zneplatní ho rychlý návrat nad $5,05.
 
-Pásma vycházejí z `scenarios`. Pro 4 týdny je 10. percentil $4,59 a 90. percentil $7,82, pro 13 týdnů je 10. percentil $3,90. Hranice mezi scénáři jsou prahy z podkladu.
+Pásma vycházejí ze sekce `scenarios` (4 týdny: 10. percentil $4,56, 90. percentil $7,52; 13 týdnů: 10. percentil $3,91) a z prahů podkladu.
 
 ## Klíčová data a události v horizontu
-- 8. 1. 2027, 14:30 SEČ: US NFP za prosinec ([BLS](https://www.bls.gov/schedule/2027/01_sched_list.htm)).
-- 13. 1. 2027, 14:30 SEČ: US CPI za prosinec (BLS).
-- 27. 1. 2027: FOMC, Kalshi dává zvýšení o 25 b. b. 79 % (15. 12.). Je to na hraně 30denního horizontu.
-- REX-Osprey AVAX + Staking ETF: registrace je účinná od 18. 12. 2026, datum startu obchodování oznámené není ([Coinranking](https://coinranking.com/news/avalanche-avax-etf-registration-takes-effect-december-18-2026), CoinAlertNews 22. 12.).
-- ACP-285: 90denní náběh odměn za staking skončil 21. 12. 2026. Minimální sazba pro nové stakes klesla z 10 % na 7,5 % (CoinAlertNews 22. 12.). Přímou vazbu na cenu článek nedokládá.
-- Unlock AVAX v horizontu žádný nenalezen (CoinAlertNews 22. 12.).
+- 30. 12. 2026 14:00 ET: zápis z FOMC (8.–9. 12.)
+- 8. 1. 2027: NFP za prosinec
+- 13. 1. 2027: CPI za prosinec
+- 27. 1. 2027: rozhodnutí FOMC (FedWatch ~74 % zvýšení)
+- Kalendář ForexFactory na příští týden v datovém listu chybí (HTTPError), data výše jsou z regardsofwallstreet.com.
 
 ## Spolehlivost
-Všechny vrstvy mají zatím jen 8 vyhodnocení z 30 potřebných (🧪).
-- Technika: skill −0,14.
-- Tradeři: skill −0,05.
-- Sentiment, makro, geopolitika a on-chain: skill +0,07 až +0,09.
-- Historie: skill 0.
-
-Je to málo dat na závěry.
-
-**FAKTA** jsou čísla z datového listu (záloha 27. 12.), z podkladu (svíčky do 26. 12.) a z uvedených URL. Kurz Kalshi je ze stavu stránky 15. 12. a mohl se posunout.
-
-**ODHAD** jsou pravděpodobnosti po vrstvách a scénáře. Odchylky od základu jsou malé (≤ 3 p. b.), protože fakta jdou proti sobě: sestupný trend, jestřábí Fed a křehký trh proti extrémnímu strachu, zápornému fundingu a růstu akcií.
-
+Úspěšnost dosavadních vrstev (`layer_track_record`): zatím málo dat, n = 16 z 30 u každé vrstvy, žádná nemá ❌ a žádná nebyla vyřazena. Technika (skill −0,108) a tradeři (−0,046) zatím vycházejí hůř než historický základ, proto se od něj drží co nejblíž. Geopolitika (+0,034) a on-chain (+0,028) jsou mírně lepší. Celek zatím není ✅, takže historie má váhu 0,5 a žádný výsledek nepřekračuje 0,65.
+FAKTA jsou čísla s uvedeným zdrojem (datový list, podklad, odkazy). Pravděpodobnosti vrstev a scénářů jsou můj ODHAD.
+Zdroje: [regardsofwallstreet.com – FOMC minutes 30. 12.](https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike) · [Blockchain.News 25. 12.](https://blockchain.news/news/20261225-price-prediction-avax-596-tests-a-tight-pivot-while) · [Coinpaper 26. 12.](https://coinpaper.com/41354/avax-is-already-down-96-from-its-peak-could-2027-bring-even-more-losses)
 Nejde o finanční poradenství.

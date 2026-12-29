@@ -1,53 +1,80 @@
-# 🔮 DOGE – predikce ceny (28. 12. 2026, cena $0,048841)
-Celkově 7 dní: ↑ 25,5 % · → 42 % · ↓ 32,5 %   (růst = nad $0,051631, pokles = pod $0,046202; práh ±5,71 %)
-Celkově 30 dní: ↑ 28,3 % · → 33,8 % · ↓ 37,9 %   (růst = nad $0,054794, pokles = pod $0,043535; práh ±12,19 %)
-Kam se přiklání většina: ani longy, ani shorty nejsou přeplněné. Funding na Hyperliquid je −7,3 % p.a., ale jeho 7denní průměr je +6,6 % (datový list). OI-vážený funding napříč burzami byl +0,01 %. Otevřené pozice činily 11,68 mld. DOGE proti 16,57 mld. v říjnovém maximu ([FXStreet podle CoinGlass](https://www.fxstreet.com/cryptocurrencies/news/dogecoin-price-forecast-doge-ticks-up-as-long-traders-add-positions-202612241528), 24. 12. 2026). Fear & Greed je 16, tedy extrémní strach. Predikční trhy nic použitelného nedávají: Polymarket má na DOGE jen trh, který se uzavírá 31. 12. 2026, a cílové ceny analytiků jsem z ověřeného zdroje nenašel.
+# 🔮 DOGE – predikce ceny (29. 12. 2026, cena $0,047477)
+Celkově 7 dní: ↑ 25,0 % · → 41,7 % · ↓ 33,3 %   (růst = nad $0,050175, pokles = pod $0,044925; práh ±5,68 %)
+Celkově 30 dní: ↑ 28,0 % · → 33,9 % · ↓ 38,1 %   (růst = nad $0,053231, pokles = pod $0,042345; práh ±12,12 %)
 
-> Podklady: datový list je **záloha z ranního běhu GitHub Actions (27. 12. 2026 12:07 UTC)**, poslední denní close je z **26. 12. 2026**. Živá data v sandboxu nejdou. Kalendář ForexFactory v datovém listu chybí (HTTPError), data událostí jsem proto ověřil na webu.
+Kam se přiklání většina: páka není přeplněná ani u longů, ani u shortů.
+- Funding na Hyperliquid je +3,6 % p.a., 7denní průměr +5,8 % (datový list `derivatives`).
+- Na OKX byl funding 0,01 % za 8 h, což je základní sazba. Otevřené pozice na perpu DOGE/USDT byly ~979 mil. DOGE ([CryptoTicker](https://cryptoticker.io/en/21shares-dogecoin-leveraged-etf-closure-dogecoin-price/), 25. 12. 2026).
+- Fear & Greed je 12, extrémní strach (alternative.me).
+- Predikční trh na cenu DOGE s použitelným horizontem jsem nenašel, ověřené cílové ceny analytiků také ne.
+
+> Podklady: **datový list je z ranního běhu GitHub Actions (29. 12. 2026, 13:59 UTC)**. Svíčky v podkladu jsou ze zálohy predict_input, poslední denní close je z 28. 12. ($0,047477). V datovém listu už byla cena $0,04642, tedy o 2,2 % níž. Kalendář ForexFactory v datovém listu chybí (HTTPError) a CoinDesk RSS také.
 
 ## Podle vrstev (30 dní)
-- 📈 Indikátory: ↑ 27 % · → 34 % · ↓ 39 % (nízká jistota). Trend na 1D a 4H míří dolů. Close $0,0489 je pod EMA50 $0,0554 a 35 % pod EMA200 $0,0755. Týden je pod EMA21 (sklon −11,6 % za 4 týdny, RSI 31,8) a cena je jen 6 % nad 52týdenním minimem $0,0418. Proti tomu mluví rostoucí denní swingy (HH+HL), 24h delta +64 % objemu při nízkém objemu (0,23× průměru 7 dní, odhad ze svíček) a převaha nákupní strany v knize do 1 % (+0,38, jen jedna burza). Datový list: `structure`, `scenarios.state`, `orderflow`, `orderbook`.
-- 👥 Tradeři a deriváty: ↑ 30 % · → 34 % · ↓ 36 % (nízká). Páka je vyčištěná, OI kleslo od října o ~30 % (FXStreet/CoinGlass, 24. 12.). Okamžitý funding na Hyperliquid je záporný (−7,3 % p.a.), takže při růstu hrozí mírný short squeeze. Proto jsem dal lehce nad základ na ↑. Opce pro DOGE nejsou (Deribit má jen BTC/ETH), long/short ratio z ověřeného zdroje nemám.
-- 💬 Sentiment a o čem se mluví: ↑ 28 % · → 34 % · ↓ 38 % (nízká). Fear & Greed je 16 (před týdnem 13, průměr 30 dní 9,9). 🌡️ nálada je 25, medvědí pásmo (27. 12.). 📡 Radar je smíšený: Cowen varuje před dalším propadem BTC, Martinez čeká konsolidaci do začátku 2027 (narrative_log 28. 12., zdroj „Analytici (Google News)“ s n30 = 330 a úspěšností ~50 %, tedy bez extra váhy). O DOGE se mluví méně než obvykle (poměr zmínek 0,88, scout.json 28. 12.). Hlavní zprávou zůstává hack mostu doge.gay z 20. 12. (≈ 4,9 mil. USD, samotná síť Dogecoinu zasažena nebyla). Spotové DOGE ETF měly ve všech obchodních dnech čistý odliv ([blockchain.news](https://blockchain.news/news/20261213-price-prediction-doge-etf-assets-slip-to-721m-as), 13. 12. 2026).
-- 🏦 Makro a ekonomická politika: ↑ 26 % · → 34 % · ↓ 40 % (střední). Fed zvedl sazby 9. 12. na 4,00–4,25 % a CME FedWatch dával 83,8 % na další zvýšení 27. 1. 2027 ([Coinpaper](https://coinpaper.com/40925/markets-price-in-an-83-chance-of-a-january-fed-rate-hike-what-s-driving-it), 21. 12. 2026). US10Y je 5,03 % a DXY 106,06, obojí nad MA50. Proti tomu stojí QQQ +2,0 % za 5 dní a VIX 14,8 (`macro`, korelace DOGE s QQQ 0,5). V horizontu vyjdou NFP 8. 1. a CPI 13. 1. 2027 ([BLS](https://www.bls.gov/schedule/2027/01_sched_list.htm)).
-- 🌍 Geopolitika a události: ↑ 27 % · → 33 % · ↓ 40 % (nízká). 🧊 Křehkost K je +0,58, trh je křehký (před týdnem +0,39): špatné zprávy se dotahují (+0,95), dobré se smažou (−0,80). Válka USA–Írán pokračuje. 26. 12. hlásilo DD News pokles Sensexu a Nifty o ~2 % „kvůli válce USA–Írán“. Business Standard týž den psal o 2 mrtvých v Saúdské Arábii po dopadu trosek sestřelené rakety (titulky v `events`). Napětí v Zálivu trvá ([Gulf News](https://gulfnews.com/business/energy/oil-prices-slide-despite-gulf-tensions-what-uae-residents-need-to-know-today-dec-24-2026-1.500794794), 24. 12.).
-- ⛓️ On-chain: ↑ 28 % · → 34 % · ↓ 38 % (nízká). Stablecoiny jsou na 279,1 mld. USD, za 7 dní +0,02 % a za 30 dní −0,71 % (DefiLlama). Kapitál tedy mírně odtéká, ale bez zrychlení. K odlivu přispívají toky z DOGE ETF. Data o tocích DOGE na burzy ani o síti DOGE nemám.
-- 📜 Historie (základ): ↑ 29,2 % · → 33,8 % · ↓ 37,0 % (n = 3275 oken). Na 7 dní: ↑ 25,9 % · → 41,9 % · ↓ 32,2 % (n = 3298).
+- 📈 **Indikátory:** ↑ 26 % · → 34 % · ↓ 40 % (nízká jistota).
+  - Trend míří dolů na 1H, 4H i 1D. Na 4H jsou klesající swingy (LH+LL) a RSI 34,3.
+  - Cena je 36,6 % pod EMA200 1D. Týden je pod EMA21 (sklon −11,9 % za 4 týdny, RSI 31,4), měsíc pod SMA10.
+  - Cena je jen 5 % nad 52týdenním minimem $0,04182 (pozice v 52t rozpětí 5 %).
+  - Proti tomu stojí rostoucí denní swingy (HH+HL) a 24h delta +45 % objemu, ovšem při objemu 0,36× průměru 7 dní (delta je odhad ze svíček). V knize do 2 % převažují nákupy (+0,175, jen jedna burza).
+  - Zdroj: datový list, sekce `structure`, `scenarios.state`, `orderflow`, `orderbook`.
+- 👥 **Tradeři a deriváty:** ↑ 28 % · → 34 % · ↓ 38 % (nízká).
+  - Funding je neutrální (+3,6 % p.a.) a premium mírně záporné (−0,05 %). OI na Hyperliquid je 16,0 mil. USD, jen jako snímek bez historie.
+  - Páka tedy nedává palivo ani pro squeeze, ani pro kaskádu.
+  - Opce na DOGE nejsou (Deribit má jen BTC a ETH). Long/short ratio z ověřeného zdroje nemám.
+- 💬 **Sentiment a o čem se mluví:** ↑ 28 % · → 34 % · ↓ 38 % (nízká).
+  - Fear & Greed je 12 (před týdnem 12, průměr 30 dní 10). 🌡️ nálada je 26, medvědí pásmo (mood_log 29. 12.).
+  - Titulky k DOGE jsou spíš negativní: „Second DOGE ETF Shuts Down“ (CoinGape, 29. 12.) a „Only 18% of DOGE Supply Is in Profit“ (Kriptofoni, 29. 12.).
+  - 21Shares ukončuje 2× pákový fond TXXD (AUM ~1,37 mil. USD). Obchodování končí 4. 1. 2027, likvidace proběhne kolem 8. 1. ([CryptoTicker](https://cryptoticker.io/en/21shares-dogecoin-leveraged-etf-closure-dogecoin-price/)). Bitwise zavřel BWOW už v září ([The Block](https://www.theblock.co/news/business/2026-09-10-bitwise-shuts-down-dogecoin-etf-less-than-a-year-after-launch-414184)). Fond je malý, takže jde spíš o signál slabé poptávky než o přímý prodejní tlak.
+  - 📡 Radar je smíšený a týká se BTC. Zdroj „Analytici (Google News)“ má úspěšnost 168/338 = 50 % (30 d), proto jsem mu nedal extra váhu.
+  - DOGE dnes ve scout.json mezi neobvyklými zmínkami ani v trendingu není.
+  - Extrémní strach beru jen jako kontrariánský kontext. Proto se odchyluji od základu jen mírně.
+- 🏦 **Makro a ekonomická politika:** ↑ 26 % · → 34 % · ↓ 40 % (střední).
+  - Fed 9. 12. zvedl sazby na 4,00–4,25 %. CME FedWatch dával 83,8 % na další zvýšení 27. 1. 2027 ([Coinpaper](https://coinpaper.com/40925/markets-price-in-an-83-chance-of-a-january-fed-rate-hike-what-s-driving-it), 21. 12. 2026).
+  - US10Y je 5,06 % (+1,1 % za 5 dní) a DXY 106,41, obojí nad MA50. Titulky uvádějí dolar u 21měsíčních maxim a že „Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears“ (Bloomberg, 29. 12.).
+  - Proti tomu stojí VIX 15,8 a QQQ nad MA50. Korelace DOGE s QQQ za 30 dní je 0,51.
+  - Tento týden vyjde zápis z FOMC (titulky tmgm.com, 29. 12.).
+- 🌍 **Geopolitika a události:** ↑ 26 % · → 33 % · ↓ 41 % (nízká).
+  - Útok USA na Kubu zmiňují tři titulky ≤ 72 h: Benzinga („XRP, Dogecoin Slide After Trump Strikes Cuba“, 29. 12. 03:26), Bloomberg (29. 12.) a AFR („Trump’s Havana attack“, 29. 12.). Všechny jsou v datovém listu `events`. Podrobnosti útoku jsem nad rámec titulků neověřil.
+  - Válka s Íránem pokračuje: IEA hlásí největší výpadek dodávek ropy v historii (EnergyNow, 28. 12.).
+  - 🧊 Křehkost K je +0,57, trh je křehký (před týdnem +0,61). Špatné zprávy se dotahují (+1,07), dobré se smažou (−0,79).
+- ⛓️ **On-chain:** ↑ 28 % · → 34 % · ↓ 38 % (nízká).
+  - Stablecoiny jsou na 278,8 mld. USD, za 7 dní −0,04 % a za 30 dní −0,7 % (DefiLlama). Kapitál pomalu odtéká, ale bez zrychlení.
+  - Data o tocích DOGE na burzy ani o síti DOGE nemám. Údaj o 18 % zásoby v zisku je jen titulek, metodiku jsem neověřil.
+- 📜 **Historie (základ):** ↑ 29,2 % · → 33,8 % · ↓ 37,0 % (n = 3277 oken). Na 7 dní: ↑ 25,9 % · → 41,9 % · ↓ 32,2 % (n = 3300).
 
-Na 7 dní mají všechny AI vrstvy nízkou jistotu a od základu se liší jen o 1–2 p. b. Jde o sváteční týden bez velkých dat a fakta se navzájem ruší.
+Na 7 dní mají všechny AI vrstvy nízkou jistotu a od základu se liší o 1–4 p. b. Lehce převažuje pokles: cena v datovém listu už je o 2,2 % pod posledním close, 4H trend je klesající a trh je křehký.
 
-Vyřazené vrstvy: žádné. Všechny mají v `layer_track_record` verdikt 🧪 málo dat (8/30). Celek = 0,5 × historie + 0,5 × vážený průměr vrstev (nízká jistota = 1, střední = 2). Žádný výsledek nepřekračuje 0,65.
+Vyřazené vrstvy: žádné. Všechny mají v `layer_track_record` verdikt 🧪 málo dat (16/30). Celek = 0,5 × historie + 0,5 × vážený průměr vrstev (nízká jistota = 1, střední = 2). Žádný výsledek nepřekračuje 0,65.
 
 ## Scénáře 30 dní
-1. Býčí průraz (28,3 %): $0,0548 – $0,0723.
-   - Spouštěč: denní close nad EMA50 1D (~$0,0554) a nad high minulého týdne $0,0510 při úlevové rally BTC. Pomohla by měkčí data NFP 8. 1. nebo CPI 13. 1., která sníží šanci na zvýšení sazeb.
-   - Zneplatní: návrat pod VAL $0,0484.
-2. Pokračování v pásmu (33,8 %): $0,0435 – $0,0548.
-   - Spouštěč: sváteční likvidita a žádný nový šok, cena kolem POC 7d $0,0502 a mezi $0,0427 a $0,0510.
+1. **Býčí odraz (28,0 %): $0,0532 – $0,0687**
+   - Spouštěč: denní close nad high minulého týdne $0,0524 a nad EMA50 1D $0,0548 při úlevě BTC. Pomohla by měkčí data NFP 8. 1. nebo CPI 13. 1. 2027.
+   - Zneplatní: návrat pod $0,0467 (low minulého týdne).
+2. **Pokračování v pásmu (33,9 %): $0,0423 – $0,0532**
+   - Spouštěč: sváteční likvidita a žádný nový šok. Cena zůstane mezi 52t minimem $0,0418 a POC 7d $0,0502.
    - Zneplatní: denní close mimo pásmo.
-3. Medvědí pokračování (30,9 %): $0,0366 – $0,0435.
-   - Spouštěč: průraz 52týdenního dna $0,0418 a jestřábí CPI 13. 1. před FOMC 27. 1. 2027.
-   - Zneplatní: návrat nad $0,0496 (EMA20 1D).
-4. Šok / kapitulace (7 %): $0,0298 – $0,0366.
-   - Spouštěč: plošný výprodej s likvidacemi, eskalace USA–Írán v Zálivu, nový hack nebo regulační šok.
-   - Zneplatní: udržení $0,0418.
+3. **Medvědí pokračování (30,1 %): $0,0362 – $0,0423**
+   - Spouštěč: průraz 52t minima $0,0418, jestřábí CPI 13. 1. před FOMC 27. 1. a konec TXXD 4. 1.
+   - Zneplatní: návrat nad EMA20 1D $0,0492.
+4. **Šok (8 %): $0,030 – $0,0362**
+   - Spouštěč: eskalace USA–Kuba nebo Írán, případně výprodej BTC pod 10. percentil 4týdenního pásma (pro DOGE $0,0362).
+   - Zneplatní: uklidnění geopolitiky a stabilizace BTC.
 
-Pásma navazují na prahy z podkladu. Rozpětí 4 týdny ze sekce `scenarios` je $0,0366 (10. percentil) až $0,0723 (90. percentil).
+Pásma vycházejí z prahů podkladu a z percentilů v sekci `scenarios` (4 týdny: 10 % $0,03622, medián $0,047477, 90 % $0,068651).
 
 ## Klíčová data a události v horizontu
-- Do 31. 12.: konec roku, sváteční a tenká likvidita, zápis FOMC (titulky v `events`).
-- pá 8. 1. 2027, 14:30 Praha: NFP za prosinec ([BLS](https://www.bls.gov/schedule/2027/01_sched_list.htm)).
-- st 13. 1. 2027, 14:30 Praha: CPI za prosinec ([BLS](https://www.bls.gov/schedule/2027/01_sched_list.htm)).
-- st 27. 1. 2027: FOMC, trh čeká zvýšení na ~84 % (FedWatch přes Coinpaper, 21. 12.). Rozhodnutí padne až za 30denním horizontem (ten končí 27. 1.).
-- Průběžně: válka USA–Írán a útoky v Zálivu, dozvuky hacku mostu doge.gay.
+- 30.–31. 12. 2026: zápis z FOMC (titulky tmgm.com).
+- 4. 1. 2027: konec obchodování 21Shares TXXD. 8. 1.: likvidace fondu (CryptoTicker).
+- 8. 1. 2027: NFP. 13. 1. 2027: CPI. Data uvádí harmonogram BLS citovaný ve včerějším rozboru, dnes jsem je znovu neověřoval.
+- 27. 1. 2027: FOMC, trh čeká zvýšení s pravděpodobností 83,8 % (Coinpaper / CME FedWatch, 21. 12.).
+- Do 28. 2. 2027: Coinbase přesouvá úschovu DOGE na nové klíče. Velké on-chain přesuny nejsou prodeje (scout.json, ověřeno talent-scoutem).
 
 ## Spolehlivost
-Vrstvy mají zatím jen 8 vyhodnocení, tedy málo dat (potřeba je 30). Skill proti základu:
-- technika −0,14 a traderi −0,05, zatím horší než základ,
-- sentiment +0,07, makro +0,07, geopolitika +0,09, on-chain +0,08.
-
-Proto se celek drží těsně u historického základu.
-
-FAKTA jsou čísla s uvedeným zdrojem (datový list, logy desku, odkazy výše). Pravděpodobnosti vrstev, celek a scénáře jsou ODHAD. Datový list je ze zálohy z 27. 12. a poslední svíčka je z 26. 12.
+- Úspěšnost vrstev: všechny mají zatím málo dat (n = 16/30).
+  - Lepší než základ: geopolitika (+0,034), on-chain (+0,028), makro (+0,014) a sentiment (+0,006).
+  - Horší než základ: technika (−0,108) a tradeři (−0,046).
+  - Výsledky jsou zatím slabý důkaz.
+- **FAKTA** jsou čísla z datového listu, podkladu a odkázaných URL. Titulky jsou jen titulky: obsah článků jsem kromě CryptoTicker a Coinpaper neověřoval.
+- **ODHAD** jsou všechny pravděpodobnosti vrstev a scénářů.
 
 Nejde o finanční poradenství.
