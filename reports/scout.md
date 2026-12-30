@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-30T06:52:39+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-30T10:25:34+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -10,7 +10,7 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 11 | 9 | 22,2 % | -3,12 % | 0 | – % | – |
 | 🔥 CoinGecko trending | 65 | 46 | 26,1 % | -13,10 % | 4 | 25,0 % | -49,38 % |
-| 🤖 kandidáti AI lovce | 48 | 38 | 63,2 % | -2,68 % | 6 | 33,3 % | +5,57 % |
+| 🤖 kandidáti AI lovce | 49 | 38 | 63,2 % | -2,68 % | 6 | 33,3 % | +5,57 % |
 | 🐒 náhodná kontrola | 28 | 21 | 42,9 % | -4,28 % | 1 | 100,0 % | +27,38 % |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
@@ -19,44 +19,44 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| 📣 MAGMA (Magma Finance) | 14 | 0,3 | 28,0 | 11 | listing | +330,2 % |
-| BTC (Bitcoin) | 45 | 43,3 | 1,0 | 27 | etf, hack, listing, upgrade, partnership | -0,7 % |
-| ICNT (Impossible Cloud Network Token) | 3 | 0,4 | 6,0 | 2 | listing | -15,9 % |
-| AAVE (Aave) | 3 | 0,6 | 5,2 | 2 | – | -5,2 % |
-| ETH (Ethereum) | 11 | 8,9 | 1,2 | 8 | upgrade, hack | -0,1 % |
-| VVV (Venice Token) | 4 | 1,9 | 2,1 | 3 | – | -5,6 % |
-| PIEVERSE (Pieverse) | 2 | 0,3 | 4,0 | 1 | – | +1,7 % |
-| LDO (Lido DAO) | 2 | 0,7 | 2,8 | 2 | upgrade | -2,0 % |
-| HYPE (Hyperliquid) | 2 | 1,0 | 2,0 | 2 | – | -4,7 % |
-| ONDO (Ondo) | 2 | 1,7 | 1,2 | 2 | – | -3,9 % |
-| ZEC (Zcash) | 3 | 4,4 | 0,7 | 3 | etf | +13,5 % |
-| LINK (Chainlink) | 1 | 0,1 | 2,0 | 1 | – | -2,5 % |
-| CRV (Curve DAO) | 1 | 0,0 | 2,0 | 1 | – | -0,0 % |
-| XLM (Stellar) | 1 | 0,1 | 2,0 | 1 | – | -2,1 % |
-| UNI (Uniswap) | 1 | 0,1 | 2,0 | 1 | – | -1,9 % |
+| 📣 MAGMA (Magma Finance) | 7 | 1,3 | 5,4 | 7 | listing | – |
+| BTC (Bitcoin) | 39 | 43,4 | 0,9 | 25 | etf, hack, upgrade, partnership | – |
+| ETH (Ethereum) | 10 | 8,6 | 1,2 | 8 | upgrade, hack | – |
+| PIEVERSE (Pieverse) | 2 | 0,3 | 4,0 | 1 | – | – |
+| AAVE (Aave) | 2 | 0,7 | 2,8 | 1 | – | – |
+| VVV (Venice Token) | 3 | 2,0 | 1,5 | 2 | – | – |
+| HYPE (Hyperliquid) | 2 | 1,0 | 2,0 | 2 | – | – |
+| ZEC (Zcash) | 3 | 4,4 | 0,7 | 3 | etf | – |
+| LINK (Chainlink) | 1 | 0,1 | 2,0 | 1 | – | – |
+| CRV (Curve DAO) | 1 | 0,0 | 2,0 | 1 | – | – |
+| XLM (Stellar) | 1 | 0,1 | 2,0 | 1 | – | – |
+| UNI (Uniswap) | 1 | 0,1 | 2,0 | 1 | – | – |
+| STABLE (​​Stable) | 1 | 0,0 | 2,0 | 1 | – | – |
+| LDO (Lido DAO) | 1 | 0,9 | 1,2 | 1 | upgrade | – |
+| SOL (Solana) | 2 | 4,3 | 0,5 | 2 | hack | – |
 
-## Průzkum AI lovce (2026-12-29)
+## Průzkum AI lovce (2026-12-30)
 
 - **risk** BTC : 28. 12. Mt. Gox přesunul ≈ 34 358 BTC (≈ 1,66 mld. $) po šesti měsících klidu na nové adresy (ne burzy); v peněženkách zbývá ≈ 29 BTC – [The Cryptonomist – Mt. Gox transfer moves $1.66B; repayments unconfirmed (28. 12.)](https://en.cryptonomist.ch/2026/12/28/mt-gox-transfer/)
 - **risk** Coinbase – vánoční exploit : Coinbase 25. 12.: chyba ve zpracování vkladů, útočník vybral ≈ 81 M$ USDC a ≈ 5 M$ cbBTC (odhad ≈ 85–86 M$) z firemních prostředků – [CryptoSlate – Coinbase suffers $85 million Christmas Day exploit](https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/)
-- **buzz** BTC : BTC ≈ 49 tis. $: od 9. 12. žádné denní uzavření nad 50 tis. $; 28. 12. pod 48 tis. $ po amerických úderech na Kubu a přesunu BTC z Mt. Gox; Fear & Greed 12 – [CryptoTicker – Bitcoin price fails at $50,000 for the third time (29. 12.)](https://cryptoticker.io/en/bitcoin-price-fails-at-50000-third-time/)
+- **buzz** BTC : BTC ≈ 48,6 tis. $ (30. 12.): od 9. 12. žádné denní uzavření nad 50 tis. $; 28. 12. low 47 722 $ po úderech USA na Kubu a přesunu BTC z Mt. Gox; Fear & Greed 13 – [TradingNews – BTC slips to $48,537 (28. 12.)](https://www.tradingnews.com/news/bitcoin-price-forecast-btc-usd-slips-to-48537-55000-usd-target-needs-close-above-50681)
+- **buzz** STRK : STRK trending #4, +16 % za 24 h (30. 12.); nezávazné hlasování o Bitcoin merged mining pro vlastní L1 skončilo 29. 12. – snapshot 27. 12.: 90,96 % pro – [PrimeXBT – Starknet L1 vote shows nearly 91% support (27. 12.)](https://primexbt.com/news/starknet-l1-vote-shows-nearly-91-support-for-paying-bitcoin-miners-in-strk/)
+- **listing** ICNT : Upbit 29. 12. listoval ICNT na trhu KRW (14:30 KST); Bithumb přidal DIA na KRW – [Coinsprobe – Upbit lists ICNT, MAGMA, FRAX; Bithumb adds DIA (29. 12.)](https://coinsprobe.com/korean-exchanges-add-new-tokens-upbit-lists-icnt-magma-frax-bithumb-adds-dia/)
+- **buzz** TAO : TAO CoinGecko trending #1 (30. 12., −6,5 % za 24 h); od upgradu V508 (16. 12.) se pálí ≈ 1 000 TAO denně – [KuCoin – TAO recovers monthly losses after 1,000 TAO daily burn begins (26. 12.)](https://www.kucoin.com/news/flash/bittensor-s-tao-recovers-monthly-losses-after-1-000-tao-daily-burn-begins)
+- **buzz** ZEC : ZEC trending #3, +13 % za 24 h na ≈ 933 $ (30. 12.); v roce 2026 +39 % proti BTC −46 % – [24/7 Wall St. – Zcash up 39% in 2026 while Bitcoin down 46% (24. 12.)](https://247wallst.com/investing/cryptocurrency/2026/12/24/zcash-is-up-39-in-2026-while-bitcoin-is-down-46-why-has-zec-outperformed-btc-in-2026/)
+- **unlock** WPAY 2027-01-08: Velký unlock ≈ 169,9 mil. WPAY (≈ 172–174 M$) 8. 1. 2027 – nadace 35 %, insideři 33 %, komunita 32 % – [Tokenomics.com – Wirex Pay (WPAY) unlocks](https://app.tokenomics.com/tokenomics/wirex-pay/unlocks)
+- **unlock** FF 2027-01-01: Unlock 203,06 mil. FF (2,03 % celkové supply, ≈ 6,6 M$, 5,4 % tržní hodnoty) – CryptoRank uvádí 1. 1. 2027, jiné kalendáře 29. 12. – [EconoTimes – Top 6 token unlocks 28. 12. – 3. 1. (CryptoRank)](https://econotimes.com/Top-6-Token-Unlocks-of-the-Week-December-28-2026-to-January-3-2027-1790239)
+- **unlock** Q 2027-01-02: Velký unlock 242,43 mil. Q (2,42 % celkové supply, ≈ 5,8 M$, 4,7 % tržní hodnoty) 2. 1. 2027 – [EconoTimes – Top 6 token unlocks 28. 12. – 3. 1. (CryptoRank)](https://econotimes.com/Top-6-Token-Unlocks-of-the-Week-December-28-2026-to-January-3-2027-1790239)
 - **buzz** VVV : VVV CoinGecko trending #1, nové ATH 37,71 $ (+12 až +15 % za 24 h, +45 % za měsíc); Arthur Hayes od 23. 12. nakupuje – [CoinCodex – Daily Market Update 29. 12. 2026](https://coincodex.com/article/97621/daily-market-update-for-december-29-2026)
 - **unlock** VVV 2027-01-27: Unlock 554 tis. VVV (1,12 %, ≈ 20 M$) 27. 1. 2027 – poslední vestingové proudy týmu – [MrNasDog – Token unlocks January 2027](https://mrnasdog.com/token-unlocks/january-2027)
-- **buzz** MAGMA : MAGMA +99 až +130 % za 24 h (CoinGecko trending #2) na očekávání roadmapy (iOS aplikace pro tokenizované akcie, beta AI asistenta) – [KuCoin – Crypto Daily Market Report 29. 12. 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026)
-- **buzz** FRAX : FRAX 28.–29. 12. intradenně > +40 % (short likvidace); od poloviny prosince > +150 % – Frax chystá žádost u OCC o licenci emitenta platebních stablecoinů (GENIUS Act) – [KuCoin – Crypto Daily Market Report 29. 12. 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026)
+- **buzz** MAGMA : MAGMA 29. 12. listing na Upbitu (trhy BTC a USDT, 19:00 KST) → +250 až +330 % za 24 h; zmínky 28× nad průměrem, CoinGecko trending #2 – [The Crypto Times – MAGMA surges over 250% after Upbit listing (29. 12.)](https://www.cryptotimes.io/2026/12/29/magma-coin-surges-over-250-in-24-hours-following-upbit-listing/)
+- **buzz** FRAX : FRAX: 29. 12. listing na Upbitu (BTC a USDT, start posunut na 22:10 KST); od poloviny prosince > +150 % – Frax chystá žádost u OCC o licenci emitenta platebních stablecoinů – [Coinsprobe – Upbit lists ICNT, MAGMA, FRAX (29. 12.)](https://coinsprobe.com/korean-exchanges-add-new-tokens-upbit-lists-icnt-magma-frax-bithumb-adds-dia/)
 - **buzz** HOME : HOME 29. 12. +38 % (top gainer CoinCodex) po short squeeze 22. 12. (+117 %, OI +339 % na 64,6 M$) – [CoinCodex – Daily Market Update 29. 12. 2026](https://coincodex.com/article/97621/daily-market-update-for-december-29-2026)
 - **buzz** AAVE : Aave DAO schválila až ≈ 39,6 tis. ETH (≈ 63 M$) na vyrovnání špatného dluhu z exploitu Kelp; nový návrh zrychlit odbourání pákové ETH pozice ≈ 477 M$ – [Cointelegraph – Aave approves up to $63M to settle Kelp exploit debt (28. 12.)](https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum)
 - **upgrade** LDO : Lido zveřejnilo plán postkvantové migrace, hlasování DAO plánováno na leden 2027; Ethereum spustilo postkvantový testnet orb-devnet-1 – [KuCoin – Crypto Daily Market Report 29. 12. 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026)
 - **risk** BTC 2027-01-08: Putin 28. 12. podepsal zákon: neregistrovaná těžba kryptoměn trestným činem od 8. 1. 2027 (nad 3,5 mil. rublů příjmů/škod) – [Gate – Crypto Daily Market Report 29. 12. 2026](https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-29-2026-26551741)
 - **unlock** TRUMP 2027-01-01: Velký unlock TRUMP 1. 1. 2027 (≈ 21 M$, 7,6 % tržní hodnoty) – [KuCoin – 38 altcoinů, 459 M$ unlocků 28. 12. – 3. 1. (27. 12.)](https://www.kucoin.com/news/flash/38-altcoins-to-see-459m-in-token-unlocks-between-december-28-and-january-3)
 - **unlock** WLD 2026-12-31: Velký unlock WLD 31. 12. (≈ 22,5 M$, 2,31 % tržní hodnoty) – [KuCoin – 38 altcoinů, 459 M$ unlocků 28. 12. – 3. 1. (27. 12.)](https://www.kucoin.com/news/flash/38-altcoins-to-see-459m-in-token-unlocks-between-december-28-and-january-3)
-- **unlock** LDO 2027-01-01: Velký unlock 48,9 mil. LDO (5,95 %, ≈ 10,2 M$) 1. 1. 2027 – tokeny z uzamčení po hacknuté peněžence – [MrNasDog – Token unlocks January 2027](https://mrnasdog.com/token-unlocks/january-2027)
-- **unlock** M 2027-01-01: Unlock 44,44 mil. M (1,92 % oběžné, ≈ 20,3 M$) 1. 1. 2027 pro tým, komunitu a investory – [DefiLlama – unlocky na 7 dní (29. 12.)](https://defillama.com/unlocks/this-week)
-- **unlock** MORPHO 2027-01-01: Unlock MORPHO 1. 1. 2027 (≈ 13,8 M$, 1,25 % tržní hodnoty) – [KuCoin – 38 altcoinů, 459 M$ unlocků 28. 12. – 3. 1. (27. 12.)](https://www.kucoin.com/news/flash/38-altcoins-to-see-459m-in-token-unlocks-between-december-28-and-january-3)
-- **unlock** GOHOME 2026-12-31: Velký unlock GOHOME 31. 12. (≈ 13,9 M$ = 47,7 % tržní hodnoty) – [KuCoin – 38 altcoinů, 459 M$ unlocků 28. 12. – 3. 1. (27. 12.)](https://www.kucoin.com/news/flash/38-altcoins-to-see-459m-in-token-unlocks-between-december-28-and-january-3)
-- **unlock** PROS 2026-12-30: Velký lineární unlock PROS 30. 12. (≈ 9,7 M$, 12,7 % tržní hodnoty) – [KuCoin – 38 altcoinů, 459 M$ unlocků 28. 12. – 3. 1. (27. 12.)](https://www.kucoin.com/news/flash/38-altcoins-to-see-459m-in-token-unlocks-between-december-28-and-january-3)
-- **unlock** CARDS 2026-12-30: Velký unlock CARDS 30. 12. (≈ 8,4 % oběžné, ≈ 8,5 M$) – [KuCoin – Crypto Daily Market Report 29. 12. 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026)
-- **unlock** GPS 2027-01-01: Velký unlock GPS 1. 1. 2027 (≈ 11,8 % oběžné, ≈ 5 M$) – [KuCoin – Crypto Daily Market Report 29. 12. 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026)
 
 ## 🎟️ Pre-market a pre-IPO × skutečnost
 
@@ -78,6 +78,7 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 | Extended (XTEN) (token) | Hyperliquid pre-launch perp | 0.15966 USD za token (mark 29. 11. 05:20 UTC) | None USD za token (listing_price) | nesrovnatelné | listováno | Cenu prvního obchodu jsem nenašel. 1. 12. 04:23 UTC 0,1415 $ (rozpětí 24 h 0,1086–0,151 $) – ≈ 11 % pod markem pre-launch perpu (můj výpočet, jednotka shodná jen předpokladem). Před TGE perp: vrchol 0,2998 $ 27. 10., minimum 0,1585 $ 15. 11. (CoinGabbar). 1. 12. 04:23 UTC 0,1415 $ (+9,5 % za den, CoinGecko přes CoinGabbar) ≈ 11 % pod markem pre-launch perpu 0,15966 $ (29. 11.). Cena 1. obchodu stále nevím. |
 | Variational (VAR) (token) | Polymarket – „Variational FDV above … one day after launch“ | None pravděpodobnost (Yes) pro prahy FDV, ne cena tokenu: > 800 M$ 59,5 %, > 1 mld. $ 38 %, > 1,5 mld. $ 13,5 % – implikovaný medián FDV ≈ 0,9 mld. $ | 1.5 mld. USD valuace firmy (Series B 110 M$, 18. 11. 2026) (last_round) | nesrovnatelné | před listingem | – |
 | Kalshi (ipo) | Liquid Trading – pre-IPO perpetual | 47.0 implikovaná valuace v mld. USD (jednotka kontraktu v článku neuvedena) | 40.0 mld. USD post-money (Series G, 1 mld. $) (last_round) | nesrovnatelné | před listingem | – |
+| Variational (VAR) (token) | Hyperliquid – Paragon para:VAR (HIP-3, pre-launch perp) | 0.8431 USD za token (podle stránky; čas snímku neuveden) | 1.5 mld. USD valuace firmy (Series B, 18. 11. 2026) (last_round) | nesrovnatelné | před listingem | – |
 
 ## Titulky o airdropech a unlockech (7 dní, měřeno)
 
