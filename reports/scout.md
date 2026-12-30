@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-29T22:16:55+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-30T06:52:39+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -10,8 +10,8 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 11 | 9 | 22,2 % | -3,12 % | 0 | – % | – |
 | 🔥 CoinGecko trending | 65 | 46 | 26,1 % | -13,10 % | 4 | 25,0 % | -49,38 % |
-| 🤖 kandidáti AI lovce | 47 | 36 | 63,9 % | -2,57 % | 6 | 33,3 % | +5,57 % |
-| 🐒 náhodná kontrola | 27 | 20 | 40,0 % | -5,25 % | 1 | 100,0 % | +27,38 % |
+| 🤖 kandidáti AI lovce | 48 | 38 | 63,2 % | -2,68 % | 6 | 33,3 % | +5,57 % |
+| 🐒 náhodná kontrola | 28 | 21 | 42,9 % | -4,28 % | 1 | 100,0 % | +27,38 % |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
 
@@ -19,21 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| 📣 MAGMA (Magma Finance) | 13 | 0,1 | 26,0 | 10 | listing | +205,2 % |
-| 📣 ICNT (Impossible Cloud Network Token) | 5 | 0,0 | 10,0 | 5 | listing | +37,8 % |
-| BTC (Bitcoin) | 47 | 42,7 | 1,1 | 25 | etf, hack, upgrade, listing | -1,0 % |
-| ETH (Ethereum) | 11 | 8,7 | 1,3 | 8 | hack, upgrade | -1,1 % |
-| VVV (Venice Token) | 4 | 1,7 | 2,3 | 3 | – | +0,3 % |
-| AAVE (Aave) | 2 | 0,4 | 4,0 | 2 | – | -1,6 % |
-| PIEVERSE (Pieverse) | 2 | 0,3 | 4,0 | 1 | – | +3,9 % |
-| LTC (Litecoin) | 2 | 0,1 | 4,0 | 1 | – | +0,5 % |
-| LDO (Lido DAO) | 2 | 0,6 | 3,5 | 2 | upgrade | +4,1 % |
-| HYPE (Hyperliquid) | 2 | 1,0 | 2,0 | 2 | – | -4,3 % |
-| ZEC (Zcash) | 4 | 4,3 | 0,9 | 4 | etf | +8,1 % |
-| ONDO (Ondo) | 2 | 1,7 | 1,2 | 2 | – | +0,6 % |
-| XLM (Stellar) | 1 | 0,1 | 2,0 | 1 | – | -0,6 % |
-| CRV (Curve DAO) | 1 | 0,0 | 2,0 | 1 | – | +0,7 % |
-| UNI (Uniswap) | 1 | 0,1 | 2,0 | 1 | – | +2,3 % |
+| 📣 MAGMA (Magma Finance) | 14 | 0,3 | 28,0 | 11 | listing | +330,2 % |
+| BTC (Bitcoin) | 45 | 43,3 | 1,0 | 27 | etf, hack, listing, upgrade, partnership | -0,7 % |
+| ICNT (Impossible Cloud Network Token) | 3 | 0,4 | 6,0 | 2 | listing | -15,9 % |
+| AAVE (Aave) | 3 | 0,6 | 5,2 | 2 | – | -5,2 % |
+| ETH (Ethereum) | 11 | 8,9 | 1,2 | 8 | upgrade, hack | -0,1 % |
+| VVV (Venice Token) | 4 | 1,9 | 2,1 | 3 | – | -5,6 % |
+| PIEVERSE (Pieverse) | 2 | 0,3 | 4,0 | 1 | – | +1,7 % |
+| LDO (Lido DAO) | 2 | 0,7 | 2,8 | 2 | upgrade | -2,0 % |
+| HYPE (Hyperliquid) | 2 | 1,0 | 2,0 | 2 | – | -4,7 % |
+| ONDO (Ondo) | 2 | 1,7 | 1,2 | 2 | – | -3,9 % |
+| ZEC (Zcash) | 3 | 4,4 | 0,7 | 3 | etf | +13,5 % |
+| LINK (Chainlink) | 1 | 0,1 | 2,0 | 1 | – | -2,5 % |
+| CRV (Curve DAO) | 1 | 0,0 | 2,0 | 1 | – | -0,0 % |
+| XLM (Stellar) | 1 | 0,1 | 2,0 | 1 | – | -2,1 % |
+| UNI (Uniswap) | 1 | 0,1 | 2,0 | 1 | – | -1,9 % |
 
 ## Průzkum AI lovce (2026-12-29)
 
@@ -81,6 +81,8 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 ## Titulky o airdropech a unlockech (7 dní, měřeno)
 
+- unlock · nový projekt · [Superform: 174.97 million UP tokens unlock - 10 Feb 2027 - TradingView](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUGlrMmdxRnNHdXJlWFg4ckx4N3JELWxueU1ycW54WUdqX1Fnd2FhVTk4QVVlQ3JsQjBkZ1E5YkVtd3kwek81STF1NlVXMlRlaVdTTmFaX1BiVmFKOW9lX2dCdHNVU1docHMwTEJpTW0yRUNIVGdlWVNhQVR2WlBOVEdwcktEd0I3dVBfUE53RmVOUmdaNnN3blFmckJSOHRJV2xsSTl5UFRBa2FYanJzNTJZVS1wMmJ3?oc=5) (TradingView)
+- unlock · nový projekt · [GOHOME: 250,000 tokens unlock for the team - 31 Dec 2026 - TradingView](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDVYVGJWQjNGZEV4Mkc0d2FFVlQ5b0R2blpTb2V5c0FUTHEwR255d2pBRjNiZ1Z1UDlQZDRfTlpEdXllQ19JMkVDTUg5MklxbEFZaVZFMXVRcktqb0lFMktMNllOaXlkclRxV3hVbm43UzlvOHBhSTFTUVBQOGlpakJaUms2dFh5NnczLW9UQ1d5QnJfU19HelUzUkVwWTZqSXFLTkZ4NkpGR1hnR1cycENjNEF2UmlX?oc=5) (TradingView)
 - airdrop · nový projekt · [Remittix Airdrop Pass Goes Live, How Can Investors Secure One Today? - TechBullion](https://news.google.com/rss/articles/CBMilgFBVV95cUxONkJiVGJsM2Y0aU1JYXpwN0UwTDNDUW43allQLV9hVGVEdVI3VVFDUVg3cE1ub18xZW5DMk1wSm9WeUtHTENzU3d6YVhkaF8zRmlsbFA5YkltajNCYWtPY1pkcWw0NnNRT20zR0I0bUpjbUtPVGpuLXNXUjBuZE5mYmhHQTg1VklVNGdObHEySDlmUVduZFE?oc=5) (TechBullion)
 - unlock · nový projekt · [DIA: Treasury unlock releases at least 9.15 million tokens - 07 Jan 2027 - TradingView](https://news.google.com/rss/articles/CBMizgFBVV95cUxObnZ5QTdadHVoOWpFUjRzMVRES0c4a2llX1dVUS1PRGY4ZG94c3RKdjhfTGNBdldrUHVUV1hyVG5Iemdya2RzUUotdjNEUjhScmVoaXlnTkdhZDF1cWNWMEF6ZUZqRjlsaTlxNDFXbGh3VkxkWV8wdTRSdFRqaUZUSmhKSWM2Sks2cjlzY0FGMV9yX1FsVXNmd1NaWjkyVENsTmVpYUlycV9takw4ZFg4a2RhVHNiTklrY0xvcENReVdlOThuV1dFajlQRlBhZw?oc=5) (TradingView)
 - unlock · LIT · [Weekly token unlocks: $250 million scheduled, led by BTW and LIT - TOKENPOST](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yeXhOcEhxVFhjdFVFMVNqMlBhNXBXemIyZmd5M1BFell4NUIzV0lueFlGREpZcVlOSjYtZlBOU1Y1T2U0UDBodXRXTzAwVkxyMXFPM19lM0QyUQ?oc=5) (TOKENPOST)
@@ -91,12 +93,10 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 - unlock · BTC · [Attention: Significant Token Unlocks Expected in 38 Altcoins This Week! Here's the List, Day by Day, Hour by Hour - Bitcoin Sistemi](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbVYxWl9HTzJxNFI5LWdmVzNvVDFaTkxZei1tWkF1Yjh3Wm9fTGNKX3NQNG5QN0RSTWtkMGN4Z0xZYkJvRnQ1WWhhRlVuYlhIZWQzNnhEV2Q0Wm1yWkpjRl9HSk9lbFRoRTZDUnN1Nk55QW91V2N0S25PN3QwMmxQZnJwcENrLU9MS3FabmRhSzkxQ19Oa0tCa2hwX05kdHA2X2F5cGJfb29TU202eWJiMVRla3o1ZUlZeHNPaVM2RDVBV3V6S1FUQXJINA?oc=5) (Bitcoin Sistemi)
 - airdrop · nový projekt · [Bullieverse TGE 2027: What the Token Launch Means for Players - CoinGabbar](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjF0d1BwcDhrei1SLVotMmJqX2ZhQnEtdW5vZGdla0dMb2hxWTA4ck1zZ2dEQ1FIS202NlRnbzZMSGRKam1TeTU0ZFg2dVVLV3k5REU2ZVpSZTNSNTNhVTRtbHpyNWFqOFkyZGdzbFlsUlBKTkZ5ZG83TUxpQWp6ZkJBU0Qxc2gtNFFUMUhMN0lEV3ZP?oc=5) (CoinGabbar)
 - unlock · nový projekt · [0G Delays Team, Early Investor Token Unlock by One Year to Oct. 22, 2027 - bloomingbit](https://news.google.com/rss/articles/CBMiVEFVX3lxTE95UHJDMTdzTG9SbFRIZ01kYUtqWlphQ1dqOUxmRlQxYm9nT3p4d25aVTBISjJxR3BDX25kN0VmNVJEbDRFTmhOc1JIbVJxTk1WRVpkTg?oc=5) (bloomingbit)
-- unlock · nový projekt · [0G Token Unlock Delay: Team Releases Pushed to 2027 - CoinGabbar](https://news.google.com/rss/articles/CBMigwFBVV95cUxNbVpfN08tdzRmY0NPYmk1T1hvZXhfd1NDV0R6empxbW5FblJyMGVGWW1UQXFWdVNqU0N0T1o5ZkdSWk9UUVk4ZXBkci1IbjNWd0I2dFdsS19md18wRXU4MzZsTlZ0NDlhNklpdmVHczY1MmlhX2pyNVJYd0hrTUtjc1loaw?oc=5) (CoinGabbar)
-- airdrop · nový projekt · [Selected Airdrop Claim Deadlines in January 2027: Key Dates - CoinGabbar](https://news.google.com/rss/articles/CBMijAFBVV95cUxQNG1YVGtRVmlMRHhlbHg5d0lfOHYtb0lCR1BSLU4xUHhvWGtrblNEREhwbkFreWRsWWFRODE3R1NFZUxuSXF0dF9zTGxDTnVRY1Y2aHk5NklXdXVfaURqRXpsSmtyR01QY2xPUjhsY2RtNnhHMDUyTzJyUnRMTkpYOXBIWjVGVkdDRGFuaA?oc=5) (CoinGabbar)
 
 ## Supply (150 největších mincí)
 
-Plně v oběhu (≥ 99 % max. supply): OKB, QNT, PEPE, 币安人生, NEXO, VET, ETHFI, APEPE, BEAM, BONK, NFT, KOGE
+Plně v oběhu (≥ 99 % max. supply): OKB, QNT, PEPE, 币安人生, NEXO, VET, ETHFI, APEPE, BEAM, BONK, KOGE, NFT
 
 Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, PI 12 %, STABLE 18 %, MAGMA 19 %, PEARL 20 %, SENT 21 %, M 23 %, HYPE 23 %, BP 25 %, LIT 25 %, WLFI 27 %, PIEVERSE 28 %, WBT 30 %, KITE 30 %
 
@@ -107,12 +107,12 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, 
 - CoinDesk: chyba: HTTPError
 - Cointelegraph: ok (30)
 - The Block: ok (20)
-- Decrypt: ok (37)
+- Decrypt: ok (36)
 - CryptoSlate: ok (10)
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
 - Google News: altcoiny: ok (40)
-- Google News: airdropy: ok (23)
+- Google News: airdropy: ok (22)
 - Google News: unlocky: ok (10)
 - Google News: partnerství: ok (40)
 - Google News: listingy: ok (40)
