@@ -1339,6 +1339,33 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - UI trendy (bod 6) – sklo, neon i 3D stránka má; adaptivní rozvržení zamítnuto dřív (viz 24. 12.).
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–25. 12.).
 
+## 2026-12-30 (denní běh designéra)
+
+**Nalezené prvky**
+1. Kalendář unlocků s přepnutím seznam ↔ kalendář (týden / měsíc / rozpis), součtem hodnoty za den a radou řadit podle hodnoty nebo podílu oběhu (podíl oběhu je pro držitele důležitější) – [Tokenomist: Unlock calendar (25. 12. 2026)](https://www.tokenomist.ai/learn/glossary-term/unlock-calendar).
+2. Týdenní tabulka největších unlocků seřazená podle hodnoty v $, sloupec % oběhu, pomlčka u chybějícího údaje, lineární uvolňování odděleně od jednorázových – [DefiLlama: Biggest token unlocks in the next 7 days (okno 30. 12. 2026 – 6. 1. 2027)](https://defillama.com/unlocks/this-week).
+3. Přehled trackerů unlocků 2026 („supply-event first“ rozhraní, upozornění) – [DEXTools: Top 5 token unlock trackers in 2026](https://www.dextools.io/tutorials/top-5-token-unlock-trackers-2026) (bez data, bez konkrétních prvků UI).
+4. 18 UI trendů 2026 ve čtyřech skupinách, mimo jiné „Data-Dense Utilitarian UI“ (kompaktní obrazovky s hodně informacemi pro expertní práci) a chrom / liquid metal – [daisyUI: 18 UI design trends for 2026](https://trends.daisyui.com/ui-design-trends-2026/) (bez data).
+5. Dashboard jako „data storytelling“ místo tradičního rozložení – [The Weekly Signal: Dashboard futures 2026 (24. 2. 2026)](https://buttondown.com/designSignalAI/archive/dashboard-futures-2026-design-patterns/) (jen upoutávka, bez konkrétních vzorů).
+
+**Zapojeno – 🗓️ Časová osa unlocků v Draft City** (bod 1 + 2 + 4; kalendář byl dosud jen plochý seznam 35 položek)
+- Nad seznamem „Kalendář · unlocky a airdropy“ nový blok: úvodní věta (kolik unlocků a airdropů je v příštích 7 dnech a kolik z nich velkých, nejrušnější den, největší podle podílu oběhu a podle hodnoty v $), pod ní sloupec pro každý den od dneška (desktop do posledního data, max. 35 dní; mobil 14 dní), každá položka jeden dílek – plný = velký (stejné pravidlo jako dosud: ≥ 2 % oběhu nebo ≥ 50 M$), růžová = tlak na cenu (`impact` bear), šedá = neutrální / nejasné (čárkovaně), azurová = airdrop. Dnešek zvýrazněný, víkendy jemně podbarvené, po stranách počet „proběhlo“ a „později“, legenda.
+- Najetí / fokus na den ukáže počet položek a součet uvedených hodnot v $ (s „X z Y s hodnotou“, když některé hodnotu nemají); klepnutí na dílek posune seznam na položku a krátce ji zvýrazní (bez animace při omezeném pohybu). Každý dílek je tlačítko s popisem pro čtečky.
+- Seznam rozdělený do skupin s přilepeným záhlavím a počtem (Proběhlo / Dnes a zítra / Do 7 dní / Do 30 dní / Později / Bez data) a přepínač Pořadí: Podle data · % oběhu · Hodnota $ (položky bez údaje na konci ve skupině „Bez údaje“).
+- Jen pole `ai.items[].date / kind / size_pct / size_usd / impact / coin` z kolekce `scout`; dopočítává se jen počet a součet za den. Snímek `SCOUT_SNAPSHOT` obnoven na dokument `scout/state` z 30. 12. (byl z 29. 11.). Záznam 30. 12. v ✨ Co je nového, doplněný `claude:search`. Kolekce, pole, čtení databáze, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, `#draft-city`, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý), se snímkem z 30. 12.: bez chyb skriptu (jen zablokovaná písma Google Fonts v sandboxu), bez vodorovného posunu stránky ani čtvrti; 35 dílků na 29 dnech (mobil 26 na 14 dnech + 9 později), klepnutí posune a zaostří položku, řazení podle % oběhu funguje. Opraveno při kontrole: použití pomocné funkce před její definicí (blok zmizel), dílky na 375 px byly při 29 dnech příliš malé na dotyk (teď 14 dní), zalomené datum „1. / 1.“ ve větě, poslední popisek osy zasahoval do počtu „později“. Publikováno jako „Design 30. 12.“ (verze 79).
+
+**Zjištěno (mimo design)**: v kalendáři je 35 položek (33 unlocků, 2 airdropy), 22 v příštích 7 dnech, nejvíc 1. 1. 2027 (10). Pole `size_pct` AI lovec plní různě – někdy % oběžné supply, jindy % tržní hodnoty nebo uvolněné supply (vidět v titulcích); stávající štítek ho popisuje jako „% oběhu“. Stálo by za to sjednotit v promptu talent-scout. Místní klon se opět rozcházel s `origin/main` (50 × 50 commitů automatů); práce na čisté kopii `origin/main`.
+
+**Odloženo**
+- Měsíční mřížka kalendáře (bod 1) – položky jsou do ~5 týdnů dopředu; osa po dnech ukáže víc na menší ploše, mřížka by na mobilu byla nečitelná.
+- Lineární uvolňování jako samostatný tok (bod 2) – data nerozlišují cliff a lineární unlock (jen text titulku).
+- Upozornění na blížící se unlock (bod 3) – stránka je jen pro čtení; silné signály jdou na Telegram mimo stránku.
+- Hustší „utilitární“ vzhled (bod 4) – Kompaktní zobrazení už existuje (30. 11.); chrom-neon vzhled zůstává.
+- Data storytelling (bod 5) – bez konkrétních vzorů; „Ve zkratce“ a úvodní věty už stránka má.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–29. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
