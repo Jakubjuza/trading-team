@@ -1,15 +1,15 @@
 {
- "time": "2026-12-23T21:40:28+00:00",
+ "time": "2026-12-30T21:39:09+00:00",
  "changes": [],
  "error": null,
  "part": {
-  "no": 29,
+  "no": 30,
   "kind": "pair",
   "tf": "4h",
   "groups": [
-   "trend",
-   "režim",
-   "objem"
+   "volatilita",
+   "momentum",
+   "sentiment"
   ],
   "grid": {
    "triggers": [
@@ -99,43 +99,70 @@
     }
    ],
    "filters": [
-    "ema:50",
-    "ema:100",
-    "ema:200",
-    "d:50",
-    "d:200",
-    "reg:trend",
-    "reg:notpanic",
-    "reg:side",
-    "vol:1",
-    "vol:1.5",
-    "vol:2"
+    "atrlo:0.3",
+    "atrlo:0.5",
+    "atrlo:0.7",
+    "atrhi:0.3",
+    "atrhi:0.5",
+    "atrhi:0.7",
+    "rsi:45",
+    "rsi:50",
+    "rsi:55",
+    "rsi:60",
+    "rsix:60",
+    "rsix:70",
+    "rsix:80",
+    "macd:sig",
+    "macd:zero",
+    "fng:30",
+    "fng:45",
+    "fng:60",
+    "fngg:40",
+    "fngg:55",
+    "fngg:70"
    ]
   },
-  "n_combos": 132,
+  "n_combos": 252,
   "n_baselines": 12,
-  "n_tests": 144,
-  "started": "2026-12-23T21:40:28+00:00",
+  "n_tests": 264,
+  "started": "2026-12-30T21:39:09+00:00",
   "status": "hotovo",
-  "seconds": 3,
-  "n_basic": 4,
-  "n_passed": 1
+  "seconds": 4,
+  "n_basic": 2,
+  "n_passed": 2
  },
  "passed": [
   {
-   "mexc_fut_oos_r": 0.327,
-   "mexc_fut_oos_t": 3.314,
-   "mexc_fut_hold_r": 0.259,
-   "mexc_fut_hold_t": 3.02,
+   "mexc_fut_oos_r": 0.274,
+   "mexc_fut_oos_t": 3.351,
+   "mexc_fut_hold_r": 0.221,
+   "mexc_fut_hold_t": 1.727,
    "tf": "4h",
-   "params": "boll_break:50/2.5+reg:notpanic",
+   "params": "vol_break:20/2.5+fng:60",
    "exit": "target",
    "dir": "short",
-   "base_oos_r": 0.196,
+   "base_oos_r": 0.194,
    "regimes": [
     "býčí",
     "medvědí",
-    "boční"
+    "boční",
+    "panika"
+   ]
+  },
+  {
+   "mexc_fut_oos_r": 0.214,
+   "mexc_fut_oos_t": 2.072,
+   "mexc_fut_hold_r": 0.349,
+   "mexc_fut_hold_t": 1.697,
+   "tf": "4h",
+   "params": "ma_cross:sma/20/50/cross+fng:30",
+   "exit": "target",
+   "dir": "short",
+   "base_oos_r": 0.079,
+   "regimes": [
+    "býčí",
+    "boční",
+    "panika"
    ]
   }
  ]
