@@ -2,9 +2,9 @@
  "scores": {
   "Analytici (Google News)": {
    "hit30": 174,
-   "hit7": 307,
-   "n30": 360,
-   "n7": 614
+   "hit7": 308,
+   "n30": 361,
+   "n7": 615
   },
   "Bitcoin Magazine": {
    "hit30": 18,
@@ -15,7 +15,7 @@
   "CoinDesk": {
    "hit30": 76,
    "hit7": 75,
-   "n30": 120,
+   "n30": 121,
    "n7": 127
   },
   "Cointelegraph": {
@@ -33,7 +33,7 @@
   "Decrypt": {
    "hit30": 19,
    "hit7": 27,
-   "n30": 32,
+   "n30": 33,
    "n7": 44
   },
   "Telegram @WatcherGuru": {
