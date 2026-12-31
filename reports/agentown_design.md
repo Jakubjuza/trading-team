@@ -1366,6 +1366,34 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Data storytelling (bod 5) – bez konkrétních vzorů; „Ve zkratce“ a úvodní věty už stránka má.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–29. 12.).
 
+## 2026-12-31 (denní běh designéra)
+
+**Nalezené prvky**
+1. Trychtýř jako obyčejný pruhový graf: podíly mezi kroky přímo u pruhů, část × celek jako skládaný pruh, ne zužující se tvar – [Atlassian: A complete guide to funnel charts](https://www.atlassian.com/data/charts/funnel-chart-complete-guide) (bez data).
+2. Design ohlédnutí Ente Rewind 2026: rytmus karta otázky → karta odpovědi, jen „počitatelná fakta“, nápady vyřazené, když aplikace nezná odpověď poctivě, karty navržené i pro uživatele s málem dat – [Ente: How we designed Ente Rewind 2026 (8. 12. 2026)](https://ente.com/blog/designing-rewind-2026/).
+3. Pevnější web pro datově náročné aplikace – načítání, chyby a částečná data, rychlost při opakované práci (výběr v newsletteru) – [Smashing Newsletter #590 (22. 12. 2026)](https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-590/).
+4. Pořadí potvrzovacího tlačítka (OK první, nebo poslední) – tamtéž, [Smashing Newsletter #590](https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-590/).
+5. Řádek žebříčku se změnou pořadí slovy a symbolem, ne jen barvou („Nahoru 4 · 7 → 3“, „Beze změny“, „Nový“) – [shadcn.io: Stats leaderboard with delta](https://www.shadcn.io/blocks/stats-leaderboard-with-delta) (bez data).
+6. Screened feed – nové meme coiny se před zobrazením prosejí (bundly, clustery peněženek) a zbylé dostanou jedno skóre koncentrace – [HackerNoon: Bubblemaps rebuilds its platform… (16. 9. 2026)](https://hackernoon.com/bubblemaps-rebuilds-its-platform-to-screen-out-rug-pulls-before-traders-ever-see-the-token).
+
+**Zapojeno – ⏳ Posledních 24 hodin v Degentownu** (bod 1 + 3 + 6; pole `hourly` kolekce `degen` se dosud nikde nezobrazovalo)
+- Pod čtyřmi čísly Degentownu nový blok: úvodní věta (kolik nových coinů, kolik prošlo on-chain rozborem a s jakým podílem, kolik veto a kolik skóre 85+, kolik signálů a papírových obchodů měly všechny účty dohromady, v kolika z 24 hodin rozbory běžely a kdy naposledy). Když je denní limit RPC z ≥ 98 % vyčerpaný nebo zdroj v `sources` nehlásí „ok“, věta to řekne červeně (bez domněnky o příčině).
+- Síto jako pruhy (bod 1): „Nové coiny → rozebrané“ s podílem a „Výsledek rozborů“ jako skládaný pruh veto / 85+ / ostatní.
+- Hodinový pás: 24 sloupců = nové coiny za hodinu (lineárně od nuly), pod nimi řádek on-chain rozborů ve vlastním měřítku (popsáno „nejvíc N za hodinu“), šrafa = hodina bez rozborů, růžová tečka = hodina s papírovým obchodem. Každý sloupec je tlačítko s popisem pro čtečky; najetí, klepnutí nebo ← → / Home / End ukážou řádek s čísly hodiny (`aria-live`), výchozí je poslední hodina. Čas převeden z UTC na místní.
+- Poznámka: signály a obchody počítají všechny účty včetně Kopírky, Graduace a opice, proto jich může být víc než coinů se skóre 85+. V Kompaktním zobrazení bez poznámky. Na mobilu se pruhy síta lámou pod popisek a osa ukazuje každou druhou hodinu.
+- Jen pole `totals24`, `hourly`, `sources`; dopočítávají se jen podíly a počet hodin s rozbory. Snímek `DEG_SNAPSHOT` obnoven na dokument `degen/state` z 31. 12. (byl z 23. 11.). Záznam 31. 12. v ✨ Co je nového, doplněný `claude:search`. Kolekce, pole, čtení databáze, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, `#degentown`, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý), se snímkem z 31. 12.: bez chyb skriptu, bez vodorovného posunu stránky ani čtvrti; 24 sloupců, šipky přepínají hodinu. Opraveno při kontrole: chybějící pomocná funkce `$` v novém bloku (blok zůstal prázdný), zelené rozbory nejdřív kreslené uvnitř sloupce s matoucí legendou „podíl ze sloupce“ (teď samostatný řádek s vlastním měřítkem), věta „Účty z toho měly…“ naznačovala, že signály vznikly z rozborů. Publikováno jako „Design 31. 12.“ (verze 80).
+
+**Zjištěno (mimo design)**: za posledních 24 h (do 31. 12. 11:46 UTC) běžely on-chain rozbory Degentownu jen 5 hodin (00–04 UTC, 298 rozborů, 180 veto, 0 se skóre 85+); od 05 UTC 0 rozborů. V `sources`: veřejné RPC 7 991 / 8 000 dnes, pump.fun „chyba HTTP 530“. Příčinu výpadku rozborů nezkoumáno. Místní klon se opět rozcházel s `origin/main` (50 × 50 commitů automatů); práce na čisté kopii `origin/main`.
+
+**Odloženo**
+- Rytmus otázka → odpověď a odznaky (bod 2) – ohlédnutí „Rok 2026“ už karty otázka → odpověď má (23. 12.); zásadu „jen počitatelná fakta“ stránka dodržuje.
+- Pořadí potvrzovacích tlačítek (bod 4) – Agentown je jen pro čtení, potvrzovací dialogy nemá.
+- Změna pořadí slovy (bod 5) – šipky ▲N / ▼N a „nové“ od minulé návštěvy už Žebříček má (10.–11. 11.).
+- Jedno skóre koncentrace (bod 6) – Degentown má vlastní skóre 0–100 a veta; feed bez prosetých coinů by schoval data, která se tu měří.
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–30. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
