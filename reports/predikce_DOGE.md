@@ -1,88 +1,82 @@
-# 🔮 DOGE – predikce ceny (30. 12. 2026, cena $0,046232)
-Celkově 7 dní: ↑ 25,1 % · → 41,4 % · ↓ 33,5 %   (růst = nad $0,048859, pokles = pod $0,043746; práh ±5,68 %)
-Celkově 30 dní: ↑ 28,2 % · → 33,6 % · ↓ 38,2 %   (růst = nad $0,051837, pokles = pod $0,041233; práh ±12,12 %)
+# 🔮 DOGE – predikce ceny (31. 12. 2026, cena $0,047008)
+Celkově 7 dní: ↑ 25,9 % · → 41,9 % · ↓ 32,2 %   (růst = nad $0,04966, pokles = pod $0,044497; práh ±5,64 %)
+Celkově 30 dní: ↑ 29,2 % · → 33,7 % · ↓ 37,1 %   (růst = nad $0,052665, pokles = pod $0,041959; práh ±12,03 %)
+
+Celek se rovná historickému základu. Všech šest AI vrstev má v `layer_track_record` verdikt ❌ (n = 32), proto jsou z celku **vyřazené**. Jejich odhady níž slouží jen k dalšímu měření.
 
 Kam se přiklání většina: drobní tradeři drží longy, funding je ale neutrální.
-- Na OKX byl poměr long/short účtů 3,04 (28. 12. 08:00 UTC; 18. 12. to bylo 2,5). OI DOGE na OKX vzrostlo od 14. 12. z 50,4 na 61,5 mil. USD, přestože cena klesala. Asi 95 % víkendových likvidací byly longy (data CoinGlass přes NewsBTC). Zdroj: [CryptoTicker, 28. 12. 2026](https://cryptoticker.io/en/dogecoin-price-ten-day-low-long-overhang/).
-- Funding na Hyperliquid je +6,0 % p.a., 7denní průměr +5,2 % (datový list `derivatives`). Na OKX je 0,01 % za 8 h, tedy základní sazba (CryptoTicker).
-- Fear & Greed je 10, extrémní strach (alternative.me).
-- Predikční trh na cenu DOGE ani ověřené cílové ceny analytiků jsem nenašel.
+- Na Binance má long 64,3 % účtů a 68,8 % top traderů. Funding je 0,01 % za 8 h a OI asi 100 mil. USD. Zdroj: [blockchain.news, 29. 12. 2026](https://blockchain.news/news/20261229-price-prediction-doge-005-stalls-as-binance-buying-weakens).
+- Na Hyperliquid je funding +11 % p.a., 7denní průměr +4,7 % (`derivatives`).
+- Modelové cíle (tamtéž):
+  - crypto.news: na konec roku $0,0475–0,0670, základ $0,0558,
+  - CoinDCX: na 30. 12. $0,0428–0,0552.
+- Fear & Greed je 19, extrémní strach (před týdnem 13, průměr 30 dní 10; alternative.me).
+- Predikční trh na cenu DOGE jsem neověřil. Robinhood má trh na denní cenu, kurz jsem ale neviděl.
 
-> Podklady: **datový list je z ranního běhu GitHub Actions (30. 12. 2026, 13:12 UTC)**, živý v sandboxu stáhnout nešel.
-> - Cena v podkladu je poslední denní close z 29. 12. ($0,046232). Hodinový close v datovém listu byl $0,04686, tedy o 1,4 % výš.
-> - V datovém listu chybí kalendář ForexFactory (HTTPError).
+> Podklady: **datový list je z ranního běhu GitHub Actions (31. 12. 2026, 13:30 UTC)**. Živý v sandboxu stáhnout nešel, chybí ccxt.
+> - Cena v podkladu je denní close z 30. 12. ($0,047008). Hodinový close v datovém listu byl $0,04808, tedy o 2,3 % výš.
+> - V datovém listu chybí kalendář ForexFactory a CoinDesk RSS (HTTPError).
 
 ## Podle vrstev (30 dní)
-- 📈 **Indikátory:** ↑ 27 % · → 34 % · ↓ 39 % (nízká jistota).
-  - Na 4H a 1D je trend dolů (4H klesající swingy LH+LL, RSI 46,5).
-  - Cena je 37,9 % pod EMA200 1D. Týden je pod EMA21 (RSI 31,4) a měsíc pod SMA10.
-  - Pozice v 52týdenním rozpětí je jen 3,9 % (minimum $0,04182).
-  - Proti tomu: 1H RSI 56 a cena v horních 81 % 20barového rozpětí. Denní swingy jsou formálně rostoucí (HH+HL).
-  - 7denní delta je −11,4 % objemu, 24h delta −5,2 %. Delta je odhad ze svíček.
+- 📈 **Indikátory:** ↑ 28 % · → 34 % · ↓ 38 % (nízká jistota).
+  - Denní trend je dolů: cena je 36,6 % pod EMA200 1D, týden pod EMA21 (RSI 31,4), měsíc pod SMA10 a pozice v 52týdenním rozpětí jen 4,5 %.
+  - Krátkodobě je odraz: 1H RSI 62, cena v horních 89 % 20barového rozpětí, 24h delta +19,5 % objemu a objem 1,54× nad průměrem 7 dní. Delta je odhad ze svíček.
+  - Na 7 dní proto ↑ 27 / → 42 / ↓ 31.
   - Zdroj: `structure`, `scenarios.state`, `orderflow`.
-- 👥 **Tradeři a deriváty:** ↑ 27 % · → 33 % · ↓ 40 % (nízká).
-  - Long overhang (OKX L/S 3,04 a rostoucí OI při klesající ceně, CryptoTicker) je palivo pro další dolování longů pod $0,0467 a $0,0456.
-  - Funding je neutrální, takže přeplnění není extrémní. OI na Hyperliquid je 16,3 mil. USD, jen snímek bez historie.
-  - Opce na DOGE nejsou.
-- 💬 **Sentiment a o čem se mluví:** ↑ 29 % · → 33 % · ↓ 38 % (nízká).
-  - Fear & Greed je 10 (průměr 30 dní 9,7). 🌡️ nálada je 25, medvědí pásmo (mood_log 30. 12.).
-  - **Nové:** 21Shares 29. 12. oznámil, že zavře spotový **21shares Dogecoin ETF (TDOG)**, spolu s TSOL a TETH. Poslední obchodní den je 28. 1. 2027, likvidace 4. 2. 2027 ([SEC, Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/0002064314/000121390026133586/ea031672801ex99-1.htm)).
-  - Je to už třetí uzavřený DOGE fond: TXXD 4. 1. ([CryptoTicker](https://cryptoticker.io/en/21shares-dogecoin-leveraged-etf-closure-dogecoin-price/)) a Bitwise BWOW v září.
-  - Velikost TDOG jsem neověřil. Jde hlavně o signál slabé poptávky, přímý prodejní tlak bude spíš malý.
-  - Titulky v `events` jsou neutrální až negativní, např. „Second DOGE ETF Shuts Down – Crash Ahead?“ (Cryptonews.net, 29. 12.).
-  - DOGE dnes ve scout.json mezi neobvyklými zmínkami ani v trendingu není.
-  - 📡 Radar se týká BTC a je smíšený (od 27. 12. 31 bear / 27 bull záznamů). Žádný zdroj nemá výrazně nadprůměrnou úspěšnost (např. Analytici 171/349 = 49 %).
-  - Extrémní strach beru jako kontrariánský kontext, proto je posun od základu jen malý.
-- 🏦 **Makro a ekonomická politika:** ↑ 26 % · → 34 % · ↓ 40 % (střední).
-  - Sazby jsou 4,00–4,25 % a CME FedWatch dává asi 85 % na zvýšení 27. 1. 2027 (březen ~61 %) ([Longbridge/Reuters, 28. 12.](https://longbridge.com/en/news/309835854)).
-  - Zápis z FOMC vyjde dnes 30. 12. ve 20:00 SEČ.
-  - US10Y je 5,06 % a DXY 106,94, obojí nad MA50 (`macro`).
-  - Proti tomu VIX 15,5 a QQQ nad MA50. Korelace DOGE s QQQ za 30 dní je 0,51.
-- 🌍 **Geopolitika a události:** ↑ 27 % · → 33 % · ↓ 40 % (nízká).
-  - Titulky ≤ 72 h v `events`: „Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears“ (Bloomberg, 29. 12.) a „Cuba tensions, higher oil prices and Fed rate bets“ (StreetInsider, 29. 12.).
-  - Válka s Íránem dál zvedá ceny energií (EnergyNow, 29. 12.).
-  - Soud v USA zastavil akciové perpy CFTC (Decrypt, The Block, 29. 12.). Na DOGE to přímo nedopadá.
-  - 🧊 Křehkost K je +0,57, trh je křehký. Špatné zprávy se dotahují (+1,07), dobré se smažou (−0,80).
-- ⛓️ **On-chain:** ↑ 28 % · → 34 % · ↓ 38 % (nízká).
-  - Stablecoiny jsou na 278,7 mld. USD, za 7 dní +0,06 % a za 30 dní −0,61 % (DefiLlama). Stagnují.
-  - Data o tocích DOGE na burzy nemám.
-  - Coinbase do 28. 2. 2027 přesouvá úschovu DOGE na nové klíče. Velké přesuny tedy nejsou prodeje (scout.json).
-- 📜 **Historie (základ):** ↑ 29,2 % · → 33,7 % · ↓ 37,1 % (n = 3278). Na 7 dní: ↑ 25,9 % · → 41,9 % · ↓ 32,2 % (n = 3301).
-
-Na 7 dní mají vrstvy (makro se střední jistotou, ostatní s nízkou) jen posun 1–4 p. b. k poklesu: ↑ 24–25 % · → 40–42 % · ↓ 33–36 %.
-
-Vyřazené vrstvy: žádné, všechny mají verdikt 🧪 málo dat (24/30). Celek = 0,5 × historie + 0,5 × vážený průměr vrstev (makro 2, ostatní 1). Žádný výsledek nepřekračuje 0,65.
+- 👥 **Tradeři a deriváty:** ↑ 28 % · → 34 % · ↓ 38 % (nízká).
+  - Převaha longů na Binance (64 %) je palivo pro dolování likvidity pod $0,0467 a $0,0458 (`levels`).
+  - Funding je neutrální, takže přeplnění není extrémní.
+  - Order book má převahu bidů (imbalance +0,15 v 1 %, jedna burza). Opce na DOGE nejsou.
+- 💬 **Sentiment a o čem se mluví:** ↑ 29 % · → 34 % · ↓ 37 % (nízká).
+  - Fear & Greed je 19 a 🌡️ nálada 19, silně medvědí pásmo (mood_log 31. 12.).
+  - 21Shares zavírá DOGE ETF ([Decrypt, 30. 12.](https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs), scout.json). Je to signál slabé poptávky.
+  - Zmínky DOGE jsou 1,56× nad průměrem, ale ne „hot“ (scout.json).
+  - V `events` je titulek o ztrátě $4,9 mil. na mostu doge.gay (shattered.io). Je to vedlejší projekt.
+  - 📡 Radar se týká BTC a poslední záznamy jsou bull: ETF +$53 mil. (Cointelegraph).
+  - Extrémní strach beru jako kontrariánský kontext, proto zůstávám u základu.
+- 🏦 **Makro a ekonomická politika:** ↑ 27 % · → 34 % · ↓ 39 % (střední).
+  - Podle CME FedWatch je 82,7 % na zvýšení sazeb 27. 1. 2027 ([FinanceFeeds, 29. 12.](https://financefeeds.com/fed-rate-hike-odds-hold-at-87-despite-white-house/)).
+  - Zápis z FOMC ukázal, že členové počítají s dalším zvyšováním v roce 2027 (Economic Times, `events`).
+  - US10Y je 5,06 % a DXY 107,13, obojí nad MA50. QQQ je pod MA50, korelace DOGE s QQQ 0,5 (`macro`).
+- 🌍 **Geopolitika a události:** ↑ 28 % · → 33 % · ↓ 39 % (nízká).
+  - Napětí kolem Íránu a nová cla na měď (NBC, Investing.com, 31. 12., `events`).
+  - 🧊 Křehkost je +0,57, trh je křehký: špatné zprávy se dotahují (+1,07), dobré se smažou (−0,79).
+  - Kalendář vysokého dopadu v datovém listu chybí.
+- ⛓️ **On-chain:** ↑ 29 % · → 34 % · ↓ 37 % (nízká).
+  - Stablecoiny jsou na $278,6 mld., za 7 dní +0,15 %, za 30 dní −0,27 %, tedy bez přítoku (DefiLlama).
+  - On-chain data přímo pro DOGE v datovém listu nejsou.
+- 📜 **Historie (základ):** 7 d ↑ 25,9 / → 41,9 / ↓ 32,2. 30 d ↑ 29,2 / → 33,7 / ↓ 37,1 (n = 3279–3302).
 
 ## Scénáře 30 dní
-1. **Býčí odraz (28 %): $0,0518 – $0,0663**
-   - Spouštěč: denní close nad POC 7d $0,0502 a nad $0,0518 při úlevě BTC. Pomohl by mírný zápis FOMC (30. 12.) nebo měkčí NFP 8. 1. či CPI 13. 1.
-   - Zneplatní: denní close pod $0,0458 (low 29. 12.).
-2. **Pokračování v pásmu (34 %): $0,0412 – $0,0518**
-   - Spouštěč: sváteční likvidita a žádný nový šok.
-   - Zneplatní: denní close mimo pásmo.
-3. **Medvědí pokračování (30 %): $0,0355 – $0,0412**
-   - Spouštěč: průraz 52t minima $0,0418 a vyčištění longů. Dále jestřábí CPI 13. 1. před FOMC 27. 1. a odchod z TDOG před 28. 1.
-   - Zneplatní: návrat nad EMA20 1D $0,0489.
-4. **Šok (8 %): $0,028 – $0,0355**
-   - Spouštěč: eskalace USA–Kuba nebo Írán, případně výprodej BTC. DOGE by šel pod 10. percentil 4týdenního pásma ($0,0355).
-   - Zneplatní: uklidnění a stabilizace BTC.
+1. **Býčí průraz (29 %): $0,0527 – $0,0669**
+   - Spouštěč: zavření CME gapu $0,04831, pak denní close nad POC $0,0503 a nad $0,0527, a BTC nad $50 tis.
+   - Zneplatní: close pod $0,0467.
+2. **Pokračování v pásmu (34 %): $0,0420 – $0,0527**
+   - Spouštěč: žádný nový šok, trh čeká na FOMC 27. 1. 2027.
+   - Zneplatní: close mimo pásmo.
+3. **Medvědí (30 %): $0,0363 – $0,0420**
+   - Spouštěč: ztráta 52týdenního minima $0,04182, jestřábí data před FOMC, uzavírání ETF.
+   - Zneplatní: návrat nad $0,0467.
+4. **Šok (7 %): $0,0301 – $0,0363**
+   - Spouštěč: kaskáda likvidací longů, eskalace kolem Íránu nebo velký hack.
+   - Zneplatní: rychlý návrat nad $0,040.
 
-Pásma vycházejí z prahů podkladu a z percentilů `scenarios` (4 týdny: 10 % $0,03548, medián $0,04623, 90 % $0,06630).
+Pásma vycházejí z 10. a 90. percentilu `scenarios` (4 týdny $0,0363–0,0669, 13 týdnů od $0,0301) a z prahů podkladu.
 
 ## Klíčová data a události v horizontu
-- 30. 12. 2026, 20:00 SEČ: zápis z FOMC.
-- 4. 1. 2027: konec 21Shares TXXD (pákový).
-- 5. 1. JOLTS, 8. 1. NFP, 13. 1. CPI (Longbridge).
-- 26.–27. 1.: FOMC, zvýšení na 85 % podle FedWatch. 28. 1.: HDP Q4 a PCE.
-- 28. 1. 2027: poslední obchodní den spotového TDOG. Likvidace 4. 2. (SEC).
-- Do 28. 2. 2027: Coinbase přesouvá úschovu DOGE.
+- **CME gap $0,04831** (pátek $0,05015 → neděle $0,04831) je otevřený. Historicky se do 5 dní zavře v 75,5 % případů (n = 94, `sessions`).
+- Svátky 1. 1. přinášejí nízkou likviditu.
+- **FOMC 27. 1. 2027**, FedWatch 82,7 % na zvýšení.
+- **21Shares Dogecoin ETF (TDOG):** poslední obchodní den 28. 1. 2027 (SEC dokument citovaný v predikci z 30. 12.).
+- Data CPI a NFP v lednu jsem v tomto běhu neověřil, kalendář chyběl.
 
 ## Spolehlivost
-- Úspěšnost vrstev: všechny mají zatím málo dat (n = 24/30).
-  - Mírně lepší než základ: geopolitika (+0,017) a on-chain (+0,014).
-  - Zhruba na úrovni základu: sentiment a makro.
-  - Horší než základ: technika (−0,079) a tradeři (−0,047). Proto se jejich odchylky drží malé.
-- **FAKTA** jsou čísla z datového listu, podkladu a odkázaných URL (SEC, CryptoTicker, Longbridge). Ostatní titulky jsou jen titulky, obsah jsem neověřoval.
-- **ODHAD** jsou všechny pravděpodobnosti vrstev a scénářů.
+Všechny vrstvy mají po 32 vyhodnoceních verdikt ❌ „zatím nepřidává“:
+- skill proti základu od −0,082 (technika) do +0,015 (geopolitika),
+- vrstvy se tedy zatím nevyrovnají prostému historickému základu.
+
+Proto se celek rovná `base_rates` a žádný výsledek nepřekračuje 0,65.
+
+FAKTA mají u sebe zdroj: sekci datového listu, log nebo URL. Odchylky vrstev od základu (±1–2 p. b.) a pravděpodobnosti scénářů jsou ODHAD.
 
 Nejde o finanční poradenství.
