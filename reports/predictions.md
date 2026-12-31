@@ -6,31 +6,31 @@ Brierovo skóre (0 = dokonalé, nižší = lepší) proti **historickému zákla
 
 | horizont | n | Brier AI | Brier základ | skill | trefa nejpravděp. | scénáře trefeny | verdikt |
 |---|---|---|---|---|---|---|---|
-| 7d | 24 | 0.6091 | 0.6064 | -0.005 | 62 % | 0 % | 🧪 málo dat (24/30) |
+| 7d | 32 | 0.6073 | 0.6036 | -0.006 | 69 % | 0 % | ❌ zatím nepřidává |
 
 ## Vrstvy
 
 | vrstva | n | Brier | skill vs. základ | verdikt |
 |---|---|---|---|---|
-| Technika a indikátory | 24 | 0.6542 | -0.079 | 🧪 málo dat (24/30) |
-| Tradeři a deriváty | 24 | 0.6346 | -0.047 | 🧪 málo dat (24/30) |
-| Sentiment a vyprávění | 24 | 0.6077 | -0.002 | 🧪 málo dat (24/30) |
-| Makro a ekonomická politika | 24 | 0.6068 | -0.001 | 🧪 málo dat (24/30) |
-| Geopolitika a události | 24 | 0.5963 | 0.017 | 🧪 málo dat (24/30) |
-| On-chain a toky | 24 | 0.5982 | 0.014 | 🧪 málo dat (24/30) |
-| Historie (základ) | 24 | 0.6064 | 0.0 | 🧪 málo dat (24/30) |
+| Technika a indikátory | 32 | 0.6532 | -0.082 | ❌ zatím nepřidává |
+| Tradeři a deriváty | 32 | 0.6265 | -0.038 | ❌ zatím nepřidává |
+| Sentiment a vyprávění | 32 | 0.609 | -0.009 | ❌ zatím nepřidává |
+| Makro a ekonomická politika | 32 | 0.6049 | -0.002 | ❌ zatím nepřidává |
+| Geopolitika a události | 32 | 0.5942 | 0.015 | ❌ zatím nepřidává |
+| On-chain a toky | 32 | 0.5974 | 0.01 | ❌ zatím nepřidává |
+| Historie (základ) | 32 | 0.6036 | 0.0 | ❌ zatím nepřidává |
 
 ## Posledních 10 vyhodnocených
 
 | mince | horizont | výsledek | změna | AI (↑/→/↓) |
 |---|---|---|---|---|
-| AVAX | 7d | down | -7.14 % | 29 %/37 %/34 % |
-| DOGE | 7d | side | -4.29 % | 32 %/37 %/31 % |
-| BTC | 7d | up | 6.78 % | 32 %/38 %/30 % |
-| ETH | 7d | side | 3.4 % | 30 %/38 %/32 % |
-| SOL | 7d | side | 2.19 % | 32 %/35 %/32 % |
-| XRP | 7d | side | -0.57 % | 26 %/42 %/33 % |
-| DOGE | 7d | side | -3.14 % | 26 %/40 %/34 % |
-| AVAX | 7d | down | -4.11 % | 28 %/37 %/35 % |
 | LINK | 7d | side | -3.71 % | 34 %/35 %/31 % |
 | ADA | 7d | side | -2.81 % | 28 %/37 %/35 % |
+| ETH | 7d | side | 3.21 % | 32 %/38 %/29 % |
+| SOL | 7d | side | -0.07 % | 34 %/35 %/31 % |
+| BTC | 7d | side | 4.07 % | 35 %/39 %/26 % |
+| XRP | 7d | side | -2.89 % | 26 %/42 %/32 % |
+| DOGE | 7d | down | -8.07 % | 28 %/41 %/31 % |
+| ADA | 7d | side | -2.81 % | 29 %/37 %/34 % |
+| AVAX | 7d | side | -3.36 % | 28 %/37 %/34 % |
+| LINK | 7d | side | -3.3 % | 33 %/35 %/31 % |
