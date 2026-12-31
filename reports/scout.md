@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-31T06:54:50+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-31T10:24:59+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -10,7 +10,7 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 11 | 9 | 22,2 % | -3,12 % | 0 | – % | – |
 | 🔥 CoinGecko trending | 67 | 49 | 24,5 % | -13,29 % | 4 | 25,0 % | -49,38 % |
-| 🤖 kandidáti AI lovce | 50 | 39 | 61,5 % | -2,58 % | 6 | 33,3 % | +5,57 % |
+| 🤖 kandidáti AI lovce | 51 | 39 | 61,5 % | -2,58 % | 6 | 33,3 % | +5,57 % |
 | 🐒 náhodná kontrola | 29 | 22 | 40,9 % | -4,50 % | 1 | 100,0 % | +27,38 % |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
@@ -19,31 +19,31 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| TAO (Bittensor) | 3 | 0,1 | 6,0 | 3 | hack | -7,2 % |
-| BTC (Bitcoin) | 31 | 43,4 | 0,7 | 17 | etf, hack, upgrade | +4,9 % |
-| ETH (Ethereum) | 10 | 8,6 | 1,2 | 6 | etf, hack | +4,6 % |
-| MAGMA (Magma Finance) | 4 | 2,3 | 1,8 | 2 | unlock, listing | +8,3 % |
-| STRK (Starknet) | 2 | 0,6 | 3,5 | 2 | – | +29,6 % |
-| HYPE (Hyperliquid) | 2 | 1,0 | 2,0 | 2 | – | +6,5 % |
-| SOL (Solana) | 4 | 4,3 | 0,9 | 3 | etf, hack | +1,8 % |
-| ZEC (Zcash) | 4 | 4,3 | 0,9 | 3 | etf | +10,9 % |
-| DOGE (Dogecoin) | 2 | 1,3 | 1,6 | 2 | etf | +3,5 % |
-| PEPE (Pepe) | 1 | 0,0 | 2,0 | 1 | – | +3,1 % |
-| HTX (HTX DAO) | 1 | 0,1 | 2,0 | 1 | – | +0,3 % |
-| SUI (Sui) | 1 | 0,4 | 2,0 | 1 | – | +2,9 % |
-| VSN (Vision) | 1 | 0,0 | 2,0 | 1 | – | -0,4 % |
-| ADA (Cardano) | 1 | 0,6 | 1,8 | 1 | – | +4,5 % |
-| PIEVERSE (Pieverse) | 1 | 0,6 | 1,8 | 1 | – | -8,4 % |
+| TAO (Bittensor) | 3 | 0,1 | 6,0 | 3 | hack | – |
+| BTC (Bitcoin) | 26 | 42,3 | 0,6 | 12 | hack, etf, upgrade | – |
+| ETH (Ethereum) | 9 | 8,7 | 1,0 | 6 | etf, hack | – |
+| SOL (Solana) | 4 | 4,0 | 1,0 | 3 | etf, hack | – |
+| ZEC (Zcash) | 4 | 4,0 | 1,0 | 3 | etf | – |
+| DOGE (Dogecoin) | 2 | 1,3 | 1,6 | 2 | etf | – |
+| PEPE (Pepe) | 1 | 0,0 | 2,0 | 1 | – | – |
+| SUI (Sui) | 1 | 0,4 | 2,0 | 1 | – | – |
+| VSN (Vision) | 1 | 0,0 | 2,0 | 1 | – | – |
+| ADA (Cardano) | 1 | 0,6 | 1,8 | 1 | – | – |
+| PIEVERSE (Pieverse) | 1 | 0,6 | 1,8 | 1 | – | – |
+| XRP (XRP) | 3 | 6,1 | 0,5 | 3 | partnership | – |
+| STRK (Starknet) | 1 | 0,7 | 1,4 | 1 | – | – |
+| HYPE (Hyperliquid) | 1 | 1,1 | 0,9 | 1 | – | – |
+| VVV (Venice Token) | 1 | 2,4 | 0,4 | 1 | – | – |
 
-## Průzkum AI lovce (2026-12-30)
+## Průzkum AI lovce (2026-12-31)
 
 - **risk** BTC : 28. 12. Mt. Gox přesunul ≈ 34 358 BTC (≈ 1,66 mld. $) po šesti měsících klidu na nové adresy (ne burzy); v peněženkách zbývá ≈ 29 BTC – [The Cryptonomist – Mt. Gox transfer moves $1.66B; repayments unconfirmed (28. 12.)](https://en.cryptonomist.ch/2026/12/28/mt-gox-transfer/)
 - **risk** Coinbase – vánoční exploit : Coinbase 25. 12.: chyba ve zpracování vkladů, útočník vybral ≈ 81 M$ USDC a ≈ 5 M$ cbBTC (odhad ≈ 85–86 M$) z firemních prostředků – [CryptoSlate – Coinbase suffers $85 million Christmas Day exploit](https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/)
-- **buzz** BTC : BTC ≈ 48,6 tis. $ (30. 12.): od 9. 12. žádné denní uzavření nad 50 tis. $; 28. 12. low 47 722 $ po úderech USA na Kubu a přesunu BTC z Mt. Gox; Fear & Greed 13 – [TradingNews – BTC slips to $48,537 (28. 12.)](https://www.tradingnews.com/news/bitcoin-price-forecast-btc-usd-slips-to-48537-55000-usd-target-needs-close-above-50681)
-- **buzz** STRK : STRK trending #4, +16 % za 24 h (30. 12.); nezávazné hlasování o Bitcoin merged mining pro vlastní L1 skončilo 29. 12. – snapshot 27. 12.: 90,96 % pro – [PrimeXBT – Starknet L1 vote shows nearly 91% support (27. 12.)](https://primexbt.com/news/starknet-l1-vote-shows-nearly-91-support-for-paying-bitcoin-miners-in-strk/)
+- **buzz** BTC : BTC 31. 12. zpět nad 51 tis. $ (high ≈ 51,6 tis. $, +5 až +7 % za 24 h): likvidace shortů ≈ 343–350 M$ (≈ 83 % ze ≈ 413–425 M$); Matt Corallo 30. 12. upravil postkvantový návrh Waystone – [crypto.news – Why is Bitcoin price rallying, December 31?](https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/)
+- **buzz** STRK : STRK trending #3, +28 až +30 % za 24 h (31. 12.); nezávazné hlasování o PoW s Bitcoin merged mining pro vlastní L1 schváleno 29. 12. – 94,1 % pro – [Crypto Economy – Starknet community backs Bitcoin merged mining with 94% vote (29. 12.)](https://crypto-economy.com/starknet-community-backs-bitcoin-merged-mining-with-94-vote/)
 - **listing** ICNT : Upbit 29. 12. listoval ICNT na trhu KRW (14:30 KST); Bithumb přidal DIA na KRW – [Coinsprobe – Upbit lists ICNT, MAGMA, FRAX; Bithumb adds DIA (29. 12.)](https://coinsprobe.com/korean-exchanges-add-new-tokens-upbit-lists-icnt-magma-frax-bithumb-adds-dia/)
-- **buzz** TAO : TAO CoinGecko trending #1 (30. 12., −6,5 % za 24 h); od upgradu V508 (16. 12.) se pálí ≈ 1 000 TAO denně – [KuCoin – TAO recovers monthly losses after 1,000 TAO daily burn begins (26. 12.)](https://www.kucoin.com/news/flash/bittensor-s-tao-recovers-monthly-losses-after-1-000-tao-daily-burn-begins)
-- **buzz** ZEC : ZEC trending #3, +13 % za 24 h na ≈ 933 $ (30. 12.); v roce 2026 +39 % proti BTC −46 % – [24/7 Wall St. – Zcash up 39% in 2026 while Bitcoin down 46% (24. 12.)](https://247wallst.com/investing/cryptocurrency/2026/12/24/zcash-is-up-39-in-2026-while-bitcoin-is-down-46-why-has-zec-outperformed-btc-in-2026/)
+- **risk** TAO : Bittensor 30. 12.: útočník přes chybu v RISC Zero 3.1.0 připojil nové klíče k cizím účtům a vybral ≈ 195–230 tis. TAO (≈ 32–36 M$); řetězec zastaven od 06:22 UTC – [Cryptonews – Bittensor halts chain after 230,000 TAO exploit (30. 12.)](https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/)
+- **buzz** ZEC : ZEC CoinGecko trending #1, +11 až +13 % za 24 h na ≈ 1 040–1 050 $ (31. 12.), +46 % za 7 dní; v roce 2026 +28 % (k 23. 12.) proti BTC ≈ −50 % – [Brave New Coin – Crypto winners 2026: HYPE +146 %, NEAR a ZEC proti poklesu (26. 12.)](https://bravenewcoin.com/insights/crypto-winners-2026-hype-surges-146-near-and-zec-defy-market-downturn)
 - **unlock** WPAY 2027-01-08: Velký unlock ≈ 169,9 mil. WPAY (≈ 172–174 M$) 8. 1. 2027 – nadace 35 %, insideři 33 %, komunita 32 % – [Tokenomics.com – Wirex Pay (WPAY) unlocks](https://app.tokenomics.com/tokenomics/wirex-pay/unlocks)
 - **unlock** FF 2027-01-01: Unlock 203,06 mil. FF (2,03 % celkové supply, ≈ 6,6 M$, 5,4 % tržní hodnoty) – CryptoRank uvádí 1. 1. 2027, jiné kalendáře 29. 12. – [EconoTimes – Top 6 token unlocks 28. 12. – 3. 1. (CryptoRank)](https://econotimes.com/Top-6-Token-Unlocks-of-the-Week-December-28-2026-to-January-3-2027-1790239)
 - **unlock** Q 2027-01-02: Velký unlock 242,43 mil. Q (2,42 % celkové supply, ≈ 5,8 M$, 4,7 % tržní hodnoty) 2. 1. 2027 – [EconoTimes – Top 6 token unlocks 28. 12. – 3. 1. (CryptoRank)](https://econotimes.com/Top-6-Token-Unlocks-of-the-Week-December-28-2026-to-January-3-2027-1790239)

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:25:31Z",
+ "updated": "2026-12-31T10:24:27Z",
  "items": [
   {
    "kind": "risk",
@@ -62,26 +62,26 @@
   {
    "kind": "buzz",
    "coin": "BTC",
-   "name": "Bitcoin – potřetí neudržel 50 tis. $",
+   "name": "Bitcoin – short squeeze nad 51 tis. $",
    "date": null,
-   "title": "BTC ≈ 48,6 tis. $ (30. 12.): od 9. 12. žádné denní uzavření nad 50 tis. $; 28. 12. low 47 722 $ po úderech USA na Kubu a přesunu BTC z Mt. Gox; Fear & Greed 13",
-   "detail": "Spotová BTC ETF: prosinec ≈ −1,70 mld. $, rok 2026 ≈ −7,45 mld. $ (24. 12. +281,7 M$). Strategy 21.–27. 12. nenakupovala (drží 855 tis. BTC). Obtížnost těžby −5,94 % na 126,67 T. Funding ≈ −0,002 až +0,002 % (neutrál 0,01 %).",
+   "title": "BTC 31. 12. zpět nad 51 tis. $ (high ≈ 51,6 tis. $, +5 až +7 % za 24 h): likvidace shortů ≈ 343–350 M$ (≈ 83 % ze ≈ 413–425 M$); Matt Corallo 30. 12. upravil postkvantový návrh Waystone",
+   "detail": "Waystone nově dovolí výstupy se standardními podpisy secp256k1 vedle silnějších schémat (blíž konkurenčnímu Hashstone), tři BIPy, bez data aktivace; návrhy postkvantových podpisů cíleny na konec ledna 2027. Spotová BTC ETF 30. 12. +53,2 M$ (FBTC +56,7 M$, IBIT −8,7 M$), 29. 12. −12,6 M$ (Farside). Brzda: jestřábí zápis Fedu (sazby 4–4,25 % po zvýšení 9. 12.). Do 30. 12. od 9. 12. žádné denní uzavření nad 50 tis. $.",
    "size_pct": null,
    "size_usd": null,
    "impact": "unclear",
-   "priced_in": "Extrémní strach (F&G 13) a funding pod neutrálem – longy bez páky; 7 d +3 % (scout.json).",
+   "priced_in": "Růst tažený likvidací shortů (CoinGlass), ne spotem – ETF přítoky jen ≈ 53 M$; realizovaná cena ≈ 51,6 tis. $ (CryptoQuant 8. 12.) = typický držitel kolem nuly. scout.json 31. 12.: BTC 51 020 $, +4,9 % 24 h, +8,9 % 7 d.",
    "sources": [
     {
-     "title": "TradingNews – BTC slips to $48,537 (28. 12.)",
-     "url": "https://www.tradingnews.com/news/bitcoin-price-forecast-btc-usd-slips-to-48537-55000-usd-target-needs-close-above-50681"
+     "title": "crypto.news – Why is Bitcoin price rallying, December 31?",
+     "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/"
     },
     {
-     "title": "Gate – Crypto Daily Market Report 29. 12. 2026",
-     "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-29-2026-26551741"
+     "title": "FinScans – Bitcoin rallies past $51,000 as $350M in shorts liquidated (31. 12.)",
+     "url": "https://finscans.com/news/2026/12/31/bitcoin-rallies-past-51000-as-350-million-in-shorts"
     },
     {
-     "title": "KuCoin – Crypto Daily Market Report 29. 12. 2026",
-     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026"
+     "title": "The Block – Fed raises rates to 4–4,25 % (9. 12.)",
+     "url": "https://www.theblock.co/post/452807/bitcoin-ether-walk-back-gains-fed-raises-rates"
     }
    ],
    "confidence": "ověřeno"
@@ -91,23 +91,23 @@
    "coin": "STRK",
    "name": "Starknet",
    "date": null,
-   "title": "STRK trending #4, +16 % za 24 h (30. 12.); nezávazné hlasování o Bitcoin merged mining pro vlastní L1 skončilo 29. 12. – snapshot 27. 12.: 90,96 % pro",
-   "detail": "Pro ≈ 560 mil. STRK, proti 34,5 mil. (5,6 %); dvě největší peněženky mají 37 % hlasovací síly a obě hlasovaly pro. Konečný výsledek jsem neověřil. Mainnet L1 cílí na Q1 2027; 15. 1. unlock 127 mil. STRK.",
+   "title": "STRK trending #3, +28 až +30 % za 24 h (31. 12.); nezávazné hlasování o PoW s Bitcoin merged mining pro vlastní L1 schváleno 29. 12. – 94,1 % pro",
+   "detail": "Konečný výsledek: 94,1 % pro, 150 hlasujících, ≈ 1,03 mld. STRK (≈ 71 % ze stakovaných tokenů). Kód běží v simulovaných testech, mainnet StarkWare cílí na Q1 2027; otevřené otázky: minimální těžební výkon a inflace z vyplácení STRK těžařům. 15. 1. unlock 127 mil. STRK.",
    "size_pct": null,
    "size_usd": null,
    "impact": "unclear",
-   "priced_in": "Futures objem ≈ 9,6× spot, OI ≈ 190 M$ (27. 12.) – růst tažený deriváty; za týden +27 %.",
+   "priced_in": "STRK 29. 12. 0,060 $ → 31. 12. ≈ 0,082 $ (scout.json), +54 % za 7 dní; dřív futures objem ≈ 9,6× spot – růst tažený deriváty. Hlasování už je za námi („sell the news“ zatím nenastal).",
    "sources": [
     {
-     "title": "PrimeXBT – Starknet L1 vote shows nearly 91% support (27. 12.)",
-     "url": "https://primexbt.com/news/starknet-l1-vote-shows-nearly-91-support-for-paying-bitcoin-miners-in-strk/"
+     "title": "Crypto Economy – Starknet community backs Bitcoin merged mining with 94% vote (29. 12.)",
+     "url": "https://crypto-economy.com/starknet-community-backs-bitcoin-merged-mining-with-94-vote/"
     },
     {
-     "title": "crypto.news – Starknet L1 vote: Bitcoin miners paid in STRK",
-     "url": "https://crypto.news/starknet-l1-vote-bitcoin-miners-strk-rewards/"
+     "title": "RootData – Starknet community voted for PoW and Bitcoin merged mining, 94,08 %",
+     "url": "https://www.rootdata.com/news/882306"
     }
    ],
-   "confidence": "ověřeno (snapshot); konečný výsledek neověřen"
+   "confidence": "ověřeno"
   },
   {
    "kind": "listing",
@@ -133,43 +133,51 @@
    "confidence": "ověřeno (jeden článek otevřen, druhý ve výsledcích)"
   },
   {
-   "kind": "buzz",
+   "kind": "risk",
    "coin": "TAO",
-   "name": "Bittensor",
+   "name": "Bittensor – exploit při postkvantové migraci klíčů",
    "date": null,
-   "title": "TAO CoinGecko trending #1 (30. 12., −6,5 % za 24 h); od upgradu V508 (16. 12.) se pálí ≈ 1 000 TAO denně",
-   "detail": "Pálení financuje daň 18 % ročně z likvidity podsítí (≈ 1,86 mil. TAO v poolech); spálené TAO nelze znovu vytvořit. Do 26. 12. TAO smazal skoro celou měsíční ztrátu.",
+   "title": "Bittensor 30. 12.: útočník přes chybu v RISC Zero 3.1.0 připojil nové klíče k cizím účtům a vybral ≈ 195–230 tis. TAO (≈ 32–36 M$); řetězec zastaven od 06:22 UTC",
+   "detail": "Chyba v ověřování důkazů vlastnictví při migraci na postkvantové klíče (RISC Zero opravu vydal 15. 12., release Bittensor 29. 12. měl starou verzi). ≈ 91 tis. TAO získáno zpět, ≈ 159 tis. odešlo přes mosty a prodáno jako WTAO na Ethereu (až za 24 $). Upbit a Bithumb pozastavily vklady/výběry TAO, Coinbase obchodování a staking. Const slíbil náhradu postiženým v TAO „v příštích týdnech“; migrace přes důkazy vypnuta. Obnovení řetězce plánováno na 30. 12. 17:30 UTC – zda proběhlo, jsem neověřil.",
    "size_pct": null,
    "size_usd": null,
-   "impact": "unclear",
-   "priced_in": "Po návratu k měsíčnímu maximu dnes pokles; funding nevím.",
+   "impact": "bear",
+   "priced_in": "TAO z ≈ 175–180 $ na ≈ 157 $ (−10 až −13 % za 24 h); scout.json 31. 12.: 155 $, −7 % 24 h, zmínky 6× nad průměrem (téma hack).",
    "sources": [
     {
-     "title": "KuCoin – TAO recovers monthly losses after 1,000 TAO daily burn begins (26. 12.)",
-     "url": "https://www.kucoin.com/news/flash/bittensor-s-tao-recovers-monthly-losses-after-1-000-tao-daily-burn-begins"
+     "title": "Cryptonews – Bittensor halts chain after 230,000 TAO exploit (30. 12.)",
+     "url": "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/"
+    },
+    {
+     "title": "CoinAlertNews – Bittensor hack drains $32M in TAO as Upbit and Bithumb halt deposits (30. 12.)",
+     "url": "https://coinalertnews.com/news/2026/12/30/bittensor-32m-exploit-exchange-halts"
+    },
+    {
+     "title": "The Crypto Times – TAO falls 12,9 % after $12M TAO exploit (30. 12.)",
+     "url": "https://www.cryptotimes.io/2026/12/30/tao-price-falls-12-9-in-24hrs-following-12m-tao-exploit/"
     }
    ],
-   "confidence": "jeden zdroj"
+   "confidence": "ověřeno (dva články otevřeny; částky se liší)"
   },
   {
    "kind": "buzz",
    "coin": "ZEC",
    "name": "Zcash",
    "date": null,
-   "title": "ZEC trending #3, +13 % za 24 h na ≈ 933 $ (30. 12.); v roce 2026 +39 % proti BTC −46 %",
-   "detail": "Důvod dnešního růstu nevím (konkrétní zprávu jsem nenašel). Prosincové tahouny: postkvantový podpis Bonsai (3. 12.), NU8 16.–17. 12., spotové ETF Grayscale.",
+   "title": "ZEC CoinGecko trending #1, +11 až +13 % za 24 h na ≈ 1 040–1 050 $ (31. 12.), +46 % za 7 dní; v roce 2026 +28 % (k 23. 12.) proti BTC ≈ −50 %",
+   "detail": "Konkrétní zprávu k dnešnímu růstu jsem nenašel. Prosincové tahouny: postkvantový podpis Bonsai (3. 12.), NU8 16.–17. 12., spotové ETF Grayscale; Brave New Coin uvádí odolný zájem o soukromí.",
    "size_pct": null,
    "size_usd": null,
    "impact": "unclear",
-   "priced_in": "nevím",
+   "priced_in": "+46 % za týden (scout.json) – nevím, kolik je v derivátech.",
    "sources": [
     {
-     "title": "24/7 Wall St. – Zcash up 39% in 2026 while Bitcoin down 46% (24. 12.)",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/24/zcash-is-up-39-in-2026-while-bitcoin-is-down-46-why-has-zec-outperformed-btc-in-2026/"
+     "title": "Brave New Coin – Crypto winners 2026: HYPE +146 %, NEAR a ZEC proti poklesu (26. 12.)",
+     "url": "https://bravenewcoin.com/insights/crypto-winners-2026-hype-surges-146-near-and-zec-defy-market-downturn"
     },
     {
-     "title": "Crypto Briefing – Zcash surges over 30% to break above $900 (3. 12.)",
-     "url": "https://cryptobriefing.com/zcash-surges-30-percent-above-900"
+     "title": "Crypto Briefing – Zcash climbs toward $900 on quantum-resistant Bonsai upgrade (4. 12.)",
+     "url": "https://cryptobriefing.com/zcash-rallies-quantum-resistant-bonsai-upgrade/"
     }
    ],
    "confidence": "jeden zdroj (dnešní důvod neověřen)"
@@ -555,48 +563,6 @@
   },
   {
    "kind": "unlock",
-   "coin": "PROS",
-   "name": "Pharos",
-   "date": "2026-12-30",
-   "title": "Velký lineární unlock PROS 30. 12. (≈ 9,7 M$, 12,7 % tržní hodnoty)",
-   "detail": "KuCoin: 30. 12.; CryptoRank (EconoTimes): 28. 12., 9,85 mil. PROS (≈ 5,7 M$, 7,3 % tržní hodnoty) – datum se liší.",
-   "size_pct": 12.71,
-   "size_usd": 9650000,
-   "impact": "bear",
-   "priced_in": "nevím",
-   "sources": [
-    {
-     "title": "KuCoin – 38 altcoinů, 459 M$ unlocků 28. 12. – 3. 1. (27. 12.)",
-     "url": "https://www.kucoin.com/news/flash/38-altcoins-to-see-459m-in-token-unlocks-between-december-28-and-january-3"
-    },
-    {
-     "title": "EconoTimes – Top 6 token unlocks 28. 12. – 3. 1. (CryptoRank)",
-     "url": "https://econotimes.com/Top-6-Token-Unlocks-of-the-Week-December-28-2026-to-January-3-2027-1790239"
-    }
-   ],
-   "confidence": "zdroje se liší (datum)"
-  },
-  {
-   "kind": "unlock",
-   "coin": "CARDS",
-   "name": "Collector Crypt",
-   "date": "2026-12-30",
-   "title": "Velký unlock CARDS 30. 12. (≈ 8,4 % oběžné, ≈ 8,5 M$)",
-   "detail": "Podle denního přehledu KuCoin.",
-   "size_pct": 8.38,
-   "size_usd": 8500000,
-   "impact": "bear",
-   "priced_in": "nevím",
-   "sources": [
-    {
-     "title": "KuCoin – Crypto Daily Market Report 29. 12. 2026",
-     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026"
-    }
-   ],
-   "confidence": "jeden zdroj"
-  },
-  {
-   "kind": "unlock",
    "coin": "GPS",
    "name": "GoPlus Security",
    "date": "2027-01-01",
@@ -675,9 +641,9 @@
    "kind": "unlock",
    "coin": "LIT",
    "name": "Lighter",
-   "date": "2026-12-30",
-   "title": "LIT: tranše ≈ 13,5–13,9 mil. LIT (≈ 34–35 M$, 2,7 % tržní hodnoty) – CryptoRank 30. 12., MrNasDog 30. 1. 2027; týdenní lineární tranše od 1. 1.",
-   "detail": "Konec ročního zámku 27. 12. Datum se mezi kalendáři liší (CryptoRank přes EconoTimes: 30. 12., 13,52 mil., 1,35 % celkové supply; MrNasDog: 30. 1., 13,9 mil.); Tokenomist ji v týdenním přehledu 28. 12. – 3. 1. neuvádí.",
+   "date": "2027-01-30",
+   "title": "LIT: tranše ≈ 13,9 mil. LIT (≈ 34 M$, 2,7 % tržní hodnoty) 30. 1. 2027 podle MrNasDog; CryptoRank dříve uváděl 30. 12.; týdenní lineární tranše od 1. 1.",
+   "detail": "Konec ročního zámku 27. 12. Datum se mezi kalendáři liší (CryptoRank přes EconoTimes: 30. 12., 13,52 mil., 1,35 % celkové supply; MrNasDog: 30. 1., 13,9 mil.); Tokenomist ji v týdenním přehledu 28. 12. – 3. 1. neuvádí. Běh 31. 12.: termín 30. 12. prošel, Tokenomist ho v týdnu 28. 12. – 3. 1. neuvádí – ponechán jen termín 30. 1. (MrNasDog).",
    "size_pct": 2.68,
    "size_usd": 34000000,
    "impact": "bear",
@@ -696,7 +662,7 @@
      "url": "https://www.kucoin.com/news/flash/38-altcoins-to-see-459m-in-token-unlocks-between-december-28-and-january-3"
     }
    ],
-   "confidence": "zdroje se liší (datum)"
+   "confidence": "jeden zdroj (datum se liší)"
   },
   {
    "kind": "upgrade",
@@ -895,7 +861,7 @@
    "name": "LayerZero",
    "date": "2027-01-20",
    "title": "Měsíční unlock 23,3 mil. ZRO (3,55 %, ≈ 14,9 M$) pro rané podporovatele a tým",
-   "detail": "Stejná velikost jako tranše 20. 12. (23,28 mil.). Základ procent (oběh/uvolněno) zdroj neuvádí.",
+   "detail": "Stejná velikost jako tranše 20. 12. (23,28 mil.). Základ procent (oběh/uvolněno) zdroj neuvádí. Phemex (25. 12.) uvádí 20. 1. jen 12,7 mil. ZRO (1,9 % oběžné) pro investory – počet se mezi zdroji liší.",
    "size_pct": 3.55,
    "size_usd": 14900000,
    "impact": "bear",
@@ -910,7 +876,7 @@
      "url": "https://mrnasdog.com/token-unlocks"
     }
    ],
-   "confidence": "jeden tracker (MrNasDog, dvě stránky)"
+   "confidence": "zdroje se liší (počet)"
   },
   {
    "kind": "unlock",
@@ -1491,7 +1457,7 @@
    "name": "Hedera",
    "date": "2026-12-31",
    "title": "Velký unlock 3,83 mld. HBAR (≈ 179 M$, 8,9 % uvolněné supply) 31. 12. – ekosystém, open source a kupní smlouvy (Tokenomist)",
-   "detail": "Tokenomist: 31. 12. 3,83 mld. HBAR, 8,90 % released supply, ≈ 178,8 M$, příjemci Ecosystem and Open Source Development a Purchase Agreements. DefiLlama naopak k 23. 12. žádné nadcházející uvolnění neuvádí (čtvrtletní výkaz Hedera kombinuje skutečná a předpokládaná uvolnění). MrNasDog HBAR mezi lednovými/prosincovými unlocky ≥ 10 M$ nemá. Potvrzeno 29. 12.: Tokenomist (176,59 M$, největší cliff týdne) a KuCoin (176,78 M$, 8,64 % tržní hodnoty). Tokenomist: jde o čtvrtletní odhad k datu konce Q4 – tokeny se nemusí pohnout 31. 12.; „uvolněno“ = mimo kontrolu rady, ne prodáno; podobných 3,5 mld. v Q1 2025.",
+   "detail": "Tokenomist: 31. 12. 3,83 mld. HBAR, 8,90 % released supply, ≈ 178,8 M$, příjemci Ecosystem and Open Source Development a Purchase Agreements. DefiLlama naopak k 23. 12. žádné nadcházející uvolnění neuvádí (čtvrtletní výkaz Hedera kombinuje skutečná a předpokládaná uvolnění). MrNasDog HBAR mezi lednovými/prosincovými unlocky ≥ 10 M$ nemá. Potvrzeno 29. 12.: Tokenomist (176,59 M$, největší cliff týdne) a KuCoin (176,78 M$, 8,64 % tržní hodnoty). Tokenomist: jde o čtvrtletní odhad k datu konce Q4 – tokeny se nemusí pohnout 31. 12.; „uvolněno“ = mimo kontrolu rady, ne prodáno; podobných 3,5 mld. v Q1 2025. Tokenomist (týden 28. 12. – 3. 1.): většina se do 27. 12. nepohnula; HBAR + BTW ≈ 81 % hodnoty cliffů týdne (> 307 M$).",
    "size_pct": 8.9,
    "size_usd": 178820000,
    "impact": "unclear",
@@ -1549,7 +1515,7 @@
    "name": "Variational (VAR)",
    "date": "2027-01-20",
    "title": "Variational (VAR): TGE 20. 1. 2027 na síti Arc (Circle); genesis airdrop 320 mil. VAR (32 % supply) plně odemčený",
-   "detail": "Supply 1 mld.: 32 % airdrop, 18 % ekosystém, 20 % tým, 30 % investoři (zámek 12 měsíců, pak vesting do 36. měsíce). Pro tokeny v den TGE nutná registrace a podpis podmínek v aplikaci do 7. 1. 2027 00:00 UTC (≥ 1 bod); konečné body 14.–15. 1.; pozdní registrace do 26.–27. 2., tokeny 1. 3., nevyzvednuté se 4. 3. spálí. Spot na Omni a několika CEX (burzy nejmenovány). Series B 110 M$ při 1,5 mld. $. Pozor na falešné registrační stránky.",
+   "detail": "Supply 1 mld.: 32 % airdrop, 18 % ekosystém, 20 % tým, 30 % investoři (zámek 12 měsíců, pak vesting do 36. měsíce). Pro tokeny v den TGE nutná registrace a podpis podmínek v aplikaci do 7. 1. 2027 00:00 UTC (≥ 1 bod); konečné body 14.–15. 1.; pozdní registrace do 26.–27. 2., tokeny 1. 3., nevyzvednuté se 4. 3. spálí. Spot na Omni a několika CEX (burzy nejmenovány). Series B 110 M$ při 1,5 mld. $. Pozor na falešné registrační stránky. Tokenomist (týdenní přehled 28. 12.) potvrzuje termíny registrace 7. 1. 00:00 UTC a 27. 2. (tokeny 1. 3.).",
    "size_pct": null,
    "size_usd": null,
    "impact": "unclear",
@@ -1566,6 +1532,10 @@
     {
      "title": "crypto.news – Variational opens VAR airdrop registration",
      "url": "https://crypto.news/variational-var-token-airdrop-registration-deadline/"
+    },
+    {
+     "title": "Tokenomist – Weekly Unlock Digest 28. 12. 2026 – 3. 1. 2027",
+     "url": "https://tokenomist.ai/research/weekly-unlock-digest-dec-28-2026-jan-3-2027-177m-year-end-hbar-release-2"
     }
    ],
    "confidence": "ověřeno (dvě nezávislá média)"
@@ -1684,6 +1654,113 @@
     }
    ],
    "confidence": "ověřeno"
+  },
+  {
+   "kind": "unlock",
+   "coin": "HYPE",
+   "name": "Hyperliquid",
+   "date": "2027-01-06",
+   "title": "Velký měsíční unlock ≈ 9,5–9,92 mil. HYPE (2,18 % uvolněné supply, ≈ 635–669 M$) 6. 1. 2027 pro současné a budoucí core contributors",
+   "detail": "Tokenomist (přes UltraGamerZ) 9 916 667 HYPE ≈ 668,8 M$ (ceny 22. 12.), Blockworks 9,51 mil. ≈ 634,9 M$. Jde o plánovaný strop, ne potvrzenou distribuci: 6. 12. byla stejná tranše (9,92 mil., ≈ 650 M$, největší cliff prosince), ale Hyperliquid Labs předtím odstakoval jen 60 tis. HYPE. Podle USD největší unlock příštích 30 dní.",
+   "size_pct": 2.18,
+   "size_usd": 650000000,
+   "impact": "unclear",
+   "priced_in": "HYPE ≈ 70 $ (scout.json 31. 12., +6,5 % 24 h, +2 % 7 d), v roce 2026 +146 % (Brave New Coin) – prosincová tranše cenu nesrazila; o odstakování před 6. 1. jsem zprávu nenašel.",
+   "sources": [
+    {
+     "title": "KCEX – Hyperliquid HYPE unlock January 6, 2027: $669M supply event (24. 12.)",
+     "url": "https://blog.kcex.com/markets/hyperliquid-hype-unlock-january-6-2027-early-january-token-unlocks/"
+    },
+    {
+     "title": "Coinranking – Hyperliquid team unlock 6. 12.: 9,92 mil. HYPE (0,99 %)",
+     "url": "https://coinranking.com/news/hyperliquids-team-unlock-december-6-9-92-million-hype-0-99"
+    }
+   ],
+   "confidence": "dva trackery (Tokenomist, Blockworks) přes jeden článek"
+  },
+  {
+   "kind": "upgrade",
+   "coin": "ASTER",
+   "name": "Aster – hlasování o pálení",
+   "date": "2027-01-06",
+   "title": "Hlasování validátorů Aster končí 6. 1. 2027: 100 % poplatků na odkup a trvalé pálení ASTER, čtyřletý staking, odměny na trh −50 až −100 %",
+   "detail": "Návrh nadace z 23. 12., hlasují jen validátoři (14 dní, 23. 12. – 6. 1.). Při schválení platí od 30 dní po skončení (začátek února 2027).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "bull",
+   "priced_in": "ASTER ≈ 0,39 $, −0,8 % za 24 h, tržní hodnota ≈ 1,06 mld. $ (Coinranking 30. 12.) – reakci na návrh nevidím.",
+   "sources": [
+    {
+     "title": "Coinranking – Aster opens vote to burn every token bought with 100 % of fees (24. 12.)",
+     "url": "https://coinranking.com/news/aster-opens-vote-burn-every-token-bought-100-fees"
+    },
+    {
+     "title": "Tokenomist – Weekly Unlock Digest 28. 12. – 3. 1. (Upcoming Events)",
+     "url": "https://tokenomist.ai/research/weekly-unlock-digest-dec-28-2026-jan-3-2027-177m-year-end-hbar-release-2"
+    }
+   ],
+   "confidence": "ověřeno"
+  },
+  {
+   "kind": "buzz",
+   "coin": "NEAR",
+   "name": "NEAR Protocol",
+   "date": null,
+   "title": "NEAR CoinGecko trending #6, +13 % za 24 h na ≈ 2,63 $ (31. 12.); v roce 2026 +48 % (k 23. 12.) proti BTC ≈ −50 %",
+   "detail": "Dnešní důvod jsem nenašel. Dlouhodobě: AI (NEAR AI Cloud, Gateway, soukromá inference) a žádost Fidelity o spotové ETF FNEA (4. 12.).",
+   "size_pct": null,
+   "size_usd": null,
+   "impact": "unclear",
+   "priced_in": "nevím",
+   "sources": [
+    {
+     "title": "Brave New Coin – Crypto winners 2026: HYPE, NEAR a ZEC (26. 12.)",
+     "url": "https://bravenewcoin.com/insights/crypto-winners-2026-hype-surges-146-near-and-zec-defy-market-downturn"
+    }
+   ],
+   "confidence": "jeden zdroj (dnešní důvod neověřen)"
+  },
+  {
+   "kind": "unlock",
+   "coin": "ZETA",
+   "name": "ZetaChain",
+   "date": "2027-01-01",
+   "title": "Velký unlock 49,9 mil. ZETA (2,8 % oběžné, ≈ 1–2 M$) 1. 1. 2027 pro treasury a rezervu",
+   "detail": "Phemex/TrueHold; USD malé (1,08–2,22 M$ podle data ceny).",
+   "size_pct": 2.8,
+   "size_usd": 1100000,
+   "impact": "bear",
+   "priced_in": "nevím",
+   "sources": [
+    {
+     "title": "Phemex – January 2027 token unlock calendar (25. 12.)",
+     "url": "https://phemex.com/blogs/january-2027-crypto-token-unlock-calendar"
+    },
+    {
+     "title": "KCEX – early January token unlocks (TrueHold)",
+     "url": "https://blog.kcex.com/markets/hyperliquid-hype-unlock-january-6-2027-early-january-token-unlocks/"
+    }
+   ],
+   "confidence": "ověřeno (dva zdroje, stejná data TrueHold)"
+  },
+  {
+   "kind": "unlock",
+   "coin": "IO",
+   "name": "io.net",
+   "date": "2027-01-11",
+   "title": "Velký unlock 10,1 mil. IO (2,3 % oběžné, ≈ 0,7 M$) 11. 1. 2027 pro investory",
+   "detail": "USD malé.",
+   "size_pct": 2.3,
+   "size_usd": 703000,
+   "impact": "bear",
+   "priced_in": "nevím",
+   "sources": [
+    {
+     "title": "Phemex – January 2027 token unlock calendar (25. 12.)",
+     "url": "https://phemex.com/blogs/january-2027-crypto-token-unlock-calendar"
+    }
+   ],
+   "confidence": "jeden zdroj"
   }
  ],
  "watch": [
@@ -1708,17 +1785,6 @@
    "invalidate": "tranše neproběhne nebo BTW roste proti BTC do 9. 1. 2027",
    "until": "2027-01-09",
    "source": "https://tokenomist.ai/research/weekly-unlock-digest-nov-30-dec-6-2026-bitways-130m-release-follows-its-bithumb-rally-2"
-  },
-  {
-   "coin": "XDC",
-   "cg_id": "xdce-crowd-sale",
-   "kind": "unlock",
-   "thesis": "short-watch",
-   "why": "velký unlock 841 mil. XDC (4,22 % oběžné, ≈ 20 M$) 1. 1. 2027 pro zakladatele a tým (DefiLlama)",
-   "confirm": "XDC slabší než BTC v týdnu kolem 1. 1.",
-   "invalidate": "unlock odložen nebo XDC roste proti BTC do 8. 1. 2027",
-   "until": "2027-01-08",
-   "source": "https://defillama.com/unlocks/xdc-network"
   },
   {
    "coin": "LIT",
@@ -1774,6 +1840,17 @@
    "invalidate": "unlock odložen nebo WPAY roste proti BTC do 15. 1. 2027",
    "until": "2027-01-15",
    "source": "https://app.tokenomics.com/tokenomics/wirex-pay/unlocks"
+  },
+  {
+   "coin": "HYPE",
+   "cg_id": "hyperliquid",
+   "kind": "unlock",
+   "thesis": "short-watch",
+   "why": "měsíční cliff ≈ 9,5–9,9 mil. HYPE (≈ 635–669 M$, 2,18 % uvolněné) 6. 1. 2027 pro core contributors – největší unlock měsíce v USD (Tokenomist, Blockworks); prosincová stejná tranše cenu nesrazila, takže hypotéza je slabá",
+   "confirm": "HYPE slabší než BTC v týdnu kolem 6. 1.",
+   "invalidate": "tranše znovu nestakovaná/neprodaná nebo HYPE roste proti BTC do 13. 1. 2027",
+   "until": "2027-01-13",
+   "source": "https://blog.kcex.com/markets/hyperliquid-hype-unlock-january-6-2027-early-january-token-unlocks/"
   }
  ],
  "fully_unlocked": [
@@ -2573,7 +2650,35 @@
      "url": "https://coinstats.app/news/614b58edb2820af20a3d0390440d345f67f69c396e060ede0e642d2c7acfbc1c_Hyperliquid-Prices-OpenAI-at-16-Trillion-on-700000-of-Open-Interest/"
     }
    ]
+  },
+  {
+   "asset": "OpenAI",
+   "type": "ipo",
+   "venue": "Liquid – pre-IPO perpetual",
+   "url": "https://fourweekmba.com/ai-liquid-pre-ipo-list-openai-1-64-trillion-1-9x-852-billion-round/",
+   "quote": 1638.0,
+   "unit": "implikovaná tržní hodnota v mld. USD (jednotka kontraktu v článku neuvedena)",
+   "spec_checked": false,
+   "settlement": "nevím – specifikaci Liquid jsem neotevřel",
+   "reference": {
+    "kind": "last_round",
+    "value": 852.0,
+    "unit": "mld. USD post-money",
+    "date": "2026-03-31",
+    "source": "https://fourweekmba.com/ai-liquid-pre-ipo-list-openai-1-64-trillion-1-9x-852-billion-round/"
+   },
+   "premium_pct": null,
+   "status": "před listingem",
+   "event_date": null,
+   "outcome": null,
+   "risks": "Snímek 25. 12. 20:06 UTC. Článek počítá 1,92× kola 852 mld. $ (31. 3.), ale novější kolo ≈ 1,25 bil. $ (listopad, viz xyz:OPENAI) by dalo ≈ 1,31× – reference sporná, specifikace neověřena, nepočítám. Stejný seznam: Stripe 262,5 mld. (1,65× tender 159 mld.), Anduril 193,4 mld. (2,15× zaměstnanecký prodej ≈ 90 mld.).",
+   "sources": [
+    {
+     "title": "FourWeekMBA – Liquid pre-IPO list: OpenAI $1.64T, 1.9× $852B round (25. 12.)",
+     "url": "https://fourweekmba.com/ai-liquid-pre-ipo-list-openai-1-64-trillion-1-9x-852-billion-round/"
+    }
+   ]
   }
  ],
- "notes": "Běh 30. 12. Nové: Upbit listingy 29. 12. (MAGMA a FRAX na BTC/USDT, ICNT na KRW; Bithumb DIA), WPAY unlock 8. 1. (≈ 172 M$), TAO pálení, ZEC trending, Q unlock 2. 1., FF přeplánováno na 1. 1. (CryptoRank), pre-market VAR (Hyperliquid Paragon) a OpenAI xyz:OPENAI. Aktualizace: PIEVERSE – tranše týmu/investorů odloženy na 14. 2., 14. 1. jen ≈ 39 M$ (kandidát vyřazen ze seznamu, dřívější teze byla postavena na neplatném údaji); LIT tranše 30. 12. vs 30. 1.; PROS 28. vs 30. 12.; ONDO soud koncem ledna; HBAR jen čtvrtletní odhad; BTC (F&G 13, ETF prosinec −1,7 mld. $); vánoční hacky ≥ 13 projektů; MAGMA a FRAX důvod = Upbit. Watch: PIEVERSE → WPAY. Smazáno: STRK hlasování 29. 12. (nahrazeno), FF 29. 12. (nahrazeno 1. 1.); staré bez nové informace: Paribu, přesun 40 457 BTC, NOT Bithumb, Solana–Stage Five, Binance Monitoring Tag, EU sankce, CFTC/GENIUS, Butter (sloučeno do vánočních hacků). Neověřeno: konečný výsledek hlasování STRK; důvod dnešního růstu ZEC, GEN (+68 %) a BANANA (+100 %) – zprávu jsem nenašel; specifikace a čas kotace VAR na Paragonu a xyz:OPENAI; denní přehledy KuCoin/CoinCodex za 30. 12. ještě nevyšly; Glamsterdam 26. 1. stále předběžné (výsledek Hoodi testu jsem nenašel). Reddit a X přímo nečteny."
+ "notes": "Běh 31. 12. Nové: exploit Bittensor 30. 12. (≈ 195–230 tis. TAO, řetězec zastaven; nahrazuje buzz TAO), HYPE unlock 6. 1. (≈ 650 M$ – největší v okně), hlasování Aster o pálení do 6. 1., NEAR trending, malé unlocky ZETA (1. 1.) a IO (11. 1.), pre-IPO OpenAI na Liquid. Aktualizace: BTC short squeeze nad 51 tis. $ (Waystone, likvidace ≈ 350 M$), konečný výsledek STRK 94,1 %, ZEC, HBAR (Tokenomist: čtvrtletní odhad), VAR (registrace 7. 1.), ZRO (počet se liší), LIT jen 30. 1. Watch: XDC → HYPE. Smazáno (prošlé): PROS 30. 12., CARDS 30. 12., LIT 30. 12. (přesunuto na 30. 1.). Neověřeno: zda se řetězec Bittensor 30. 12. 17:30 UTC restartoval a Coinbase obnovil TAO; dnešní důvod růstu ZEC a NEAR; zda Hyperliquid Labs před 6. 1. odstakuje HYPE; Glamsterdam 26. 1. stále předběžné (Bankless 3. 12., výsledek Hoodi jsem nenašel); specifikace kontraktů Liquid a trade[XYZ]; přehledy KuCoin/CoinCodex za 30.–31. 12. jsem nenašel. Reddit a X přímo nečteny."
 }
