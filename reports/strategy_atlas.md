@@ -4,7 +4,7 @@ Otázka: je mezi běžnými pravidlovými strategiemi na kterémkoli timeframu n
 
 - **42 048 kombinací** (15 rodin, 248 variant × 7 timeframů × 3 filtry × 4 výstupy × long/short), 8 mincí.
 - 12h: 5952 kombinací, 1142 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
-- 15m: 5952 kombinací, 3792 s, data od BTC 01/2022, ETH 01/2022, SOL 01/2022, XRP 01/2022, ADA 01/2022, LINK 01/2022, AVAX 01/2022, DOGE 01/2022
+- 15m: 5952 kombinací, 3311 s, data od BTC 01/2022, ETH 01/2022, SOL 01/2022, XRP 01/2022, ADA 01/2022, LINK 01/2022, AVAX 01/2022, DOGE 01/2022
 - 1d: 5952 kombinací, 1119 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
 - 1h: 5952 kombinací, 880 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
 - 2h: 5952 kombinací, 1172 s, data od BTC 01/2019, ETH 01/2019, SOL 09/2020, XRP 01/2019, ADA 01/2019, LINK 01/2019, AVAX 09/2020, DOGE 07/2019
@@ -22,44 +22,44 @@ Otázka: je mezi běžnými pravidlovými strategiemi na kterémkoli timeframu n
 | Rodina | Směr | Kombinací | OOS > 0 | HOLDOUT > 0 | OOS nad náhodou | HOLDOUT nad náhodou | Obě nad p95 | Medián OOS R | Medián HOLDOUT R |
 |---|---|---|---|---|---|---|---|---|---|
 | Bollinger průraz | long | 336 | 81% | 74% | 94% | 90% | 50,6% | +0,25 | +0,13 |
-| Bollinger průraz | short | 336 | 32% | 80% | 49% | 79% | 8,3% | -0,06 | +0,14 |
-| Bollinger návrat | long | 336 | 21% | 24% | 18% | 34% | 0,0% | -0,11 | -0,09 |
-| Bollinger návrat | short | 336 | 33% | 62% | 44% | 36% | 3,0% | -0,05 | +0,05 |
-| svíčkové vzory | long | 168 | 50% | 35% | 62% | 52% | 1,8% | -0,00 | -0,04 |
-| svíčkové vzory | short | 168 | 23% | 75% | 60% | 53% | 0,6% | -0,06 | +0,10 |
-| Donchian průraz | long | 420 | 80% | 60% | 94% | 83% | 32,1% | +0,25 | +0,05 |
+| Bollinger průraz | short | 336 | 32% | 80% | 49% | 80% | 8,6% | -0,06 | +0,14 |
+| Bollinger návrat | long | 336 | 21% | 24% | 17% | 34% | 0,0% | -0,11 | -0,09 |
+| Bollinger návrat | short | 336 | 33% | 62% | 44% | 37% | 3,0% | -0,05 | +0,05 |
+| svíčkové vzory | long | 168 | 50% | 35% | 61% | 51% | 1,8% | -0,00 | -0,04 |
+| svíčkové vzory | short | 168 | 23% | 75% | 62% | 55% | 0,6% | -0,06 | +0,10 |
+| Donchian průraz | long | 420 | 80% | 60% | 95% | 83% | 31,9% | +0,25 | +0,05 |
 | Donchian průraz | short | 420 | 30% | 77% | 48% | 52% | 0,7% | -0,08 | +0,13 |
 | strach a chamtivost | long | 192 | 35% | 19% | 27% | 17% | 0,0% | -0,16 | -0,40 |
 | strach a chamtivost | short | 192 | 41% | 18% | 49% | 16% | 1,0% | +0,04 | -0,18 |
-| Keltner průraz | long | 252 | 80% | 68% | 95% | 89% | 51,2% | +0,19 | +0,10 |
-| Keltner průraz | short | 252 | 40% | 72% | 56% | 72% | 10,3% | -0,05 | +0,12 |
-| protnutí 2 průměrů | long | 16128 | 66% | 50% | 70% | 70% | 9,9% | +0,16 | +0,00 |
-| protnutí 2 průměrů | short | 16128 | 31% | 78% | 69% | 49% | 4,6% | -0,07 | +0,16 |
-| MACD | long | 504 | 63% | 45% | 74% | 60% | 12,3% | +0,10 | -0,01 |
-| MACD | short | 504 | 45% | 70% | 80% | 36% | 3,6% | -0,01 | +0,06 |
+| Keltner průraz | long | 252 | 80% | 68% | 96% | 91% | 51,6% | +0,19 | +0,10 |
+| Keltner průraz | short | 252 | 40% | 72% | 56% | 73% | 10,7% | -0,05 | +0,12 |
+| protnutí 2 průměrů | long | 16128 | 66% | 50% | 70% | 69% | 9,7% | +0,16 | +0,00 |
+| protnutí 2 průměrů | short | 16128 | 31% | 78% | 69% | 48% | 4,4% | -0,07 | +0,16 |
+| MACD | long | 504 | 63% | 45% | 75% | 60% | 12,3% | +0,10 | -0,01 |
+| MACD | short | 504 | 45% | 70% | 80% | 36% | 4,4% | -0,01 | +0,06 |
 | cena × průměr | long | 840 | 54% | 48% | 55% | 54% | 5,7% | +0,02 | -0,00 |
-| cena × průměr | short | 840 | 37% | 73% | 88% | 39% | 6,8% | -0,02 | +0,06 |
-| momentum ROC | long | 336 | 56% | 46% | 54% | 56% | 4,2% | +0,02 | -0,02 |
-| momentum ROC | short | 336 | 32% | 70% | 79% | 36% | 4,5% | -0,04 | +0,07 |
-| RSI momentum | long | 252 | 62% | 55% | 75% | 67% | 13,9% | +0,06 | +0,02 |
-| RSI momentum | short | 252 | 37% | 81% | 85% | 58% | 11,1% | -0,02 | +0,08 |
+| cena × průměr | short | 840 | 37% | 73% | 88% | 38% | 7,0% | -0,02 | +0,06 |
+| momentum ROC | long | 336 | 56% | 46% | 55% | 57% | 4,2% | +0,02 | -0,02 |
+| momentum ROC | short | 336 | 32% | 70% | 78% | 35% | 4,5% | -0,04 | +0,07 |
+| RSI momentum | long | 252 | 62% | 55% | 75% | 67% | 13,1% | +0,06 | +0,02 |
+| RSI momentum | short | 252 | 37% | 81% | 85% | 59% | 10,3% | -0,02 | +0,08 |
 | RSI návrat | long | 336 | 23% | 18% | 25% | 26% | 0,0% | -0,09 | -0,11 |
-| RSI návrat | short | 336 | 24% | 57% | 38% | 45% | 5,4% | -0,07 | +0,03 |
-| Stochastic | long | 168 | 22% | 13% | 20% | 17% | 0,0% | -0,11 | -0,10 |
-| Stochastic | short | 168 | 11% | 70% | 27% | 60% | 3,6% | -0,07 | +0,06 |
-| Supertrend | long | 252 | 67% | 47% | 84% | 58% | 5,6% | +0,14 | -0,01 |
-| Supertrend | short | 252 | 55% | 75% | 79% | 44% | 3,2% | +0,02 | +0,10 |
+| RSI návrat | short | 336 | 24% | 57% | 38% | 44% | 5,4% | -0,07 | +0,03 |
+| Stochastic | long | 168 | 22% | 13% | 17% | 17% | 0,0% | -0,11 | -0,10 |
+| Stochastic | short | 168 | 11% | 70% | 30% | 60% | 3,6% | -0,07 | +0,06 |
+| Supertrend | long | 252 | 67% | 47% | 84% | 57% | 5,6% | +0,14 | -0,01 |
+| Supertrend | short | 252 | 55% | 75% | 78% | 44% | 4,0% | +0,02 | +0,10 |
 | sweep & reclaim | long | 168 | 34% | 10% | 23% | 12% | 0,0% | -0,10 | -0,15 |
-| sweep & reclaim | short | 168 | 12% | 63% | 25% | 35% | 1,2% | -0,11 | +0,06 |
-| průraz s objemem | long | 336 | 80% | 66% | 97% | 84% | 37,8% | +0,36 | +0,14 |
-| průraz s objemem | short | 336 | 27% | 71% | 43% | 53% | 3,3% | -0,14 | +0,12 |
+| sweep & reclaim | short | 168 | 12% | 63% | 24% | 35% | 1,2% | -0,11 | +0,06 |
+| průraz s objemem | long | 336 | 80% | 66% | 97% | 83% | 36,6% | +0,36 | +0,14 |
+| průraz s objemem | short | 336 | 27% | 71% | 42% | 54% | 3,3% | -0,14 | +0,12 |
 
 ## 2. Podle timeframu (všechny rodiny dohromady)
 
 | TF | Směr | OOS > 0 | HOLDOUT > 0 | OOS nad náhodou | HOLDOUT nad náhodou | Medián OOS R | Medián obchodů/měs. |
 |---|---|---|---|---|---|---|---|
-| 15m | long | 22% | 22% | 81% | 66% | -0,08 | 143 |
-| 15m | short | 32% | 10% | 89% | 49% | -0,03 | 205 |
+| 15m | long | 22% | 21% | 80% | 66% | -0,08 | 143 |
+| 15m | short | 32% | 10% | 88% | 45% | -0,03 | 206 |
 | 1h | long | 61% | 55% | 76% | 57% | +0,05 | 40 |
 | 1h | short | 54% | 76% | 71% | 42% | +0,01 | 44 |
 | 2h | long | 69% | 57% | 72% | 61% | +0,10 | 20 |
@@ -79,8 +79,8 @@ Podíl všech kombinací s kladným Ø R v OOS a v HOLDOUT podle výše poplatk�
 
 | Poplatky na stranu | OOS > 0 long | OOS > 0 short | HOLDOUT > 0 long | HOLDOUT > 0 short | Projde pravidlem (ze všech) |
 |---|---|---|---|---|---|
-| 0 % (maker, optimisticky) | 76% | 47% | 63% | 93% | 1070 z 33870 |
-| 0,05 % (MEXC futures taker) | 64% | 31% | 49% | 76% | 244 z 33870 |
+| 0 % (maker, optimisticky) | 76% | 47% | 63% | 93% | 1030 z 33870 |
+| 0,05 % (MEXC futures taker) | 64% | 31% | 49% | 76% | 242 z 33870 |
 | 0,08 % (MEXC spot taker) | 60% | 23% | 43% | 69% | 145 z 33870 |
 | 0,15 % (dřívější testy) | 54% | 14% | 35% | 58% | 65 z 33870 |
 
@@ -191,7 +191,7 @@ Podíl všech kombinací s kladným Ø R v OOS a v HOLDOUT podle výše poplatk�
 
 ## 5. Všechny kombinace, které splní kritéria (bez pořadí v IS) – kandidáti, ne důkaz
 
-Splní je **244** z 33870 způsobilých kombinací. Čistou náhodou by to bylo řádově 25 (OOS i HOLDOUT nad p95 ≈ 0,25 %, k tomu t ≥ 2 a kladné IS). Kombinace v rámci rodiny jsou si podobné, takže skutečně nezávislých nálezů je méně.
+Splní je **242** z 33870 způsobilých kombinací. Čistou náhodou by to bylo řádově 25 (OOS i HOLDOUT nad p95 ≈ 0,25 %, k tomu t ≥ 2 a kladné IS). Kombinace v rámci rodiny jsou si podobné, takže skutečně nezávislých nálezů je méně.
 
 | Směr | Kombinace | IS Ø R | OOS n / Ø R / t | HOLDOUT n / Ø R | Max. propad R | Obch./měs. | Ø % na obchod (OOS) |
 |---|---|---|---|---|---|---|---|
