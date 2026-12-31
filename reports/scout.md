@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2026-12-31T10:24:59+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2026-12-31T16:32:28+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -9,8 +9,8 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 11 | 9 | 22,2 % | -3,12 % | 0 | – % | – |
-| 🔥 CoinGecko trending | 67 | 49 | 24,5 % | -13,29 % | 4 | 25,0 % | -49,38 % |
-| 🤖 kandidáti AI lovce | 51 | 39 | 61,5 % | -2,58 % | 6 | 33,3 % | +5,57 % |
+| 🔥 CoinGecko trending | 67 | 50 | 24,0 % | -13,03 % | 4 | 25,0 % | -49,38 % |
+| 🤖 kandidáti AI lovce | 51 | 40 | 62,5 % | -3,19 % | 6 | 33,3 % | +5,57 % |
 | 🐒 náhodná kontrola | 29 | 22 | 40,9 % | -4,50 % | 1 | 100,0 % | +27,38 % |
 
 Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako ověřené.
@@ -19,21 +19,21 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| TAO (Bittensor) | 3 | 0,1 | 6,0 | 3 | hack | – |
-| BTC (Bitcoin) | 26 | 42,3 | 0,6 | 12 | hack, etf, upgrade | – |
-| ETH (Ethereum) | 9 | 8,7 | 1,0 | 6 | etf, hack | – |
-| SOL (Solana) | 4 | 4,0 | 1,0 | 3 | etf, hack | – |
-| ZEC (Zcash) | 4 | 4,0 | 1,0 | 3 | etf | – |
-| DOGE (Dogecoin) | 2 | 1,3 | 1,6 | 2 | etf | – |
-| PEPE (Pepe) | 1 | 0,0 | 2,0 | 1 | – | – |
-| SUI (Sui) | 1 | 0,4 | 2,0 | 1 | – | – |
-| VSN (Vision) | 1 | 0,0 | 2,0 | 1 | – | – |
-| ADA (Cardano) | 1 | 0,6 | 1,8 | 1 | – | – |
-| PIEVERSE (Pieverse) | 1 | 0,6 | 1,8 | 1 | – | – |
-| XRP (XRP) | 3 | 6,1 | 0,5 | 3 | partnership | – |
-| STRK (Starknet) | 1 | 0,7 | 1,4 | 1 | – | – |
-| HYPE (Hyperliquid) | 1 | 1,1 | 0,9 | 1 | – | – |
-| VVV (Venice Token) | 1 | 2,4 | 0,4 | 1 | – | – |
+| TAO (Bittensor) | 3 | 0,4 | 6,0 | 3 | – | +0,4 % |
+| BTC (Bitcoin) | 30 | 41,6 | 0,7 | 18 | etf, upgrade, lawsuit | +0,8 % |
+| ETH (Ethereum) | 8 | 8,7 | 0,9 | 5 | etf, upgrade | +0,7 % |
+| STRK (Starknet) | 2 | 0,7 | 2,8 | 2 | – | +5,9 % |
+| ZEC (Zcash) | 4 | 3,7 | 1,1 | 4 | etf | +6,9 % |
+| DOGE (Dogecoin) | 2 | 1,4 | 1,4 | 2 | etf | -0,7 % |
+| SOL (Solana) | 3 | 4,1 | 0,7 | 2 | etf, hack | -0,9 % |
+| BGB (Bitget Token) | 1 | 0,3 | 2,0 | 1 | listing | +0,2 % |
+| PEPE (Pepe) | 1 | 0,0 | 2,0 | 1 | – | -2,8 % |
+| NIGHT (Midnight) | 1 | 0,1 | 2,0 | 1 | – | -4,5 % |
+| BCH (Bitcoin Cash) | 1 | 0,1 | 2,0 | 1 | – | -0,6 % |
+| SUI (Sui) | 1 | 0,4 | 2,0 | 1 | – | -2,3 % |
+| CRV (Curve DAO) | 1 | 0,1 | 2,0 | 1 | upgrade | -6,8 % |
+| VSN (Vision) | 1 | 0,0 | 2,0 | 1 | – | -0,8 % |
+| ADA (Cardano) | 1 | 0,6 | 1,8 | 1 | – | -0,1 % |
 
 ## Průzkum AI lovce (2026-12-31)
 
@@ -82,6 +82,9 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 ## Titulky o airdropech a unlockech (7 dní, měřeno)
 
+- unlock · nový projekt · [FIGHT: Scheduled unlock releases at least 181.94 million tokens - Jul 2027 - TradingView](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdEd3QW9iY05JZDZUNUhwcFVNZG8wVGFSZlR4aWJoVjI4c1hDVkRjUFVvOHk5V3ZVNFk4NHFid0REaXFPUFkwYlEyTGRocFRNUFRVeUZCMnVDc2JmQXF2bmJrVlBNOFFGdGQ3VHpnaldXOHZwZHdhZW5rQ2xQNDVJbjN1ek1vR2NCN1hGUWV3cmdUaVBIc2ZSdy1vcEhva1hVTDVYSy1kRmxXZEhkUmllWnNIMk9WSXZ3cmljTTY2TF9ydVBRMFFfZEl2NE5adDYz?oc=5) (TradingView)
+- unlock · nový projekt · [FIGHT: Token unlock frees at least 181.94 million tokens - Apr 2027 - TradingView](https://news.google.com/rss/articles/CBMixwFBVV95cUxPSWs4U3N5SzhUN1hJTmxvZ1E5cmpKb3NnZzM4TjNwOWlKSlhEX2kweC1uQUFPQ25XZnhqN09PNG1vUjlTcXlqc0lBU2lHU21GYnAyc1Zid0ZMVVhWenhRXzFEck9JbEdWNDZicmwwV2NJRjdsbEd1ZldPUWhELVVBekNQT1cxT3NELVE1eUE2YUU3LWhKTGI3blEtUXM1elhkRHg4TzdBbGw3bEpkUDNtNWp1WGF2R3NueVNqNWE4Zmk3dWJYRG5j?oc=5) (TradingView)
+- airdrop · nový projekt · [Teneo Scam Warning: Are Fake Airdrop Checkers Putting Users at Risk? - CoinGabbar](https://news.google.com/rss/articles/CBMikgFBVV95cUxOX2lvMFgwcDhoeGhpTHN1dXdhRkJDME9heXVTdy1GRnEzekRjdTlGTzJqUjBSMkVlSlpKVkxYVnk4LWtCSFlMYnNhc2UzVFN3Rm5WbDloalJvUkNyVEc0UEV6cW5VR1AxVmpMd08xYXUyOXlLWmJjcGlFamtVSzFSNWhBUE9lSHA3YWVGRlliOXBlQQ?oc=5) (CoinGabbar)
 - unlock · nový projekt · [Aria.AI: Token unlock releases 34.17 million ARIA - May 2027 - TradingView](https://news.google.com/rss/articles/CBMivgFBVV95cUxPMk1mZE5NdmEzTjYtTFVjM3hFZ2VaN1M3Z19LNV84OXAyTHFwdUJ1Y05LUkpPV21KbnhQc3B2T2lQTEdZc0d6SFdfZVlvaS1kbmhteEVPY1Yxd2JwdTVwSmwzc21zWGYwTC1LTjcxZWhqdkdocFE4UXZNcVdpbm0wVnc2WExMSEctdENoSTN4MzJkX0FjQmFYRlY1Z2pfbEZtbU9HSGFTa0tNWGpLYkFfWTZMWVRkcnlkM3dnOGp3?oc=5) (TradingView)
 - unlock · nový projekt · [RE: At least 16.71 million tokens unlock - 18 Jun 2027 - TradingView](https://news.google.com/rss/articles/CBMitgFBVV95cUxOM3ltU0tZcVRnWXcyVloyaU9HU1FsVTZxZEczbWhHenJrak1QS3E4eVB3cVhwZ3BoVGlHTjBMaWpVWnpXZGMzeTlnejQzVVdPenBTaE1KZm9uYVVvWm54dnZNcy1qWHBPVUJoeVI0dGZYYzdJLVl6eFJJMmRCaWdWRXhfYjRVYnFaeUNyNmlnTWlLakUwODJXUG52T0U2cE1IMnU5V2c3aGE0eGpRQVpVQktSdWVhdw?oc=5) (TradingView)
 - airdrop · nový projekt · [Remittix Launches Airdrop Pass: Everything Investors Need to Know About RTX Token Distribution - TechBullion](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdlBTRmpBbWxPalVJZzMzVW5nOEJPX0hBLUtmU3BvZVJ4MkRrVTFSeTlZUU1OTEZTUHFFWGxDZ0JlNXZaaU5neTVheGxGUHJaU2Jyc2ljY1ZxS0YtWmVFcUNFTEw0Nk1NNFh1aExyR2wyeWx2NUoxdkI0YzYyMUthdlJhUDNLZ2ZRQ0lvb3hZemRtZ1EtdU5mR3pySUlncTE2ekMtWHhDVURNNmliR014dzRma00xWm0wa1E?oc=5) (TechBullion)
@@ -91,13 +94,10 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 - airdrop · nový projekt · [Making Cryptocurrency More Accessible Through the New Remittix Airdrop Pass - FinanceFeeds](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZVVhcTBlaHdmUDN5cXowRnFsMWR1SkVlN2pleUNvVlhiQVBMU0hld1loUnV4SmtBYm11R2QtQzRDQW1wd05qZThjWHJscDRFRnplVUZPMDIwQXlDMmQzMTRYdVNKTTVFYy05Y2RGVFJfTHRpNWRFaXhCd0hCbE52Z09vWTE?oc=5) (FinanceFeeds)
 - airdrop · nový projekt · [Remittix Launches $29.99 Airdrop Pass Through Presale Dashboard Ahead of RTX Token Distribution - StreetInsider](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOT056MTY1b21UeElhNUtqQXJtMWlYc2I5Q2hza2hfbHhTV3NmTHFaVk9PRzB2dmNjZ1dGdmNuT21SZmZWY1dtT3g5YUlKbVF0aGZ6RlFrTFBFUjh4Z3JRX2g0Mm5ZWlRyRXVXdndJU25kVFFDeW5WSnJZeWI0QTBzbjlmZXBhMjY5UWEweDBJdkZsWnNfdHdKdUxzT2o3T19QbG9iVmt2M290dnM5bHd6U0ZhVENIa2kwU01uSmFmRkZvSHFCdGlKSnhfYU9zZUkxYkhUTDdNeXBnbmxNT0oySXBlcW93b1BhWFk4eQ?oc=5) (StreetInsider)
 - unlock · nový projekt · [Cryptocurrencies at risk in 2027: five coins facing deadlines and unlocks - CryptoTicker.io](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0YnNObGQ4Tm10OC1mQlZUZkpieTBybkZXal95UjlSVHhHZjVqRVF4Y01WV1dIUk9qVkpIZm5nVk9fTUZwYngwTmlDaFNzZFhuSVkzXzE2cXFWQzlSdEVwWi1uOGt5NG1I?oc=5) (CryptoTicker.io)
-- airdrop · nový projekt · [Remittix Launches Official Airdrop Pass as RTX Token Distribution Plans Advance - StreetInsider](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdWRXRHVsN1BnMFliNDlhTjd2MHNjUDE0Ti1WNU9qSXRRRFRvR2ZFNWFubXA2UE5DTmRhT1FMaWdtUC1rM1dNN0x1Q0NpMGR4V0ZxR3lHUlBaS1dfU0trUWthTkpPX1Z3YkgyajNqLVRLR1NhdHRkYzBCUUZ5MWRDQWcxcGFfVjdLMmgzNkIzbHpMQUg3cEpyZ1Zma2h5QkFWdS1VR2Rfc3JCUk1wNUY0bGFHeG9WclJBLUdEUzZhSzZ1VTg5WUtXRXB0NV8xRDdVMDNsaHRn?oc=5) (StreetInsider)
-- unlock · MAGMA · [MAGMA Token Unlock Jan 1: Can $3.7B FDV Absorb 23.89M? - MEXC](https://news.google.com/rss/articles/CBMifkFVX3lxTE5VLUxKd1U2NC1uUVFJbVhCTl9hSjk1N29FbkUwV2pLOFQtcllSdXR2cU9ucTZRX3lsbFdFbm9HNGxqTDJuUjNPTTgtNFlLU3JoTjFyLV9BTi1FOUVrYmo0dmR6djRFWHM1c1VxM3VhYWFqU1BtOTVRdnp4NllHZw?oc=5) (MEXC)
-- airdrop · OP · [Will Binance or Coinbase List Remittix? Optimism’s Airdrop - CoinGabbar](https://news.google.com/rss/articles/CBMijwFBVV95cUxQd0pCSnJ6Y3N2MEJWNGMtWVhnWVB2OF9xcFozYXp2aEczMTczUUVEQlJ3LWZYdGtITUpfc2JzMmUxcnlHRUpQUW9aRHRUZElkT0tiRFNId3FUQ1JjRkRvalZiUVVlSTFabTdFcHJxYkRoMDBzbDRMTGVDNlJMUU9tN1NtUHdIaXV3cUxMZ0pBaw?oc=5) (CoinGabbar)
 
 ## Supply (150 největších mincí)
 
-Plně v oběhu (≥ 99 % max. supply): OKB, QNT, PEPE, 币安人生, NEXO, VET, ETHFI, APEPE, BEAM, BONK, KOGE, NFT
+Plně v oběhu (≥ 99 % max. supply): OKB, QNT, PEPE, 币安人生, NEXO, VET, ETHFI, APEPE, OZO, BEAM, BONK, KOGE, NFT
 
 Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, PI 12 %, STABLE 18 %, MAGMA 19 %, PEARL 20 %, SENT 21 %, M 23 %, HYPE 23 %, BP 25 %, LIT 25 %, WLFI 27 %, PIEVERSE 28 %, WBT 30 %, KITE 30 %
 
@@ -113,8 +113,8 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, 
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
 - Google News: altcoiny: ok (40)
-- Google News: airdropy: ok (22)
-- Google News: unlocky: ok (16)
+- Google News: airdropy: ok (23)
+- Google News: unlocky: ok (14)
 - Google News: partnerství: ok (40)
 - Google News: listingy: ok (40)
 - Reddit r/CryptoCurrency: chyba: HTTPError
