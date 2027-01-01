@@ -1,71 +1,35 @@
-# 🔮 LINK – predikce ceny (31. 12. 2026, cena 7,62 $)
+# 🔮 LINK – predikce ceny (1. 1. 2027, $7,40)
+Celkově 7 dní: ↑ 34 % · → 35 % · ↓ 31 %   (růst = nad $7,72, pokles = pod $7,09; práh ±4,36 %)
+Celkově 30 dní: ↑ 34 % · → 35 % · ↓ 31 %   (růst = nad $8,08, pokles = pod $6,77; práh ±9,23 %)
+Kam se přiklání většina: k opatrnosti. CME FedWatch ~85 % na zvýšení o 25 bb 27. 1. 2027 ([bitrue.com](https://www.bitrue.com/blog/fed-rate-decision-january-2027), 28. 12. 2026); Fear & Greed 19 Extreme Fear (alternative.me, 1. 1. 2027); funding LINK na Hyperliquid +11 % p.a., mírně long, ne přeplněné (datový list). Ověřitelný kurz Polymarketu/Kalshi ani cílové ceny bank pro LINK jsem nenašel.
 
-Celkově 7 dní: ↑ 34,0 % · → 35,1 % · ↓ 30,8 %   (růst = nad 7,96 $, pokles = pod 7,30 $; práh ±4,37 %)
-Celkově 30 dní: ↑ 34,3 % · → 35,0 % · ↓ 30,7 %   (růst = nad 8,33 $, pokles = pod 6,98 $; práh ±9,26 %)
+> Datový list je z ranního běhu GitHub Actions (2027-01-01 ~13:58 UTC). Živý factsheet v sandboxu nejde spustit (chybí ccxt), proto čísla mohou být několik hodin stará. Cena v podkladu: $7,40 (close 31. 12.); 1H close v datovém listu $7,53.
 
-Kam se přiklání většina: k ceně LINK jsem ověřitelný konsenzus nenašel. Polymarket ani Kalshi na cenu LINK jsem neověřil.
-- Funding na Hyperliquidu je +11 % p.a. (průměr za 7 dní 10,7 %). Longy tedy mírně převažují, ale přeplněné nejsou (datový list 31. 12.).
-- CME FedWatch dává 83,8 % na zvýšení sazeb 27. 1. 2027 a 16,2 % na beze změny ([Coinpaper, 21. 12. 2026](https://coinpaper.com/40925/markets-price-in-an-83-chance-of-a-january-fed-rate-hike-what-s-driving-it)).
-- Fear & Greed je 19, tedy Extreme Fear (alternative.me).
-
-> Cena 7,6227 $ je denní close z 30. 12. (podklad `predictions.py prepare`, svíčky ze záložního CSV z ranního běhu). **Datový list je z ranního běhu GitHub Actions 31. 12. 2026 (13:30 UTC).** Živý datový list v sandboxu nešel spustit, protože chybí ccxt. V 13:30 UTC stál LINK na 7,795 $ (1H close), o 2,3 % výš než cena podkladu. Do horního 7denního prahu mu tak zbývá jen asi +2,1 %, do dolního −6,3 %.
-
-Celek se rovná historickému základu. Všech 7 vrstev má v `layer_track_record` verdikt ❌ (n = 32), takže se do průměru nezapočítávají.
+Celek = historický základ: všechny vrstvy mají v `layer_track_record` verdikt ❌ (n = 40), takže jsou **vyřazené** z průměru. Níže jsou jen pro informaci.
 
 ## Podle vrstev (30 dní)
-- 📈 **Indikátory:** ↑ 33 · → 34 · ↓ 33 (nízká; za 7 dní 38 / 34 / 28)
-  - Za 7 dní pomáhá výchozí bod. Ráno byla cena o 2,3 % nad cenou podkladu a delta za 24 h dělala +27,2 % objemu.
-  - Na 1H je RSI 61,1 a cena je nad EMA200 (+1,9 %). Trh se odrazil z 7,31 $ (minimum předchozího dne).
-  - Proti tomu stojí 1D trend dolů: EMA50 8,43 $, EMA200 9,88 $, cena −22,8 % pod EMA200, RSI 1D 45,6.
-  - Na 4H jsou swingy LH+LL. Režim je „týden ↓ · měsíc ↓“: týden pod EMA21 se sklonem za 4 týdny −9,0 %, RSI 39,3.
-  - Cena je na 10 % 52týdenního rozpětí (6,71–15,74 $). Delta za 7 dní je −2,3 % (odhad ze svíček).
-  - Zdroj: structure, levels, orderflow, scenarios.
-- 👥 **Tradeři a deriváty:** ↑ 34 · → 35 · ↓ 31 (nízká)
-  - Funding je +11 % p.a. a premium −0,002 %. OI je 26,6 mil. $ (jen snímek z Hyperliquidu, bez historie).
-  - Opce na LINK nejsou, Deribit má jen BTC a ETH.
-  - Order book je z jedné burzy. V pásmu 0,5 % převažují bidy (imbalance +0,26), bid zdi stojí u 7,70 $. Ask zeď 116 tis. $ je u 7,82 $.
-  - Titulek „ETF inflows cool and futures positioning stays mixed“ (Blockchain News, 31. 12., viděn jen titulek).
-  - Celkově bez jasné asymetrie.
-- 💬 **Sentiment a o čem se mluví:** ↑ 37 · → 33 · ↓ 30 (nízká)
-  - Fear & Greed je 19 (před týdnem 13, průměr za 30 dní 10). Beru to jako kontrariánský kontext, ne jako signál.
-  - 🌡️ Nálada spadla na 19 (silně medvědí, 31. 12.). Titulky za 72 h: 20 pozitivních, 36 negativních (mood_log).
-  - V 📡 radaru vyprávění chybí záznam ke LINK, poslední záznamy se týkají BTC.
-  - Ve scout.json LINK není (žádný humbuk). Titulky k minci jsou neutrální: „Chainlink's reserve grew to 7.51 million LINK“ (Pluang, 31. 12.) a „Can Chainlink price reach $12 in 2027“ (Crypto News, 31. 12.).
-- 🏦 **Makro a ekonomická politika:** ↑ 31 · → 34 · ↓ 35 (střední)
-  - FedWatch dává 83,8 % na zvýšení 27. 1. 2027 (Coinpaper, 21. 12.).
-  - Podle zápisu z FOMC úředníci počítají s dalším zvyšováním v roce 2027 (The Economic Times, Livemint, 31. 12., titulky).
-  - US10Y je 5,06 % a DXY 107,14, obojí nad MA50. QQQ je pod MA50 a VIX za 5 dní +13,9 % (17,86).
-  - Korelace LINK–QQQ za 30 dní je 0,54. Zdroj: macro, events.
-- 🌍 **Geopolitika a události:** ↑ 32 · → 34 · ↓ 34 (nízká)
-  - Nová cla na měď (NBC News, London South East, 31. 12.).
-  - Obavy z války s Íránem zvedají ropu (Israel Hayom, Investing.com, 31. 12.).
-  - 🧊 Křehkost je K +0,57 (křehký): špatné zprávy se dotahují (+1,07), dobré se smažou (−0,79).
-  - CME gap −1,95 % je už vyplněný. Kalendář ForexFactory se nenačetl (HTTPError).
-- ⛓️ **On-chain:** ↑ 34 · → 35 · ↓ 31 (nízká)
-  - Stablecoiny jsou za 7 dní +0,15 % a za 30 dní −0,27 % (278,6 mld. $, DefiLlama). Kapitál tedy zhruba stojí.
-  - Rezerva Chainlinku vzrostla na 7,51 mil. LINK (Pluang, 31. 12., viděn jen titulek).
-  - Čísla o tocích do LINK ETF z prosince 2026 jsem neověřil. Článek AMBCrypto o tocích je z 1. 3. 2026, proto ho nepoužívám.
-- 📜 **Historie (základ):** ↑ 34,3 · → 35,0 · ↓ 30,7 (n = 3 279; za 7 dní 34,0 / 35,1 / 30,8, n = 3 302).
-
-Vyřazené vrstvy: technika, tradeři, sentiment, makro, geopolitika, on-chain i historie. Všechny mají verdikt ❌ „zatím nepřidává“ (n = 32), proto `final = historie`.
+- 📈 Indikátory (vyřazená): ↑ 32 % · → 35 % · ↓ 33 % – 1D i týden/měsíc dolů (cena 25 % pod EMA200 1D, pod EMA21 týdne se sklonem −9 % za 4 týdny, RSI 1D 41,6). 4H ale dělá HH+HL a order book má víc bidů (imbalance +0,20 v pásmu 1 %). Režim týden/měsíc se v testu jako směr nepotvrdil, proto jen −1 p. b.
+- 👥 Tradeři a deriváty (vyřazená): ↑ 33 % · → 36 % · ↓ 31 % – funding +11 % p.a. (7 d Ø 10,7 %), OI $26,4 mil. bez historie, premium ~0 (Hyperliquid). Opce pro LINK nejsou (Deribit jen BTC/ETH). Polymarket ani cíle bank jsem neověřil, takže jsem zůstal u základu.
+- 💬 Sentiment a o čem se mluví (vyřazená): ↑ 34 % · → 35 % · ↓ 31 % – F&G 19 (30 d Ø 10,2) a 🌡️ nálada 17 „silně medvědí“ (mood_log 1. 1.). Titulky k LINK jsou neutrální až pozitivní: 24/7 datové feedy pro RWA (Crypto Briefing, 31. 12.), rezerva 7,51 mil. LINK (Pluang, 31. 12.). Extrémní strach je kontrariánský kontext, ne signál. Bez změny.
+- 🏦 Makro a ekonomická politika (vyřazená, jistota střední): ↑ 30 % · → 35 % · ↓ 35 % – trh čeká zvýšení sazeb 27. 1. (~85 %, bitrue). US10Y 5,20 % (+3,4 % za 5 d), DXY 107,4 nad MA50, QQQ pod MA50 a −2,2 % za 5 d, korelace LINK–QQQ 0,54 (yfinance). Tři fakta jedním směrem, proto −4 p. b. u růstu.
+- 🌍 Geopolitika a události (vyřazená): ↑ 32 % · → 34 % · ↓ 34 % – cla 15 % na rafinovanou měď (Bloomberg, 31. 12.) a úvahy o úderech na Írán (titulek CoinDesk, 31. 12.). 🧊 křehkost K +0,57 „křehký“: špatné zprávy se dotahují (+1,07), dobré mizí (−0,79). Kalendář ForexFactory selhal (HTTPError).
+- ⛓️ On-chain (vyřazená): ↑ 32 % · → 35 % · ↓ 33 % – stablecoiny $278,1 mld., −0,86 % za 30 d (DefiLlama). Rezerva Chainlinku roste (~7,37 mil. LINK k 17. 12.), ale roční emise je ~7 % max. supply (~70 mil. LINK), tedy +9 % oběhu v roce 2027 ([coinpaper](https://coinpaper.com/41178/chainlink-price-prediction-can-link-buybacks-outpace-token-unlocks-in-2027), 24. 12. 2026). GLNK ETF má AUM odhadem $115–152 mil., FLNK od Fidelity je podaný 25. 11. a zatím se neobchoduje ([Crypto Briefing](https://cryptobriefing.com/grayscale-chainlink-etf-glnk-one-year), 2. 12. 2026).
+- 📜 Historie (základ): ↑ 34,3 % · → 35,0 % · ↓ 30,7 % (n = 3280; 7 d: 34,0 / 35,1 / 30,9, n = 3303).
 
 ## Scénáře 30 dní
-1. **Býčí průraz (32 %): 8,33 $ – 10,25 $.** Spustí ho denní close nad 8,10 $ (maximum minulého týdne) a nad EMA50 1D 8,43 $, k tomu FOMC 27. 1. bez jestřábího překvapení. Zneplatní ho close pod 7,52 $ (VAL 7d).
-2. **Pokračování v pásmu (35 %): 6,98 $ – 8,33 $.** Cena drží pásmo 7,0–8,1 $ a funding zůstává kolem +11 % p.a. Zneplatní ho close mimo pásmo.
-3. **Medvědí pokles (23 %): 6,13 $ – 6,98 $.** Spustí ho ztráta 7,31 $ a 7,0 $, jestřábí FOMC 27. 1. 2027, US10Y nad 5 % a silný dolar. Zneplatní ho návrat nad 7,81 $ (POC 7d).
-4. **Šok (10 %): 5,25 $ – 6,13 $.** Spustí ho prolomení 52týdenního minima 6,71 $ s kaskádou likvidací, velký hack nebo eskalace kolem Íránu. Zneplatní ho rychlý návrat nad 6,98 $.
+1. Býčí průraz (30 %): $8,08 – $10,50. Spouštěč: denní close nad $8,10 (max. minulého týdne $8,096) a mírné CPI 13. 1. Zneplatní: close pod $7,33.
+2. Pokračování v pásmu (37 %): $6,78 – $8,08. Spouštěč: NFP 8. 1. a CPI 13. 1. bez překvapení, FOMC 27. 1. podle očekávání. Zneplatní: close mimo pásmo.
+3. Medvědí pokles (25 %): $5,97 – $6,78. Spouštěč: ztráta 52t minima $6,71 po silném NFP/CPI nebo jestřábím FOMC. Zneplatní: návrat nad $7,70 (EMA20 1D).
+4. Šok (8 %): $5,00 – $5,97. Spouštěč: eskalace kolem Íránu nebo cel, další výprodej dluhopisů a BTC pod $45 000. Zneplatní: BTC stabilně nad $50 000 a VIX pod 20.
 
-Pásma vycházejí ze sekce `scenarios` a z prahů podkladu. Pro 4 týdny je 10. percentil 6,13 $ a 90. percentil 10,25 $, pro 13 týdnů je 10. percentil 5,25 $.
+Pásma se opírají o 4týdenní percentily z datového listu (10 % $5,97 / 90 % $9,92) a o prahy podkladu.
 
 ## Klíčová data a události v horizontu
-- 18. 1. 2027 začínají platit stablecoinová pravidla New Yorku sladěná s GENIUS Act (FinanceFeeds, 31. 12., titulek).
-- 27. 1. 2027 je FOMC. FedWatch dává 83,8 % na zvýšení (Coinpaper, 21. 12.). Historicky je rozkmit LINK 4 h po rozhodnutí 1,57× vyšší než obvykle (n = 16, events.stats).
-- Data CPI a NFP v lednu jsem neověřil, protože kalendář se nenačetl.
+- 8. 1. 2027 NFP (prosinec), 13. 1. CPI (prosinec), 26.–27. 1. FOMC, rozhodnutí 19:00 UTC (bitrue.com)
+- FOMC historicky zvětšuje 4h rozkmit LINK 1,57× (n = 16, reports/events.md). Směr se jako signál nepoužívá.
+- Úrovně: POC 7d $7,38, VAH $7,78, likvidita nad $7,73–7,87, pod $7,43–7,33, 52t minimum $6,71, maximum prosince $9,43.
 
 ## Spolehlivost
-Všech 7 vrstev má po 32 vyhodnoceních verdikt ❌. Brier je 0,594–0,653 a skill proti základu od −0,082 (technika) po +0,015 (geopolitika). Proto se celek rovná historickému základu. Celkový verdikt není ✅, takže platí strop 0,65 (je dodržen).
-
-FAKTA: čísla z datového listu (ranní běh 31. 12.), z podkladu prepare, z logů desku a z Coinpaper (FedWatch).
-ODHAD: posuny vrstev o ±2–6 p. b. od základu a pravděpodobnosti scénářů.
-
+Vrstvy po 40 vyhodnoceních: technika −0,061, tradeři −0,022, sentiment −0,010, makro 0,000, geopolitika +0,014, on-chain +0,010, historie 0,000 (skill vs. základ). Všechny mají ❌ „zatím nepřidává“, proto celek = základ a žádný výsledek nepřekračuje 0,65.
+FAKTA jsou čísla s uvedeným zdrojem (datový list z rána 1. 1., podklad, odkazy výše). ODHAD jsou pravděpodobnosti vrstev a scénářů.
 Nejde o finanční poradenství.
