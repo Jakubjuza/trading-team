@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:58:54+00:00",
+ "updated": "2027-01-01T08:51:58+00:00",
  "strategies": [
   {
    "id": "macd|19/39/9/signal|12h|none|opp|long",
@@ -1468,11 +1468,11 @@
     }
    ],
    "paper": {
-    "n": 1,
-    "mean_r": -5.119,
-    "sum_r": -5.12,
-    "t": null,
-    "win": 0.0
+    "n": 2,
+    "mean_r": -1.82,
+    "sum_r": -3.64,
+    "t": -0.55,
+    "win": 0.5
    }
   },
   {
@@ -1773,7 +1773,14 @@
      "status": "papír",
      "reason": "combo_study: díl 3, OOS +0.58 R (t +2.2), HOLDOUT +0.75 R (t +2.3), spouštěč sám OOS +0.46 R"
     }
-   ]
+   ],
+   "paper": {
+    "n": 1,
+    "mean_r": -1.923,
+    "sum_r": -1.92,
+    "t": null,
+    "win": 0.0
+   }
   },
   {
    "family": "combo",
