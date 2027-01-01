@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2027-01-01T01:28:09+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2027-01-01T10:24:44+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -19,31 +19,28 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| BTC (Bitcoin) | 39 | 40,6 | 1,0 | 21 | etf, lawsuit, upgrade, hack | -4,5 % |
-| STRK (Starknet) | 3 | 0,7 | 4,2 | 3 | – | +2,7 % |
-| ETH (Ethereum) | 9 | 9,0 | 1,0 | 6 | etf, upgrade | -3,9 % |
-| XRP (XRP) | 7 | 6,3 | 1,1 | 5 | unlock, etf | -4,9 % |
-| ZEC (Zcash) | 5 | 3,9 | 1,3 | 5 | etf | -1,4 % |
-| BGB (Bitget Token) | 1 | 0,3 | 2,0 | 1 | listing | -2,1 % |
-| PEPE (Pepe) | 1 | 0,0 | 2,0 | 1 | – | -8,0 % |
-| NIGHT (Midnight) | 1 | 0,1 | 2,0 | 1 | – | -10,2 % |
-| INJ (Injective) | 1 | 0,3 | 2,0 | 1 | – | -5,7 % |
-| CRV (Curve DAO) | 1 | 0,1 | 2,0 | 1 | upgrade | -8,6 % |
-| DASH (Dash) | 1 | 0,0 | 2,0 | 1 | – | -6,4 % |
-| PIEVERSE (Pieverse) | 1 | 0,6 | 1,8 | 1 | – | -4,0 % |
-| TAO (Bittensor) | 1 | 0,7 | 1,4 | 1 | – | -3,4 % |
-| AAVE (Aave) | 1 | 1,0 | 1,0 | 1 | – | -5,6 % |
-| HYPE (Hyperliquid) | 1 | 1,1 | 0,9 | 1 | – | +1,8 % |
+| BTC (Bitcoin) | 30 | 40,4 | 0,7 | 17 | upgrade, hack | – |
+| XRP (XRP) | 6 | 5,4 | 1,1 | 5 | unlock, etf | – |
+| ETH (Ethereum) | 7 | 9,0 | 0,8 | 5 | etf, upgrade | – |
+| STRK (Starknet) | 2 | 0,9 | 2,3 | 2 | – | – |
+| NIGHT (Midnight) | 1 | 0,1 | 2,0 | 1 | – | – |
+| INJ (Injective) | 1 | 0,1 | 2,0 | 1 | – | – |
+| DASH (Dash) | 1 | 0,0 | 2,0 | 1 | – | – |
+| TAO (Bittensor) | 1 | 0,7 | 1,4 | 1 | – | – |
+| ZEC (Zcash) | 2 | 4,1 | 0,5 | 2 | – | – |
+| HYPE (Hyperliquid) | 1 | 1,1 | 0,9 | 1 | – | – |
+| DOGE (Dogecoin) | 1 | 1,6 | 0,6 | 1 | – | – |
+| MAGMA (Magma Finance) | 1 | 3,0 | 0,3 | 1 | – | – |
 
-## Průzkum AI lovce (2026-12-31)
+## Průzkum AI lovce (2027-01-01)
 
 - **risk** BTC : 28. 12. Mt. Gox přesunul ≈ 34 358 BTC (≈ 1,66 mld. $) po šesti měsících klidu na nové adresy (ne burzy); v peněženkách zbývá ≈ 29 BTC – [The Cryptonomist – Mt. Gox transfer moves $1.66B; repayments unconfirmed (28. 12.)](https://en.cryptonomist.ch/2026/12/28/mt-gox-transfer/)
 - **risk** Coinbase – vánoční exploit : Coinbase 25. 12.: chyba ve zpracování vkladů, útočník vybral ≈ 81 M$ USDC a ≈ 5 M$ cbBTC (odhad ≈ 85–86 M$) z firemních prostředků – [CryptoSlate – Coinbase suffers $85 million Christmas Day exploit](https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/)
-- **buzz** BTC : BTC 31. 12. zpět nad 51 tis. $ (high ≈ 51,6 tis. $, +5 až +7 % za 24 h): likvidace shortů ≈ 343–350 M$ (≈ 83 % ze ≈ 413–425 M$); Matt Corallo 30. 12. upravil postkvantový návrh Waystone – [crypto.news – Why is Bitcoin price rallying, December 31?](https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/)
+- **buzz** BTC : BTC 1. 1. −4 % na ≈ 49,1 tis. $ (rozpětí 24 h 48,9–51,4 tis. $) po zprávách, že Trump zvažuje nové údery na Írán; Brent +7,1 % na 90,3 $ – [crypto.news – Why is Bitcoin price down today, January 1?](https://crypto.news/why-bitcoin-price-down-today-january-1)
 - **buzz** STRK : STRK trending #3, +28 až +30 % za 24 h (31. 12.); nezávazné hlasování o PoW s Bitcoin merged mining pro vlastní L1 schváleno 29. 12. – 94,1 % pro – [Crypto Economy – Starknet community backs Bitcoin merged mining with 94% vote (29. 12.)](https://crypto-economy.com/starknet-community-backs-bitcoin-merged-mining-with-94-vote/)
 - **listing** ICNT : Upbit 29. 12. listoval ICNT na trhu KRW (14:30 KST); Bithumb přidal DIA na KRW – [Coinsprobe – Upbit lists ICNT, MAGMA, FRAX; Bithumb adds DIA (29. 12.)](https://coinsprobe.com/korean-exchanges-add-new-tokens-upbit-lists-icnt-magma-frax-bithumb-adds-dia/)
-- **risk** TAO : Bittensor 30. 12.: útočník přes chybu v RISC Zero 3.1.0 připojil nové klíče k cizím účtům a vybral ≈ 195–230 tis. TAO (≈ 32–36 M$); řetězec zastaven od 06:22 UTC – [Cryptonews – Bittensor halts chain after 230,000 TAO exploit (30. 12.)](https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/)
-- **buzz** ZEC : ZEC CoinGecko trending #1, +11 až +13 % za 24 h na ≈ 1 040–1 050 $ (31. 12.), +46 % za 7 dní; v roce 2026 +28 % (k 23. 12.) proti BTC ≈ −50 % – [Brave New Coin – Crypto winners 2026: HYPE +146 %, NEAR a ZEC proti poklesu (26. 12.)](https://bravenewcoin.com/insights/crypto-winners-2026-hype-surges-146-near-and-zec-defy-market-downturn)
+- **risk** TAO : Bittensor 30. 12.: exploit při postkvantové migraci klíčů (chyba RISC Zero) – ≈ 229 tis. TAO (≈ 32–39 M$) z pěti účtů; řetězec obnoven, Coinbase TAO znovu obchoduje – [ChainCatcher – OpenTensor Foundation: ≈ 70 000 TAO secured (31. 12.)](https://www.chaincatcher.com/en/article/2316497)
+- **buzz** ZEC : ZEC 30.–31. 12. až +16 % za 24 h k ≈ 1 000 $ (trending #1 31. 12., #4 1. 1.); v roce 2026 ≈ +84 % proti BTC ≈ −44 % – přítoky do spotového ETF Grayscale – [Cointelegraph – Zcash nears $1K, back-to-back annual gains despite crypto downturn (30. 12.)](https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn)
 - **unlock** WPAY 2027-01-08: Velký unlock ≈ 169,9 mil. WPAY (≈ 172–174 M$) 8. 1. 2027 – nadace 35 %, insideři 33 %, komunita 32 % – [Tokenomics.com – Wirex Pay (WPAY) unlocks](https://app.tokenomics.com/tokenomics/wirex-pay/unlocks)
 - **unlock** FF 2027-01-01: Unlock 203,06 mil. FF (2,03 % celkové supply, ≈ 6,6 M$, 5,4 % tržní hodnoty) – CryptoRank uvádí 1. 1. 2027, jiné kalendáře 29. 12. – [EconoTimes – Top 6 token unlocks 28. 12. – 3. 1. (CryptoRank)](https://econotimes.com/Top-6-Token-Unlocks-of-the-Week-December-28-2026-to-January-3-2027-1790239)
 - **unlock** Q 2027-01-02: Velký unlock 242,43 mil. Q (2,42 % celkové supply, ≈ 5,8 M$, 4,7 % tržní hodnoty) 2. 1. 2027 – [EconoTimes – Top 6 token unlocks 28. 12. – 3. 1. (CryptoRank)](https://econotimes.com/Top-6-Token-Unlocks-of-the-Week-December-28-2026-to-January-3-2027-1790239)
@@ -56,7 +53,7 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 - **upgrade** LDO : Lido zveřejnilo plán postkvantové migrace, hlasování DAO plánováno na leden 2027; Ethereum spustilo postkvantový testnet orb-devnet-1 – [KuCoin – Crypto Daily Market Report 29. 12. 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026)
 - **risk** BTC 2027-01-08: Putin 28. 12. podepsal zákon: neregistrovaná těžba kryptoměn trestným činem od 8. 1. 2027 (nad 3,5 mil. rublů příjmů/škod) – [Gate – Crypto Daily Market Report 29. 12. 2026](https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-29-2026-26551741)
 - **unlock** TRUMP 2027-01-01: Velký unlock TRUMP 1. 1. 2027 (≈ 21 M$, 7,6 % tržní hodnoty) – [KuCoin – 38 altcoinů, 459 M$ unlocků 28. 12. – 3. 1. (27. 12.)](https://www.kucoin.com/news/flash/38-altcoins-to-see-459m-in-token-unlocks-between-december-28-and-january-3)
-- **unlock** WLD 2026-12-31: Velký unlock WLD 31. 12. (≈ 22,5 M$, 2,31 % tržní hodnoty) – [KuCoin – 38 altcoinů, 459 M$ unlocků 28. 12. – 3. 1. (27. 12.)](https://www.kucoin.com/news/flash/38-altcoins-to-see-459m-in-token-unlocks-between-december-28-and-january-3)
+- **unlock** LDO 2027-01-01: Velký unlock 48,9 mil. LDO (5,95 %, ≈ 10,2 M$) 1. 1. 2027 – tokeny z uzamčení po hacknuté peněžence – [MrNasDog – Token unlocks January 2027](https://mrnasdog.com/token-unlocks/january-2027)
 
 ## 🎟️ Pre-market a pre-IPO × skutečnost
 
@@ -76,7 +73,7 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 | Moonshot AI (ipo) | Aster MOONSHOTUSD1 | 52.66 neověřeno (snad mld. USD valuace) | 50.0 mld. USD valuace (last_round) | nesrovnatelné | před listingem | – |
 | OpenAI (ipo) | tokenizované pre-IPO (Bitget PREOPAI/USDT, Gate OPENAI/USDT) a perpy (Gate, Binance, Bitget, Hyperliquid) | 863.22 USD za tokenizovaný podíl (spot); perpy ≈ 1 274–1 343 $ | 1250 mld. $ valuace (jednání o kole ≈ 30 mld. $, 22. 10. 2026, neuzavřeno) (last_round) | nesrovnatelné | před listingem | – |
 | Extended (XTEN) (token) | Hyperliquid pre-launch perp | 0.15966 USD za token (mark 29. 11. 05:20 UTC) | None USD za token (listing_price) | nesrovnatelné | listováno | Cenu prvního obchodu jsem nenašel. 1. 12. 04:23 UTC 0,1415 $ (rozpětí 24 h 0,1086–0,151 $) – ≈ 11 % pod markem pre-launch perpu (můj výpočet, jednotka shodná jen předpokladem). Před TGE perp: vrchol 0,2998 $ 27. 10., minimum 0,1585 $ 15. 11. (CoinGabbar). 1. 12. 04:23 UTC 0,1415 $ (+9,5 % za den, CoinGecko přes CoinGabbar) ≈ 11 % pod markem pre-launch perpu 0,15966 $ (29. 11.). Cena 1. obchodu stále nevím. |
-| Variational (VAR) (token) | Polymarket – „Variational FDV above … one day after launch“ | None pravděpodobnost (Yes) pro prahy FDV, ne cena tokenu: > 800 M$ 59,5 %, > 1 mld. $ 38 %, > 1,5 mld. $ 13,5 % – implikovaný medián FDV ≈ 0,9 mld. $ | 1.5 mld. USD valuace firmy (Series B 110 M$, 18. 11. 2026) (last_round) | nesrovnatelné | před listingem | – |
+| Variational (VAR) (token) | Polymarket – „Variational FDV above … one day after launch“ | None pravděpodobnost (Yes) pro prahy FDV, ne cena tokenu: > 500 M$ 86 %, > 800 M$ 53 %, > 1 mld. $ 35 %, > 1,5 mld. $ 13 %, > 2 mld. $ 4,5 % (1. 1.) – implikovaný medián FDV ≈ 0,8–0,9 mld. $ | 1.5 mld. USD valuace firmy (Series B 110 M$, 18. 11. 2026) (last_round) | nesrovnatelné | před listingem | – |
 | Kalshi (ipo) | Liquid Trading – pre-IPO perpetual | 47.0 implikovaná valuace v mld. USD (jednotka kontraktu v článku neuvedena) | 40.0 mld. USD post-money (Series G, 1 mld. $) (last_round) | nesrovnatelné | před listingem | – |
 | Variational (VAR) (token) | Hyperliquid – Paragon para:VAR (HIP-3, pre-launch perp) | 0.8431 USD za token (podle stránky; čas snímku neuveden) | 1.5 mld. USD valuace firmy (Series B, 18. 11. 2026) (last_round) | nesrovnatelné | před listingem | – |
 
