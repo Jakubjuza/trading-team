@@ -1394,6 +1394,35 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - Jedno skóre koncentrace (bod 6) – Degentown má vlastní skóre 0–100 a veta; feed bez prosetých coinů by schoval data, která se tu měří.
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–30. 12.).
 
+## 2027-01-01 (denní běh designéra)
+
+**Nalezené prvky**
+1. Nastavení průhlednosti skla od „čirého“ po „plně tónované“ a zásada kritický text a ovládání držet vizuálně stabilní nad měnícím se pozadím – [Smashing Magazine / Soumyo Chaki: The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences (11. 12. 2026)](https://www.smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/).
+2. Trendy 2027: průsvitné plochy jen na navigaci a klíčových akcích, ne za běžným textem; uživatelský „transparency slider“; podpora omezeného pohybu; větší dotykové cíle – [Lollypop: Design trends 2027 (akt. 4. 12. 2026)](https://lollypop.design/blog/2026/december/design-trends-2027/).
+3. Systémová preference `prefers-reduced-transparency` v CSS – [Chrome for Developers: CSS prefers-reduced-transparency](https://developer.chrome.com/blog/css-prefers-reduced-transparency) (bez data v náhledu).
+4. Doporučení AI, která si uživatel „vlastní“: zdroj u každého tvrzení, upravitelný předpoklad, náhled dopadu, zaznamenaný důvod, stav čerstvosti; protivzory „Confidence Theater“ a „Trace Dumping“ – [Smashing Magazine / Victor Yocco: Designing AI Recommendations Users Can Own (22. 12. 2026)](https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/).
+5. Ruční testy přístupnosti: pořadí fokusu, fokus v dialozích a menu, kvalita popisků – [Smashing Magazine / Mythili Raju: Manual Vs. Automated Accessibility Testing (29. 12. 2026)](https://www.smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/).
+6. CSS Wrapped 2026 – 33 novinek v pěti skupinách (textová verze stále bez seznamu) – [Chrome for Developers: CSS Wrapped 2026 (8. 12. 2026)](https://developer.chrome.com/blog/css-wrapped-2026).
+
+**Zapojeno – 🪟 Vzhled skla v Přehledu města** (bod 1 + 2 + 3)
+- V kartě Přehled města (tlačítko Přehled, na mobilu spodní karta) nová sekce „Vzhled · pamatuje si tento prohlížeč“: přepínač **Sklo nad městem** Čiré / Vyvážené / Tónované (skupina přepínačů s `role="radio"`, šipky, Home/End, dotykové cíle 44 px), u každé volby malý náhled skla nad barevným pruhem. Karta Přehledu sama je sklo, takže se změna ukáže hned na místě.
+- Čiré = průhlednější panel (α 0,48, karta Přehledu 0,6) se silnějším rozostřením a stínem pod textem karty; Vyvážené = dosavadní vzhled (výchozí); Tónované = plné pozadí bez `backdrop-filter` (lišta, karta budovy, Přehled, prohlídka, „← Celé město“, ovládání tabule, přilepená hlavička čtvrtí; bez rozostřeného závoje pod hlavičkou).
+- Když systém hlásí `prefers-reduced-transparency: reduce` a čtenář nic nezvolil, výchozí je Tónované; věta pod přepínačem říká proč („Výchozí, protože systém žádá méně průhlednosti“ / „Tvoje volba“). Volba v `localStorage` (klíč `agentown-glass-v1`).
+- Pod ním přepínač **Hustota tabulí ve čtvrtích** Pohodlné / Kompaktní – stejné nastavení jako tlačítko s proužky v hlavičkách čtvrtí (28. 11.), teď i na jednom místě.
+- Paleta (Ctrl K): „Sklo: čiré / vyvážené / tónované“ (hledá i „průhlednost“, „vzhled“); záznam 1. 1. 2027 v ✨ Co je nového s „Vyzkoušet“ → Přehled města; doplněn `claude:search`. Žádná data se nemění ani nepřidávají. Kolekce, pole, čtení databáze, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý), všechny tři režimy skla s otevřeným Přehledem a Laboratoř s přilepenou hlavičkou v Tónovaném: bez chyb skriptu, bez vodorovného posunu. Volba přežije obnovení stránky, šipky přepínají a drží fokus, přepínač hustoty mění `data-density`, 3 položky v paletě, „Vyzkoušet“ otevře Přehled se sekcí Vzhled; s emulovaným `prefers-reduced-transparency: reduce` je výchozí Tónované se správnou větou. Publikováno jako „Design 1. 1.“ (verze 81).
+
+**Zjištěno (mimo design)**: místní klon se opět rozcházel s `origin/main` (50 × 50 commitů automatů); místní větev zálohována (`backup-local-main`) jen v tomto běhu, práce na `origin/main`. Kolekce `liquidity` je v databázi prázdná (čtvrť Likvidita jede jen ze snímku).
+
+**Odloženo**
+- Posuvník průhlednosti místo tří stupňů (bod 1, 2) – tři pojmenované stupně jsou srozumitelnější a dají se popsat; plynulý posuvník by u čirých hodnot dovolil nečitelný text.
+- Zmenšování lišty při prohlížení (bod 1, Liquid Glass) – 3D město se neposouvá; ve čtvrtích se přilepená hlavička už zužuje (20. 11.).
+- Upravitelný předpoklad, náhled dopadu, zaznamenaný důvod (bod 4) – Agentown je jen pro čtení, rozhodnutí se tu nedělají; zdroj a čerstvost pokrývají Původ čísel (16. 12.) a Stav dat (1. 12.).
+- Ruční audit fokusu (bod 5) – nové ovládání prošlo klávesnicí; celkový audit dialogů zvážit samostatně.
+- CSS Wrapped 2026 (bod 6) – bez seznamu novinek v textové verzi (viz 25. 12.).
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–31. 12.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
