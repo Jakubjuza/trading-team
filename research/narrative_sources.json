@@ -1,10 +1,10 @@
 {
  "scores": {
   "Analytici (Google News)": {
-   "hit30": 186,
+   "hit30": 188,
    "hit7": 316,
-   "n30": 382,
-   "n7": 634
+   "n30": 384,
+   "n7": 635
   },
   "Bitcoin Magazine": {
    "hit30": 18,
@@ -31,21 +31,21 @@
    "n7": 126
   },
   "Decrypt": {
-   "hit30": 19,
+   "hit30": 20,
    "hit7": 27,
-   "n30": 33,
+   "n30": 34,
    "n7": 44
   },
   "Telegram @WatcherGuru": {
-   "hit30": 43,
+   "hit30": 44,
    "hit7": 59,
-   "n30": 51,
+   "n30": 52,
    "n7": 95
   },
   "Telegram @cointelegraph": {
-   "hit30": 24,
+   "hit30": 26,
    "hit7": 31,
-   "n30": 32,
+   "n30": 34,
    "n7": 51
   },
   "Telegram @glassnode": {
