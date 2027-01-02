@@ -1,6 +1,6 @@
 # 🔭 Lovec talentů – o čem se mluví, unlocky a supply
 
-Aktualizováno 2027-01-02T10:29:02+00:00 · zdroje 13/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
+Aktualizováno 2027-01-02T15:32:10+00:00 · zdroje 12/17 · Agentown: Draft City (https://claude.ai/artifact/HQXaGfrfq9XZhVcnFMmYi8). Kód `research/scout.py`, AI část agent `talent-scout`.
 
 Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo kandidáta „o čem se mluví“ (předem): ≥ 5 zmínek za 24 h z ≥ 3 zdrojů a ≥ 3× víc než průměr 7 dní. Každý kandidát se měří po 7 a 30 dnech proti BTC; měřítkem je náhodná mince z top 100.
 
@@ -9,7 +9,7 @@ Je to popis a seznam kandidátů ke sledování, ne vstupní signál. Pravidlo k
 | druh | kandidátů | 7 d: změřeno | 7 d: lepší než BTC | 7 d: Ø proti BTC | 30 d: změřeno | 30 d: úspěšnost | 30 d: Ø |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 📣 o čem se mluví | 11 | 9 | 22,2 % | -3,12 % | 0 | – % | – |
-| 🔥 CoinGecko trending | 70 | 54 | 24,1 % | -14,15 % | 4 | 25,0 % | -49,38 % |
+| 🔥 CoinGecko trending | 70 | 56 | 25,0 % | -13,26 % | 4 | 25,0 % | -49,38 % |
 | 🤖 kandidáti AI lovce | 54 | 43 | 60,5 % | -3,63 % | 6 | 33,3 % | +5,57 % |
 | 🐒 náhodná kontrola | 31 | 24 | 37,5 % | -4,78 % | 1 | 100,0 % | +27,38 % |
 
@@ -19,14 +19,16 @@ Pod 30 změřenými kandidáty je to malý vzorek – nic z toho neplatí jako o
 
 | mince | zmínek 24 h | obvykle/den | × | zdrojů | témata | 24 h |
 |---|---:|---:|---:|---:|---|---:|
-| BTC (Bitcoin) | 17 | 41,1 | 0,4 | 10 | etf | – |
-| ADA (Cardano) | 1 | 0,4 | 2,0 | 1 | – | – |
-| BNB (BNB) | 1 | 0,3 | 2,0 | 1 | – | – |
-| DOT (Polkadot) | 1 | 0,0 | 2,0 | 1 | – | – |
-| BCH (Bitcoin Cash) | 1 | 0,1 | 2,0 | 1 | – | – |
-| CASH (CASH) | 1 | 0,7 | 1,4 | 1 | – | – |
-| ETH (Ethereum) | 2 | 8,6 | 0,2 | 1 | etf | – |
-| MAGMA (Magma Finance) | 1 | 3,9 | 0,3 | 1 | – | – |
+| DOT (Polkadot) | 2 | 0,0 | 4,0 | 2 | – | -8,3 % |
+| BTC (Bitcoin) | 12 | 40,9 | 0,3 | 9 | – | -4,4 % |
+| ADA (Cardano) | 1 | 0,4 | 2,0 | 1 | – | -8,5 % |
+| BNB (BNB) | 1 | 0,3 | 2,0 | 1 | – | -3,6 % |
+| BCH (Bitcoin Cash) | 1 | 0,1 | 2,0 | 1 | – | -3,7 % |
+| ARB (Arbitrum) | 1 | 0,0 | 2,0 | 1 | – | -8,6 % |
+| SOL (Solana) | 2 | 3,4 | 0,6 | 2 | – | -5,6 % |
+| ETH (Ethereum) | 3 | 8,1 | 0,4 | 2 | etf | -6,3 % |
+| XRP (XRP) | 2 | 5,1 | 0,4 | 2 | – | -3,9 % |
+| MAGMA (Magma Finance) | 1 | 4,1 | 0,2 | 1 | – | +3,9 % |
 
 ## Průzkum AI lovce (2027-01-02)
 
@@ -75,8 +77,10 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 
 ## Titulky o airdropech a unlockech (7 dní, měřeno)
 
+- unlock · nový projekt · [Anoma: XAN supply unlock releases up to 208.33 million tokens - Dec 2027 - TradingView](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUHE1YXpmcEozVGZrLVBNNnUtTWxQZUpXd3lDQV81ckRHNTlhQzd0bVVxM2Q0bDRqVTY2NlZFT0Y0MnpjV1NOOVdiOFpoMjZqQjg1cXZVbkNPejVWdW1CbFd5OWo4NXVlVk9zTWlmdjNFMXVkd1FlM1JJSFpfQkxhUGhLWnhTSnlBM3ZvUzJmR0VNQkZLNDBtdTFMNVBlN01GQ1JSVjVGM0N4bHlBYm40MXI3MWlJRUU1WXJZd3dtcktYelJ5Mi1pVTJ3NnVFQQ?oc=5) (TradingView)
 - unlock · nový projekt · [Aria.AI: Unlocks 12.92 million ARIA for the community - Dec 2027 - TradingView](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWUtUS0tDeGtEUWhYM2N0eTFJaFg1dDVsSlNuc0FLQkFaZ3JxdWhNYzl1UkdYNkliVEZZSWdNSjNEM3h6ci0wQlk4aGV3ZkxUZDFBU1FoTFdzY0VtbU5xNGF5VHZjU0RleU05N0ZBUmlRcU9UbmtteVhhTnM5MkpqNnBwZTZBYmJBRkg3ZW91TG1BUVhteklHQ3dKZDA3ZWZkc2RyQ1dWa1p3eVNaTVpyeEdVbnlMbS00OExLVVd1VllybU0?oc=5) (TradingView)
 - unlock · nový projekt · [Aria.AI: A monthly unlock frees up 12.92 million ARIA for the community - Oct 2027 - TradingView](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbVYyWWV6cEsxX3BkZGxvVjRiUHJIRkFMS3RJUEJBSFlXS29EdlFySUxsUWs1RUt2Nlg4RTZSY1JnSXlLV2RfSjY4NERuQXNRaTJOdVRDc0RMS3Q1T2ZOVGhkcVBzeG1JUzJmeENDdU54V0EwaWVaNHBJdWQ3NHZFd0NsWGZqU2JxdUJ0NTRiMjBqTzJWMHZhZUVwSVRfZnY5cTN1NnliQ2F1TjRnQXdrT296amU2cGZscDN0OUlmQjJzMkwwalV1MmtDMDh5MHg1bklFUmlITTNHcFE?oc=5) (TradingView)
+- airdrop · nový projekt · [The Remittix Airdrop Pass Offers a Convenient Solution for Holders Unable to Be Online During Distribution - TechBullion](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZU5ybHk1T0t4cmFwZXdoWElTNDlsZnc4Sk1rd1ZZUG9lalFyOHpKRVpEMjJlVjVCYXZIb25RSmRLZ2JtdUs4VXVLbGZqZU4wbnJkcl9TSGx2MDBhVHVjUExLbnJvcWlYcnlpdC1zRHN5MW9lYXVOaVVyNGRRcndvcnVpR0dPSGFCYlJvRC15U3JPMFgxQWtiM3VPb2Z5NW5YU1RQSE9sVTN0bXlVWmVBa21mRDdPdkttQmo0RWFoTzBFQ3NCVmNUV0FNYw?oc=5) (TechBullion)
 - unlock · nový projekt · [Aria.AI: Monthly community unlock releases about 12.92 million tokens - Jun 2027 - TradingView](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS0VtUVByd05VM3JJMkRzclZ1ZGs4UEFkUjQzS2JLTFVQeWxMSG4zR1pzRXhiTnZsYzBMY2NveWEtR0U4Zk53ZGJQNjBKMTY1dE1ybTBFemFrWmVwVlRZYmlxVG5WN2NycmNHQ0NHelVsTko0UDJBMUk0VjRXZkFDUXlQTVdjR1djU2FlUzBlV1dpRUVHWW4zVjlZSFp6NndCVkp2V3l2RHBtNXIxQnVSTm5ydzU3bUh2WEo1T0FFZ1hlaTVsakFVMVlvekN4c2ZOOWxVUzFKa2g?oc=5) (TradingView)
 - unlock · nový projekt · [Aria.AI: Community unlock releases about 12.92 million tokens - Jul 2027 - TradingView](https://news.google.com/rss/articles/CBMizgFBVV95cUxQckNwajFNaVZ4OTktUmhBZ1Y3N1I1VHhFZTdOeEI3eGY4dnRnVGMybk9oWU5zaXhlNDRwdlZCeUZvVjJtdGdEcl9CWk1wQ210UnBqVDgtUkpHRmFQSGx5c0NZMkVOeW1qeVU3aW5WYUgtT0RGTEp6c1NoQVdaMHd3MEhYMUo5TEJ4cU1CVmtJYXpHbWF1ZEwyMzJrdkYxOXZ3T3d6RlhQYnQ5RG9Nak9nNWh2SmhXclVpZC1kSmh3NDVqaGg1QnZOQnhGd2I5UQ?oc=5) (TradingView)
 - unlock · nový projekt · [Aria.AI: Monthly unlock releases about 12.92 million ARIA - Jan 2027 - TradingView](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHU0NVFQaXRNWUYyNGxyeUREQm5wVHN1bWhmcExBUXZwSnBZakxVR0pZUGZtdUdJdzBVTkdEcWhNRW44TjY4OTlfTTFiYXRadmQ0dXJJa3Z5WVhnRUFsVmctWHkzOS1OSUFYel9zb2NNZVAyZi1EbEJ4aWJYSTVxSzJfVGh0N09NaDBrc1NPNFdIVFBNdlRfZHhtem15dDVTb3M1bi12a1ZUTS1CWWxKOFJHdEZOeUF1eFFmS3F3UU1NMm1mZ284Ug?oc=5) (TradingView)
@@ -84,9 +88,7 @@ Prémie jen při ověřené stejné jednotce kontraktu, jinak „nesrovnatelné�
 - airdrop · nový projekt · [Remittix Builds on Its Commitment to Cryptocurrency Accessibility With $29.99 Airdrop Pass - TechBullion](https://news.google.com/rss/articles/CBMitAFBVV95cUxPb25kV1l6a1oxaHdoTXhPeGIwQ21UU0E0N2xkdWl4cDhyVk5vT3FjQnFlNVM2dUdGTEFPa3QwVW9TMjctdUlYcXhYMEZrY0ZraDJ5R2JZdlEwZjVCVDd0MnYyZm01WE1ZN2trZzlDRnFOaEZaOURHY2NsY1I5ZXR6SXI2b3Q0LW9NWjJubWc3MjZrQ29GMlpwX05uaERPVGc5T0FVbzA4em9JcFVHTXE2RVl6bVU?oc=5) (TechBullion)
 - unlock · nový projekt · [Sogni AI: Supply unlock releases at least 231.46 million SOGNI - 02 Mar 2027 - TradingView](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnlzQ0MteVljUDlVV0EtUDZBTWRhbHQ2ZDNiWE9FSWhrbTVDeTNoVWRadHlubzdJTFpOa1RUQ1o5YUZ0dWl5bTltU0pjTTFOcjltdG5ESEhKWk1XX2gxY1E2VkwxUW45dE43NE1vNlg5VzdjUWM3WUxOUE5MME90WDB3ZEZEZDlpdFBfeVFtYnRGNmdWM09rX0M1Ul9hYVI0Nm54dGhhb0k1YVNfc0xJdFNvQ2NWSmxyYW9QQmVkOUdPV0RJYmw1MmlDUERXWVBBU1RJ?oc=5) (TradingView)
 - unlock · nový projekt · [Sogni AI: Supply unlock releases at least 231.46 million SOGNI - 02 Feb 2027 - TradingView](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVGEwQU9laGtIaU5QWmthMlBESENjOHliaTVLRzQxWTgtcVJ4ZWoxUmZuYm16dGhWYUxhMl8xWFhYMHo5aTJocU56b01BQjRmY1NiTmgtdk00ZkhJTXhnRkl3VDlrY2o0T0NNQklNSHhmVzBVeFhCSHhSczl6TklhZHBNVWdyR051aEtwY001Y0o3OWpZbDVRZTNkSnl3OTJEV1g5eHRQQ19BaDJ4blZoUWpoZ3dOZUdNR1ZWaWVLemg1QmVlVGJjdWk2RmJOZzBXTkNz?oc=5) (TradingView)
-- unlock · nový projekt · [Token Unlocks in January 2027: Key Dates and Amounts - CoinGabbar](https://news.google.com/rss/articles/CBMihgFBVV95cUxQM2ZsZlJxUGp4VUlmU3pXOXVUVFp4SV84MWFILWdMem9FejZLNnRZMVV1TU5JR2VkaVRZS093dS16dTd3a1NEZ2E3ekFpS3VzdmNnTTlvT3Atb2RkSVZVWHd0RkoyR2Z0TnJJVmo3VnRxQnpJcjU2eWZTeU5RTk13RzBZX2FQdw?oc=5) (CoinGabbar)
-- unlock · MAGMA · [Magma Finance: Up to 23.12 Million MAGMA Unlock - May 2027 - TradingView](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeUlza1FtRGNXMWFGR2dfSW52LWdVVnNxWGRMMVp1VnRFLUxUS2xwN050a2VhNEJ3RzFrbDNzQXJvWkhUWm11Sjc2dWpISUVoc3V5UFdNa2liRDVnWGdtRkNsU083ak02Nng4bHo3aG5sTndRQkI2YmhBbGtVSmlEQTJ6X3dTVkNpaGxiRHlrZElVNjBsVFFXTTRMZVg5SnR3WjJEblk4dV91c1FIREMyWUZDZm1iRUN5NU04?oc=5) (TradingView)
-- unlock · MAGMA · [Magma Finance: MAGMA supply unlock releases up to 23.12 million tokens - Apr 2027 - TradingView](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObXdOOWR2Q25lMjNqV2xtc0l2UXlpei04d0hVZnhTTl9fNmNmLUpnS3FYMTRDT3NpZ3ExZDZ3bTVqczlaZmIwQmtqOFpwTXQ1akFfSmVvV21UOHdoYTJFaTMyeTJ1Skw2UE1ZQ3c2WGpJN3F3TWowbFhsWXVPalhjTlVrbGZ0WUxObldsbmd1MjZ2dnFTd1hJVFhIQ1p5a05hR3ZKY2Myam1Nc0E5V0N0SGJvdXpRY0pyTnJCVndjYld3c1JXYWVFeXJ4QkYxMVU3N2NtWTJxb1MtQQ?oc=5) (TradingView)
+- unlock · MAGMA · [Magma Finance: Schedules a MAGMA supply unlock - Jun 2027 - TradingView](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkJnZnF5b3ZfeTBNNVA3Vl9XVkpYclkwcWxsclBDa3FrR0FyT3lQSTRlRXh2WEg3RVpqZjV5eTA4LUVuMzZtSGZkUnV6eVh2bjFxYWhXUURWZ2JLQ054Q1JEQ3BaOVBybERNSkhTLTJ4cG5jdHVTY1E2emxNdmpCc0lDaFBoYnJWQm16ckU0eHRidVJYM2l0WFgwRE1nenV5NElkcTlXWktGbkpOMl8wSjVqNHhDcUk3Q1E?oc=5) (TradingView)
 
 ## Supply (150 největších mincí)
 
@@ -102,14 +104,14 @@ Nejvíc tokenů teprve přijde (v oběhu < 60 % max. supply): ADI 4 %, BTW 7 %, 
 - Cointelegraph: ok (30)
 - The Block: ok (20)
 - Decrypt: ok (33)
-- CryptoSlate: ok (10)
+- CryptoSlate: chyba: ReadTimeout
 - Blockworks: ok (40)
 - Bitcoin Magazine: ok (10)
-- Google News: altcoiny: ok (16)
-- Google News: airdropy: ok (17)
-- Google News: unlocky: ok (11)
+- Google News: altcoiny: ok (14)
+- Google News: airdropy: ok (16)
+- Google News: unlocky: ok (9)
 - Google News: partnerství: ok (40)
-- Google News: listingy: ok (37)
+- Google News: listingy: ok (40)
 - Reddit r/CryptoCurrency: chyba: HTTPError
 - Reddit r/CryptoMarkets: chyba: HTTPError
 - Reddit r/altcoin: chyba: HTTPError
