@@ -1423,6 +1423,39 @@ Stav stránky při založení logu (5. 11. 2026): 3D noční město (Three.js) s
 - CSS Wrapped 2026 (bod 6) – bez seznamu novinek v textové verzi (viz 25. 12.).
 - Ostatní odložené prvky – důvody beze změny (viz 5. 11.–31. 12.).
 
+## 2027-01-02 (denní běh designéra)
+
+**Nalezené prvky**
+1. Dotazy přirozeným jazykem v dashboardu: navržené otázky pro nové uživatele, odpověď (graf, tabulka, krátké vysvětlení) spolu s tím, jak byl dotaz pochopen – [Originux: Dashboard design trends 2027 (6. 11. 2026)](https://www.originux.com/resources/blog/dashboard-design-trends-2027-what-teams-should-know/); tamtéž „honest status“ (možnost pozastavit živý tok), přepnutí systémového režimu barev a datové tabulky jako alternativa grafů.
+2. Verdikty k trendům dashboardů 2027: „what-if“ posuvníky jako nejcennější vzor, progresivní odkrývání, „jedna myšlenka na posun“ – [Fuselab Creative: Dashboard design trends 2027 (akt. 18. 12. 2026)](https://fuselabcreative.com/top-dashboard-design-trends-2025/).
+3. Zkosené rohy přes `corner-shape: bevel` jako postupné vylepšení; stín a obrys kopírují zkosení, oprava barev sousedních okrajů v Chrome 159 (8. 12. 2026) – [Josh W. Comeau: Creating bevelled corners (1. 12. 2026)](https://www.joshwcomeau.com/css/bevel-corners/) (přes [Waterloo Web Dev Rev Wrap 8. 12. 2026](https://uwaterloo.ca/web-resources/blog/web-dev-rev-wrap-december-8-2026)).
+4. Žebříček s pilulkami kategorií, hledáním, známkami A+–B a řádkem „For agents: llms.txt“ – [SaaSFrame: Ora Agent Readiness Leaderboard (zachyceno 7. 12. 2026)](https://www.saasframe.io/examples/ora-agent-readiness-leaderboard).
+5. Modální okno v design systému: první Esc zavře jen vnořený výběr / popout, další Esc okno; fokus cyklí uvnitř – [Nord Design System: changelog 5.5.1 (4. 11. 2026)](https://nordhealth.design/changelogs).
+6. Metodika žebříčku agentů: 95% interval u každého odhadu, dílčí žebříčky podle signálů – [Arena: Agent Arena methodology (4. 6. 2026, akt. 15. 10. 2026)](https://arena.ai/blog/agent-arena-methodology/).
+
+**Zapojeno – 💬 Otázky v paletě hledání** (bod 1)
+- Paleta (Ctrl K / lupa) začíná skupinou „Otázky · odpověď hned z dat města“: šest otázek, u každé odpověď přímo v řádku a pod ní drobně „z dat: …“ (jaká pole odpověď používá – obdoba „jak byl dotaz pochopen“). Enter / klepnutí otevře čtvrť s podrobnostmi.
+  1. Kolik strategií je aktivních? – `strategies.status`, `paper.n` (stejné počítání jako číslo v horní liště).
+  2. Která strategie vede v ověření? – `backtest.oos_r` a 95% interval z `oos_t` stejně jako Ve zkratce Žebříčku („od dalších N strategií se ale průkazně neliší“ / „vede průkazně“). → Žebříček.
+  3. Kolik papírových účtů je v plusu? – `accounts.live.net`, `live.n_trades`, upozornění na vzorek pod 30 obchodů. → Laboratoř.
+  4. Jsou teď otevřené pozice? – počet po částech (Jádro, Pyramida, Laboratoř, Downtown); bez přehledu skeneru to řekne („zatím nedorazil, takže to teď nevím“). → Otevřené pozice.
+  5. Přidává Věštírna něco proti historickému základu? – `track_record.horizons.7d` (Brier AI × základ, verdikt s laťkou 30 vyhodnocení a +0,02 jako ve Věštírně). → Věštírna.
+  6. Jsou čísla čerstvá? – stejný výpočet jako Stav dat, vyjmenuje zpožděné zdroje. → Stav dat.
+- Otázka bez dat se neukáže; dotaz hledá i v otázkách (např. „kdo vede“, „pozice“, „čerstvá“). Na mobilu a v Kompaktním zobrazení bez řádku „z dat“. Počet v patičce „N výsledků“ (dřív „míst“). Záznam 2. 1. v ✨ Co je nového s „Vyzkoušet“ → paleta; doplněn `claude:search`. Nic se nedopočítává navíc, nic se nepředpovídá. Kolekce, pole, čtení databáze, capabilities, čtvrti, odkazy i 3D město beze změny.
+
+**Ověření**: Playwright se skutečnou Three.js r160 (sparse klon z GitHubu) a WebGL SwiftShader, 1280 a 375 px, tmavý i světlý systémový režim (vzhled záměrně jen tmavý), se snímkem publikace: bez chyb skriptu, bez vodorovného posunu; všech šest otázek otevře správnou čtvrť, hledání „kdo vede“ najde otázku, „Vyzkoušet“ v Co je nového otevře paletu. Opraveno při kontrole: podtržítka v názvech polí ořezaná výškou řádku, „od dalších 24 se…“ bez podstatného jména, „25 aktivních z 25“ → „všech 25 … je aktivních“. Publikováno jako „Design 2. 1.“ (verze 83; stavělo na verzi se záznamem Noční osádky z téhož dne).
+
+**Zjištěno (mimo design)**: místní klon se opět rozcházel s `origin/main` (50 × 50 commitů automatů); práce na čisté kopii `origin/main`, místní `main` nedotčen.
+
+**Odloženo**
+- Zkosené rohy `corner-shape: bevel` (bod 3) – stránka má rohy squircle (28. 11.); míchat dva tvary rohů bez celkového záměru by vzhled rozbilo; zvážit jako jednotný „HUD“ styl štítků najednou.
+- Volné psaní otázek s odpovědí AI (bod 1) – odpověď by nebyla ověřitelná a stránka nemá AI capability pro čtenáře; proto jen pevné otázky nad daty.
+- „What-if“ posuvníky (bod 2) – zamítnuto dřív (24. 12.), simulace by předstírala výpočet.
+- Známky A+–B (bod 4) – zamítnuto dřív (17. 12.); „For agents“ strojově čitelný souhrn – WebMCP odložen 13. 12., Kopírovat shrnutí existuje.
+- Vrstvené Esc a audit fokusu dialogů (bod 5) – nativní `<dialog>` fokus drží; samostatný audit zůstává otevřený (viz 1. 1.).
+- Dílčí žebříčky podle signálů (bod 6) – Žebříček už má pořadí podle pohledu (16. 12.).
+- Ostatní odložené prvky – důvody beze změny (viz 5. 11.–1. 1.).
+
 ## 2026-11-29 – 🔭 Draft City: Lovec talentů (na přání uživatele)
 
 **Zadání**: nová kupole, kde agent pravidelně prochází web (sociální sítě, Reddit, finanční weby, fóra) a hledá mince, o kterých se mluví, partnerství a další katalyzátory, velké airdropy a unlocky (možný short) a mince s celou supply v oběhu (menší volatilita).
