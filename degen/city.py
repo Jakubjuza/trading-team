@@ -261,6 +261,9 @@ def analyze_step(st, rpc, now, deadline=None):
         chain = onchain.analyze(rpc, t, deadline=deadline)
         t["analyzed"] = now
         t["chain"] = chain or {}
+        if not t.get("creator") and t["chain"].get("creator"):      # GeckoTerminal tvůrce nezná → z první transakce
+            t["creator"] = t["chain"]["creator"]
+            st["creators"].setdefault(t["creator"], []).append(int(t.get("created") or now))
         t["score_mcap"] = (t.get("mkt") or {}).get("mcap")
         t["feat"] = postmortem.features(t, creator_count(st, t), now)
         done += 1

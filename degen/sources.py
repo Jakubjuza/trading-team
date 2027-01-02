@@ -65,17 +65,17 @@ def norm_pump(c):
 
 
 def pump_latest():
-    last = None
+    errs = []
     for url in PUMP_URLS:
         data, err = _get(url)
         if data is None:
-            last = err
+            errs.append(err)
             continue
         rows = data if isinstance(data, list) else (data.get("coins") or data.get("data") or [])
         out = [t for t in (norm_pump(c) for c in rows if isinstance(c, dict)) if t]
         STATUS["pump.fun"] = "ok"
         return out
-    STATUS["pump.fun"] = f"chyba {last}"
+    STATUS["pump.fun"] = "chyba " + " / ".join(dict.fromkeys(e for e in errs if e))
     return []
 
 
