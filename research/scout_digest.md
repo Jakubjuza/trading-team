@@ -1,11 +1,12 @@
-🔭 Draft City – průzkum 1. 1. 2027
-📣 BTC zpět pod 50 tis. $ (−4 % na ≈ 49,1 tis. $): zprávy o možných úderech USA na Írán, Brent +7 %, likvidace longů ≈ 90 M$. Squeeze z 31. 12. se celý vrátil.
-⚠️ Bittensor: řetězec obnoven, Coinbase TAO znovu obchoduje (30. 12.); ≈ 70 tis. TAO zajištěno, polovina ztrát uhrazena, zbytek slíben v TAO. TAO ≈ 155 $.
-🚀 ZEC k 1 000 $ (přítoky do ETF Grayscale, +84 % za rok 2026); CC +10 % při 3,9× objemu (DTCC validator, důvod nepotvrzen); MAGMA −29 % po pumpě z Upbitu.
-🔓 Velké unlocky: BTW 2. 1. (≈ 74 M$) · HYPE 6. 1. (kalendáře ≈ 650 M$, ale v prosinci reálně jen ≈ 60–140 tis. HYPE) · WPAY 8. 1. (≈ 172 M$) · ADI 9. 1. (≈ 80 M$) · ONDO 18. 1. (1,71–1,94 mld., 35–40 % oběhu, ≈ 250–300 M$) · XPL 25. 1. (4,6 %).
-📅 Katalyzátory: hlasování Aster o pálení do 6. 1. (3/9 validátorů pro) · CRO konec emise 12. 1. · GENIUS Act platí 18. 1. · TGE Variational 20. 1. · Glamsterdam 26. 1. 14:40 UTC (nastaveno v Geth 1.17.12) · FOMC 27. 1.
-✅ Plně v oběhu beze změny: RUNE, UNI, FET, INJ, OKB, BONK, PEPE, QNT a další.
-🏷️ Pre-market VAR (Polymarket): šance, že FDV den po TGE bude > 800 M$, je 53 % (31. 12. 59,5 %), > 1 mld. $ 35 %; poslední kolo 1,5 mld. $ je valuace firmy, jiná jednotka, takže prémii nepočítám.
-👀 Kandidáti (short-watch, měří se): ONDO, BTW, LIT, STRK, HBAR, MAGMA, WPAY, HYPE.
-📊 Úspěšnost po 7 d proti BTC: AI lovec 62,5 % (40), trending 24,0 % (50), náhodná kontrola 40,9 % (22); po 30 d AI 33 % (6). Malý vzorek.
+🔭 Draft City – průzkum 2. 1. 2027
+📣 Mluví se o tom, že BTC spadl pod 47 tis. $ (minimum ≈ 46,5 tis.) po nových úderech USA a Izraele na Írán. Likvidovalo se 305–515 M$, z toho ≈ 86 % longy, a Brent vyskočil na ≈ 97 $. ZEC −13 %.
+🔥 MAGMA znovu +41 % (+1 582 % za 7 dní). V poolu na Sui zbylo jen 0,06 % tokenů proti OI 174 M$, takže hrozí squeeze oběma směry. AVNT (dříve Avantis, nově Veranta) +34 %, důvod neověřen.
+🔓 Velké unlocky: HYPE 6. 1. (až ≈ 9,9 mil., strop ≈ 650–690 M$; v prosinci ale reálně jen ≈ 0,1 mil.), WPAY 8. 1. (≈ 172 M$), M 12. 1. (1,98 %, ≈ 25 M$; už 1. 1. −27 %), ONDO 17.–18. 1. (1,7–1,94 mld., 35–40 %, ≈ 300 M$), SENT 22. 1. (7,1 %), XPL 25. 1. (4,6 %).
+⚙️ Katalyzátory: ETF 21Shares vč. TCAN (Canton) končí 4. 1. CFTC musí do 5. 1. vyhovět soudu, který zastavil akciové perpy. Scroll 6. 1. a CRO 12. 1. (konec emise). 18. 1. začne platit GENIUS Act, 26. 1. ≈ 14:40 UTC Glamsterdam (ETH).
+⚠️ Rizika: Binance Loans 6. 1. končí s REQ a TUSD jako kolaterálem. Mt. Gox má od 28. 12. 34 tis. BTC na nových adresách, nic nového. Delistingy Coinbase 4., 7. a 22. 1.
+🪂 Airdrop: Variational (VAR) TGE 20. 1., 32 % supply v airdropu. Polymarket dává 54 % na FDV > 800 M$ a 34 % na > 1 mld. $.
+🎟️ Pre-IPO: perp DeepSeek na Polymarketu 373 mld. $ (+17 % za 24 h), tedy ≈ +315 % nad posledním kolem 90 mld. $. OI je ale jen ≈ 33 tis. $, cena má malou váhu.
+🧊 Plně v oběhu: OKB, QNT, PEPE, NEXO, VET, ETHFI, BONK, RUNE, UNI.
+👀 Kandidáti (8, všichni short-watch proti BTC): ONDO, BTW, STRK, HBAR, MAGMA, WPAY, HYPE, nově M. LIT vypadl, měření dál běží.
+📊 Úspěšnost za 7 dní (lepší než BTC): AI lovec 60,5 % (43 změřeno), náhodná kontrola 37,5 %, trending 24,1 %, „o čem se mluví“ 22,2 %. Vzorek je malý.
 Nejde o finanční poradenství.
