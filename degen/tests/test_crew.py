@@ -82,3 +82,11 @@ def test_rpc_budget_is_paced():
     assert r.left_paced(day + 4 * 3600) < 60 < r.left_paced(day + 8 * 3600)
     r.b["used"] = 6500
     assert r.left_paced(day + 86000) < 0 < r.left()
+
+
+def test_detail_fills_creator_and_socials(monkeypatch):
+    monkeypatch.setattr(sources, "pump_detail", lambda m: sources.norm_pump(
+        {"mint": m, "creator": "DEV", "twitter": "https://x.com/a", "created_timestamp": NOW * 1000}))
+    st, t = city.init_state({}), {"mint": "Xpump", "src": "gecko", "creator": None, "twitter": False}
+    city.fill_detail(st, t, NOW)
+    assert t["creator"] == "DEV" and t["twitter"] and city.creator_count(st, t) == 0

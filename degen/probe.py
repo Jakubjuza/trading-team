@@ -25,11 +25,12 @@ def main():
     for path in ("/coins/search-unrestricted?offset=0&limit=40&sort=created_timestamp&order=DESC&includeNsfw=false&program=pump",
                  "/coins/search-unrestricted?offset=0&limit=50&sort=created_timestamp&order=DESC&includeNsfw=true&program=pump",
                  "/coins?offset=0&limit=50&sort=created_timestamp&order=DESC&includeNsfw=true",
+                 f"/coins-v3/{mints[2] if len(mints) > 2 else mints[0]}",
                  "/coins/currently-live?offset=0&limit=5&includeNsfw=false"):
         for name, hd in (("degen", sources.UA), ("web", web)):
             try:
                 q = requests.get(v3 + path, headers=hd, timeout=12)
-                print("PUMP-URL", name, path[:60], q.status_code, q.text[:160].replace("\n", " "))
+                print("PUMP-URL", name, path[:60], q.status_code, q.text[:700 if "v3/" in path else 120].replace("\n", " "))
             except Exception as e:
                 print("PUMP-URL", name, path[:60], type(e).__name__)
     new = sources.pump_latest()

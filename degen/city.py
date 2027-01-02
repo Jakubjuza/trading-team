@@ -235,6 +235,19 @@ def push_stack(st, tok, verdict, reason, now):
     }])[-60:]
 
 
+def fill_detail(st, t, now):
+    """GeckoTerminal nezná tvůrce ani sítě – bez nich jsou dva kanály skóre slepé."""
+    d = sources.pump_detail(t["mint"])
+    if not d:
+        return
+    for k in ("twitter", "telegram", "website"):
+        t[k] = t.get(k) or d[k]
+    t["replies"] = max(t.get("replies") or 0, d["replies"])
+    if d.get("creator") and not t.get("creator"):
+        t["creator"] = d["creator"]
+        st["creators"].setdefault(d["creator"], []).append(int(d.get("created") or now))
+
+
 def analyze_step(st, rpc, now, deadline=None):
     hb = hour_bucket(st, now)
     per_cycle = ANALYZE_PER_CYCLE if rpc.kind == "helius" else 1
@@ -258,6 +271,8 @@ def analyze_step(st, rpc, now, deadline=None):
             t["signals"].setdefault("opice", now)
         if done >= per_cycle or rpc.left_paced() < 60 or time.time() > deadline:
             continue
+        if t.get("src") != "pump" and t["mint"].endswith("pump"):
+            fill_detail(st, t, now)
         chain = onchain.analyze(rpc, t, deadline=deadline)
         t["analyzed"] = now
         t["chain"] = chain or {}
