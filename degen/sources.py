@@ -12,8 +12,8 @@ import requests
 
 UA = {"User-Agent": "Mozilla/5.0 (degen-city paper research)", "Accept": "application/json"}
 PUMP_URLS = [
-    # neoficiální cesty se mění bez ohlášení: 2. 1. 2027 vracely všechny tři 404/530 → objevuje GeckoTerminal
-    # a tvůrce se sociálními sítěmi doplní pump_detail() (/coins-v3/<mint>)
+    # neoficiální cesty se mění bez ohlášení: 2. 1. 2027 vracely všechny tři 404/530 → objevuje GeckoTerminal,
+    # tvůrce se bere z první transakce. Detail coinu (/coins-v3/<mint>) odpovídá „Client not allowed“ – neobcházet.
     "https://frontend-api-v3.pump.fun/coins/search-unrestricted?offset=0&limit=50&sort=created_timestamp&order=DESC&includeNsfw=true&program=pump",
     "https://frontend-api-v3.pump.fun/coins?offset=0&limit=50&sort=created_timestamp&order=DESC&includeNsfw=true",
     "https://frontend-api.pump.fun/coins?offset=0&limit=50&sort=created_timestamp&order=DESC&includeNsfw=true",
@@ -78,16 +78,6 @@ def pump_latest():
         return out
     STATUS["pump.fun"] = "chyba " + " / ".join(dict.fromkeys(e for e in errs if e))
     return []
-
-
-def pump_detail(mint):
-    """Jeden coin z pump.fun (tvůrce, sítě, čas spuštění) – volá se jen u coinů, které jdou do rozboru."""
-    data, err = _get(f"https://frontend-api-v3.pump.fun/coins-v3/{mint}", timeout=8)
-    if isinstance(data, dict):
-        data = data.get("coin") or data.get("data") or data
-    d = norm_pump(data) if isinstance(data, dict) else None
-    STATUS["pump.fun detail"] = "ok" if d else f"chyba {err or 'prázdná odpověď'}"
-    return d
 
 
 # ---------------------------------------------------------------- GeckoTerminal (záloha objevování)

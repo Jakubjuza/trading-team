@@ -45,6 +45,17 @@ def wants(t, age):
     return x is not None and x >= ACCEL
 
 
+def funnel(tokens, now, age):
+    """Kolik coinů teď projde kterým krokem – aby bylo vidět, jestli pravidlo není slepé."""
+    c = [0, 0, 0, 0]
+    for t in tokens:
+        a = age(t, now)
+        if t.get("mkt") and MIN_AGE <= a <= MAX_AGE:
+            x = spike(t["mkt"], a)
+            c = [c[0] + 1, c[1] + (x is not None), c[2] + (x is not None and x >= ACCEL), c[3] + wants(t, a)]
+    return "/".join(map(str, c))
+
+
 def shift_id(now):
     return int((now - OFFSET) // SHIFT)
 

@@ -84,9 +84,8 @@ def test_rpc_budget_is_paced():
     assert r.left_paced(day + 86000) < 0 < r.left()
 
 
-def test_detail_fills_creator_and_socials(monkeypatch):
-    monkeypatch.setattr(sources, "pump_detail", lambda m: sources.norm_pump(
-        {"mint": m, "creator": "DEV", "twitter": "https://x.com/a", "created_timestamp": NOW * 1000}))
-    st, t = city.init_state({}), {"mint": "Xpump", "src": "gecko", "creator": None, "twitter": False}
-    city.fill_detail(st, t, NOW)
-    assert t["creator"] == "DEV" and t["twitter"] and city.creator_count(st, t) == 0
+def test_unknown_social_is_neutral():
+    from degen import score
+    m = {"buys5": 50, "sells5": 10, "mcap": 9000}
+    assert score.channels({"src": "gecko"}, m, {}, 0)["social"] is None
+    assert score.channels({"src": "pump"}, m, {}, 0)["social"] == 0

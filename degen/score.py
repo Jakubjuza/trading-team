@@ -43,6 +43,8 @@ def channels(tok, mkt, chain, creator_launches):
         creator *= 0.5
     soc = sum(bool(tok.get(k) or (mkt or {}).get(k)) for k in ("twitter", "telegram", "website")) / 3
     soc = min(1.0, soc + min(0.3, (tok.get("replies") or 0) / 100))
+    if not soc and tok.get("src") == "gecko":
+        soc = None                       # GeckoTerminal sítě neuvádí → neznámé, ne „žádné“
     return {"flow": flow, "momentum": mom, "activity": act, "holders": holders, "bundle": bundle,
             "creator": creator, "social": soc}
 
