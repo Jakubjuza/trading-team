@@ -1,15 +1,15 @@
 {
  "coin": "BTC",
- "as_of": "2027-01-01T13:57:52+00:00",
- "price": 49323.1875,
- "last_close_date": "2026-12-31",
- "sigma_daily_pct": 4.8,
+ "as_of": "2027-01-02T12:38:56+00:00",
+ "price": 47345.84765625,
+ "last_close_date": "2027-01-01",
+ "sigma_daily_pct": 4.84,
  "horizons": {
   "7d": {
    "days": 7,
-   "thr_pct": 5.62,
-   "up_above": 52094.112136,
-   "down_below": 46699.650409,
+   "thr_pct": 5.67,
+   "up_above": 50028.652777,
+   "down_below": 44806.908958,
    "base_rates": {
     "n": 3612,
     "up": 0.336,
@@ -19,9 +19,9 @@
   },
   "30d": {
    "days": 30,
-   "thr_pct": 11.98,
-   "up_above": 55232.212439,
-   "down_below": 44046.34031,
+   "thr_pct": 12.09,
+   "up_above": 53068.402103,
+   "down_below": 42240.376598,
    "base_rates": {
     "n": 3589,
     "up": 0.382,
@@ -32,44 +32,44 @@
  },
  "layer_track_record": {
   "technika": {
-   "n": 32,
-   "brier": 0.6532,
-   "skill_vs_base": -0.082,
+   "n": 40,
+   "brier": 0.65,
+   "skill_vs_base": -0.061,
    "verdict": "❌ zatím nepřidává"
   },
   "traderi": {
-   "n": 32,
-   "brier": 0.6265,
-   "skill_vs_base": -0.038,
+   "n": 40,
+   "brier": 0.6261,
+   "skill_vs_base": -0.022,
    "verdict": "❌ zatím nepřidává"
   },
   "sentiment": {
-   "n": 32,
-   "brier": 0.609,
-   "skill_vs_base": -0.009,
+   "n": 40,
+   "brier": 0.619,
+   "skill_vs_base": -0.01,
    "verdict": "❌ zatím nepřidává"
   },
   "makro": {
-   "n": 32,
-   "brier": 0.6049,
-   "skill_vs_base": -0.002,
+   "n": 40,
+   "brier": 0.613,
+   "skill_vs_base": -0.0,
    "verdict": "❌ zatím nepřidává"
   },
   "geopolitika": {
-   "n": 32,
-   "brier": 0.5942,
-   "skill_vs_base": 0.015,
+   "n": 40,
+   "brier": 0.6039,
+   "skill_vs_base": 0.014,
    "verdict": "❌ zatím nepřidává"
   },
   "onchain": {
-   "n": 32,
-   "brier": 0.5974,
+   "n": 40,
+   "brier": 0.6068,
    "skill_vs_base": 0.01,
    "verdict": "❌ zatím nepřidává"
   },
   "historie": {
-   "n": 32,
-   "brier": 0.6036,
+   "n": 40,
+   "brier": 0.6127,
    "skill_vs_base": 0.0,
    "verdict": "❌ zatím nepřidává"
   }

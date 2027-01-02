@@ -1,17 +1,17 @@
 {
  "coin": "AVAX",
- "as_of": "2027-01-01T13:57:52+00:00",
- "price": 5.507155895233154,
- "last_close_date": "2026-12-31",
+ "as_of": "2027-01-02T12:38:56+00:00",
+ "price": 5.406829833984375,
+ "last_close_date": "2027-01-01",
  "sigma_daily_pct": 3.56,
  "horizons": {
   "7d": {
    "days": 7,
-   "thr_pct": 4.14,
-   "up_above": 5.734998,
-   "down_below": 5.288365,
+   "thr_pct": 4.13,
+   "up_above": 5.630398,
+   "down_below": 5.192139,
    "base_rates": {
-    "n": 2257,
+    "n": 2258,
     "up": 0.287,
     "down": 0.338,
     "side": 0.375
@@ -20,10 +20,10 @@
   "30d": {
    "days": 30,
    "thr_pct": 8.75,
-   "up_above": 5.989287,
-   "down_below": 5.063836,
+   "up_above": 5.879909,
+   "down_below": 4.971813,
    "base_rates": {
-    "n": 2234,
+    "n": 2235,
     "up": 0.291,
     "down": 0.373,
     "side": 0.336
@@ -32,44 +32,44 @@
  },
  "layer_track_record": {
   "technika": {
-   "n": 32,
-   "brier": 0.6532,
-   "skill_vs_base": -0.082,
+   "n": 40,
+   "brier": 0.65,
+   "skill_vs_base": -0.061,
    "verdict": "❌ zatím nepřidává"
   },
   "traderi": {
-   "n": 32,
-   "brier": 0.6265,
-   "skill_vs_base": -0.038,
+   "n": 40,
+   "brier": 0.6261,
+   "skill_vs_base": -0.022,
    "verdict": "❌ zatím nepřidává"
   },
   "sentiment": {
-   "n": 32,
-   "brier": 0.609,
-   "skill_vs_base": -0.009,
+   "n": 40,
+   "brier": 0.619,
+   "skill_vs_base": -0.01,
    "verdict": "❌ zatím nepřidává"
   },
   "makro": {
-   "n": 32,
-   "brier": 0.6049,
-   "skill_vs_base": -0.002,
+   "n": 40,
+   "brier": 0.613,
+   "skill_vs_base": -0.0,
    "verdict": "❌ zatím nepřidává"
   },
   "geopolitika": {
-   "n": 32,
-   "brier": 0.5942,
-   "skill_vs_base": 0.015,
+   "n": 40,
+   "brier": 0.6039,
+   "skill_vs_base": 0.014,
    "verdict": "❌ zatím nepřidává"
   },
   "onchain": {
-   "n": 32,
-   "brier": 0.5974,
+   "n": 40,
+   "brier": 0.6068,
    "skill_vs_base": 0.01,
    "verdict": "❌ zatím nepřidává"
   },
   "historie": {
-   "n": 32,
-   "brier": 0.6036,
+   "n": 40,
+   "brier": 0.6127,
    "skill_vs_base": 0.0,
    "verdict": "❌ zatím nepřidává"
   }

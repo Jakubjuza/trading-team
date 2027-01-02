@@ -1,29 +1,29 @@
 {
  "coin": "ETH",
- "as_of": "2027-01-01T13:57:52+00:00",
- "price": 1597.609375,
- "last_close_date": "2026-12-31",
- "sigma_daily_pct": 4.11,
+ "as_of": "2027-01-02T12:38:56+00:00",
+ "price": 1548.7593994140625,
+ "last_close_date": "2027-01-01",
+ "sigma_daily_pct": 4.15,
  "horizons": {
   "7d": {
    "days": 7,
-   "thr_pct": 4.79,
-   "up_above": 1674.171675,
-   "down_below": 1524.54838,
+   "thr_pct": 4.83,
+   "up_above": 1623.592188,
+   "down_below": 1477.375719,
    "base_rates": {
-    "n": 3303,
+    "n": 3304,
     "up": 0.315,
     "down": 0.295,
-    "side": 0.389
+    "side": 0.39
    }
   },
   "30d": {
    "days": 30,
-   "thr_pct": 10.18,
-   "up_above": 1760.177378,
-   "down_below": 1450.05597,
+   "thr_pct": 10.26,
+   "up_above": 1707.687862,
+   "down_below": 1404.621846,
    "base_rates": {
-    "n": 3280,
+    "n": 3281,
     "up": 0.349,
     "down": 0.329,
     "side": 0.322
@@ -32,44 +32,44 @@
  },
  "layer_track_record": {
   "technika": {
-   "n": 32,
-   "brier": 0.6532,
-   "skill_vs_base": -0.082,
+   "n": 40,
+   "brier": 0.65,
+   "skill_vs_base": -0.061,
    "verdict": "❌ zatím nepřidává"
   },
   "traderi": {
-   "n": 32,
-   "brier": 0.6265,
-   "skill_vs_base": -0.038,
+   "n": 40,
+   "brier": 0.6261,
+   "skill_vs_base": -0.022,
    "verdict": "❌ zatím nepřidává"
   },
   "sentiment": {
-   "n": 32,
-   "brier": 0.609,
-   "skill_vs_base": -0.009,
+   "n": 40,
+   "brier": 0.619,
+   "skill_vs_base": -0.01,
    "verdict": "❌ zatím nepřidává"
   },
   "makro": {
-   "n": 32,
-   "brier": 0.6049,
-   "skill_vs_base": -0.002,
+   "n": 40,
+   "brier": 0.613,
+   "skill_vs_base": -0.0,
    "verdict": "❌ zatím nepřidává"
   },
   "geopolitika": {
-   "n": 32,
-   "brier": 0.5942,
-   "skill_vs_base": 0.015,
+   "n": 40,
+   "brier": 0.6039,
+   "skill_vs_base": 0.014,
    "verdict": "❌ zatím nepřidává"
   },
   "onchain": {
-   "n": 32,
-   "brier": 0.5974,
+   "n": 40,
+   "brier": 0.6068,
    "skill_vs_base": 0.01,
    "verdict": "❌ zatím nepřidává"
   },
   "historie": {
-   "n": 32,
-   "brier": 0.6036,
+   "n": 40,
+   "brier": 0.6127,
    "skill_vs_base": 0.0,
    "verdict": "❌ zatím nepřidává"
   }

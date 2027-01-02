@@ -1,17 +1,17 @@
 {
  "coin": "ADA",
- "as_of": "2027-01-01T13:57:52+00:00",
- "price": 0.12472199648618698,
- "last_close_date": "2026-12-31",
- "sigma_daily_pct": 3.97,
+ "as_of": "2027-01-02T12:38:56+00:00",
+ "price": 0.12246000021696091,
+ "last_close_date": "2027-01-01",
+ "sigma_daily_pct": 3.94,
  "horizons": {
   "7d": {
    "days": 7,
-   "thr_pct": 4.62,
-   "up_above": 0.130482,
-   "down_below": 0.119216,
+   "thr_pct": 4.59,
+   "up_above": 0.128081,
+   "down_below": 0.117086,
    "base_rates": {
-    "n": 3303,
+    "n": 3304,
     "up": 0.291,
     "down": 0.337,
     "side": 0.372
@@ -19,57 +19,57 @@
   },
   "30d": {
    "days": 30,
-   "thr_pct": 9.8,
-   "up_above": 0.136942,
-   "down_below": 0.113593,
+   "thr_pct": 9.74,
+   "up_above": 0.134382,
+   "down_below": 0.111596,
    "base_rates": {
-    "n": 3280,
+    "n": 3281,
     "up": 0.283,
-    "down": 0.392,
+    "down": 0.393,
     "side": 0.324
    }
   }
  },
  "layer_track_record": {
   "technika": {
-   "n": 32,
-   "brier": 0.6532,
-   "skill_vs_base": -0.082,
+   "n": 40,
+   "brier": 0.65,
+   "skill_vs_base": -0.061,
    "verdict": "❌ zatím nepřidává"
   },
   "traderi": {
-   "n": 32,
-   "brier": 0.6265,
-   "skill_vs_base": -0.038,
+   "n": 40,
+   "brier": 0.6261,
+   "skill_vs_base": -0.022,
    "verdict": "❌ zatím nepřidává"
   },
   "sentiment": {
-   "n": 32,
-   "brier": 0.609,
-   "skill_vs_base": -0.009,
+   "n": 40,
+   "brier": 0.619,
+   "skill_vs_base": -0.01,
    "verdict": "❌ zatím nepřidává"
   },
   "makro": {
-   "n": 32,
-   "brier": 0.6049,
-   "skill_vs_base": -0.002,
+   "n": 40,
+   "brier": 0.613,
+   "skill_vs_base": -0.0,
    "verdict": "❌ zatím nepřidává"
   },
   "geopolitika": {
-   "n": 32,
-   "brier": 0.5942,
-   "skill_vs_base": 0.015,
+   "n": 40,
+   "brier": 0.6039,
+   "skill_vs_base": 0.014,
    "verdict": "❌ zatím nepřidává"
   },
   "onchain": {
-   "n": 32,
-   "brier": 0.5974,
+   "n": 40,
+   "brier": 0.6068,
    "skill_vs_base": 0.01,
    "verdict": "❌ zatím nepřidává"
   },
   "historie": {
-   "n": 32,
-   "brier": 0.6036,
+   "n": 40,
+   "brier": 0.6127,
    "skill_vs_base": 0.0,
    "verdict": "❌ zatím nepřidává"
   }
