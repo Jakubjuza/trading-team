@@ -1,24 +1,24 @@
 # 🤖 AI Lab – strategie vymyšlené AI
 
-Přepočet 2027-01-01T09:44+00:00. Pravidla stanovená předem jsou v hlavičce `research/ai_lab.py`. Jen papír, odděleno od desku; nejde o finanční poradenství.
+Přepočet 2027-01-02T09:06+00:00. Pravidla stanovená předem jsou v hlavičce `research/ai_lab.py`. Jen papír, odděleno od desku; nejde o finanční poradenství.
 
 | Strategie | Typ | IS | OOS | HOLDOUT | Výsledek | Účet od 2024 |
 |---|---|---|---|---|---|---|
 | Ozvěna BTC | vlastní nápad | -0,038 R (t -1,92, n 2487) | 0,127 R (t 2,61, n 644) | -0,118 R (t -2,34, n 325) | ❌ neprojde | 287,79 USDT |
 | Tichý průraz | vlastní nápad | 0,113 R (t 1,3, n 459) | 0,185 R (t 1,07, n 137) | -0,114 R (t -0,82, n 164) | ❌ neprojde | -49,81 USDT |
-| Hodiny trhu | vlastní nápad | Sharpe -1,06 | Sharpe -3,74 | Sharpe -6,2 | ❌ neprojde | -807,71 USDT |
-| Rotace síly | vlastní nápad | Sharpe 1,05 | Sharpe -0,69 | Sharpe -2,22 | ❌ neprojde | -639,43 USDT |
-| Evoluce · vítěz | evoluce | 0,202 R (t 6,77, n 2499) | 0,117 R (t 2,62, n 844) | 0,04 R (t 0,71, n 736) | ✅ projde | 964,77 USDT |
+| Hodiny trhu | vlastní nápad | Sharpe -1,06 | Sharpe -3,74 | Sharpe -6,26 | ❌ neprojde | -809,95 USDT |
+| Rotace síly | vlastní nápad | Sharpe 1,05 | Sharpe -0,69 | Sharpe -2,26 | ❌ neprojde | -643,98 USDT |
+| Evoluce · vítěz | evoluce | 0,202 R (t 6,77, n 2499) | 0,117 R (t 2,62, n 844) | 0,039 R (t 0,69, n 737) | ✅ projde | 944,48 USDT |
 | AI #3 · rychlé obchody 2–8 h | evoluce · kolo 3 | 0,078 R (t 6,05, n 2233) | 0,068 R (t 2,95, n 599) | 0,069 R (t 2,34, n 392) | ✅ projde | 866,0 USDT |
-| AI #6 · vše | evoluce · kolo 6 | 0,179 R (t 6,72, n 3551) | 0,115 R (t 2,87, n 1149) | 0,042 R (t 0,87, n 972) | ❌ neprojde | 1461,88 USDT |
+| AI #6 · vše | evoluce · kolo 6 | 0,179 R (t 6,72, n 3551) | 0,115 R (t 2,87, n 1149) | 0,04 R (t 0,83, n 974) | ❌ neprojde | 1410,92 USDT |
 | AI #8 · rychlé obchody 2–8 h | evoluce · kolo 8 | 0,089 R (t 7,07, n 2467) | 0,065 R (t 2,52, n 610) | 0,057 R (t 1,85, n 396) | ✅ projde | 762,1 USDT |
-| AI #10 · jen long | evoluce · kolo 10 | 0,113 R (t 7,06, n 4602) | 0,098 R (t 4,13, n 1484) | 0,023 R (t 0,79, n 1200) | ❌ neprojde | 2624,64 USDT |
-| AI #14 · pomalé obchody 16–32 h | evoluce · kolo 14 | 0,183 R (t 6,72, n 3452) | 0,126 R (t 3,08, n 1099) | 0,042 R (t 0,87, n 944) | ❌ neprojde | 1708,99 USDT |
-| AI #15 · jen long | evoluce · kolo 15 | 0,207 R (t 7,48, n 3374) | 0,112 R (t 2,74, n 1098) | 0,035 R (t 0,71, n 951) | ❌ neprojde | 1160,03 USDT |
-| AI #16 · vše | evoluce · kolo 16 | 0,212 R (t 6,91, n 3093) | 0,134 R (t 3,08, n 993) | 0,07 R (t 1,35, n 854) | ✅ projde | 2271,67 USDT |
+| AI #10 · jen long | evoluce · kolo 10 | 0,113 R (t 7,06, n 4602) | 0,098 R (t 4,13, n 1484) | 0,022 R (t 0,76, n 1201) | ❌ neprojde | 2586,82 USDT |
+| AI #14 · pomalé obchody 16–32 h | evoluce · kolo 14 | 0,183 R (t 6,72, n 3452) | 0,126 R (t 3,08, n 1099) | 0,04 R (t 0,83, n 946) | ❌ neprojde | 1652,91 USDT |
+| AI #15 · jen long | evoluce · kolo 15 | 0,207 R (t 7,48, n 3374) | 0,112 R (t 2,74, n 1098) | 0,033 R (t 0,67, n 953) | ❌ neprojde | 1115,32 USDT |
+| AI #16 · vše | evoluce · kolo 16 | 0,212 R (t 6,91, n 3093) | 0,134 R (t 3,08, n 993) | 0,068 R (t 1,3, n 856) | ✅ projde | 2203,74 USDT |
 | AI #18 · rychlé obchody 2–8 h | evoluce · kolo 18 | 0,092 R (t 6,97, n 2269) | 0,07 R (t 2,57, n 541) | 0,066 R (t 2,04, n 377) | ✅ projde | 780,07 USDT |
-| AI #24 · pomalé obchody 16–32 h | evoluce · kolo 24 | 0,22 R (t 7,02, n 2589) | 0,138 R (t 3,19, n 860) | 0,047 R (t 0,88, n 769) | ❌ neprojde | 1591,72 USDT |
-| AI #35 · jen long | evoluce · kolo 35 | 0,126 R (t 7,34, n 3801) | 0,073 R (t 3,01, n 1270) | 0,03 R (t 1,04, n 997) | ✅ projde | 1449,71 USDT |
+| AI #24 · pomalé obchody 16–32 h | evoluce · kolo 24 | 0,22 R (t 7,02, n 2589) | 0,138 R (t 3,19, n 860) | 0,045 R (t 0,83, n 771) | ❌ neprojde | 1538,11 USDT |
+| AI #35 · jen long | evoluce · kolo 35 | 0,126 R (t 7,34, n 3801) | 0,073 R (t 3,01, n 1270) | 0,029 R (t 1,01, n 998) | ✅ projde | 1424,12 USDT |
 
 ## Evoluce
 
@@ -41,10 +41,11 @@ Vítěz: LONG když stažení ATR14/200 > 60. percentil (0.99) a od EMA200 (ATR)
 
 ## Průběžný výzkum (kola evoluce)
 
-Kol celkem 53, strategií z kol 10/10, další zaměření: pomalé obchody 16–32 h.
+Kol celkem 54, strategií z kol 10/10, další zaměření: jen long.
 
 | Kolo | Datum | Zaměření | Vyzkoušeno | Prošlo ověřením (náhoda) | Výsledek |
 |---|---|---|---|---|---|
+| 54 | 2027-01-02 | pomalé obchody 16–32 h | 4250 | 15 (0) | žádné pravidlo neprošlo přísným testem |
 | 53 | 2027-01-01 | rychlé obchody 2–8 h | 4654 | 12 (0) | žádné pravidlo neprošlo přísným testem |
 | 52 | 2026-12-31 | jen short | 4532 | 1 (0) | žádné pravidlo neprošlo přísným testem |
 | 51 | 2026-12-30 | vše | 4285 | 19 (1) | žádné pravidlo neprošlo přísným testem |
@@ -59,4 +60,3 @@ Kol celkem 53, strategií z kol 10/10, další zaměření: pomalé obchody 16�
 | 42 | 2026-12-21 | jen short | 4568 | 2 (0) | žádné pravidlo neprošlo přísným testem |
 | 41 | 2026-12-20 | vše | 4488 | 22 (1) | registr plný a kandidát není silnější než nejslabší |
 | 40 | 2026-12-19 | jen long | 4177 | 26 (1) | registr plný a kandidát není silnější než nejslabší |
-| 39 | 2026-12-18 | pomalé obchody 16–32 h | 4024 | 18 (1) | registr plný a kandidát není silnější než nejslabší |
