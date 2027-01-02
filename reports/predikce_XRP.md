@@ -1,71 +1,42 @@
-# 🔮 XRP – predikce ceny (1. 1. 2027, cena $0.7391)
+# 🔮 XRP – predikce ceny (2. 1. 2027, $0,7294)
 
-> Referenční cena je $0.7391, denní close z 31. 12. podle podkladu (research/predictions.py prepare). Od tohoto close se predikce vyhodnocuje.
-> Datový list je **z ranního běhu GitHub Actions** (1. 1. 2027, 13:58 UTC). Živý datový list v sandboxu nešel, protože chybí ccxt. Cena v datovém listu byla $0.7480 (1H close), asi +1,2 % nad referencí.
+Celkově 7 dní: ↑ 26 % · → 42 % · ↓ 32 %   (růst = nad $0,7632, pokles = pod $0,6971, práh ±4,64 %)
+Celkově 30 dní: ↑ 26 % · → 38 % · ↓ 36 %   (růst = nad $0,8011, pokles = pod $0,6641, práh ±9,83 %)
+Kam se přiklání většina: k poklesu. Polymarket („What price will XRP hit Dec 28 – Jan 3“) dával 29. 12. 2026 62 % na dotek $0,70 a 2 % na $0,80 ([lines.com](https://www.lines.com/prediction-markets/crypto/xrp/what-price-will-xrp-hit-december-28-january-3-2027)). Fear & Greed je 12, tedy Extreme Fear (alternative.me), a 🌡️ nálada desku 17/100, „silně medvědí“. Funding je neutrální.
 
-Celkově 7 dní: ↑ 26 % · → 42 % · ↓ 32 %   (růst = nad $0.7734, pokles = pod $0.7063; práh ±4,64 %)
-Celkově 30 dní: ↑ 26 % · → 38 % · ↓ 36 %   (růst = nad $0.8119, pokles = pod $0.6728; práh ±9,85 %)
+Cena je poslední denní close z 1. 1. 2027. Datový list je z ranního běhu GitHub Actions (2. 1. 2027, 12:39 UTC), živý běh v sandboxu nešel. V té době bylo XRP na $0,7208.
 
-Kam se přiklání většina: dolů, ale páka přeplněná není.
-- Fear & Greed je 19, Extreme Fear. Před týdnem byl 15, 30denní průměr je 10,2 (alternative.me, datový list).
-- 🌡️ Nálada je 17, pásmo silně medvědí. Před dvěma dny byla 25 (research/mood_log.jsonl, 1. 1.).
-- Funding na Hyperliquid je +11 % p.a. Za 24 h byl v průměru −6,1 %, za 7 d +0,1 %. Premium je −0,04 %. Žádná strana tedy není přeplněná (datový list).
-- Titulek Cointribune: „Fed: Markets Price In An 85% Chance Of Another Rate Hike In January“ ([cointribune.com](https://www.cointribune.com/en/fed-markets-price-in-an-85-chance-of-another-rate-hike-in-january/)). Viděl jsem jen titulek, FedWatch jsem přímo neověřil.
-- Polymarket/Kalshi na cenu XRP, long/short ratio napříč burzami ani cílové ceny bank jsem neověřil, proto je neuvádím.
+Všechny vrstvy mají po 48 vyhodnoceních verdikt ❌, včetně celku. Proto se **celek rovná historickému základu** a vrstvy níže jsou jen popis.
 
-## Podle vrstev (30 dní; v závorce 7 dní)
-- 📈 Indikátory: ↑ 24 · → 37 · ↓ 39 (7d 25/42/33), jistota nízká.
-  - Týden je pod EMA21 (sklon −11,4 % za 4 týdny), RSI 31,8. Měsíc je pod SMA10, RSI 38,1.
-  - Cena je ve 3,2 % 52týdenního pásma (52T low $0.6843). Od maxima v historii je to −80,8 %.
-  - 1D: trend dolů, 35,5 % pod EMA200, RSI 37,0, pozice v 20denním pásmu 20,5 %. 4H je 8,6 % pod EMA200.
-  - Odhadnutá delta za 24 h je −25 % objemu, objem je 0,71× průměru za 7 d. Proti tomu stojí denní swingy HH+HL (datový list).
-- 👥 Tradeři a deriváty: ↑ 26 · → 38 · ↓ 36 (7d 26/42/32), jistota nízká.
-  - Funding je neutrální. OI je $60,2M, ale jen jako snímek (Hyperliquid).
-  - Order book mírně převažuje na straně bidů (imbalance do 1 % +0,11). Zdi jsou malé: bid ~$0.7459 (~$90k), ask ~$0.7558 (~$90k).
-  - Opce pro XRP nejsou, Deribit má jen BTC a ETH.
-- 💬 Sentiment a o čem se mluví: ↑ 27 · → 38 · ↓ 35 (7d 27/42/31), jistota nízká.
-  - Extrémní strach trvá. Beru ho jako kontrariánský kontext, ne jako signál.
-  - Zmínky o XRP jsou v normálu: 5 za 24 h, poměr 0,9 k obvyklému průměru, CoinGecko rank 6, 7 dní −9,3 % (research/scout.json).
-  - Titulky jsou smíšené (datový list): 24/7 Wall St. „Why Is XRP Still Struggling to Recover While Other Cryptos Rise?“, CryptoRank „Can Ripple (XRP) End 2026 With a Bang, or Will Bears Strike Again?“. CryptoSlate (1. 1.) píše o nákladech XRP ETF.
-  - 📡 Poslední záznamy radaru jsou smíšené: Tekedia o možném dnu BTC (bull) a WuBlockchain o odlivu z BTC ETF −$32,3M za 31. 12. (bear).
-- 🏦 Makro a ekonomická politika: ↑ 23 · → 38 · ↓ 39 (7d 25/42/33), jistota střední.
-  - US10Y je 5,20 % (+3,4 % za 5 d) a DXY 107,44 (+1,0 % za 5 d), obojí nad MA50.
-  - QQQ je pod MA50 (−2,2 % za 5 d), VIX 17,7 (+12,8 % za 5 d). Korelace XRP s QQQ za 30 d je 0,41 (datový list, yfinance).
-  - Titulky z 31. 12. v datovém listu: „Fed Minutes Signal More Rate Hikes as Inflation Fight Stalls“ (Ag Bull Trading) a „US Futures Slump as Surging Copper, Oil Reignite Inflation Fears“ (Bloomberg).
-- 🌍 Geopolitika a události: ↑ 24 · → 38 · ↓ 38 (7d 25/42/33), jistota nízká.
-  - 🧊 Křehkost je K +0,57 („křehký“): špatné zprávy se dotahují (+1,07), dobré se mažou (−0,79).
-  - Titulky z 31. 12. (datový list): Bloomberg „Trump Jolts Metal Markets With 15% Tariff on Refined Copper“, CoinDesk „Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes“.
-  - Kalendář ForexFactory v datovém listu chybí (HTTPError).
-- ⛓️ On-chain: ↑ 25 · → 39 · ↓ 36 (7d 25/43/32), jistota nízká.
-  - Stablecoiny jsou $278,1 mld., −0,86 % za 30 d. TVL na XRPL je $0,02 mld., −4,8 % za 30 d (DefiLlama).
-  - Z BTC spot ETF odteklo za 31. 12. $32,3M (SoSoValue přes WuBlockchain, narrative_log). Toky do XRP ETF pro tento týden jsem neověřil.
-- 📜 Historie (základ): ↑ 25,8 · → 38,4 · ↓ 35,8 (7d 26,0/42,3/31,7). Vychází z n = 3280 / 3303 dní se stejnou volatilitou (podklad).
-
-**Vyřazené z celku:** všechny AI vrstvy (technika, tradeři, sentiment, makro, geopolitika, on-chain). Po 40 vyhodnoceních mají v layer_track_record verdikt ❌. Celek je proto roven historickému základu.
+## Podle vrstev (30 dní)
+- 📈 Indikátory (vyřazené ❌): ↑ 25 · → 37 · ↓ 38 %. Trend je dolů na 1H, 4H i 1D. Na 1D je RSI 35,6 a cena 36 % pod EMA200, na 4H struktura LH+LL. Týdenní RSI 31,8, cena je 2,6 % nad 52t minimem $0,684. Delta za 24 h je −18,6 % objemu. Nad cenou leží likvidita $0,753–0,760 a nezaplněný CME gap $0,797 (datový list: structure, levels, scenarios, sessions).
+- 👥 Tradeři a deriváty (vyřazené ❌): ↑ 25 · → 38 · ↓ 37 %. Funding na Hyperliquidu je +0,6 % p.a., za 24 h průměrně −4 % p.a., takže žádné přeplnění. OI $56 mil. je jen snímek. Opce na XRP nejsou. Polymarket se kloní k dotyku $0,70, ale údaj je z 29. 12.
+- 💬 Sentiment a o čem se mluví (vyřazené ❌): ↑ 27 · → 38 · ↓ 35 %. F&G 12 (30denní průměr 10,2) a nálada 17 ukazují extrémní strach. Ten je kontrariánský kontext, ne signál. 📡 radar má poslední zprávy smíšené: „Analytici (Google News)“ dali 2× bull k XRP (cíle $6 a „10x“) a 1× bear k BTC. Tento zdroj má úspěšnost 7 d 316/636 ≈ 50 %, tedy bez přidané váhy. Scout: XRP bylo 26. 12. #3 v trendingu na CoinGecko.
+- 🏦 Makro a ekonomická politika (vyřazené ❌): ↑ 23 · → 37 · ↓ 40 %. Výnos 10Y je 5,2 % (+3,4 % za 5 dní) a DXY 107,4 nad MA50 (yfinance). Titulky zmiňují 25leté maximum výnosu (Bloomberg) a dolar nejvýš od března 2025. Fed zvýšil sazby a čekají se další 2 zvýšení v roce 2027 (ABC News, titulek 31. 12.). QQQ je pod MA50 a S&P měl 4 ztrátové měsíce v řadě (NBC).
+- 🌍 Geopolitika a události (vyřazené ❌): ↑ 24 · → 37 · ↓ 39 %. V horizontu je NFP 8. 1. (research/lessons.md), CPI 13. 1. ([StockTitan](https://www.stocktitan.net/articles/cpi-release-dates-2027)) a FOMC 27. 1. 2027 ([Catacal](https://www.catacal.com/fomc-meeting/2027-01)). Titulky z 31. 12. zmiňují cla na měď a válku v Íránu, která hýbe cenou ropy (Bloomberg, Motley Fool, EnergyNow). 🧊 Křehkost je K +0,37 (křehký), špatné zprávy se dotahují (+0,64) a dobré se smažou (−0,80).
+- ⛓️ On-chain (vyřazené ❌): ↑ 25 · → 38 · ↓ 37 %. Stablecoiny jsou $278,4 mld., za 30 dní −0,67 % (DefiLlama). TVL na XRPL je za 7 dní −11 %. Americké BTC ETF měly za rok 2026 první roční čistý odtok, $7,3 mld. (titulek v datovém listu). Spotové XRP ETF mají od spuštění kumulativní přítok $1,76 mld., z toho asi $615 mil. v roce 2026 ([Cointribune, 29. 12. 2026](https://www.cointribune.com/en/xrp-enters-2027-with-a-billion-dollar-etf-paradox/)).
+- 📜 Historie (základ): ↑ 25,8 · → 38,3 · ↓ 35,8 % (n = 3 281). 7 dní: ↑ 26 · → 42,3 · ↓ 31,7 % (n = 3 304).
 
 ## Scénáře 30 dní
-1. Býčí průraz (24 %): $0.812 – $0.99
-   - Spouštěč: denní close nad VAH $0.7924 a potom nad $0.8119, zaplnění CME gapu k $0.818, měkčí lednová data.
-   - Zneplatní: close zpět pod POC $0.7554.
-2. Pokračování v pásmu (39 %): $0.673 – $0.812
-   - Spouštěč: BTC bez nového šoku, data bez překvapení, cena se drží nad 52T low $0.6843.
-   - Zneplatní: close mimo pásmo.
-3. Medvědí pokračování (27 %): $0.598 – $0.673
-   - Spouštěč: ztráta 52T low $0.6843, zvýšení sazeb na lednovém FOMC, US10Y dál nad 5,2 %.
-   - Zneplatní: návrat nad $0.7554.
-4. Šok (10 %): $0.50 – $0.598
-   - Spouštěč: eskalace kolem Íránu nebo cel v křehkém trhu, likvidační kaskáda pod 10. percentilem 4týdenního pásma ($0.5977).
-   - Zneplatní: návrat nad $0.6728 do týdne.
+1. **Pokračování v pásmu (40 %): $0,664 – $0,801.** Spouštěč: udrží se 52t minimum $0,684 a kolo $0,70, boční vývoj do FOMC 27. 1. Zneplatní: zavření nad $0,80 nebo pod $0,664.
+2. **Medvědí pokračování (27 %): $0,594 – $0,664.** Spouštěč: prolomení $0,684 (pod cenou nejsou v datech žádné liquidity pools), horké CPI 13. 1. nebo jestřábí FOMC. Zneplatní: návrat nad $0,756 (POC 7d).
+3. **Býčí průraz (24 %): $0,801 – $0,966.** Spouštěč: návrat nad $0,756–0,760, pak zavření nad $0,80 se zaplněním CME gapu $0,797, k tomu odraz z extrémního strachu a mírnější CPI. Zneplatní: denní zavření pod $0,697.
+4. **Šok (9 %): $0,45 – $0,594.** Spouštěč: likvidační kaskáda, eskalace (Írán, cla) nebo hack. Trh je podle 🧊 křehký. Zneplatní: udržení nad $0,594 (10. percentil 4týdenního pásma).
 
-Pásma vycházejí z prahů podkladu a z 10. a 90. percentilu 4týdenního pásma v datovém listu ($0.5977 / $0.9873).
+Pásma vycházejí z prahů podkladu a z 4týdenních percentilů datového listu (10 % $0,594, 90 % $0,966).
 
 ## Klíčová data a události v horizontu
-- CME gap: páteční close $0.8180 a nedělní open $0.7968 (−2,6 %), gap zatím není zaplněný. Historicky se do 5 dní zaplnilo 74 % gapů, ale náhodná úroveň se zasáhla v 67 % případů (datový list, sessions).
-- Lednový FOMC, kdy trh podle titulku Cointribune čeká zvýšení sazeb: přesné datum a data NFP/CPI jsem v tomto běhu neověřil, protože kalendář v datovém listu chybí. Při FOMC je rozkmit XRP 4 h po rozhodnutí historicky 1,3× vyšší (reports/events.md via datový list).
-- Cla na měď a napětí kolem Íránu (titulky 31. 12. viz výše).
+- 3. 1. 2027: vyhodnocení Polymarketu Dec 28 – Jan 3 (Binance XRP/USDT)
+- 5. 1. 2027 a dál: otevření CME, nezaplněný gap $0,818 → $0,797 (−2,6 %). Historicky se takový gap do 5 dní zaplnil v 74 % případů (n = 86).
+- 8. 1. 2027: NFP
+- 13. 1. 2027: CPI za prosinec
+- 27. 1. 2027: FOMC
+- Průběžně: měsíční uvolnění z escrow Ripple (1 mld. XRP, titulek TradingView z 2. 1.). XRPL plánuje postkvantový upgrade s hlasováním validátorů v Q1 2027, přesné datum neznámé (scout.json, jeden zdroj).
 
 ## Spolehlivost
-- Všech 7 vrstev má po n = 40 verdikt ❌ zatím nepřidává. Skill proti základu je −0,061 až +0,014, nejlépe vychází geopolitika +0,014 a on-chain +0,010. Proto je final = base_rates.
-- FAKTA: vše, co má v textu uvedený zdroj (datový list 1. 1. 13:58 UTC, logy desku, uvedené URL a titulky).
-- ODHAD: posuny vrstev o 1–4 p. b. od základu a pravděpodobnosti scénářů.
-- Nejde o finanční poradenství.
+Vrstvy po 48 vyhodnoceních: technika −0,061, tradeři −0,021, sentiment −0,020, makro −0,003, geopolitika +0,015, on-chain +0,006. Všechny mají verdikt ❌ „zatím nepřidává“. Proto jsou z celku vyřazené a celek je historický základ.
+
+**FAKTA** (se zdrojem): cena, indikátory, funding, F&G, makro čísla, data událostí, kurz Polymarketu a toky ETF, jak jsou uvedené výše.
+**ODHAD**: pravděpodobnosti vrstev a scénářů. Údaj z Polymarketu je z 29. 12. a mezitím mohl zastarat.
+
+Popis, ne signál. Nejde o finanční poradenství.

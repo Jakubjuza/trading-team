@@ -1,61 +1,36 @@
-# 🔮 ADA – predikce ceny (1. 1. 2027, cena $0,1247)
+# 🔮 ADA – predikce ceny (2. 1. 2027, cena $0,1225)
 
-> Podklad vychází z denního close 31. 12. 2026 ($0,124722). **Datový list je z ranního běhu GitHub Actions** (1. 1. 2027, ~13:58 UTC), protože živý datový list v sandboxu nejde spustit (chybí ccxt). V době datového listu byla cena $0,1285 (1H close 12:00 UTC) a střed order booku $0,1301, tedy **+3,0 až +4,3 % nad základem predikce** – 7denní horní práh $0,1305 byl v tu chvíli jen ~0,3 % nad středem knihy.
+> Základ predikce je denní close 1. 1. 2027 ($0,12246). **Datový list je z ranního běhu GitHub Actions** (2. 1. 2027, ~12:40 UTC), protože živý datový list v sandboxu nejde spustit. V té chvíli byla cena už $0,1179 (1H close 11:00 UTC), tedy **−3,7 % pod základem** a jen ~0,7 % nad 7denním prahem poklesu $0,1171. Celek to podle pravidel nemění (všechny vrstvy ❌ → celek = historie), pro 7 dní je to ale hlavní riziko směrem dolů.
 
-Celkově 7 dní: ↑ 29,1 % · → 37,2 % · ↓ 33,7 %   (růst = nad $0,1305, pokles = pod $0,1192; práh ±4,62 %)
-Celkově 30 dní: ↑ 28,3 % · → 32,4 % · ↓ 39,2 %   (růst = nad $0,1369, pokles = pod $0,1136; práh ±9,80 %)
-
-**Celek se rovná historickému základu.** Všech 6 AI vrstev má v `layer_track_record` verdikt ❌ (n = 40), proto jsou z celku vyřazené.
-
-Kam se přiklání většina: medvědím směrem.
-- Fear & Greed 19 (Extreme Fear), před týdnem 15, 30denní průměr 10,2 (alternative.me, `onchain`).
-- 🌡️ Nálada 17, pásmo „silně medvědí“ (mood_log, 1. 1. 2027).
-- Trh cení ~83 % na zvýšení sazeb Fedu v lednu ([Coinpaper](https://coinpaper.com/40925/markets-price-in-an-83-chance-of-a-january-fed-rate-hike-what-s-driving-it) – viděl jsem jen titulek ve výsledcích vyhledávání, datum neověřeno; přímý [CME FedWatch](https://www.cmegroup.com/en/markets/interest-rates/cme-fedwatch-tool.html) jsem neotevřel).
-- Predikční trhy na ADA (Polymarket, Kalshi), long/short napříč burzami ani cílové ceny bank jsem neověřil.
+Celkově 7 dní: ↑ 29,1 % · → 37,2 % · ↓ 33,7 %   (růst = nad $0,1281, pokles = pod $0,1171; práh ±4,59 %)
+Celkově 30 dní: ↑ 28,3 % · → 32,4 % · ↓ 39,3 %   (růst = nad $0,1344, pokles = pod $0,1116; práh ±9,74 %)
+Kam se přiklání většina: měřitelný konsensus chybí. Funding na Hyperliquid je −95 % p.a. (24h průměr −38 %, 7d −18 %), takže shorty jsou přeplněné (datový list, derivatives). Cíle v článcích: 247wallst (26. 12. 2026) dává na konec ledna $0,10 / $0,14 / $0,19 (medvěd / základ / býk), CoinEdition (31. 12. 2026) bere close nad $0,135 jako býčí a pod $0,12 jako medvědí signál s cílem $0,111. Trh Polymarketu nebo Kalshi na ADA pro leden 2027 jsem nenašel.
 
 ## Podle vrstev (30 dní)
-- 📈 **Indikátory: ↑ 31 · → 33 · ↓ 36 (nízká; 7 d ↑ 38 · → 35 · ↓ 27).**
-  - Denní trend dolů: close $0,1249 pod EMA20 $0,1279, EMA50 $0,1415 a EMA200 $0,1933 (−35 %), RSI 43 (`structure`).
-  - Týden i měsíc ↓: týdenní RSI 34,5, pozice v 52T rozpětí 3,4 %, 52T minimum $0,1137; měsíc pod SMA10 $0,1944 (`scenarios.state`).
-  - Krátkodobě síla nahoru: 4H swingy HH+HL, 1H RSI 62,6 a cena v 87 % rozpětí 20 svíček; objem 24 h je 2,2× nad 7denním průměrem, ale delta 24 h −11,7 % objemu (`structure`, `orderflow`).
-  - Na 7 dní je nejsilnější fakt blízkost horního prahu ($0,1305 vs. střed knihy $0,1301) → 7d ↑ 38 %.
-- 👥 **Tradeři a deriváty: ↑ 29 · → 33 · ↓ 38 (nízká).**
-  - Funding na Hyperliquidu +11 % p.a., průměr 24 h +3 %, 7 dní −14,6 % p.a. – přeplněné shorty se zavírají (`derivatives`).
-  - OI jen $17,9 mil., jedna burza, bez historie.
-  - Order book: v pásmu 0,5 % převaha bidů (imbalance +0,25), v 1–2 % vyrovnaný (+0,05 / −0,01); ask walls $0,1311–0,1314, bid walls $0,1288–0,1293 (`orderbook`).
-  - Opce pro ADA nejsou (Deribit jen BTC/ETH).
-- 💬 **Sentiment a o čem se mluví: ↑ 27 · → 32 · ↓ 41 (nízká).**
-  - F&G 19 a nálada 17 jsou kontrariánský kontext, ne signál.
-  - Titulky k ADA (`events.news`): Kriptofoni 31. 12. – stablecoinový trh na Cardanu se zmenšuje 12. týden v řadě; TradingView 31. 12. – Node 12.0.0 připravuje Dijkstru; CryptoRank 31. 12. – „Can ADA Start 2027 With a Breakout Above $0.135?“.
-  - Scout: hard fork Dijkstra odložen na Q1 2027 bez data (Intersect bulletin #44, přes Cryptonews.net / Altcoin Buzz v `scout.json`), dopad „neutral“.
-  - 📡 Radar: aktivní titulky jsou o BTC; Analytici (Google News) mají úspěšnost 30 d 48 % (179/373) → žádná přidaná váha.
-- 🏦 **Makro a ekonomická politika: ↑ 24 · → 32 · ↓ 44 (střední).**
-  - DXY 107,44 nad MA50 (+1,0 % za 5 dní), US10Y 5,20 % (+3,4 % za 5 dní), QQQ pod MA50 (−2,2 % za 5 dní), VIX 17,7 (+12,8 % za 5 dní); korelace ADA–QQQ 30 d 0,55 (`macro`).
-  - Titulky 30.–31. 12.: „Fed officials float larger rate hikes as inflation progress stalls“ (Cointelegraph), „US Futures Slump as Surging Copper, Oil Reignite Inflation Fears“ (Bloomberg).
-- 🌍 **Geopolitika a události: ↑ 26 · → 31 · ↓ 43 (nízká).**
-  - 31. 12.: Trump schválil 15% clo na rafinovanou měď (Bloomberg; CoinDesk „Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes“).
-  - 🧊 Křehkost K +0,57 „křehký“: špatné zprávy se dotahují (+1,07), dobré mažou (−0,79) (`fragility`).
-  - Kalendář na příští týden se nenačetl (ForexFactory HTTPError) – NFP/CPI v horizontu jsem neověřil.
-- ⛓️ **On-chain: ↑ 26 · → 32 · ↓ 42 (nízká).**
-  - Stablecoiny celkem $278,1 mld., −0,86 % za 30 dní; TVL Cardana $0,03 mld., −23 % za 30 dní (DefiLlama, `onchain`).
-- 📜 **Historie (základ): ↑ 28,3 · → 32,4 · ↓ 39,2** (n = 3280; 7 d ↑ 29,1 · → 37,2 · ↓ 33,7, n = 3303).
+- 📈 Indikátory: ↑ 24 · → 28 · ↓ 48 % (střední jistota). Trend je dolů na 1H, 4H i 1D, denní swingy tvoří LH+LL. Cena je 36 % pod 1D EMA200, týden je pod EMA21 (sklon −11,5 %/4 t.) a měsíc pod SMA10. Cena leží 2,7 % nad spodkem 52týdenního rozpětí (minimum $0,1137). Order flow: delta za 24 h −28 % objemu při 2× vyšším objemu. Proti tomu mluví přeprodanost na 1H (RSI 26,8). Vše z datového listu: structure, scenarios.state, orderflow.
+- 👥 Tradeři a deriváty: ↑ 30 · → 32 · ↓ 38 % (nízká). Funding −95 % p.a. a prémie −0,16 % ukazují přeplněné shorty, což dává riziko squeeze. Order book má na 0,5 % převahu bidů (imbalance 0,63). Měřeno ale jen na jedné burze, OI na Hyperliquid je malé (17 mil. $) a nemá historii. Opce pro ADA na Deribitu nejsou.
+- 💬 Sentiment a o čem se mluví: ↑ 28 · → 32 · ↓ 40 % (nízká). Fear & Greed je 12 (Extreme Fear, 30denní průměr 10,2). 🌡️ nálada je 17, silně medvědí (mood_log 2. 1.). Titulky jsou negativní, např. „Why is Cardano price down 8.3% today?“ (Traders Union, 2. 1.) a Gemini řadí ADA mezi nejhorší altcoiny roku 2026 (scout.json). Zmínky v médiích jsou nízké (n24 = 1, není hot). 📡 radar vyprávění se týká BTC, ne ADA. Extrémní strach beru jako kontrariánský kontext, ne signál.
+- 🏦 Makro a ekonomická politika: ↑ 25 · → 32 · ↓ 43 % (nízká). DXY 107,4 je nad MA50 (+1 % za 5 dní), US10Y je 5,2 % a roste, QQQ je pod MA50 (−2,2 % za 5 dní) a VIX 17,7 stoupá (+12,8 % za 5 dní). Korelace ADA s QQQ je 0,55 (datový list, macro). Ostatní agenti dnes uvádějí u Kalshi ~88 % na zvýšení sazeb o 25 bb na FOMC 26.–27. 1. Sám jsem to neověřoval.
+- 🌍 Geopolitika a události: ↑ 26 · → 32 · ↓ 42 % (nízká). 🧊 Trh je křehký (K +0,37, před týdnem +0,58): špatné zprávy se dotahují (+0,64), dobré se smažou (−0,80). Kalendář na příští týden se nenačetl (HTTPError). Pro ADA je konkrétní hlasování DRepů o stropu výdajů z pokladny 520 mil. ADA s termínem 9. 1. 2027 (247wallst). Spotové ADA ETF v USA podle CryptoSlate (11. 8. 2026) nemá aktivní žádost, protože Grayscale ji stáhl 7. 8. 2026.
+- ⛓️ On-chain: ↑ 25 · → 32 · ↓ 43 % (nízká). TVL Cardana podle DefiLlama klesl za 30 dní o 26,8 % (za 7 dní −9,1 %). Stablecoiny celkem 278,4 mld. $ (−0,67 % za 30 dní), tedy bez přítoku kapitálu.
+- 📜 Historie (základ): ↑ 28,3 · → 32,4 · ↓ 39,3 % (n = 3281, stejná volatilita).
+
+Vyřazené z celku: technika, tradeři, sentiment, makro, geopolitika, on-chain i historie. Všechny mají po 48 vyhodnoceních verdikt ❌. Celek proto = historický základ.
 
 ## Scénáře 30 dní
-1. **Býčí průraz (27 %): $0,137 – $0,168** · spouštěč: denní close nad high minulého týdne $0,1345 a udržení nad EMA20 1D $0,1279, pokračující short squeeze · zneplatní: denní close pod $0,1219.
-2. **Pokračování v pásmu (33 %): $0,1136 – $0,137** · spouštěč: bez impulsu do FOMC 27. 1. · zneplatní: close mimo pásmo.
-3. **Medvědí pokračování (29 %): $0,100 – $0,1136** · spouštěč: ztráta 52T minima $0,1137, zvýšení sazeb 27. 1., další růst DXY a výnosů · zneplatní: close nad $0,1219.
-4. **Šok (11 %): $0,085 – $0,100** · spouštěč: geopolitický/makro šok (Írán, cla) na křehkém trhu · zneplatní: udržení $0,100 (10. percentil 4T pásma).
-
-Pásma se opírají o 4T percentily ze `scenarios` ($0,1001 / $0,1247 / $0,1683) a prahy podkladu.
+1. Medvědí pokračování (34 %): $0,095 – $0,1116 · spouštěč: denní close pod 52týdenním minimem $0,1137, tlak z makra (NFP 8. 1., CPI 13. 1.) · zneplatní: denní close nad $0,128
+2. Pokračování v pásmu (33 %): $0,1116 – $0,1344 · spouštěč: obrana zóny $0,113–0,118 a funding se vrátí k nule · zneplatní: close mimo pásmo
+3. Býčí odraz / short squeeze (28 %): $0,1344 – $0,165 · spouštěč: denní close nad $0,135 (CoinEdition) při fundingu −95 % p.a., cíle 50D EMA ~$0,141 a 90. percentil 4 týdnů $0,164 · zneplatní: návrat pod $0,1176
+4. Šok / kapitulace (5 %): $0,075 – $0,095 · spouštěč: jestřábí překvapení na FOMC 26.–27. 1. nebo kapitulace BTC v křehkém trhu · zneplatní: udržení nad $0,0988 (10. percentil 4 týdnů)
 
 ## Klíčová data a události v horizontu
-- FOMC 27. 1. 2027 (trh cení převážně zvýšení – viz výše).
-- Hard fork Dijkstra: Q1 2027, přesné datum nezveřejněno (scout).
-- Kalendář makrodat na příští týden nedostupný (chyba zdroje).
+- 8. 1. NFP, 13. 1. CPI, 26.–27. 1. FOMC. Data převzatá z kontextu desku; kalendář datového listu na příští týden selhal.
+- 9. 1. 2027: termín hlasování DRepů o stropu výdajů z pokladny Cardana 520 mil. ADA (247wallst, 26. 12. 2026).
+- Úrovně: likvidita nad cenou $0,1238 / $0,1281 / $0,1311. POC za 7 dní je $0,1292. Pod cenou žádné likviditní body (levels).
 
 ## Spolehlivost
-- `layer_track_record` (n = 40): technika −0,061, tradeři −0,022, sentiment −0,010, makro 0,000, geopolitika +0,014, on-chain +0,010 skill proti základu – všechny ❌ „zatím nepřidává“. Celek proto = historický základ; vrstvy jsou jen popisné.
-- FAKTA: čísla z datového listu (GitHub Actions 1. 1. 2027 13:59 UTC), mood_log, scout, narrative_sources a uvedené URL/titulky. ODHAD: pravděpodobnosti vrstev a scénářů.
-- Živý datový list nešel spustit (chybí ccxt); cena se mezi close a datovým listem posunula o +3 až +4 %.
-
-Nejde o finanční poradenství.
+Všech 7 vrstev má po n = 48 vyhodnoceních verdikt ❌. Brier je 0,610–0,657 a nejlepší „skill“ proti základu je +0,015 (geopolitika), takže vrstvy zatím nepřidávají hodnotu a celek = historie (layer_track_record).
+FAKTA (se zdrojem): ceny, úrovně, funding, F&G, TVL, makro a křehkost z datového listu 2. 1. 12:40 UTC, nálada z mood_log, cíle a termín hlasování z 247wallst a CoinEdition, stav ETF z CryptoSlate.
+ODHAD: pravděpodobnosti vrstev a scénářů.
+Zdroje: [247wallst](https://247wallst.com/investing/cryptocurrency/2026/12/26/cardano-price-prediction-for-january-2027/), [CoinEdition](https://coinedition.com/cardano-price-prediction-can-ada-start-2027-with-a-breakout-above-0-135/), [CryptoSlate](https://cryptoslate.com/cardano-finally-cleared-the-sec-shortcut-for-a-spot-etf-but-its-last-remaining-sponsor-quit-two-days-too-early/).
+Popis, ne signál. Nejde o finanční poradenství.

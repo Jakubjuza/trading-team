@@ -1,35 +1,67 @@
-# 🔮 LINK – predikce ceny (1. 1. 2027, $7,40)
-Celkově 7 dní: ↑ 34 % · → 35 % · ↓ 31 %   (růst = nad $7,72, pokles = pod $7,09; práh ±4,36 %)
-Celkově 30 dní: ↑ 34 % · → 35 % · ↓ 31 %   (růst = nad $8,08, pokles = pod $6,77; práh ±9,23 %)
-Kam se přiklání většina: k opatrnosti. CME FedWatch ~85 % na zvýšení o 25 bb 27. 1. 2027 ([bitrue.com](https://www.bitrue.com/blog/fed-rate-decision-january-2027), 28. 12. 2026); Fear & Greed 19 Extreme Fear (alternative.me, 1. 1. 2027); funding LINK na Hyperliquid +11 % p.a., mírně long, ne přeplněné (datový list). Ověřitelný kurz Polymarketu/Kalshi ani cílové ceny bank pro LINK jsem nenašel.
+# 🔮 LINK – predikce ceny (2. 1. 2027, $7,20)
+Celkově 7 dní: ↑ 34 % · → 35 % · ↓ 31 %   (růst = nad $7,52, pokles = pod $6,90; práh ±4,38 %)
+Celkově 30 dní: ↑ 34 % · → 35 % · ↓ 31 %   (růst = nad $7,87, pokles = pod $6,59; práh ±9,28 %)
+Kam se přiklání většina: k opatrnosti. Na Kalshi bylo 79 % na zvýšení sazeb o 25 bb na FOMC 27. 1. 2027 a 20 % na ponechání ([kalshi.com](https://kalshi.com/markets/kxfeddecision/fed-decision-in-jan-2027/kxfeddecision-27jan), uložená kopie z 15. 12. 2026, dnešní kurz jsem sám neviděl). Fear & Greed je 12, Extreme Fear (alternative.me, 2. 1.). Funding LINK na Hyperliquid je +11 % p.a., tedy mírně long, ale ne přeplněný (datový list). Titulek blockchain.news z 2. 1. zní „LINK tests $7.10 support as Binance futures positioning leans long“, ale číslo long/short jsem v textu nenašel. Ověřitelný kurz Polymarketu na LINK ani cílové ceny bank jsem nenašel.
 
-> Datový list je z ranního běhu GitHub Actions (2027-01-01 ~13:58 UTC). Živý factsheet v sandboxu nejde spustit (chybí ccxt), proto čísla mohou být několik hodin stará. Cena v podkladu: $7,40 (close 31. 12.); 1H close v datovém listu $7,53.
+> Datový list je z ranního běhu GitHub Actions (2027-01-02 ~12:40 UTC), živý datový list v sandboxu spustit nejde. Cena v podkladu je $7,20 (close 1. 1.). Poslední 1H close v datovém listu je $7,10, tedy −1,5 % pod referencí, ale stále nad hranicí poklesu pro 7 dní ($6,90).
 
-Celek = historický základ: všechny vrstvy mají v `layer_track_record` verdikt ❌ (n = 40), takže jsou **vyřazené** z průměru. Níže jsou jen pro informaci.
+Celek = historický základ. Všech 7 vrstev má v `layer_track_record` verdikt ❌ (n = 48; nejlépe geopolitika +0,015 a on-chain +0,006 proti základu, nejhůř technika −0,061), takže jsou **vyřazené** z průměru. Níže jsou jen pro informaci.
 
 ## Podle vrstev (30 dní)
-- 📈 Indikátory (vyřazená): ↑ 32 % · → 35 % · ↓ 33 % – 1D i týden/měsíc dolů (cena 25 % pod EMA200 1D, pod EMA21 týdne se sklonem −9 % za 4 týdny, RSI 1D 41,6). 4H ale dělá HH+HL a order book má víc bidů (imbalance +0,20 v pásmu 1 %). Režim týden/měsíc se v testu jako směr nepotvrdil, proto jen −1 p. b.
-- 👥 Tradeři a deriváty (vyřazená): ↑ 33 % · → 36 % · ↓ 31 % – funding +11 % p.a. (7 d Ø 10,7 %), OI $26,4 mil. bez historie, premium ~0 (Hyperliquid). Opce pro LINK nejsou (Deribit jen BTC/ETH). Polymarket ani cíle bank jsem neověřil, takže jsem zůstal u základu.
-- 💬 Sentiment a o čem se mluví (vyřazená): ↑ 34 % · → 35 % · ↓ 31 % – F&G 19 (30 d Ø 10,2) a 🌡️ nálada 17 „silně medvědí“ (mood_log 1. 1.). Titulky k LINK jsou neutrální až pozitivní: 24/7 datové feedy pro RWA (Crypto Briefing, 31. 12.), rezerva 7,51 mil. LINK (Pluang, 31. 12.). Extrémní strach je kontrariánský kontext, ne signál. Bez změny.
-- 🏦 Makro a ekonomická politika (vyřazená, jistota střední): ↑ 30 % · → 35 % · ↓ 35 % – trh čeká zvýšení sazeb 27. 1. (~85 %, bitrue). US10Y 5,20 % (+3,4 % za 5 d), DXY 107,4 nad MA50, QQQ pod MA50 a −2,2 % za 5 d, korelace LINK–QQQ 0,54 (yfinance). Tři fakta jedním směrem, proto −4 p. b. u růstu.
-- 🌍 Geopolitika a události (vyřazená): ↑ 32 % · → 34 % · ↓ 34 % – cla 15 % na rafinovanou měď (Bloomberg, 31. 12.) a úvahy o úderech na Írán (titulek CoinDesk, 31. 12.). 🧊 křehkost K +0,57 „křehký“: špatné zprávy se dotahují (+1,07), dobré mizí (−0,79). Kalendář ForexFactory selhal (HTTPError).
-- ⛓️ On-chain (vyřazená): ↑ 32 % · → 35 % · ↓ 33 % – stablecoiny $278,1 mld., −0,86 % za 30 d (DefiLlama). Rezerva Chainlinku roste (~7,37 mil. LINK k 17. 12.), ale roční emise je ~7 % max. supply (~70 mil. LINK), tedy +9 % oběhu v roce 2027 ([coinpaper](https://coinpaper.com/41178/chainlink-price-prediction-can-link-buybacks-outpace-token-unlocks-in-2027), 24. 12. 2026). GLNK ETF má AUM odhadem $115–152 mil., FLNK od Fidelity je podaný 25. 11. a zatím se neobchoduje ([Crypto Briefing](https://cryptobriefing.com/grayscale-chainlink-etf-glnk-one-year), 2. 12. 2026).
-- 📜 Historie (základ): ↑ 34,3 % · → 35,0 % · ↓ 30,7 % (n = 3280; 7 d: 34,0 / 35,1 / 30,9, n = 3303).
+- 📈 Indikátory (vyřazená): ↑ 31 % · → 34 % · ↓ 35 %
+  - Trend je dolů na 1H, 4H i 1D. Cena je 26,8 % pod EMA200 1D a RSI je 35 / 35 / 38,5. Týden je pod EMA21 se sklonem −9 % za 4 týdny a pozice v 52t rozpětí je 5,4 %.
+  - Delta objemu za 24 h je −39,7 % (odhad ze svíček).
+  - Proti tomu: 52t minimum $6,71 (low prosince) je blízko a order book má 2× víc bidů než asků v pásmu 1 % (jen jedna burza).
+  - Režim týden/měsíc se v testu jako směr nepotvrdil.
+- 👥 Tradeři a deriváty (vyřazená): ↑ 33 % · → 35 % · ↓ 32 %
+  - Na Hyperliquid je funding +11 % p.a. (Ø 7 d 10,3 %), OI $24,8 mil. (jen snímek, bez historie) a premium −0,01 %.
+  - Opce pro LINK nejsou (Deribit má jen BTC a ETH).
+  - Mírné longy v sestupném trendu jsou palivo pro likvidace, nad cenou ale leží likvidita $7,61–7,81. Asymetrie chybí.
+- 💬 Sentiment a o čem se mluví (vyřazená): ↑ 36 % · → 34 % · ↓ 30 %
+  - F&G je 12 (před týdnem 15, Ø 30 d 10,2) a 🌡️ nálada 17 „silně medvědí“ (mood_log 2. 1.). Extrémní strach beru jako kontrariánský kontext na 30 dní, proto +2 p. b. u růstu.
+  - 📡 Radar za 72 h dal 24 býčích a 19 medvědích záznamů, tedy smíšený obraz.
+  - LINK nemá v scout.json zvýšené zmínky. Titulky jsou neutrální až pozitivní, například 24/7 datové feedy pro RWA (Crypto Briefing, 31. 12.).
+- 🏦 Makro a ekonomická politika (vyřazená, jistota střední): ↑ 30 % · → 35 % · ↓ 35 %
+  - US10Y je 5,20 % (+3,4 % za 5 d), DXY 107,4 nad MA50, QQQ pod MA50 a −2,2 % za 5 d (yfinance). Korelace LINK s QQQ je 0,54.
+  - Trh čeká zvýšení sazeb 27. 1. (Kalshi 79 %, kopie z 15. 12.).
+  - Titulky z 31. 12.: S&P 500 skončil rok čtvrtým poklesovým měsícem v řadě (NBC), US futures padají kvůli obavám z inflace (Bloomberg).
+  - Tři fakta ukazují stejným směrem, proto −4 p. b. u růstu.
+- 🌍 Geopolitika a události (vyřazená): ↑ 32 % · → 33 % · ↓ 35 %
+  - Cla USA na měď otřásla trhy 31. 12. (Bloomberg, Kitco, Motley Fool).
+  - Konflikt s Íránem: titulek Bitcoin Magazine z 2. 1. uvádí pokles BTC na $47 000 po úderu USA a Izraele na Írán. Článek se mi nepodařilo otevřít, ale válku s Íránem zmiňují i titulky EnergyNow z 31. 12.
+  - 🧊 Křehkost K +0,37 „křehký“ (před týdnem +0,58): špatné zprávy se dotahují (+0,64), dobré mizí (−0,80).
+  - Kalendář ForexFactory na příští týden selhal (HTTPError).
+- ⛓️ On-chain (vyřazená): ↑ 32 % · → 35 % · ↓ 33 %
+  - Stablecoiny jsou $278,4 mld., −0,67 % za 30 d (DefiLlama).
+  - Americké BTC ETF měly za rok 2026 první roční čistý odliv, $7,3 mld. (titulek Cointelegraph, 1. 1.).
+  - GLNK ETF má AUM odhadem $115–152 mil. ([Crypto Briefing](https://cryptobriefing.com/grayscale-chainlink-etf-glnk-one-year), 2. 12. 2026). Aktuální toky do LINK ETF jsem neověřil.
+- 📜 Historie (základ): ↑ 34,3 % · → 35,0 % · ↓ 30,7 % (n = 3281). Pro 7 dní: 34,0 / 35,1 / 30,9 (n = 3304).
 
 ## Scénáře 30 dní
-1. Býčí průraz (30 %): $8,08 – $10,50. Spouštěč: denní close nad $8,10 (max. minulého týdne $8,096) a mírné CPI 13. 1. Zneplatní: close pod $7,33.
-2. Pokračování v pásmu (37 %): $6,78 – $8,08. Spouštěč: NFP 8. 1. a CPI 13. 1. bez překvapení, FOMC 27. 1. podle očekávání. Zneplatní: close mimo pásmo.
-3. Medvědí pokles (25 %): $5,97 – $6,78. Spouštěč: ztráta 52t minima $6,71 po silném NFP/CPI nebo jestřábím FOMC. Zneplatní: návrat nad $7,70 (EMA20 1D).
-4. Šok (8 %): $5,00 – $5,97. Spouštěč: eskalace kolem Íránu nebo cel, další výprodej dluhopisů a BTC pod $45 000. Zneplatní: BTC stabilně nad $50 000 a VIX pod 20.
-
-Pásma se opírají o 4týdenní percentily z datového listu (10 % $5,97 / 90 % $9,92) a o prahy podkladu.
+Pásma navazují na prahy z podkladu a na 10.–90. percentil za 4 týdny ($5,83 – $9,62).
+1. **Pokračování v pásmu (35 %): $6,59 – $7,87.**
+   - Spouštěč: zvýšení sazeb 27. 1. je už naceněné a nepřijde nový šok. Cena se drží mezi 52t minimem $6,71 a pásmem POC/VAH týdne $7,39–7,75.
+   - Zneplatní: denní close mimo pásmo.
+2. **Býčí průraz (30 %): $7,87 – $9,62.**
+   - Spouštěč: návrat nad likviditu $7,61–7,81, pak denní close nad max. minulého týdne $8,10. K tomu mírné NFP 8. 1. a CPI 13. 1.
+   - Zneplatní: denní close pod $6,71.
+3. **Medvědí pokračování (27 %): $5,83 – $6,59.**
+   - Spouštěč: ztráta $6,71 a $6,50. K tomu horké NFP nebo CPI, případně jestřábí FOMC 27. 1.
+   - Zneplatní: denní close nad $7,40 (close prosince).
+4. **Šok (8 %): $4,90 – $5,83.**
+   - Spouštěč: eskalace konfliktu s Íránem nebo výprodej BTC s kaskádou likvidací na křehkém trhu.
+   - Zneplatní: deeskalace a LINK nad $6,50.
 
 ## Klíčová data a události v horizontu
-- 8. 1. 2027 NFP (prosinec), 13. 1. CPI (prosinec), 26.–27. 1. FOMC, rozhodnutí 19:00 UTC (bitrue.com)
-- FOMC historicky zvětšuje 4h rozkmit LINK 1,57× (n = 16, reports/events.md). Směr se jako signál nepoužívá.
-- Úrovně: POC 7d $7,38, VAH $7,78, likvidita nad $7,73–7,87, pod $7,43–7,33, 52t minimum $6,71, maximum prosince $9,43.
+- pá 8. 1. – NFP (prosinec)
+- st 13. 1. – CPI (prosinec)
+- 26.–27. 1. – FOMC, trh čeká +25 bb (Kalshi 79 %, kopie z 15. 12.)
+- průběžně: konflikt s Íránem, cla na měď, víkendový CME gap (gap z minulého týdne −1,95 % je zaplněný)
 
 ## Spolehlivost
-Vrstvy po 40 vyhodnoceních: technika −0,061, tradeři −0,022, sentiment −0,010, makro 0,000, geopolitika +0,014, on-chain +0,010, historie 0,000 (skill vs. základ). Všechny mají ❌ „zatím nepřidává“, proto celek = základ a žádný výsledek nepřekračuje 0,65.
-FAKTA jsou čísla s uvedeným zdrojem (datový list z rána 1. 1., podklad, odkazy výše). ODHAD jsou pravděpodobnosti vrstev a scénářů.
-Nejde o finanční poradenství.
+- Žádná vrstva zatím nepřidává hodnotu (n = 48 vyhodnocení na vrstvu, verdikt ❌). Celkové číslo je proto čistý historický základ a vrstvy slouží jen jako popis.
+- FAKTA: všechna čísla z datového listu (ranní běh Actions), z logů desku a z uvedených URL.
+- ODHAD: procenta vrstev a pravděpodobnosti scénářů.
+- Neověřeno: dnešní kurz Kalshi (vidím jen kopii z 15. 12.), článek Bitcoin Magazine o Íránu (jen titulek), poměr long/short na Binance (jen titulek).
+
+Popis, ne signál. Nejde o finanční poradenství.
