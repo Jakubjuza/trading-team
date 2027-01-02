@@ -96,7 +96,7 @@ Signál Filtru, Kopírky, Graduace nebo Shody → zpráva s CA (ťuknutím zkop�
 - 200 000 náhodných nocí po 11 obchodech z vlastních výsledků: na 5 285 $ nedosáhla žádná. Medián konce 144 $ (Graduace), 77 $ (Kopírka), 79 $ (opice).
 - Naše obchody nejsou stejná strategie a mají pozice 5–20 $, takže fixní poplatky je zatěžují víc než pozici 40 $. Proto se to měří přímo, účtem Osádka.
 
-**Účet Noční osádka** (`degen/crew.py`, pravidla pevně stanovená předem): věk 8–60 min; objem za 5 min ≥ 3× předchozí průměr a ≥ 58 % nákupů (prahy podle [Parasol](https://parasol.so/blog/paper-trading-retrospective), 17 723 obchodů); MC 6 000 $–2 mil. $; stejná bezpečnost a veta jako ostatní; žádný druhý coin stejného názvu ve směně; 20 % účtu, max 5 pozic, výstupy jako ostatní účty. Každých 12 h (8 a 20 UTC) znovu od 200 $. Neúplné směny se nepočítají. Na Telegram neposílá signály. Hodnotit až po ≥ 30 celých směnách.
+**Účet Noční osádka** (`degen/crew.py`, pravidla pevně stanovená předem): věk 8–60 min; objem za 5 min ≥ 3× předchozí průměr a ≥ 58 % nákupů (prahy podle [Parasol](https://parasol.so/blog/paper-trading-retrospective), 17 723 obchodů); MC 6 000 $–2 mil. $; stejná bezpečnost a veta jako ostatní; žádný druhý coin stejného názvu ve směně; 20 % účtu, max 5 pozic, výstupy jako ostatní účty. Každých 12 h (8 a 20 UTC) znovu od 200 $. Neúplné směny a směny před 3. 1. 2027 8:00 UTC se nepočítají. Na Telegram neposílá signály. Hodnotit až po ≥ 30 celých směnách.
 
 **Opravené závady**
 1. Rozbory běžely jen asi 0–4 UTC, pak došel denní limit veřejného RPC. Teď se 80 % limitu rozkládá přes celý den, 20 % zůstává na kontrolu před nákupem. Počet rozborů za den je zhruba stejný, jen nejsou všechny v noci.

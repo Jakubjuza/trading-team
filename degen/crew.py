@@ -22,6 +22,7 @@ MIN_PREV5 = 200.0        # $ za 5 min před skokem – jinak je „zrychlení“
 MIN_MCAP, MAX_MCAP = 6000, 2e6
 MIN_DEPTH = 1500.0       # quote strana poolu, aby se vešla pozice ~40 $ (3 % poolu)
 KEEP = 400
+VALID_FROM = 1798963200    # 3. 1. 2027 8:00 UTC; 2. 1. došel limit RPC ještě se starým kódem, osádka do půlnoci nemohla kupovat
 
 
 def spike(m, age):
@@ -83,7 +84,7 @@ def roll(st, mkts, now):
             "end": round(acc["cash"], 2), "x": round(acc["cash"] / acc["start"], 3), "n": acc["n"], "wins": acc["wins"],
             "best": max((t["ret"] for t in acc["trades"] if t["close"] >= acc["t0"]), default=None),
             # neúplná směna (nasazení uprostřed, výpadek běhu) se do statistiky nepočítá
-            "full": acc["t0"] - begin < 1800 and now - (begin + SHIFT) < 1800}])[-KEEP:]
+            "full": acc["t0"] >= VALID_FROM and acc["t0"] - begin < 1800 and now - (begin + SHIFT) < 1800}])[-KEEP:]
     acc.update({"shift": sid, "t0": now, "cash": acc["start"], "open": {}, "pending": {}, "n": 0, "wins": 0,
                 "realized": 0.0, "fees": 0.0, "syms": [], "trades": [], "curve": []})
     return closed
