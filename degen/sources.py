@@ -12,6 +12,8 @@ import requests
 
 UA = {"User-Agent": "Mozilla/5.0 (degen-city paper research)", "Accept": "application/json"}
 PUMP_URLS = [
+    # /coins na v3 zrušeno (404), starý host vrací 530 – v prosinci 2026 platí /coins/search-unrestricted
+    "https://frontend-api-v3.pump.fun/coins/search-unrestricted?offset=0&limit=50&sort=created_timestamp&order=DESC&includeNsfw=true&program=pump",
     "https://frontend-api-v3.pump.fun/coins?offset=0&limit=50&sort=created_timestamp&order=DESC&includeNsfw=true",
     "https://frontend-api.pump.fun/coins?offset=0&limit=50&sort=created_timestamp&order=DESC&includeNsfw=true",
 ]
@@ -55,7 +57,7 @@ def norm_pump(c):
         "twitter": bool(c.get("twitter")), "telegram": bool(c.get("telegram")), "website": bool(c.get("website")),
         "replies": int(_f(c.get("reply_count"), 0) or 0),
         "complete": bool(c.get("complete")),
-        "mcap_usd": _f(c.get("usd_market_cap")),
+        "mcap_usd": _f(c.get("usd_market_cap")) or _f(c.get("market_cap_usd")),
         "curve_ata": c.get("associated_bonding_curve"),
         "image": c.get("image_uri") if str(c.get("image_uri") or "").startswith("https://") else None,
         "src": "pump",
@@ -202,6 +204,16 @@ class Rpc:
 
     def left(self):
         return self.limit - self.b["used"]
+
+    def left_paced(self, now=None):
+        """Kolik dotazů smí teď použít rozbory a pitvy: 80 % denního limitu rozložených rovnoměrně přes den.
+
+        Bez toho veřejné RPC (8 000/den) došlo kolem 4:00 UTC a zbytek dne neběžel žádný rozbor. 20 % zůstává
+        na kontrolu bezpečnosti před nákupem.
+        """
+        g = time.gmtime(now)
+        day = (g.tm_hour * 3600 + g.tm_min * 60 + g.tm_sec + 1800) / 86400
+        return min(self.left(), int(self.limit * 0.8 * min(1.0, day)) - self.b["used"])
 
     def call(self, method, params):
         if self.left() <= 0:

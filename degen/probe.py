@@ -17,6 +17,12 @@ def main():
     mints = [f["mint"] for f in city.get("feed", [])[:2]] + [t["mint"] for a in city.get("accounts", []) for t in a.get("trades", [])][:2]
     extra = [m for m in os.environ.get("DEGEN_PROBE_MINTS", "").split(",") if m]
     mints = extra or mints
+    new = sources.pump_latest()
+    print("PUMP", sources.STATUS, len(new), json.dumps(new[:1], ensure_ascii=False)[:600])
+    for t in new[10:14]:
+        h = safety.rugcheck_holders(t["mint"])
+        print("DRŽITELÉ", t["mint"], h and {"n": len(h["largest"]), "pools": list(h["pools"]), "creator": h["creator"],
+              "holders": h["holders"], "top": h["largest"][:3]})
     for m in mints:
         mk = sources.dex_tokens([m]).get(m)
         print("TRH", m, json.dumps(mk, ensure_ascii=False)[:600])

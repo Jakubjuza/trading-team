@@ -18,7 +18,7 @@ from pathlib import Path
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from degen import onchain, paper, postmortem, safety, score, sources, tg  # noqa: E402
+from degen import crew, onchain, paper, postmortem, safety, score, sources, tg  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / "cache" / "state.json"
@@ -38,6 +38,8 @@ STRATS = [
      "Kupuje jen, když se během 30 min shodnou aspoň 2 ze 3 strategií výše."),
     ("opice", "Kontrolní opice", "🐒 Klec",
      "Náhodný vzorek coinů z předfiltru. Měřítko: strategie, která neporazí opici, nemá výhodu."),
+    ("osadka", "Noční osádka", "🌙 Maják",
+     "Test tvrzení „200 $ → 5 285 $ přes noc“: skok objemu ≥ 3×, 20 % účtu v obchodu, každých 12 h znovu od 200 $."),
 ]
 ALERT = {"filtr", "kopie", "graduace", "shoda"}
 
@@ -100,7 +102,20 @@ def init_state(st):
         if k not in acc:
             acc[k] = paper.new_account(k)
             acc[k]["since"] = int(time.time())
+        acc[k].setdefault("start", paper.start_of(k))
+    revive_monkey(st)
     return st
+
+
+def revive_monkey(st):
+    """Opice je měřítko – když jí dojdou peníze (2 % účtu < minimální pozice), nekupuje a není s čím srovnávat.
+    Zapíše výsledek kola a začne znovu s 1 000 $. Strategie se neobnovují: prodělaný účet je výsledek."""
+    a = st["accounts"]["opice"]
+    if a["open"] or a["pending"] or a["cash"] * paper.RISK_FRAC >= paper.MIN_SIZE:
+        return
+    st.setdefault("monkey_rounds", []).append({"until": int(time.time()), "since": a.get("since"), "equity": round(a["cash"], 2),
+                                                "n": a["n"], "wins": a["wins"]})
+    st["accounts"]["opice"] = dict(paper.new_account("opice"), since=int(time.time()), done=a.get("done", {}))
 
 
 def hour_bucket(st, now):
@@ -241,7 +256,7 @@ def analyze_step(st, rpc, now, deadline=None):
         # kontrolní opice: deterministický náhodný vzorek z předfiltru
         if int(hashlib.sha1(t["mint"].encode()).hexdigest(), 16) % 25 == 0:
             t["signals"].setdefault("opice", now)
-        if done >= per_cycle or rpc.left() < 60 or time.time() > deadline:
+        if done >= per_cycle or rpc.left_paced() < 60 or time.time() > deadline:
             continue
         chain = onchain.analyze(rpc, t, deadline=deadline)
         t["analyzed"] = now
@@ -295,6 +310,8 @@ def signals_step(st, now):
                     and m["buys5"] >= 1.3 * (m.get("sells5") or 0) and (m.get("vol1h") or 0) >= 30000
                     and not t.get("vetoes")):
                 t["signals"].setdefault("graduace", now)
+        if crew.wants(t, a):
+            t["signals"].setdefault("osadka", now)
         recent = [k for k in ("filtr", "kopie", "graduace") if now - t["signals"].get(k, -1e9) <= 1800]
         if len(recent) >= 2:
             t["signals"].setdefault("shoda", now)
@@ -335,6 +352,8 @@ def safety_gate(st, rpc, t, key, now, deadline):
 def trade_step(st, mk, sig, now, rpc=None, deadline=None):
     hb = hour_bucket(st, now)
     events, closed_all = [], []
+    for c in crew.roll(st, mk, now):
+        closed_all.append(dict(c, strat=crew.KEY))
     for key, *_ in STRATS:
         acc = st["accounts"][key]
         for p in paper.fill_pending(acc, mk, now):
@@ -354,10 +373,15 @@ def trade_step(st, mk, sig, now, rpc=None, deadline=None):
         acc = st["accounts"][key]
         if t["mint"] in acc["open"] or t["mint"] in acc["pending"] or t["mint"] in acc.get("done", {}):
             continue
+        if key == crew.KEY and (crew.duplicate(acc, t.get("symbol")) or len(acc["open"]) + len(acc["pending"])
+                                >= paper.SIZING[crew.KEY]["max_open"]):
+            continue
         if rpc is not None and not safety_gate(st, rpc, t, key, now, deadline):
             continue
         if paper.order(acc, t["mint"], t.get("symbol") or "?", key, t.get("mkt"), now, t.get("score")):
             hb["signals"] += 1
+            if key == crew.KEY:
+                crew.remember(acc, t.get("symbol"))
             events.append((key, t))
     for key, *_ in STRATS:
         paper.mark_curve(st["accounts"][key], mk, now)
@@ -430,7 +454,7 @@ def pitva_step(st, rpc, now, deadline):
         t = st["tokens"].get(q["mint"])
         if not t or now - q["t"] > 3600:
             continue
-        if done >= 1 or rpc.left() < 60 or time.time() > deadline - 5:
+        if done >= 1 or rpc.left_paced() < 60 or time.time() > deadline - 5:
             keep.append(q)
             continue
         res = postmortem.run(rpc, t, deadline=deadline)
@@ -537,7 +561,7 @@ def daily_summary(st, now, dry):
     for key, name, *_ in STRATS:
         a = st["accounts"][key]
         eq = paper.equity(a, {})
-        rows.append(f"{name}: {eq:,.0f} $ ({(eq / paper.START - 1) * 100:+.1f} %) · {a['n']} obchodů, "
+        rows.append(f"{name}: {eq:,.0f} $ ({(eq / a['start'] - 1) * 100:+.1f} %) · {a['n']} obchodů, "
                     f"{(a['wins'] / a['n'] * 100 if a['n'] else 0):.0f} % výher · otevřeno {len(a['open'])}")
     hrs = [v for k, v in st["hourly"].items()]
     tot = {k: sum(h.get(k, 0) for h in hrs[-24:]) for k in ("launches", "analyzed", "passed", "vetoed")}
@@ -582,7 +606,24 @@ def calibration(st):
             "rule": f"TP = +{(LABEL_TP - 1) * 100:.0f} % dřív než {(LABEL_SL - 1) * 100:.0f} %, TIME = ani jedno za {LABEL_MIN} min"}
 
 
+def per_trade_stats(now, days=30):
+    """Průměrný výsledek jednoho obchodu za posledních 30 dní – srovnatelný mezi účty různé velikosti i stáří."""
+    out = {}
+    if not TRADES.exists():
+        return out
+    for line in TRADES.read_text().splitlines():
+        try:
+            x = json.loads(line)
+        except ValueError:
+            continue
+        if x.get("engine") == paper.ENGINE and now - x["close"] < days * 86400:
+            out.setdefault(x["strat"], []).append(x["ret"])
+    return {k: {"n": len(v), "avg": round(sum(v) / len(v), 1), "win": round(sum(r > 0 for r in v) / len(v) * 100), "days": days}
+            for k, v in out.items()}
+
+
 def build_city(st, rpc, now, page_url=None):
+    per = per_trade_stats(now)
     hrs = [st["hourly"][k] for k in sorted(st["hourly"])][-24:]
     tot = {k: sum(h.get(k, 0) for h in hrs) for k in ("launches", "analyzed", "passed", "vetoed", "signals", "trades")}
     mkts = {m: t["mkt"] for m, t in st["tokens"].items() if t.get("mkt")}
@@ -601,12 +642,14 @@ def build_city(st, rpc, now, page_url=None):
                           "ret": round((val / (p["invested"] * p["remaining"]) - 1) * 100, 1) if p["remaining"] else 0,
                           "tp1": p["tp1"], "score": p.get("score")})
         tr = a["trades"]
-        accs.append({"key": key, "name": name, "building": bld, "desc": desc, "start": paper.START,
+        accs.append({"key": key, "name": name, "building": bld, "desc": desc, "start": a["start"],
                      "equity": round(eq, 2), "cash": round(a["cash"], 2), "realized": round(a["realized"], 2),
                      "fees": round(a["fees"], 2), "n": a["n"], "wins": a["wins"], "open": opens,
                      "pending": len(a["pending"]), "curve": a["curve"][-200:], "trades": tr[-15:][::-1],
                      "best": max((t["ret"] for t in tr), default=None), "worst": min((t["ret"] for t in tr), default=None),
-                     "since": a.get("since")})
+                     "since": a.get("since"), "per_trade": per.get(key),
+                     "broke": key != "opice" and not a["open"] and a["cash"] * paper.SIZING.get(key, {}).get(
+                         "frac", paper.RISK_FRAC) < paper.MIN_SIZE})
     feed = sorted(st["tokens"].values(), key=lambda t: -t["first_seen"])[:30]
     feed = [{"mint": t["mint"], "symbol": t.get("symbol") or "?", "mcap": round((t.get("mkt") or {}).get("mcap") or t.get("mcap0") or 0),
              "x": round(((t.get("mkt") or {}).get("mcap") or 0) / t["mcap0"], 2) if t.get("mcap0") and t.get("mkt") else None,
@@ -646,6 +689,7 @@ def build_city(st, rpc, now, page_url=None):
             "log": st["learn_log"][-10:][::-1],
             "safety": st["safety_stats"],
         },
+        "crew": crew.summary(st), "monkey_rounds": st.get("monkey_rounds", [])[-10:],
         "engine": paper.ENGINE, "archive": st.get("archive", [])[-3:],
         "note": "Jen papírové obchody a měření. Ne finanční poradenství.",
     }
@@ -655,7 +699,7 @@ def persist(st):
     """Malá záloha do gitu (přežije ztrátu cache): účty, peněženky s ≥ 2 nákupy, štítky, tvůrci ne."""
     keep = {k: v for k, v in st.items() if k in ("accounts", "labels", "hourly", "stack", "tape", "summary_day", "pitva", "engine", "archive",
                                                 "pitva_counts", "crash_samples", "learned", "learn_base", "learn_log",
-                                                "safety_stats")}
+                                                "safety_stats", "shifts", "monkey_rounds")}
     keep["wallets"] = {w: s for w, s in st["wallets"].items() if s["n"] >= 2}
     keep["labels"] = st["labels"][-3000:]
     keep["tokens"] = {m: t for m, t in st["tokens"].items() if m in open_mints(st)}

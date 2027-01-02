@@ -83,6 +83,34 @@ def rugcheck(mint, timeout=8):
             "lp_locked": float(lp) if isinstance(lp, (int, float)) else None}
 
 
+def parse_holders(j):
+    """Z plného reportu RugChecku → {largest:[{address, owner, amount (% zásoby)}], pools:set, creator, holders}."""
+    def g(d, *names):
+        for n in names:
+            if isinstance(d, dict) and d.get(n) is not None:
+                return d[n]
+        return None
+    rows = g(j, "topHolders", "top_holders") or []
+    largest = [{"address": x.get("address"), "owner": x.get("owner"), "amount": float(x.get("pct") or 0)}
+               for x in rows if isinstance(x, dict)]
+    known = g(j, "knownAccounts", "known_accounts") or {}
+    pools = {a for a, v in known.items() if isinstance(v, dict) and (v.get("type") or "").upper() in ("AMM", "LOCKER")}
+    return {"largest": largest, "pools": pools, "creator": g(j, "creator"), "holders": g(j, "totalHolders", "total_holders")}
+
+
+def rugcheck_holders(mint, timeout=8):
+    """Držitelé z RugChecku – záloha za getTokenLargestAccounts, které veřejné RPC odmítá."""
+    try:
+        r = requests.get(f"https://api.rugcheck.xyz/v1/tokens/{mint}/report", timeout=timeout,
+                         headers={"Accept": "application/json", "User-Agent": "degen-city paper research"})
+        if r.status_code != 200:
+            return None
+        h = parse_holders(r.json())
+    except Exception:
+        return None
+    return h if h["largest"] else None
+
+
 def lp_vetoes(mint, mkt, rc):
     """Vybrání likvidity hrozí jen mimo pump.fun: pool na Raydium/Meteora/Orca bez zamčeného/spáleného LP."""
     out = [f"RugCheck: {x['name']}" for x in (rc or {}).get("risks", []) if "lp unlocked" in (x.get("name") or "").lower()
