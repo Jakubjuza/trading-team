@@ -32,6 +32,13 @@ RULES = {
     "graduace": {"sl": -0.30, "tp1": 0.8, "trail": 0.30, "max_min": 240},
 }
 
+# 🌙 Noční osádka: napodobuje tvrzení „200 $ → 5 285 $ přes noc“ (200 $, nejvýš 20 % v jednom obchodu)
+SIZING = {"osadka": {"start": 200.0, "frac": 0.20, "max_open": 5}}
+
+
+def start_of(key):
+    return SIZING.get(key, {}).get("start", START)
+
 
 def pool(mkt):
     """→ (hloubka quote strany v USD, kolik USD jde z poolu nejvýš vybrat)."""
@@ -60,7 +67,7 @@ def sell_value(v, mkt):
 
 
 def new_account(key):
-    return {"key": key, "cash": START, "open": {}, "pending": {}, "n": 0, "wins": 0, "realized": 0.0,
+    return {"key": key, "start": start_of(key), "cash": start_of(key), "open": {}, "pending": {}, "n": 0, "wins": 0, "realized": 0.0,
             "curve": [], "trades": [], "fees": 0.0, "engine": ENGINE}
 
 
@@ -86,10 +93,13 @@ def order(acc, mint, symbol, reason, mkt, now=None, score=None):
     now = time.time() if now is None else now
     if mint in acc["open"] or mint in acc["pending"] or mint in acc.get("done", {}):
         return False
-    if len(acc["open"]) + len(acc["pending"]) >= MAX_OPEN:
+    sz = SIZING.get(acc.get("key"), {})
+    if len(acc["open"]) + len(acc["pending"]) >= sz.get("max_open", MAX_OPEN):
         return False
     q, _ = pool(mkt)
-    size = min(equity(acc, {}) * RISK_FRAC, POOL_FRAC * q)
+    size = min(equity(acc, {}) * sz.get("frac", RISK_FRAC), POOL_FRAC * q)
+    if sz:                                       # velké pozice: poslední se vejde do zbylé hotovosti
+        size = min(size, acc["cash"] - sum(o["size"] + TX_USD for o in acc["pending"].values()) - TX_USD)
     if size < MIN_SIZE or acc["cash"] < size + TX_USD:
         return False
     acc["pending"][mint] = {"mint": mint, "symbol": symbol, "t": now, "sig_mcap": (mkt or {}).get("mcap"),
@@ -168,22 +178,36 @@ def manage(acc, mkts, strat, now=None):
         elif now - p.get("last_t", p["t_open"]) >= STALE_EXIT:
             _sell(acc, p, p["remaining"], None, "bez dat (počítáno jako 0)", now, zero=True)
         if p["remaining"] <= 1e-6:
-            del acc["open"][mint]
-            acc["n"] += 1
-            win = p["realized"] > 0
-            acc["wins"] += win
-            acc["realized"] += p["realized"]
-            acc.setdefault("done", {})[mint] = now
-            t = {"mint": mint, "symbol": p["symbol"], "open": p["t_open"], "close": now,
-                 "pnl": round(p["realized"], 2), "ret": round(p["realized"] / p["invested"] * 100, 1),
-                 "invested": p["invested"], "why": p["exits"][-1]["why"], "reason": p["reason"],
-                 "score": p.get("score"), "peak_x": round(p["peak"] / p["fill_mcap"], 2),
-                 "entry_mcap": round(p["fill_mcap"]), "entry_liq": p.get("entry_liq"), "exits": p["exits"],
-                 "engine": ENGINE}
-            acc["trades"] = (acc["trades"] + [t])[-40:]
-            closed.append(t)
+            closed.append(_finish(acc, mint, p, now))
     acc["done"] = {k: v for k, v in acc.get("done", {}).items() if now - v < 48 * 3600}
     return closed
+
+def _finish(acc, mint, p, now):
+    del acc["open"][mint]
+    acc["n"] += 1
+    acc["wins"] += p["realized"] > 0
+    acc["realized"] += p["realized"]
+    acc.setdefault("done", {})[mint] = now
+    t = {"mint": mint, "symbol": p["symbol"], "open": p["t_open"], "close": now,
+         "pnl": round(p["realized"], 2), "ret": round(p["realized"] / p["invested"] * 100, 1),
+         "invested": p["invested"], "why": p["exits"][-1]["why"], "reason": p["reason"],
+         "score": p.get("score"), "peak_x": round(p["peak"] / p["fill_mcap"], 2),
+         "entry_mcap": round(p["fill_mcap"]), "entry_liq": p.get("entry_liq"), "exits": p["exits"],
+         "engine": ENGINE}
+    acc["trades"] = (acc["trades"] + [t])[-40:]
+    return t
+
+
+def close_all(acc, mkts, why, now):
+    """Prodá všechny otevřené pozice za to, co by z poolu opravdu šlo (konec směny)."""
+    out = []
+    for mint, p in list(acc["open"].items()):
+        m = mkts.get(mint) or p.get("last_mkt")
+        dead = not m or not m.get("mcap") or (m.get("liq") is not None and m["liq"] < DEAD_LIQ)
+        _sell(acc, p, p["remaining"], m, why, now, zero=dead)
+        out.append(_finish(acc, mint, p, now))
+    acc["pending"] = {}
+    return out
 
 
 def mark_curve(acc, mkts, now=None, every=900, keep=400):

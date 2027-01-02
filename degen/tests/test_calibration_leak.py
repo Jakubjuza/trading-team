@@ -11,6 +11,9 @@ class FakeRpc:
     def left(self):
         return 1000
 
+    def left_paced(self):
+        return self.left()
+
 
 def test_label_keeps_score_from_analysis_time(monkeypatch):
     now = 1_800_000_000.0

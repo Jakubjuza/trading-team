@@ -27,7 +27,7 @@ Založeno 23. 11. 2026 na přání uživatele podle screenshotu „QuantumOrb / 
 3. **Skóre 0–100** – 7 kanálů s pevnými vahami: tlak nákupů 20, tempo růstu 15, aktivita 10, rozptyl držitelů 20, bez bundlů 15, čistý tvůrce 10, sítě 10. Bez on-chain dat je skóre „neúplné“.
 4. **Veto**: bundly ≥ 25 %, top 10 ≥ 40 %, ≥ 3 z 5 prvních kupců se stejným financovatelem, tvůrce financoval kupce, sériový tvůrce ≥ 5 coinů/24 h.
 
-## Pět papírových účtů (1 000 $ každý)
+## Papírové účty (1 000 $ každý; šestý, Noční osádka, 200 $ na směnu – viz konec)
 
 | účet | budova | kdy kupuje |
 |---|---|---|
@@ -84,3 +84,27 @@ Signál Filtru, Kopírky, Graduace nebo Shody → zpráva s CA (ťuknutím zkop�
 5. Graduace bere jen skutečné graduace z pump.fun (mint končí „pump“).
 
 **Účty restartovány** 24. 11. na 1 000 $ (motor v2); souhrn v1 je v `archive` v city.json a na tabuli Degentownu. Staré řádky v `degen/trades.jsonl` nemají pole `engine` (v1), nové mají `engine: 2`.
+
+## 🌙 Noční osádka a oprava měření (2. 1. 2027, na přání uživatele podle článku na Finex.cz)
+
+**Článek**: [Ze 200 dolarů udělal 5 285 přes noc!](https://finex.cz/ze-200-dolaru-udelal-5-285-pres-noc-autor-ai-bota-ukazal-cisla-a-my-je-prepocitali) (1. 1. 2027). Uživatel sítě X tvrdí, že 8 agentů na Claude Opus 5.6 udělalo přes noc 11 obchodů, 9 ziskových, 200 $ → 5 285 $. Popsané jsou čtyři role: průzkumník, hlídač objemu, lovec podvodů a risk (nejvýš 20 % v obchodu).
+
+**Ověření**: mimo Finex se nenašel původní příspěvek, adresa peněženky ani tokeny WAZZLE a FUMBRA. Závěr článku je za paywallem. Tvrzení je neověřené, ne vyvrácené.
+
+**Proti našim datům** (599 papírových obchodů motoru v2 do 2. 1. 2027):
+- Při 20 % účtu v každém obchodu a dvou ztrátách −40 % by každá z 9 výher musela vynést v průměru asi +233 %. U nás tolik (≥ +219 %) vyneslo 1,3 % obchodů.
+- 200 000 náhodných nocí po 11 obchodech z vlastních výsledků: na 5 285 $ nedosáhla žádná. Medián konce 144 $ (Graduace), 77 $ (Kopírka), 79 $ (opice).
+- Naše obchody nejsou stejná strategie a mají pozice 5–20 $, takže fixní poplatky je zatěžují víc než pozici 40 $. Proto se to měří přímo, účtem Osádka.
+
+**Účet Noční osádka** (`degen/crew.py`, pravidla pevně stanovená předem): věk 8–60 min; objem za 5 min ≥ 3× předchozí průměr a ≥ 58 % nákupů (prahy podle [Parasol](https://parasol.so/blog/paper-trading-retrospective), 17 723 obchodů); MC 6 000 $–2 mil. $; stejná bezpečnost a veta jako ostatní; žádný druhý coin stejného názvu ve směně; 20 % účtu, max 5 pozic, výstupy jako ostatní účty. Každých 12 h (8 a 20 UTC) znovu od 200 $. Neúplné směny se nepočítají. Na Telegram neposílá signály. Hodnotit až po ≥ 30 celých směnách.
+
+**Opravené závady**
+1. Rozbory běžely jen asi 0–4 UTC, pak došel denní limit veřejného RPC. Teď se 80 % limitu rozkládá přes celý den, 20 % zůstává na kontrolu před nákupem. Počet rozborů za den je zhruba stejný, jen nejsou všechny v noci.
+2. Kanál Rozptyl držitelů neměl nikdy data (veřejné RPC dotaz odmítá), proto bylo každé skóre neúplné a Filtr 85+ nemohl koupit nic. Držitelé se berou z RugChecku.
+3. pump.fun zrušil seznam nových coinů (404) a detail coinu odmítá („Client not allowed“). Coiny objevuje GeckoTerminal, tvůrce se bere z první transakce, sítě jsou „neznámé“ místo „žádné“.
+4. Kontrolní opice nenakoupila od 25. 11. 2026 (2 % z 242 $ je pod minimem 5 $). Kolo se zapíše do `monkey_rounds` a začne znovu s 1 000 $. Strategie se neobnovují.
+5. Stránka porovnává průměrný výsledek jednoho obchodu za 30 dní, ne stavy účtů různého stáří.
+
+Štítky skóre před 2. 1. 2027 vznikly bez držitelů a tvůrce a jen v nočních hodinách UTC; při hodnocení skóre je oddělit.
+
+**Hypotéza k testu (nezapnuto)**: Graduace s MC ≥ 2 mil. $ při vstupu (79 obchodů, průměr −13,9 %, 14 % výher, často kopie názvů jako P27) proti zbytku. Zjištěno zpětně na stejných datech, proto jen měřit dál.

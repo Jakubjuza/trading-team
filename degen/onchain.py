@@ -5,6 +5,8 @@ Parsovací funkce jsou čisté (testy v degen/tests). Jeden rozbor stojí ~35–
 import time
 from collections import Counter
 
+from degen import safety
+
 EARLY_TX = 25          # kolik nejstarších transakcí mintu projít
 FUNDER_WALLETS = 5     # u kolika prvních kupců hledat, kdo je financoval
 FRESH_LIMIT = 30       # peněženka s méně podpisy je „čerstvá“ → najdeme první příchozí SOL
@@ -114,6 +116,23 @@ def funder_stats(funders, creator):
             "creator_funded": bool(creator and creator in vals)}
 
 
+def top10_of(rpc, tok, supply, curve_owner=None):
+    """Podíl 10 největších držitelů + zdroj. Helius: RPC; veřejné RPC dotaz odmítá → RugCheck (už v % zásoby)."""
+    if getattr(rpc, "kind", None) == "helius":
+        largest = rpc.largest(tok["mint"])
+        excl = {tok["curve_ata"]} if tok.get("curve_ata") else set()
+        top10, _ = holder_share(largest, supply, excl)
+        if top10 is not None:
+            return top10, "rpc"
+    h = safety.rugcheck_holders(tok["mint"])
+    if not h:
+        return None, None
+    drop = h["pools"] | {x for x in (curve_owner, tok.get("curve_ata")) if x}
+    excl = {a["address"] for a in h["largest"] if a["address"] in drop or a.get("owner") in drop}
+    top10, _ = holder_share(h["largest"], 100.0, excl)
+    return top10, "rugcheck"
+
+
 def analyze(rpc, tok, with_funders=True, deadline=None):
     """Plný rozbor; vrací dict nebo None, když RPC nedává data."""
     mint = tok["mint"]
@@ -129,10 +148,8 @@ def analyze(rpc, tok, with_funders=True, deadline=None):
         supply = float(((supply_r.get("value") or {}).get("uiAmount")) or 0) or None
     supply = supply or 1e9
     flow = early_flow(parsed, tok.get("creator"), supply) if full_history else None
-    largest = rpc.largest(mint)
-    excl = {tok["curve_ata"]} if tok.get("curve_ata") else set()
-    top10, dropped = holder_share(largest, supply, excl)
-    res = {"t_sigs": len(sigs), "full_history": full_history, "top10": top10,
+    top10, src = top10_of(rpc, tok, supply, (flow or {}).get("curve_owner"))
+    res = {"t_sigs": len(sigs), "full_history": full_history, "top10": top10, "top10_src": src,
            "bundle": flow["bundle_share"] if flow else None, "dev": flow["dev_share"] if flow else None,
            "bundled_wallets": flow["bundled_wallets"] if flow else None,
            "buyers": flow["buyers"] if flow else [], "creator": (flow or {}).get("creator") or tok.get("creator"),
